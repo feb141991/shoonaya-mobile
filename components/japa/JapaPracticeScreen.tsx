@@ -7,6 +7,7 @@ import { PressableSurface } from '@/components/ui/PressableSurface';
 import { JapaBeadCounter } from '@/components/japa/JapaBeadCounter';
 import { JapaBeadRing } from '@/components/japa/JapaBeadRing';
 import { JapaHandsFreeControls } from '@/components/japa/JapaHandsFreeControls';
+import { JapaPracticeMantra } from '@/components/japa/JapaPracticeMantra';
 import { SceneBackdrop, StaticSceneBackdrop } from '@/components/japa/JapaSceneMotion';
 import { SceneImagePlate, SceneReadabilityWash, type JapaSceneId } from '@/components/japa/JapaSceneSurfaces';
 import { FEATURE_COLORS, OVERLAYS, COLORS, FONTS, MIN_TOUCH_TARGET, SHADOWS, TYPE, themeColor } from '@/lib/constants';
@@ -14,6 +15,7 @@ import type { MalaSkin } from '@/lib/mala-skins';
 import { NAV_BAR_CLEARANCE } from '@/lib/nav-bar';
 import type { JapaSoundTrack } from '@/lib/japa-audio';
 import type { JapaChantingMode } from '@/lib/japaPreferences';
+import type { JapaMantra } from '@/lib/traditions';
 
 type Theme = ReturnType<typeof themeColor>;
 
@@ -44,6 +46,7 @@ type Props = {
   practiceTextColor: string;
   practiceMutedColor: string;
   malaSkin: MalaSkin;
+  mantra: Pick<JapaMantra, 'devanagari' | 'transliteration' | 'label'>;
   bloomIndex: number | null;
   pulseRadius: Animated.AnimatedInterpolation<number>;
   pulseOpacity: Animated.AnimatedInterpolation<number>;
@@ -84,6 +87,7 @@ export function JapaPracticeScreen({
   practiceTextColor,
   practiceMutedColor,
   malaSkin,
+  mantra,
   bloomIndex,
   pulseRadius,
   pulseOpacity,
@@ -170,6 +174,15 @@ export function JapaPracticeScreen({
               opacity: tapGlowOpacity,
               transform: [{ translateY: ringLayout.ringCenterOffset }, { scale: tapScale }],
             }}
+          />
+          <JapaPracticeMantra
+            mantra={mantra}
+            isDark={isDark}
+            brandColor={theme.brand}
+            textColor={practiceTextColor}
+            mutedColor={practiceMutedColor}
+            ringCenterOffset={ringLayout.ringCenterOffset}
+            ringScale={ringLayout.scale}
           />
         </JapaBeadCounter>
 

@@ -11,13 +11,10 @@ import {
   View,
 } from 'react-native';
 import { useFocusEffect, useRouter, type Href } from 'expo-router';
-import Feather from '@expo/vector-icons/Feather';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { LinearGradient } from 'expo-linear-gradient';
 import * as Haptics from 'expo-haptics';
 
 import { Screen } from '@/components/ui/Screen';
-import { PressableSurface } from '@/components/ui/PressableSurface';
 import { JapaSyncReviewSheet } from '@/components/japa/JapaSyncReviewSheet';
 import { BG_SCENES, type JapaSceneId } from '@/components/japa/JapaSceneSurfaces';
 import { captureAppIdentity, useAppIdentity } from '@/lib/appIdentity';
@@ -773,6 +770,7 @@ function JapaPracticeRoute({ appIdentity }: { appIdentity: ReturnType<typeof use
           practiceTextColor={practiceTextColor}
           practiceMutedColor={practiceMutedColor}
           malaSkin={malaSkin}
+          mantra={mantra}
           bloomIndex={bloomIndex}
           pulseRadius={pulseRadius}
           pulseOpacity={pulseOpacity}
