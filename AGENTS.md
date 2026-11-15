@@ -500,3 +500,21 @@ Rules:
   location comes from reading the library's Android and iOS sources), everything on Android (`File.copy` from the cache root or the external cache, and a
   receiving app reading a file after the share sheet resolves) and the added copy per share card, which is unmeasured. In a dev client the purge's lazy
   `import()` may need Metro to be reachable; a release bundle should not (not verified). This applies equally to human and AI-agent contributors.
+
+### 26. A Mantra Verse and Unsourced Text Each Need Their Own Gate
+- A festival mantra's Sanskrit and transliteration are shown only through `resolveFestivalMantraVerse`
+  (`lib/festival-content-helpers.ts`), which gates them on the mantra's own editorial field. Never read
+  `festival.mantra.sanskrit` or `.transliteration` directly. Reviewing a card's prose does not review its verse.
+- Prose that a named reviewer approved but that cites no source (`reviewed_editorial` with empty `sourceRefs`) is shown
+  only with the visible label from `unsourcedEditorialLabel`, on the screen that shows it (section 3: "explicitly
+  labelled"). The label says reviewed and not yet linked to a source. It never says council, verified or authentic.
+- Origin: 2026-11-15. Promoting eight authority-dated cards without sources was blocked by the backend content test and
+  provenance audit, and the chosen route was to show them labelled. Reading the festival screen for that showed it took
+  the verse straight from `festival.mantra.sanskrit` and rendered it with no gate at all. By reading the code (not by
+  running the app), opening any festival whose mantra is withheld (99 of 124 in the snapshot) shows its unsourced
+  verse, and promoting a card's prose would have shown its verse too. The gate, the label and `__tests__/festival-unsourced-label.test.ts` (seven mutations each proven red)
+  close that. The backend audit now needs a matching branch for `reviewed_editorial` (see the backend brief).
+- Not labelled yet: the vrat detail screen, the Home Sacred Days card and the share image (its caption is the card's
+  significance) can show reviewed unsourced text without the label. Not verified on a device, in light and dark mode,
+  with large text, or in Hindi. The Native snapshot still has no `reviewed_editorial` field, so no label appears until
+  the backend commit lands and `lib/festival-content.generated.ts` is regenerated.

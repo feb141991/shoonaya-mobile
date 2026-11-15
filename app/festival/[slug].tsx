@@ -27,6 +27,9 @@ import {
   resolveFestivalList,
   isFestivalPublishable,
   resolveFestivalShareHeadline,
+  resolveFestivalMantraVerse,
+  festivalHasUnsourcedEditorial,
+  unsourcedEditorialLabel,
 } from '@/lib/festival-content-helpers';
 import type { ClientObservanceResult } from '@/lib/calendar-contract';
 import { spiritualDate } from '@/lib/spiritualDate';
@@ -428,7 +431,11 @@ export default function FestivalDetailScreen() {
   const pujaItems = (festival && resolveListContent(festival.pujaItems).length > 0)
     ? resolveListContent(festival.pujaItems)
     : (isPitruSlug ? pitruPujaItems : (navratriItems || []));
-  const mantraText = liveTranslation?.verse?.original || festival?.mantra?.sanskrit || (isPitruSlug ? pitruMantraSanskrit : (navratriMantra ? navratriMantra.sanskrit : ''));
+  // The verse is gated by the mantra's own editorial status, never read raw
+  // (a withheld mantra must stay hidden even after the rest of the card is reviewed).
+  const festivalMantraVerse = resolveFestivalMantraVerse(festival?.mantra);
+  const showUnsourcedLabel = festivalHasUnsourcedEditorial(festival);
+  const mantraText = liveTranslation?.verse?.original || festivalMantraVerse.sanskrit || (isPitruSlug ? pitruMantraSanskrit : (navratriMantra ? navratriMantra.sanskrit : ''));
   const mantraTranslation = liveTranslation?.verse?.translation || (festival?.mantra ? resolveFestivalText(festival.mantra.translation, resolvedLang) : (isPitruSlug ? pitruMantraTranslation : (navratriMantra ? navratriMantra.translation : '')));
 
   const traditionKey = festival?.tradition || liveStory?.tradition || seriesContext?.tradition || '';
@@ -743,6 +750,38 @@ export default function FestivalDetailScreen() {
           </View>
         ) : null}
 
+        {/* Provenance label: reviewed text that cites no source must say so (AGENTS.md section 3). */}
+        {showUnsourcedLabel ? (
+          <View
+            accessible
+            accessibilityRole="text"
+            style={{
+              flexDirection: 'row',
+              alignItems: 'flex-start',
+              gap: 8,
+              padding: 12,
+              marginBottom: 14,
+              borderRadius: RADII.sm,
+              backgroundColor: theme.brandSoft,
+              borderWidth: 1,
+              borderColor: theme.borderSoft,
+            }}
+          >
+            <Feather name="info" size={14} color={theme.brand} style={{ marginTop: 2 }} />
+            <Text
+              style={{
+                flex: 1,
+                ...TYPE.body,
+                color: theme.dim,
+                fontSize: 12 * fsScale,
+                lineHeight: 18 * fsScale,
+              }}
+            >
+              {unsourcedEditorialLabel(resolvedLang as 'en' | 'hi' | 'pa')}
+            </Text>
+          </View>
+        ) : null}
+
         {/* 3. Essence / Significance Card */}
         {significance ? (
           <View onLayout={(e) => handleSectionLayout('essence', e.nativeEvent.layout.y)}>
@@ -1046,7 +1085,7 @@ export default function FestivalDetailScreen() {
                 </Text>
               ) : null}
 
-              {festival?.mantra?.transliteration ? (
+              {festivalMantraVerse.transliteration ? (
                 <Text
                   style={{
                     fontFamily: FONTS.sans,
@@ -1058,7 +1097,7 @@ export default function FestivalDetailScreen() {
                     marginBottom: 8,
                   }}
                 >
-                  {festival.mantra.transliteration}
+                  {festivalMantraVerse.transliteration}
                 </Text>
               ) : null}
 
@@ -1206,7 +1245,7 @@ export default function FestivalDetailScreen() {
               layout: 'sacredText',
               headlineValue: resolveFestivalShareHeadline({
                 publishable,
-                mantraText: mantraText || festival?.mantra?.sanskrit,
+                mantraText,
                 mantraTranslation,
                 tagline,
               }),

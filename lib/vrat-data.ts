@@ -1,6 +1,6 @@
 import type { TithiReminder, SpiritualPulse } from '@sangam/panchang-engine';
 import { FESTIVAL_CONTENT_BY_SLUG, type FestivalContent } from './festival-content.generated';
-import { resolveFestivalText, resolveFestivalList, isFestivalPublishable } from './festival-content-helpers';
+import { resolveFestivalText, resolveFestivalList, isFestivalPublishable, resolveFestivalMantraVerse } from './festival-content-helpers';
 
 export type FastingType = 'nirjala' | 'phalahar' | 'sattvic' | 'ekbhukta' | 'partial' | 'none';
 
@@ -1074,7 +1074,8 @@ function buildVratDataFromFestival(festival: FestivalContent): VratData {
   const pujaItemsEn = resolveFestivalList(festival.pujaItems, 'en');
   const pujaItemsHi = resolveFestivalList(festival.pujaItems, 'hi');
 
-  const mantraText = festival.mantra && isFestivalPublishable(festival) ? festival.mantra.sanskrit : '';
+  // Gated by the mantra's own status too: a reviewed card must not carry a withheld verse.
+  const mantraText = isFestivalPublishable(festival) ? resolveFestivalMantraVerse(festival.mantra).sanskrit : '';
 
   return {
     id: festival.definitionKey,
