@@ -4,23 +4,28 @@ import path from 'node:path';
 import test from 'node:test';
 
 const screen = fs.readFileSync(path.join(process.cwd(), 'app/kul.tsx'), 'utf8');
+// The snapshot loader (cache raced against the API, stale flag, error text) and the stale banner were split out of the
+// screen (AGENTS.md section 32); the assertions below read the file that now holds each piece, with the same patterns.
+const syncHook = fs.readFileSync(path.join(process.cwd(), 'hooks/useKulSnapshotSync.ts'), 'utf8');
+const staleBanner = fs.readFileSync(path.join(process.cwd(), 'components/kul/KulStaleBanner.tsx'), 'utf8');
 const cache = fs.readFileSync(path.join(process.cwd(), 'lib/kulSnapshotCache.ts'), 'utf8');
 const cachePolicy = fs.readFileSync(path.join(process.cwd(), 'lib/kulSnapshotCachePolicy.ts'), 'utf8');
 const rootLayout = fs.readFileSync(path.join(process.cwd(), 'app/_layout.tsx'), 'utf8');
 
 test('KUL renders exact-owner disk cache while the API revalidates, then writes the fresh response through', () => {
-  assert.match(screen, /readKulSnapshotCache\(userId\)/);
-  assert.match(screen, /fetchKulSnapshot\(userId\)/);
-  assert.match(screen, /void writeKulSnapshotCache\(next\)/);
-  assert.match(screen, /snapshotRef\.current\) return/);
-  assert.match(screen, /setSnapshotIsStale\(true\)/);
+  assert.match(syncHook, /readKulSnapshotCache\(userId\)/);
+  assert.match(syncHook, /fetchKulSnapshot\(userId\)/);
+  assert.match(syncHook, /void writeKulSnapshotCache\(next\)/);
+  assert.match(syncHook, /snapshotRef\.current\) return/);
+  assert.match(syncHook, /setSnapshotIsStale\(true\)/);
 });
 
 test('KUL stale views disclose date/message staleness and block mutations until revalidated', () => {
-  assert.match(screen, /date calculations may be out of date/i);
+  // Both the loader's error line and the banner must say it.
+  for (const piece of [syncHook, staleBanner]) assert.match(piece, /date calculations may be out of date/i);
   assert.match(screen, /if \(snapshotIsStale\)/);
   assert.match(screen, /Refresh your family circle/);
-  assert.doesNotMatch(screen, /setError\(\s*loadError\.message/);
+  for (const piece of [screen, syncHook]) assert.doesNotMatch(piece, /setError\(\s*loadError\.message/);
 });
 
 test('KUL cache encrypts private snapshots, binds ciphertext to its owner, and excludes invite codes', () => {

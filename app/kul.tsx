@@ -5,13 +5,10 @@ import {
   Platform,
   RefreshControl,
   ScrollView,
-  Text,
   useColorScheme,
-  View,
 } from "react-native";
-import { useFocusEffect, useLocalSearchParams, useRouter } from "expo-router";
+import { useLocalSearchParams, useRouter } from "expo-router";
 
-import { Card } from "@/components/ui/Card";
 import { SacredLoader } from "@/components/ui/SacredLoader";
 import { Screen } from "@/components/ui/Screen";
 import { AuthGate } from "@/components/ui/AuthGate";
@@ -21,17 +18,11 @@ import {
   computeVanshLayout,
   formatVanshHeritageLabel,
 } from "@/lib/vanshLayout";
-import { COLORS, TYPE, themeColor } from "@/lib/constants";
+import { themeColor } from "@/lib/constants";
 import { NAV_BAR_CLEARANCE } from "@/lib/nav-bar";
 import { captureAppIdentity, useAppIdentity } from "@/lib/appIdentity";
-import { isFetchCancelled } from "@/lib/api";
-import { canRetainKulSnapshot } from "@/lib/kul-contract";
+import { writeKulSnapshotCache } from "@/lib/kulSnapshotCache";
 import {
-  readKulSnapshotCache,
-  writeKulSnapshotCache,
-} from "@/lib/kulSnapshotCache";
-import {
-  fetchKulSnapshot,
   searchKulTirtha,
   type KulEventType,
   type KulLineage,
@@ -41,11 +32,10 @@ import {
   type KulTaskType,
   type KulTirthaSearchResult,
 } from "@/lib/kul";
-import { recordInteractionTiming, recordRefreshFailure, recordRouteOpen } from "@/lib/telemetry";
+import { recordInteractionTiming } from "@/lib/telemetry";
 import { describeFailure } from "@/lib/user-facing-error";
 import { localIsoDate, personLabel } from "@/lib/kulScreenData";
 import { type HubSection } from "@/components/kul/kulHubSections";
-import { ActionButton } from "@/components/kul/KulFormParts";
 import { KulVanshView } from "@/components/kul/KulVanshView";
 import { KulFamilySection } from "@/components/kul/KulFamilySection";
 import { KulPracticeSection } from "@/components/kul/KulPracticeSection";
@@ -57,6 +47,10 @@ import { KulHeaderCard } from "@/components/kul/KulHeaderCard";
 import { KulSetupCards } from "@/components/kul/KulSetupCards";
 import { useKulCircleActions } from "@/hooks/useKulCircleActions";
 import { useKulRecordActions } from "@/hooks/useKulRecordActions";
+import { KulLoadErrorCard } from "@/components/kul/KulLoadErrorCard";
+import { KulStaleBanner } from "@/components/kul/KulStaleBanner";
+import { KulSignedOutCard } from "@/components/kul/KulSignedOutCard";
+import { useKulSnapshotSync } from "@/hooks/useKulSnapshotSync";
 
 export default function KulScreen() {
   const isDark = useColorScheme() === "dark";
@@ -184,101 +178,19 @@ export default function KulScreen() {
     setSelectedFamilyMemberId(null);
   }, []);
 
-  const loadSnapshot = useCallback(async (userId: string, isPull = false) => {
-    const lease = captureAppIdentity();
-    if (
-      lease.identity.kind !== "authenticated" ||
-      lease.identity.userId !== userId
-    )
-      return;
-    const hadSnapshot = Boolean(snapshotRef.current);
-    const startedAt = Date.now();
-    let displayedCache = hadSnapshot;
-    if (hadSnapshot) setRefreshing(isPull);
-    else setLoading(true);
-
-    // Read a bounded, encrypted, exact-owner disk snapshot in parallel with
-    // the authoritative API request. If the live request wins the race, its
-    // response remains authoritative and the older cache is ignored.
-    if (!hadSnapshot) {
-      void readKulSnapshotCache(userId).then((cached) => {
-        if (!cached || !lease.isCurrent() || snapshotRef.current) return;
-        snapshotRef.current = cached.snapshot;
-        setSnapshot(cached.snapshot);
-        setSnapshotIsStale(true);
-        setError(null);
-        setLoading(false);
-        displayedCache = true;
-      });
-    }
-    try {
-      const next = await fetchKulSnapshot(userId);
-      if (!lease.isCurrent()) return;
-      snapshotRef.current = next;
-      setSnapshot(next);
-      setSnapshotIsStale(false);
-      setError(null);
-      void writeKulSnapshotCache(next);
-      recordRouteOpen({ kind: "authenticated", userId }, "kul", {
-        cacheHit: displayedCache,
-        stale: false,
-        durationMs: Date.now() - startedAt,
-      });
-    } catch (loadError) {
-      if (!lease.isCurrent()) return;
-      const hasFallback = Boolean(snapshotRef.current);
-      if (!isFetchCancelled(loadError)) {
-        recordRefreshFailure({ kind: "authenticated", userId }, "kul", {
-          reason: "unknown",
-          hadCachedData: hasFallback,
-        });
-      }
-      setSnapshotIsStale(hasFallback);
-      setError(hasFallback
-        ? "Showing saved family information. Messages and date calculations may be out of date."
-        : isFetchCancelled(loadError)
-          ? "The connection paused before your family circle loaded. Tap Retry when ready."
-          : "We couldn’t reach your family circle. Check your connection and try again.");
-    } finally {
-      if (lease.isCurrent()) {
-        setLoading(false);
-        setRefreshing(false);
-      }
-    }
-  }, []);
-
-  useFocusEffect(
-    useCallback(() => {
-      if (identity.kind === "authenticated") {
-        const changedOwner = activeOwnerRef.current !== identity.userId;
-        if (changedOwner) {
-          // Drafts and snapshots are private to the account that created them.
-          clearPrivateScreenState();
-          activeOwnerRef.current = identity.userId;
-        }
-        if (
-          !canRetainKulSnapshot(snapshotRef.current?.userId, identity.userId)
-        ) {
-          // KUL messages and family records are private. Never leave the
-          // previous account's snapshot visible while the next account loads.
-          snapshotRef.current = null;
-          setSnapshot(null);
-          setSnapshotIsStale(false);
-          setLoading(true);
-          setError(null);
-        }
-        void loadSnapshot(identity.userId);
-      } else {
-        if (activeOwnerRef.current !== null) clearPrivateScreenState();
-        activeOwnerRef.current = null;
-        snapshotRef.current = null;
-        setSnapshot(null);
-        setSnapshotIsStale(false);
-        setLoading(identity.kind === "loading");
-        setError(null);
-      }
-    }, [clearPrivateScreenState, identity, loadSnapshot]),
-  );
+  const {
+    loadSnapshot,
+  } = useKulSnapshotSync({
+    identity,
+    snapshotRef,
+    activeOwnerRef,
+    setSnapshot,
+    setSnapshotIsStale,
+    setLoading,
+    setRefreshing,
+    setError,
+    clearPrivateScreenState,
+  });
 
   const currentUserId =
     identity.kind === "authenticated" ? identity.userId : null;
@@ -614,84 +526,32 @@ export default function KulScreen() {
           }}
         >
         {identity.kind !== "authenticated" ? (
-          <Card
-            elevated
-            tone="auto"
-            style={{
-              backgroundColor: theme.card,
-              borderColor: theme.border,
-              gap: 12,
-            }}
-          >
-            <View
-              style={{ flexDirection: "row", alignItems: "center", gap: 12 }}
-            >
-              <Text style={{ fontSize: 30 }}>🏡</Text>
-              <View style={{ flex: 1 }}>
-                <Text style={{ ...TYPE.cardHeading, color: theme.text }}>
-                  Your family circle
-                </Text>
-                <Text style={{ ...TYPE.body, color: theme.dim, marginTop: 3 }}>
-                  Create a Kutumb or join your family with an invite code.
-                </Text>
-              </View>
-            </View>
-            <ActionButton
-              label="Sign in to continue"
-              icon="lock"
-              onPress={() => setAuthGateVisible(true)}
-              theme={theme}
-              isDark={isDark}
-            />
-          </Card>
+          <KulSignedOutCard
+            isDark={isDark}
+            theme={theme}
+            setAuthGateVisible={setAuthGateVisible}
+          />
         ) : null}
 
         {identity.kind === "authenticated" && snapshot && snapshotIsStale ? (
-          <Card
-            tone="auto"
-            style={{
-              backgroundColor: theme.cardSoft,
-              borderColor: theme.border,
-              gap: 10,
-            }}
-          >
-            <Text style={{ ...TYPE.body, color: theme.text }}>
-              {error ?? "You’re viewing a saved family snapshot. Messages and date calculations may be out of date."}
-            </Text>
-            <ActionButton
-              label={refreshing ? "Refreshing…" : "Refresh family circle"}
-              icon="refresh-cw"
-              secondary
-              disabled={refreshing}
-              onPress={() => void loadSnapshot(currentUserId!, true)}
-              theme={theme}
-              isDark={isDark}
-            />
-          </Card>
+          <KulStaleBanner
+            isDark={isDark}
+            theme={theme}
+            refreshing={refreshing}
+            error={error}
+            loadSnapshot={loadSnapshot}
+            currentUserId={currentUserId}
+          />
         ) : null}
 
         {identity.kind === "authenticated" && !snapshot && error ? (
-          <Card
-            tone="auto"
-            style={{
-              backgroundColor: theme.card,
-              borderColor: COLORS.dangerBorder,
-              gap: 12,
-            }}
-          >
-            <Text style={{ ...TYPE.cardHeading, color: theme.text }}>
-              Could not load your family circle
-            </Text>
-            <Text style={{ ...TYPE.body, color: theme.dim }}>{error}</Text>
-            <ActionButton
-              label="Retry"
-              icon="refresh-cw"
-              secondary
-              onPress={() => void loadSnapshot(currentUserId!, true)}
-              theme={theme}
-              isDark={isDark}
-            />
-          </Card>
+          <KulLoadErrorCard
+            isDark={isDark}
+            theme={theme}
+            error={error}
+            loadSnapshot={loadSnapshot}
+            currentUserId={currentUserId}
+          />
         ) : null}
 
         {identity.kind === "authenticated" && snapshot && !kul ? (
