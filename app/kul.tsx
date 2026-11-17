@@ -1,24 +1,18 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
-  ActivityIndicator,
   Alert,
   KeyboardAvoidingView,
-  Modal,
   Platform,
-  Pressable,
   RefreshControl,
   ScrollView,
   Text,
-  TextInput,
   useColorScheme,
   View,
 } from "react-native";
-import Feather from "@expo/vector-icons/Feather";
 import { useFocusEffect, useLocalSearchParams, useRouter } from "expo-router";
 import * as Clipboard from "expo-clipboard";
 
 import { Card } from "@/components/ui/Card";
-import { PressableSurface } from "@/components/ui/PressableSurface";
 import { SacredLoader } from "@/components/ui/SacredLoader";
 import { Screen } from "@/components/ui/Screen";
 import { AuthGate } from "@/components/ui/AuthGate";
@@ -29,7 +23,7 @@ import {
   computeVanshLayout,
   formatVanshHeritageLabel,
 } from "@/lib/vanshLayout";
-import { COLORS, FONTS, MIN_TOUCH_TARGET, RADII, TYPE, themeColor } from "@/lib/constants";
+import { COLORS, TYPE, themeColor } from "@/lib/constants";
 import { NAV_BAR_CLEARANCE } from "@/lib/nav-bar";
 import { captureAppIdentity, useAppIdentity } from "@/lib/appIdentity";
 import { isFetchCancelled } from "@/lib/api";
@@ -69,14 +63,18 @@ import {
 } from "@/lib/kul";
 import { recordInteractionTiming, recordRefreshFailure, recordRouteOpen } from "@/lib/telemetry";
 import { describeFailure } from "@/lib/user-facing-error";
-import { EMOJIS, localIsoDate, personLabel } from "@/lib/kulScreenData";
-import { type HubSection, SECTIONS } from "@/components/kul/kulHubSections";
-import { Field, ActionButton } from "@/components/kul/KulFormParts";
+import { localIsoDate, personLabel } from "@/lib/kulScreenData";
+import { type HubSection } from "@/components/kul/kulHubSections";
+import { ActionButton } from "@/components/kul/KulFormParts";
 import { KulVanshView } from "@/components/kul/KulVanshView";
 import { KulFamilySection } from "@/components/kul/KulFamilySection";
 import { KulPracticeSection } from "@/components/kul/KulPracticeSection";
 import { KulSabhaSection } from "@/components/kul/KulSabhaSection";
 import { KulHomeSection } from "@/components/kul/KulHomeSection";
+import { KulInfoModal } from "@/components/kul/KulInfoModal";
+import { KulSectionTabs } from "@/components/kul/KulSectionTabs";
+import { KulHeaderCard } from "@/components/kul/KulHeaderCard";
+import { KulSetupCards } from "@/components/kul/KulSetupCards";
 
 export default function KulScreen() {
   const isDark = useColorScheme() === "dark";
@@ -1029,377 +1027,43 @@ export default function KulScreen() {
         ) : null}
 
         {identity.kind === "authenticated" && snapshot && !kul ? (
-          <>
-            <Card
-              elevated
-              tone="auto"
-              style={{
-                backgroundColor: theme.card,
-                borderColor: theme.border,
-                gap: 14,
-              }}
-            >
-              <View
-                style={{ flexDirection: "row", alignItems: "center", gap: 12 }}
-              >
-                <Text style={{ fontSize: 30 }}>🏡</Text>
-                <View style={{ flex: 1 }}>
-                  <Text style={{ ...TYPE.cardHeading, color: theme.text }}>
-                    Start your Kutumb (कुटुम्ब)
-                  </Text>
-                  <Text
-                    style={{ ...TYPE.body, color: theme.dim, marginTop: 3 }}
-                  >
-                    Bring family practice, meaningful dates, and stories
-                    together in a private circle.
-                  </Text>
-                </View>
-              </View>
-              <Field
-                accessibilityLabel="Kutumb family name"
-                value={newKulName}
-                onChangeText={setNewKulName}
-                placeholder="For example, Sharma Family"
-                theme={theme}
-                maxLength={60}
-              />
-              <View style={{ flexDirection: "row", gap: 8 }}>
-                {EMOJIS.map((emoji) => (
-                  <PressableSurface
-                    key={emoji}
-                    accessibilityLabel={`Choose ${emoji} family emblem`}
-                    accessibilityState={{ selected: newKulEmoji === emoji }}
-                    onPress={() => setNewKulEmoji(emoji)}
-                    haptic="selection"
-                    style={{
-                      width: 48,
-                      height: 48,
-                      minHeight: 48,
-                      borderRadius: 24,
-                      borderWidth: 1,
-                      borderColor:
-                        newKulEmoji === emoji ? theme.brand : theme.border,
-                      backgroundColor:
-                        newKulEmoji === emoji
-                          ? theme.brandSoft
-                          : theme.cardSoft,
-                      alignItems: "center",
-                      justifyContent: "center",
-                    }}
-                  >
-                    <Text style={{ fontSize: 22 }}>{emoji}</Text>
-                  </PressableSurface>
-                ))}
-              </View>
-              <ActionButton
-                label={working ? "Creating…" : "Create Kutumb"}
-                icon="plus"
-                disabled={working}
-                onPress={() => void handleCreateKul()}
-                theme={theme}
-                isDark={isDark}
-              />
-            </Card>
-            <Card
-              tone="auto"
-              style={{
-                backgroundColor: theme.card,
-                borderColor: theme.border,
-                gap: 12,
-              }}
-            >
-              <Text style={{ ...TYPE.cardHeading, color: theme.text }}>
-                Already have an invite?
-              </Text>
-              <Text style={{ ...TYPE.body, color: theme.dim }}>
-                Enter the code shared by your family guardian.
-              </Text>
-              <Field
-                accessibilityLabel="Kutumb invite code"
-                value={inviteCode}
-                onChangeText={(value) => setInviteCode(value.toUpperCase())}
-                placeholder="Invite code"
-                theme={theme}
-                maxLength={16}
-              />
-              <ActionButton
-                label={working ? "Joining…" : "Join Kutumb"}
-                icon="log-in"
-                disabled={working}
-                onPress={() => void handleJoinKul()}
-                theme={theme}
-                isDark={isDark}
-                secondary
-              />
-            </Card>
-          </>
+          <KulSetupCards
+            isDark={isDark}
+            theme={theme}
+            working={working}
+            newKulName={newKulName}
+            setNewKulName={setNewKulName}
+            newKulEmoji={newKulEmoji}
+            setNewKulEmoji={setNewKulEmoji}
+            inviteCode={inviteCode}
+            setInviteCode={setInviteCode}
+            handleCreateKul={handleCreateKul}
+            handleJoinKul={handleJoinKul}
+          />
         ) : null}
 
         {identity.kind === "authenticated" && kul && snapshot ? (
           <>
-            <Card
-              elevated
-              tone="auto"
-              style={{
-                backgroundColor: theme.card,
-                borderColor: theme.premiumBorder,
-                gap: 14,
-              }}
-            >
-              <View
-                style={{ flexDirection: "row", alignItems: "center", gap: 12 }}
-              >
-                <View
-                  style={{
-                    width: 54,
-                    height: 54,
-                    borderRadius: 18,
-                    alignItems: "center",
-                    justifyContent: "center",
-                    backgroundColor: theme.brandSoft,
-                  }}
-                >
-                  <Text style={{ fontSize: 28 }}>{kul.avatarEmoji}</Text>
-                </View>
-                <View style={{ flex: 1 }}>
-                  {/* Kutumb eyebrow with English meaning and (i) info button */}
-                  <View style={{ flexDirection: "row", alignItems: "center", gap: 6, marginBottom: 4 }}>
-                    <Text style={{ ...TYPE.caption, color: theme.brand, fontFamily: FONTS.serifBold, lineHeight: 18 }}>
-                      Kutumb (कुटुम्ब)
-                    </Text>
-                    <Text style={{ ...TYPE.caption, color: theme.dim, lineHeight: 18 }}>
-                      · Family Sanctuary
-                    </Text>
-                    <PressableSurface
-                      accessibilityRole="button"
-                      accessibilityLabel="About Kutumb"
-                      accessibilityHint="Learn about Kutumb and its meaning"
-                      onPress={() => setShowKutumbInfo(true)}
-                      style={{
-                        width: 20,
-                        height: 20,
-                        borderRadius: 10,
-                        backgroundColor: theme.brandSoft,
-                        alignItems: "center",
-                        justifyContent: "center",
-                      }}
-                    >
-                      <Feather name="info" size={11} color={theme.brand} />
-                    </PressableSurface>
-                  </View>
-                  {isEditingKulName ? (
-                    <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
-                      <TextInput
-                        value={editedKulName}
-                        onChangeText={setEditedKulName}
-                        style={{
-                          flex: 1,
-                          ...TYPE.title,
-                          lineHeight: 28,
-                          color: theme.text,
-                          borderBottomWidth: 1.5,
-                          borderColor: theme.brand,
-                          paddingVertical: 2,
-                        }}
-                        placeholder="Family circle name"
-                        placeholderTextColor={theme.dim}
-                        autoFocus
-                        maxLength={60}
-                      />
-                      <PressableSurface
-                        accessibilityLabel="Save family name"
-                        onPress={handleSaveKulName}
-                        style={{
-                          width: 32,
-                          height: 32,
-                          borderRadius: 16,
-                          backgroundColor: theme.brand,
-                          alignItems: "center",
-                          justifyContent: "center",
-                        }}
-                        disabled={working || !editedKulName.trim()}
-                      >
-                        {working ? (
-                          <ActivityIndicator size="small" color={COLORS.onMediaWhite} />
-                        ) : (
-                          <Feather name="check" size={16} color={COLORS.onMediaWhite} />
-                        )}
-                      </PressableSurface>
-                      <PressableSurface
-                        accessibilityLabel="Cancel editing family name"
-                        onPress={() => setIsEditingKulName(false)}
-                        style={{
-                          width: 32,
-                          height: 32,
-                          borderRadius: 16,
-                          backgroundColor: theme.cardSoft,
-                          alignItems: "center",
-                          justifyContent: "center",
-                        }}
-                      >
-                        <Feather name="x" size={16} color={theme.dim} />
-                      </PressableSurface>
-                    </View>
-                  ) : (
-                    <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
-                      <Text
-                        style={{ ...TYPE.hero, color: theme.text, flex: 1, lineHeight: 32 }}
-                        numberOfLines={2}
-                      >
-                        {kul.name}
-                      </Text>
-                      {snapshot.role === "guardian" && (
-                        <PressableSurface
-                          accessibilityLabel="Edit family name"
-                          onPress={() => {
-                            setEditedKulName(kul.name);
-                            setIsEditingKulName(true);
-                          }}
-                          style={{
-                            width: 30,
-                            height: 30,
-                            borderRadius: 15,
-                            alignItems: "center",
-                            justifyContent: "center",
-                            backgroundColor: theme.brandSoft,
-                          }}
-                        >
-                          <Feather name="edit-2" size={14} color={theme.brand} />
-                        </PressableSurface>
-                      )}
-                    </View>
-                  )}
-                  <Text
-                    style={{ ...TYPE.caption, color: theme.dim, marginTop: 2, lineHeight: 18 }}
-                  >
-                    {snapshot.members.length} family{" "}
-                    {snapshot.members.length === 1 ? "member" : "members"} ·{" "}
-                    {snapshot.role === "guardian" ? "Guardian" : "Member"}
-                  </Text>
-                </View>
-              </View>
-              {snapshot.role === "guardian" && (
-                <View
-                  style={{
-                    borderRadius: 16,
-                    padding: 12,
-                    backgroundColor: theme.cardSoft,
-                    flexDirection: "row",
-                    alignItems: "center",
-                    gap: 10,
-                  }}
-                >
-                  <View style={{ flex: 1 }}>
-                    <Text style={{ ...TYPE.caption, color: theme.dim }}>
-                      Family invitation link & QR
-                    </Text>
-                    <Text
-                      selectable
-                      style={{
-                        ...TYPE.label,
-                        color: theme.text,
-                        letterSpacing: 1.2,
-                        marginTop: 2,
-                      }}
-                    >
-                      {kul.inviteCode ? `Code: ${kul.inviteCode}` : "Share Link"}
-                    </Text>
-                  </View>
-                  <PressableSurface
-                    accessibilityLabel="Open universal invite link and QR modal"
-                    onPress={() => setShowInviteModal(true)}
-                    haptic="selection"
-                    style={{
-                      minHeight: MIN_TOUCH_TARGET,
-                      borderRadius: 12,
-                      paddingHorizontal: 14,
-                      backgroundColor: theme.brand,
-                      flexDirection: "row",
-                      alignItems: "center",
-                      gap: 6,
-                    }}
-                  >
-                    <Feather name="share-2" size={16} color={COLORS.ink} />
-                    <Text style={{ ...TYPE.label, color: COLORS.ink }}>
-                      Invite
-                    </Text>
-                  </PressableSurface>
-                </View>
-              )}
-            </Card>
+            <KulHeaderCard
+              theme={theme}
+              snapshot={snapshot}
+              setShowInviteModal={setShowInviteModal}
+              working={working}
+              isEditingKulName={isEditingKulName}
+              setIsEditingKulName={setIsEditingKulName}
+              editedKulName={editedKulName}
+              setEditedKulName={setEditedKulName}
+              setShowKutumbInfo={setShowKutumbInfo}
+              kul={kul}
+              handleSaveKulName={handleSaveKulName}
+            />
 
             {/* Sacred Card-Style Section Menu */}
-            <View style={{ flexDirection: "row", gap: 8 }}>
-              {SECTIONS.map((section) => {
-                const selected = activeSection === section.id;
-                return (
-                  <PressableSurface
-                    key={section.id}
-                    accessibilityRole="tab"
-                    accessibilityState={{ selected }}
-                    onPress={() => setActiveSection(section.id)}
-                    haptic="selection"
-                    style={{
-                      flex: 1,
-                      minHeight: 74,
-                      borderRadius: 18,
-                      borderWidth: selected ? 1.5 : 1,
-                      borderColor: selected ? theme.brand : theme.border,
-                      backgroundColor: selected ? theme.brandSoft : theme.card,
-                      alignItems: "center",
-                      justifyContent: "center",
-                      paddingVertical: 10,
-                      paddingHorizontal: 4,
-                      gap: 4,
-                      shadowColor: selected ? theme.brand : COLORS.darkBg,
-                      shadowOpacity: selected ? 0.25 : 0.04,
-                      shadowRadius: selected ? 8 : 2,
-                      elevation: selected ? 3 : 1,
-                    }}
-                  >
-                    <View
-                      style={{
-                        width: 30,
-                        height: 30,
-                        borderRadius: 15,
-                        backgroundColor: selected ? theme.brand : theme.cardSoft,
-                        alignItems: "center",
-                        justifyContent: "center",
-                      }}
-                    >
-                      <Feather
-                        name={section.icon}
-                        size={14}
-                        color={selected ? COLORS.onMediaWhite : theme.dim}
-                      />
-                    </View>
-                    <Text
-                      numberOfLines={1}
-                      style={{
-                        ...TYPE.label,
-                        fontSize: 12,
-                        fontFamily: selected ? FONTS.sansSemiBold : FONTS.sansMedium,
-                        color: selected ? theme.brand : theme.text,
-                        lineHeight: 15,
-                      }}
-                    >
-                      {section.title}
-                    </Text>
-                    <Text
-                      numberOfLines={1}
-                      style={{
-                        ...TYPE.caption,
-                        fontSize: 9.5,
-                        color: selected ? theme.brand : theme.dim,
-                        lineHeight: 12,
-                      }}
-                    >
-                      {section.subtitle}
-                    </Text>
-                  </PressableSurface>
-                );
-              })}
-            </View>
+            <KulSectionTabs
+              theme={theme}
+              activeSection={activeSection}
+              setActiveSection={setActiveSection}
+            />
 
             {activeSection === "home" ? (
               <KulHomeSection
@@ -1583,76 +1247,12 @@ export default function KulScreen() {
         />
       ) : null}
       {showKutumbInfo ? (
-        <Modal
-          visible={showKutumbInfo}
-          transparent
-          animationType="fade"
-          onRequestClose={() => setShowKutumbInfo(false)}
-        >
-          <Pressable
-            onPress={() => setShowKutumbInfo(false)}
-            style={{
-              flex: 1,
-              backgroundColor: COLORS.celebrationScrim,
-              justifyContent: "center",
-              alignItems: "center",
-              padding: 20,
-            }}
-          >
-            <Pressable
-              onPress={(event) => event.stopPropagation()}
-              style={{
-                width: "100%",
-                maxWidth: 360,
-                borderRadius: RADII.xl,
-                backgroundColor: theme.card,
-                borderColor: theme.border,
-                borderWidth: 1,
-                padding: 22,
-                gap: 12,
-                shadowColor: COLORS.black,
-                shadowOpacity: 0.25,
-                shadowRadius: 16,
-                elevation: 8,
-              }}
-            >
-              <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
-                <View style={{ flexDirection: "row", alignItems: "center", gap: 8, flex: 1 }}>
-                  <Text style={{ fontSize: 20 }}>🪔</Text>
-                  <Text style={{ ...TYPE.title, color: theme.text, fontFamily: FONTS.serifBold, flex: 1, lineHeight: 24 }}>
-                    Kutumb · कुटुम्ब
-                  </Text>
-                </View>
-                <PressableSurface
-                  accessibilityLabel="Close"
-                  onPress={() => setShowKutumbInfo(false)}
-                  style={{ width: 30, height: 30, borderRadius: 15, backgroundColor: theme.cardSoft, alignItems: "center", justifyContent: "center" }}
-                >
-                  <Feather name="x" size={16} color={theme.dim} />
-                </PressableSurface>
-              </View>
-
-              <Text style={{ ...TYPE.caption, color: theme.brand, fontFamily: FONTS.sansSemiBold }}>
-                Sacred Family Sanctuary & Lineage
-              </Text>
-
-              <Text style={{ ...TYPE.body, color: theme.text, lineHeight: 22 }}>
-                <Text style={{ fontFamily: FONTS.sansSemiBold, color: theme.brandStrong }}>Kutumba</Text> is the ancient Sanskrit term for the sacred household, family clan, and spiritual hearth, celebrated in the timeless adage <Text style={{ fontFamily: FONTS.serifBold, fontStyle: "italic" }}>Vasudhaiva Kutumbakam</Text> (&quot;The world is one family&quot;).
-              </Text>
-
-              <Text style={{ ...TYPE.caption, color: theme.dim, lineHeight: 18, borderTopWidth: 1, borderTopColor: theme.borderSoft, paddingTop: 10 }}>
-                In Shoonaya, your Kutumb is a private generational sanctuary to preserve ancestral lineage (Vansh), share daily practice (Japa &amp; Nitya Karma), and nurture shared sacred roots.
-              </Text>
-
-              <ActionButton
-                label="Understood"
-                onPress={() => setShowKutumbInfo(false)}
-                theme={theme}
-                isDark={isDark}
-              />
-            </Pressable>
-          </Pressable>
-        </Modal>
+        <KulInfoModal
+          isDark={isDark}
+          theme={theme}
+          showKutumbInfo={showKutumbInfo}
+          setShowKutumbInfo={setShowKutumbInfo}
+        />
       ) : null}
     </Screen>
   );
