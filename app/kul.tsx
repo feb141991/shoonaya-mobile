@@ -18,17 +18,13 @@ import { useFocusEffect, useLocalSearchParams, useRouter } from "expo-router";
 import * as Clipboard from "expo-clipboard";
 
 import { Card } from "@/components/ui/Card";
-import { EmptyState } from "@/components/ui/EmptyState";
 import { PressableSurface } from "@/components/ui/PressableSurface";
 import { SacredLoader } from "@/components/ui/SacredLoader";
 import { Screen } from "@/components/ui/Screen";
 import { AuthGate } from "@/components/ui/AuthGate";
-import { DatePickerField } from "@/components/ui/DatePickerField";
-import { formatLocalDateOnly, parseDateOnly } from "@/lib/dateOnly";
+import { parseDateOnly } from "@/lib/dateOnly";
 import { KulInviteModal } from "@/components/kul/KulInviteModal";
-import { VanshGraphCanvas } from "@/components/kul/VanshGraphCanvas";
 import { VanshAddPersonModal } from "@/components/kul/VanshAddPersonModal";
-import { getKinshipTier } from "@/lib/kinship";
 import {
   computeVanshLayout,
   formatVanshHeritageLabel,
@@ -46,13 +42,11 @@ import {
   addKulFamilyMember,
   addExistingKulTirthaWish,
   assignKulTask,
-  completeKulTask,
   createKul,
   deleteKulEvent,
   deleteKulFamilyMember,
   deleteKulTirthaWish,
   fetchKulSnapshot,
-  getKulTaskHref,
   joinKul,
   leaveOrRemoveKulMember,
   saveKulEvent,
@@ -75,20 +69,14 @@ import {
 } from "@/lib/kul";
 import { recordInteractionTiming, recordRefreshFailure, recordRouteOpen } from "@/lib/telemetry";
 import { describeFailure } from "@/lib/user-facing-error";
-import {
-  EMOJIS,
-  TASK_TYPES,
-  EVENT_TYPES,
-  MASA_NAMES,
-  TITHI_NAMES,
-  localIsoDate,
-  formatDate,
-  personLabel,
-} from "@/lib/kulScreenData";
+import { EMOJIS, localIsoDate, personLabel } from "@/lib/kulScreenData";
 import { type HubSection, SECTIONS } from "@/components/kul/kulHubSections";
-import { Field, ActionButton, SectionHeading, Choice } from "@/components/kul/KulFormParts";
-import { TaskRow, MessageRow } from "@/components/kul/KulRows";
+import { Field, ActionButton } from "@/components/kul/KulFormParts";
 import { KulVanshView } from "@/components/kul/KulVanshView";
+import { KulFamilySection } from "@/components/kul/KulFamilySection";
+import { KulPracticeSection } from "@/components/kul/KulPracticeSection";
+import { KulSabhaSection } from "@/components/kul/KulSabhaSection";
+import { KulHomeSection } from "@/components/kul/KulHomeSection";
 
 export default function KulScreen() {
   const isDark = useColorScheme() === "dark";
@@ -1414,1054 +1402,145 @@ export default function KulScreen() {
             </View>
 
             {activeSection === "home" ? (
-              <>
-                <Card
-                  tone="auto"
-                  style={{
-                    backgroundColor: theme.card,
-                    borderColor: theme.border,
-                    gap: 12,
-                  }}
-                >
-                  <SectionHeading
-                    title="Your family"
-                    theme={theme}
-                    action="See family"
-                    onAction={() => setActiveSection("family")}
-                  />
-                  <View style={{ gap: 10 }}>
-                    {snapshot.members.map((member) => (
-                      <View
-                        key={member.id}
-                        style={{
-                          flexDirection: "row",
-                          alignItems: "center",
-                          gap: 10,
-                        }}
-                      >
-                        <View
-                          style={{
-                            width: 38,
-                            height: 38,
-                            borderRadius: 19,
-                            backgroundColor: theme.brandSoft,
-                            alignItems: "center",
-                            justifyContent: "center",
-                          }}
-                        >
-                          <Text style={{ ...TYPE.label, color: theme.brand }}>
-                            {(
-                              personLabel(member.profile)
-                                .replace(/^@/, "")
-                                .slice(0, 1) || "F"
-                            ).toUpperCase()}
-                          </Text>
-                        </View>
-                        <View style={{ flex: 1 }}>
-                          <Text style={{ ...TYPE.label, color: theme.text }}>
-                            {personLabel(member.profile)}
-                          </Text>
-                          <Text style={{ ...TYPE.caption, color: theme.dim }}>
-                            {member.role === "guardian"
-                              ? "Guardian"
-                              : "Family member"}
-                            {member.profile?.tradition
-                              ? ` · ${member.profile.tradition}`
-                              : ""}
-                          </Text>
-                        </View>
-                        {snapshot.role === "guardian" && member.userId !== currentUserId ? (
-                          <PressableSurface accessibilityLabel={`Manage ${personLabel(member.profile)}`} onPress={() => manageKulMember(member)} style={{ minHeight: MIN_TOUCH_TARGET, width: MIN_TOUCH_TARGET, alignItems: "center", justifyContent: "center" }}>
-                            <Feather name="more-horizontal" size={18} color={theme.dim} />
-                          </PressableSurface>
-                        ) : null}
-                      </View>
-                    ))}
-                  </View>
-                </Card>
-
-                <Card
-                  tone="auto"
-                  style={{
-                    backgroundColor: theme.card,
-                    borderColor: theme.border,
-                    gap: 10,
-                  }}
-                >
-                  <SectionHeading
-                    title="Family dates"
-                    theme={theme}
-                    action={snapshot.role === "guardian" ? showEventForm ? "Close" : editingEventId ? "Edit date" : "Add date" : undefined}
-                    onAction={
-                      snapshot.role === "guardian"
-                        ? () => { setEditingEventId(null); setShowEventForm((value) => !value); }
-                        : undefined
-                    }
-                  />
-                  {showEventForm && snapshot.role === "guardian" ? (
-                    <View style={{ gap: 10, paddingBottom: 8 }}>
-                      <Field
-                        accessibilityLabel="Family event name"
-                        value={eventTitle}
-                        onChangeText={setEventTitle}
-                        placeholder="Date or gathering name"
-                        theme={theme}
-                        maxLength={100}
-                      />
-                      {eventType === "death_anniversary" ? (
-                        <>
-                          <Text style={{ ...TYPE.label, color: theme.text }}>Remembering</Text>
-                          {deceasedFamilyMembers.length > 0 ? (
-                            <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 7 }}>
-                              {deceasedFamilyMembers.map((member) => (
-                                <Choice
-                                  key={member.id}
-                                  label={`${member.name}${member.role ? ` · ${member.role}` : ""}`}
-                                  selected={eventMember === member.id}
-                                  onPress={() => setEventMember(member.id)}
-                                  theme={theme}
-                                />
-                              ))}
-                            </View>
-                          ) : (
-                            <Text style={{ ...TYPE.caption, color: theme.dim }}>
-                              Add a person in your family tree and mark them as deceased before creating a remembrance date.
-                            </Text>
-                          )}
-                          <PressableSurface
-                            onPress={() => router.push("/festival/pitru-paksha")}
-                            accessibilityLabel="Read Hindu Pitru Paksha remembrance guidance"
-                            style={{ minHeight: MIN_TOUCH_TARGET, flexDirection: "row", alignItems: "center", gap: 7 }}
-                          >
-                            <Feather name="book-open" size={15} color={theme.brand} />
-                            <Text numberOfLines={1} style={{ ...TYPE.caption, color: theme.brand, flex: 1 }}>
-                              Hindu Pitru Paksha remembrance guidance
-                            </Text>
-                            <Feather name="chevron-right" size={15} color={theme.brand} />
-                          </PressableSurface>
-                        </>
-                      ) : null}
-                      <Text style={{ ...TYPE.caption, color: theme.dim }}>Calendar type</Text>
-                      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 7 }}>
-                        <Choice label="Civil date" selected={eventDateSystem === "gregorian"} onPress={() => setEventDateSystem("gregorian")} theme={theme} />
-                        <Choice label="Lunar tithi" selected={eventDateSystem === "tithi"} onPress={() => { setEventDateSystem("tithi"); setEventRecurring(true); setEventMonthSystem(kul.calendarReference.monthSystem); }} theme={theme} />
-                      </View>
-                      {eventDateSystem === "gregorian" ? (
-                        <DatePickerField
-                          value={eventDate}
-                          onChangeDate={setEventDate}
-                          placeholder="Select event date (YYYY-MM-DD)"
-                          modalTitle="Select Family Event Date"
-                        />
-                      ) : (
-                        <View style={{ gap: 8, borderRadius: 15, backgroundColor: theme.cardSoft, padding: 12 }}>
-                          <Text style={{ ...TYPE.caption, color: theme.dim }}>
-                            {eventType === "death_anniversary"
-                              ? "For a Pitru Paksha remembrance, enter the tithi your family follows. Kutumb resolves its civil date at sunrise for this family calendar; it does not calculate a Shraddha muhurta."
-                              : "The next date is calculated at sunrise using your family calendar reference. Confirm ritual timing with your tradition."}
-                          </Text>
-                          <Text style={{ ...TYPE.caption, color: theme.dim }}>Lunar month</Text>
-                          <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>
-                            {MASA_NAMES.map((name, index) => <Choice key={name} label={name} selected={eventMasa === index + 1} onPress={() => setEventMasa(index + 1)} theme={theme} />)}
-                          </View>
-                          <Text style={{ ...TYPE.caption, color: theme.dim }}>Paksha</Text>
-                          <View style={{ flexDirection: "row", gap: 7 }}>
-                            <Choice label="Shukla" selected={eventPaksha === "shukla"} onPress={() => setEventPaksha("shukla")} theme={theme} />
-                            <Choice label="Krishna" selected={eventPaksha === "krishna"} onPress={() => setEventPaksha("krishna")} theme={theme} />
-                          </View>
-                          <Text style={{ ...TYPE.caption, color: theme.dim }}>Tithi</Text>
-                          <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>
-                            {TITHI_NAMES.map((name, index) => <Choice key={`${eventPaksha}-${index}`} label={index === 14 ? eventPaksha === "shukla" ? "Purnima · 15" : "Amavasya · 15" : `${name} · ${index + 1}`} selected={eventTithi === index + 1} onPress={() => setEventTithi(index + 1)} theme={theme} />)}
-                          </View>
-                          <Text style={{ ...TYPE.caption, color: theme.dim }}>Month convention</Text>
-                          <View style={{ flexDirection: "row", gap: 7 }}>
-                            <Choice label="Amanta" selected={eventMonthSystem === "amanta"} onPress={() => setEventMonthSystem("amanta")} theme={theme} />
-                            <Choice label="Purnimanta" selected={eventMonthSystem === "purnimanta"} onPress={() => setEventMonthSystem("purnimanta")} theme={theme} />
-                          </View>
-                          <View style={{ flexDirection: "row", gap: 7 }}>
-                            <Choice label="Regular month" selected={!eventMasaIsAdhika} onPress={() => setEventMasaIsAdhika(false)} theme={theme} />
-                            <Choice label="Adhika month" selected={eventMasaIsAdhika} onPress={() => setEventMasaIsAdhika(true)} theme={theme} />
-                          </View>
-                        </View>
-                      )}
-                      <View
-                        style={{
-                          flexDirection: "row",
-                          flexWrap: "wrap",
-                          gap: 7,
-                        }}
-                      >
-                        {EVENT_TYPES.map((item) => (
-                          <Choice
-                            key={item.id}
-                            label={item.label}
-                            selected={eventType === item.id}
-                            onPress={() => {
-                              setEventType(item.id);
-                              if (item.id === "death_anniversary") setEventRecurring(true);
-                            }}
-                            theme={theme}
-                          />
-                        ))}
-                      </View>
-                      <Field
-                        accessibilityLabel="Family event description"
-                        value={eventDescription}
-                        onChangeText={setEventDescription}
-                        placeholder="Optional note"
-                        theme={theme}
-                        maxLength={500}
-                      />
-                      {eventDateSystem === "gregorian" && eventType !== "death_anniversary" ? <View
-                        style={{
-                          flexDirection: "row",
-                          flexWrap: "wrap",
-                          gap: 7,
-                        }}
-                      >
-                        <Choice
-                          label="One time"
-                          selected={!eventRecurring}
-                          onPress={() => setEventRecurring(false)}
-                          theme={theme}
-                        />
-                        <Choice
-                          label="Repeats yearly"
-                          selected={eventRecurring}
-                          onPress={() => setEventRecurring(true)}
-                          theme={theme}
-                        />
-                      </View> : eventDateSystem === "tithi" ? <Text style={{ ...TYPE.caption, color: theme.brand }}>Lunar tithi dates repeat yearly and are resolved for this family’s timezone and location.</Text> : <Text style={{ ...TYPE.caption, color: theme.brand }}>Family remembrance dates repeat yearly.</Text>}
-                      <ActionButton
-                        label={working ? "Saving…" : editingEventId ? "Update family date" : "Save family date"}
-                        disabled={working}
-                        onPress={() => void handleAddEvent()}
-                        theme={theme}
-                        isDark={isDark}
-                      />
-                    </View>
-                  ) : null}
-                  {upcomingEvents.length ? (
-                    upcomingEvents.map(({ event, date }) => (
-                      <View
-                        key={event.id}
-                        style={{
-                          flexDirection: "row",
-                          alignItems: "center",
-                          gap: 12,
-                          paddingVertical: 7,
-                          borderTopWidth: 1,
-                          borderTopColor: theme.borderSoft,
-                        }}
-                      >
-                        <View
-                          style={{
-                            width: 48,
-                            height: 48,
-                            borderRadius: 14,
-                            backgroundColor: theme.brandSoft,
-                            alignItems: "center",
-                            justifyContent: "center",
-                          }}
-                        >
-                          <Feather
-                            name={
-                              event.event_type === "satsang"
-                                ? "users"
-                                : "calendar"
-                            }
-                            size={18}
-                            color={theme.brand}
-                          />
-                        </View>
-                        <View style={{ flex: 1 }}>
-                          <Text style={{ ...TYPE.label, color: theme.text }}>
-                            {event.title}
-                          </Text>
-                          <Text style={{ ...TYPE.caption, color: theme.dim }}>
-                            {date ? formatDate(date) : "Date could not be resolved from the current family calendar reference"}
-                            {event.date_system === "tithi" && event.tithi_label ? ` · ${event.tithi_label}` : event.recurring ? " · yearly" : ""}
-                            {event.event_type === "death_anniversary" && event.member_id && familyMemberById.has(event.member_id)
-                              ? ` · ${familyMemberById.get(event.member_id)?.name}`
-                              : ""}
-                            {event.calculation_location ? ` · ${event.calculation_location}` : ""}
-                          </Text>
-                        </View>
-                        {snapshot.role === "guardian" ? <View style={{ flexDirection: "row", gap: 4 }}>
-                          <PressableSurface accessibilityLabel={`Edit ${event.title}`} onPress={() => beginEditEvent(event)} style={{ minHeight: MIN_TOUCH_TARGET, width: MIN_TOUCH_TARGET, alignItems: "center", justifyContent: "center" }}><Feather name="edit-2" size={15} color={theme.dim} /></PressableSurface>
-                          <PressableSurface accessibilityLabel={`Delete ${event.title}`} onPress={() => removeFamilyEvent(event)} style={{ minHeight: MIN_TOUCH_TARGET, width: MIN_TOUCH_TARGET, alignItems: "center", justifyContent: "center" }}><Feather name="trash-2" size={15} color={theme.dim} /></PressableSurface>
-                        </View> : null}
-                      </View>
-                    ))
-                  ) : (
-                    <Text style={{ ...TYPE.body, color: theme.dim }}>
-                      No family dates coming up yet.
-                    </Text>
-                  )}
-                  <Text style={{ ...TYPE.caption, color: theme.dim }}>
-                    Family dates stay private to this Kutumb. A tithi date follows
-                    the selected family calendar; confirm ritual timing with
-                    your family tradition.
-                  </Text>
-                </Card>
-
-                <PressableSurface
-                  onPress={() => router.push("/kul/sanskara" as any)}
-                  haptic="selection"
-                  accessibilityLabel="Open Sacred Milestones Sanskāra Tree"
-                  style={{
-                    backgroundColor: theme.card,
-                    borderColor: theme.border,
-                    borderWidth: 1,
-                    borderRadius: 24,
-                    padding: 16,
-                    gap: 10,
-                  }}
-                >
-                  <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
-                    <View style={{ flexDirection: "row", alignItems: "center", gap: 10, flex: 1 }}>
-                      <View
-                        style={{
-                          width: 38,
-                          height: 38,
-                          borderRadius: 19,
-                          backgroundColor: theme.brandSoft,
-                          alignItems: "center",
-                          justifyContent: "center",
-                        }}
-                      >
-                        <Feather name="git-branch" size={17} color={theme.brand} />
-                      </View>
-                      <View style={{ flex: 1 }}>
-                        <Text style={{ ...TYPE.label, color: theme.text }}>
-                          Sacred Milestones · Sanskāra
-                        </Text>
-                        <Text style={{ ...TYPE.caption, color: theme.dim }} numberOfLines={1}>
-                          Life timeline, child rites & family sharing
-                        </Text>
-                      </View>
-                    </View>
-                    <View
-                      style={{
-                        paddingHorizontal: 12,
-                        paddingVertical: 6,
-                        borderRadius: RADII.pill,
-                        backgroundColor: theme.brandSoft,
-                        minHeight: MIN_TOUCH_TARGET,
-                        justifyContent: "center",
-                        alignItems: "center",
-                        flexDirection: "row",
-                        gap: 4,
-                      }}
-                    >
-                      <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 12, color: theme.brand }}>
-                        Open Tree
-                      </Text>
-                      <Feather name="arrow-right" size={12} color={theme.brand} />
-                    </View>
-                  </View>
-                </PressableSurface>
-
-                <Card
-                  tone="auto"
-                  style={{
-                    backgroundColor: theme.card,
-                    borderColor: theme.border,
-                    gap: 10,
-                  }}
-                >
-                  <SectionHeading
-                    title="Practice together"
-                    theme={theme}
-                    action="View tasks"
-                    onAction={() => setActiveSection("practice")}
-                  />
-                  {pendingTasks.slice(0, 3).length ? (
-                    pendingTasks
-                      .slice(0, 3)
-                      .map((task) => (
-                        <TaskRow
-                          key={task.id}
-                          task={task}
-                          assignee={
-                            memberNameById.get(task.assigned_to) ??
-                            "Family member"
-                          }
-                          theme={theme}
-                          onOpen={() =>
-                            router.push(getKulTaskHref(task.task_type))
-                          }
-                        />
-                      ))
-                  ) : (
-                    <Text style={{ ...TYPE.body, color: theme.dim }}>
-                      No open family tasks. A guardian can add a gentle practice
-                      intention.
-                    </Text>
-                  )}
-                </Card>
-              </>
+              <KulHomeSection
+                isDark={isDark}
+                theme={theme}
+                router={router}
+                snapshot={snapshot}
+                setActiveSection={setActiveSection}
+                working={working}
+                showEventForm={showEventForm}
+                setShowEventForm={setShowEventForm}
+                eventTitle={eventTitle}
+                setEventTitle={setEventTitle}
+                eventDate={eventDate}
+                setEventDate={setEventDate}
+                eventType={eventType}
+                setEventType={setEventType}
+                eventDescription={eventDescription}
+                setEventDescription={setEventDescription}
+                eventMember={eventMember}
+                setEventMember={setEventMember}
+                setEventRecurring={setEventRecurring}
+                eventRecurring={eventRecurring}
+                eventDateSystem={eventDateSystem}
+                setEventDateSystem={setEventDateSystem}
+                eventMasa={eventMasa}
+                setEventMasa={setEventMasa}
+                eventPaksha={eventPaksha}
+                setEventPaksha={setEventPaksha}
+                eventTithi={eventTithi}
+                setEventTithi={setEventTithi}
+                setEventMonthSystem={setEventMonthSystem}
+                eventMonthSystem={eventMonthSystem}
+                eventMasaIsAdhika={eventMasaIsAdhika}
+                setEventMasaIsAdhika={setEventMasaIsAdhika}
+                editingEventId={editingEventId}
+                setEditingEventId={setEditingEventId}
+                currentUserId={currentUserId}
+                kul={kul}
+                memberNameById={memberNameById}
+                deceasedFamilyMembers={deceasedFamilyMembers}
+                familyMemberById={familyMemberById}
+                upcomingEvents={upcomingEvents}
+                pendingTasks={pendingTasks}
+                handleAddEvent={handleAddEvent}
+                beginEditEvent={beginEditEvent}
+                removeFamilyEvent={removeFamilyEvent}
+                manageKulMember={manageKulMember}
+              />
             ) : null}
 
             {activeSection === "sabha" ? (
-              <>
-                <Card
-                  tone="auto"
-                  style={{
-                    backgroundColor: theme.card,
-                    borderColor: theme.border,
-                    gap: 12,
-                  }}
-                >
-                  <SectionHeading title="Family Sabha" theme={theme} />
-                  <Text style={{ ...TYPE.body, color: theme.dim }}>
-                    A private sacred place for your family to share reflections,
-                    blessings, and updates.
-                  </Text>
-                  <Field
-                    accessibilityLabel="Write a family Sabha message"
-                    value={messageDraft}
-                    onChangeText={setMessageDraft}
-                    placeholder="Share something with your family…"
-                    theme={theme}
-                    multiline
-                    maxLength={500}
-                  />
-                  <ActionButton
-                    label={working ? "Sending…" : "Send to family"}
-                    icon="send"
-                    disabled={working || !messageDraft.trim()}
-                    onPress={() => void handleSendMessage()}
-                    theme={theme}
-                    isDark={isDark}
-                  />
-                </Card>
-
-                {snapshot.messages.length ? (
-                  <View style={{ gap: 10 }}>
-                    <Text style={{ ...TYPE.caption, color: theme.dim, paddingHorizontal: 4 }}>
-                      Recent family messages
-                    </Text>
-                    {snapshot.messages.map((message) => (
-                      <MessageRow
-                        key={message.id}
-                        message={message}
-                        author={
-                          memberNameById.get(message.sender_id) ?? "Family member"
-                        }
-                        theme={theme}
-                      />
-                    ))}
-                    {snapshot.messages.length >= 30 ? (
-                      <Text
-                        style={{
-                          ...TYPE.caption,
-                          color: theme.dim,
-                          textAlign: "center",
-                        }}
-                      >
-                        Showing the latest 30 messages.
-                      </Text>
-                    ) : null}
-                  </View>
-                ) : (
-                  <Card
-                    tone="auto"
-                    style={{
-                      backgroundColor: theme.cardSoft,
-                      borderColor: theme.borderSoft,
-                      padding: 16,
-                      alignItems: "center",
-                    }}
-                  >
-                    <Text style={{ ...TYPE.body, color: theme.dim, textAlign: "center" }}>
-                      Start the first family conversation above.
-                    </Text>
-                  </Card>
-                )}
-              </>
+              <KulSabhaSection
+                isDark={isDark}
+                theme={theme}
+                snapshot={snapshot}
+                working={working}
+                messageDraft={messageDraft}
+                setMessageDraft={setMessageDraft}
+                memberNameById={memberNameById}
+                handleSendMessage={handleSendMessage}
+              />
             ) : null}
 
             {activeSection === "practice" ? (
-              <>
-                <Card
-                  tone="auto"
-                  style={{
-                    backgroundColor: theme.card,
-                    borderColor: theme.border,
-                    gap: 12,
-                  }}
-                >
-                  <SectionHeading
-                    title="Family practice"
-                    theme={theme}
-                    action={
-                      snapshot.role === "guardian"
-                        ? showTaskForm
-                          ? "Close"
-                          : "Assign task"
-                        : undefined
-                    }
-                    onAction={
-                      snapshot.role === "guardian"
-                        ? () => setShowTaskForm((value) => !value)
-                        : undefined
-                    }
-                  />
-                  <Text style={{ ...TYPE.body, color: theme.dim }}>
-                    Tasks are invitations to practice together. Completing one
-                    opens the matching Native practice.
-                  </Text>
-                  {showTaskForm && snapshot.role === "guardian" ? (
-                    <View style={{ gap: 10 }}>
-                      <Field
-                        accessibilityLabel="Practice task title"
-                        value={taskTitle}
-                        onChangeText={setTaskTitle}
-                        placeholder="A small practice intention"
-                        theme={theme}
-                        maxLength={100}
-                      />
-                      <Field
-                        accessibilityLabel="Practice task description"
-                        value={taskDescription}
-                        onChangeText={setTaskDescription}
-                        placeholder="Optional details"
-                        theme={theme}
-                        maxLength={500}
-                        multiline
-                      />
-                      <View
-                        style={{ flexDirection: "row", flexWrap: "wrap", gap: 7 }}
-                      >
-                        {TASK_TYPES.map((item) => (
-                          <Choice
-                            key={item.id}
-                            label={item.label}
-                            selected={taskType === item.id}
-                            onPress={() => setTaskType(item.id)}
-                            theme={theme}
-                          />
-                        ))}
-                      </View>
-                      <Text style={{ ...TYPE.caption, color: theme.dim }}>
-                        Assign to
-                      </Text>
-                      <View
-                        style={{ flexDirection: "row", flexWrap: "wrap", gap: 7 }}
-                      >
-                        {snapshot.members.map((member) => (
-                          <Choice
-                            key={member.userId}
-                            label={personLabel(member.profile)}
-                            selected={taskAssignee === member.userId}
-                            onPress={() => setTaskAssignee(member.userId)}
-                            theme={theme}
-                          />
-                        ))}
-                      </View>
-                      <DatePickerField
-                        value={taskDueDate}
-                        onChangeDate={setTaskDueDate}
-                        placeholder="Optional due date (YYYY-MM-DD)"
-                        modalTitle="Select Task Due Date"
-                        minDate={formatLocalDateOnly(new Date())}
-                      />
-                      <ActionButton
-                        label={working ? "Assigning…" : "Assign practice"}
-                        disabled={working}
-                        onPress={() => void handleAssignTask()}
-                        theme={theme}
-                        isDark={isDark}
-                      />
-                    </View>
-                  ) : null}
-                </Card>
-
-                {snapshot.tasks.length ? (
-                  <View style={{ gap: 10 }}>
-                    <Text style={{ ...TYPE.caption, color: theme.dim, paddingHorizontal: 4 }}>
-                      Family practices & intentions
-                    </Text>
-                    {snapshot.tasks.map((task) => (
-                      <TaskRow
-                        key={task.id}
-                        task={task}
-                        assignee={
-                          memberNameById.get(task.assigned_to) ?? "Family member"
-                        }
-                        theme={theme}
-                        onOpen={() => router.push(getKulTaskHref(task.task_type))}
-                        onComplete={
-                          currentUserId &&
-                          (task.assigned_to === currentUserId ||
-                            snapshot.role === "guardian") &&
-                          !task.completed
-                            ? () =>
-                                Alert.alert(
-                                  "Complete this practice?",
-                                  "Mark the family task as complete?",
-                                  [
-                                    { text: "Cancel", style: "cancel" },
-                                    {
-                                      text: "Complete",
-                                      onPress: () =>
-                                        void runMutation(
-                                          (userId) => completeKulTask(userId, task.id),
-                                          {
-                                            reload: false,
-                                            apply: (result) => patchSnapshot((current) => ({
-                                              ...current,
-                                              tasks: current.tasks.map((row) => row.id === result.id
-                                                ? { ...row, completed: true, completed_at: result.completed_at ?? row.completed_at }
-                                                : row),
-                                            })),
-                                          },
-                                        ),
-                                    },
-                                  ],
-                                )
-                            : undefined
-                        }
-                        busy={working}
-                      />
-                    ))}
-                  </View>
-                ) : (
-                  <EmptyState
-                    title="No family tasks yet"
-                    subtitle="A guardian can assign a practice intention for the family."
-                  />
-                )}
-              </>
+              <KulPracticeSection
+                isDark={isDark}
+                theme={theme}
+                router={router}
+                snapshot={snapshot}
+                working={working}
+                showTaskForm={showTaskForm}
+                setShowTaskForm={setShowTaskForm}
+                taskTitle={taskTitle}
+                setTaskTitle={setTaskTitle}
+                taskDescription={taskDescription}
+                setTaskDescription={setTaskDescription}
+                taskType={taskType}
+                setTaskType={setTaskType}
+                taskAssignee={taskAssignee}
+                setTaskAssignee={setTaskAssignee}
+                taskDueDate={taskDueDate}
+                setTaskDueDate={setTaskDueDate}
+                currentUserId={currentUserId}
+                memberNameById={memberNameById}
+                patchSnapshot={patchSnapshot}
+                runMutation={runMutation}
+                handleAssignTask={handleAssignTask}
+              />
             ) : null}
 
             {activeSection === "family" ? (
-              <>
-                {/* Card 1: Kutumb Vansh · Generational Tree */}
-                <Card
-                  tone="auto"
-                  style={{
-                    backgroundColor: theme.card,
-                    borderColor: theme.border,
-                    gap: 12,
-                  }}
-                >
-                  <SectionHeading
-                    title="Kutumb Vansh · Family Roots"
-                    theme={theme}
-                    action={
-                      snapshot.role === "guardian"
-                        ? "Add person"
-                        : undefined
-                    }
-                    onAction={
-                      snapshot.role === "guardian"
-                        ? () => {
-                            setEditingFamilyMemberId(null);
-                            setShowFamilyForm(true);
-                          }
-                        : undefined
-                    }
-                  />
-                  <Text style={{ ...TYPE.body, color: theme.dim }}>
-                    Visual lineage and generational roots. Preserved privately within your Kutumb circle.
-                  </Text>
-
-                  {snapshot.familyMembers.length ? (
-                    <View style={{ gap: 10 }}>
-                      <View
-                        style={{
-                          flexDirection: "row",
-                          alignItems: "center",
-                          justifyContent: "space-between",
-                          paddingTop: 4,
-                        }}
-                      >
-                        <Text style={{ ...TYPE.caption, color: theme.dim, flex: 1, paddingRight: 8 }}>
-                          {vanshViewMode === "canvas"
-                            ? "Interactive tree · drag to explore · pinch to zoom"
-                            : "Family list"}
-                        </Text>
-                        <View style={{ flexDirection: "row", gap: 6 }}>
-                          <Choice
-                            label="Tree Canvas"
-                            selected={vanshViewMode === "canvas"}
-                            onPress={() => setVanshViewMode("canvas")}
-                            theme={theme}
-                          />
-                          <Choice
-                            label="List"
-                            selected={vanshViewMode === "list"}
-                            onPress={() => setVanshViewMode("list")}
-                            theme={theme}
-                          />
-                        </View>
-                      </View>
-
-                      {vanshViewMode === "canvas" ? (
-                        <VanshGraphCanvas
-                          layout={familyTreeLayout}
-                          selectedMemberId={selectedFamilyMemberId}
-                          onSelectMember={(member) =>
-                            setSelectedFamilyMemberId((prev) =>
-                              prev === member.id ? null : member.id
-                            )
-                          }
-                          isGuardian={snapshot.role === "guardian"}
-                        />
-                      ) : (
-                        <View style={{ gap: 8 }}>
-                          {familyTreeLayout.nodes.map((node) => {
-                            const member = node.data;
-                            const selected = selectedFamilyMemberId === member.id;
-                            const parentName = node.resolvedParentId
-                              ? familyMemberById.get(node.resolvedParentId)?.name
-                              : null;
-                            return (
-                              <View
-                                key={member.id}
-                                style={{
-                                  flexDirection: "row",
-                                  alignItems: "center",
-                                  minHeight: MIN_TOUCH_TARGET,
-                                  gap: 8,
-                                  paddingLeft: Math.min(node.generation - 1, 4) * 12,
-                                  borderTopWidth: 1,
-                                  borderTopColor: theme.borderSoft,
-                                }}
-                              >
-                                <PressableSurface
-                                  accessibilityRole="button"
-                                  accessibilityLabel={`${member.name}, ${member.role || "Family member"}, generation ${node.generation}${parentName ? `, child of ${parentName}` : ""}`}
-                                  accessibilityState={{ selected }}
-                                  onPress={() => setSelectedFamilyMemberId((previous) => previous === member.id ? null : member.id)}
-                                  style={{
-                                    minHeight: MIN_TOUCH_TARGET,
-                                    flex: 1,
-                                    flexDirection: "row",
-                                    alignItems: "center",
-                                    gap: 10,
-                                    borderRadius: RADII.md,
-                                    paddingHorizontal: 8,
-                                    borderWidth: selected ? 1 : 0,
-                                    borderColor: theme.brand,
-                                    backgroundColor: selected ? theme.brandSoft : theme.cardSoft,
-                                  }}
-                                >
-                                  <View style={{ width: 34, height: 34, borderRadius: 17, backgroundColor: theme.brandSoft, alignItems: "center", justifyContent: "center" }}>
-                                    <Text style={{ fontFamily: FONTS.serifBold, fontSize: 14, color: theme.brand }}>
-                                      {member.name.trim().charAt(0).toUpperCase() || 'ॐ'}
-                                    </Text>
-                                  </View>
-                                  <View style={{ flex: 1 }}>
-                                    <Text style={{ ...TYPE.label, color: theme.text }}>
-                                      {member.name}
-                                    </Text>
-                                    <Text style={{ ...TYPE.caption, color: theme.dim }}>
-                                      {member.role || "Family member"} · {getKinshipTier(node.generation).label} (Generation {node.generation})
-                                      {member.generation == null ? " · inferred" : ""}
-                                      {member.generation != null && member.generation !== node.generation ? ` · recorded as ${member.generation}` : ""}
-                                    </Text>
-                                  </View>
-                                  {parentName ? <Feather name="corner-down-right" size={15} color={theme.dim} /> : null}
-                                </PressableSurface>
-                              </View>
-                            );
-                          })}
-                        </View>
-                      )}
-                    </View>
-                  ) : (
-                    <EmptyState
-                      title="Your family story starts here"
-                      subtitle="Guardians can add the people and relationships your family wants to preserve."
-                    />
-                  )}
-
-                  {selectedFamilyMember ? (
-                    <View
-                      style={{
-                        borderRadius: RADII.lg,
-                        borderWidth: 1.5,
-                        borderColor: theme.brand,
-                        backgroundColor: theme.card,
-                        padding: 14,
-                        gap: 10,
-                        shadowColor: theme.brand,
-                        shadowOpacity: isDark ? 0.22 : 0.08,
-                        shadowRadius: 10,
-                        elevation: 3,
-                      }}
-                    >
-                      <View style={{ flexDirection: "row", alignItems: "flex-start", gap: 10 }}>
-                        <View style={{ flex: 1, gap: 3 }}>
-                          <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
-                            <View
-                              style={{
-                                backgroundColor: theme.brandSoft,
-                                paddingHorizontal: 7,
-                                paddingVertical: 2,
-                                borderRadius: 6,
-                              }}
-                            >
-                              <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 10, color: theme.brand }}>
-                                Gen {selectedTreeNode?.generation ?? selectedFamilyMember.generation ?? 1}
-                              </Text>
-                            </View>
-                            {!selectedFamilyMember.is_alive ? (
-                              <View
-                                style={{
-                                  flexDirection: "row",
-                                  alignItems: "center",
-                                  gap: 3,
-                                  paddingHorizontal: 6,
-                                  paddingVertical: 1.5,
-                                  borderRadius: 6,
-                                  borderWidth: 1,
-                                  borderColor: theme.borderSoft,
-                                  backgroundColor: theme.brandSoft,
-                                }}
-                              >
-                                <Text style={{ fontSize: 10 }}>🪔</Text>
-                                <Text style={{ fontFamily: FONTS.serifBold, fontSize: 10, color: theme.brandStrong }}>
-                                  स्मृति (Pitru)
-                                </Text>
-                              </View>
-                            ) : (
-                              <View style={{ flexDirection: "row", alignItems: "center", gap: 4 }}>
-                                <View style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: COLORS.success }} />
-                                <Text style={{ ...TYPE.caption, color: theme.dim }}>Living</Text>
-                              </View>
-                            )}
-                          </View>
-                          <Text style={{ fontFamily: FONTS.serifBold, fontSize: 16, color: theme.text, marginTop: 2 }}>
-                            {selectedFamilyMember.name}
-                          </Text>
-                          <Text style={{ ...TYPE.caption, color: theme.dim }}>
-                            {selectedFamilyMember.role || "Family member"} · Generation {selectedTreeNode?.generation ?? selectedFamilyMember.generation ?? 1}
-                            {selectedFamilyMember.generation == null ? " (inferred from family links)" : ""}
-                            {selectedTreeNode && selectedFamilyMember.generation != null && selectedFamilyMember.generation !== selectedTreeNode.generation ? ` (recorded as ${selectedFamilyMember.generation}; adjusted to keep the parent link downward)` : ""}
-                            {selectedFamilyMember.is_alive ? " · Living" : " · Remembered"}
-                            {selectedFamilyMember.linked_user_id ? " · On Shoonaya" : ""}
-                          </Text>
-                          {selectedHeritageLabel ? (
-                            <Text style={{ fontFamily: FONTS.sansMedium, fontSize: 11, color: theme.brand, marginTop: 2 }}>
-                              {selectedHeritageLabel}
-                            </Text>
-                          ) : null}
-                        </View>
-                        <PressableSurface
-                          accessibilityRole="button"
-                          accessibilityLabel={`Clear selection for ${selectedFamilyMember.name}`}
-                          onPress={() => setSelectedFamilyMemberId(null)}
-                          style={{ minHeight: MIN_TOUCH_TARGET, minWidth: MIN_TOUCH_TARGET, alignItems: "center", justifyContent: "center" }}
-                        >
-                          <Feather name="x" size={17} color={theme.dim} />
-                        </PressableSurface>
-                      </View>
-                      {!selectedFamilyMember.is_alive ? (
-                        <View
-                          style={{
-                            backgroundColor: theme.brandSoft,
-                            borderRadius: RADII.sm,
-                            padding: 8,
-                            borderLeftWidth: 3,
-                            borderLeftColor: theme.brand,
-                          }}
-                        >
-                          <Text style={{ fontFamily: FONTS.sansMedium, fontSize: 11, color: theme.brandStrong }}>
-                            आदरणीय पूर्वज · Sacred Pitru Smriti preserved in Kutumb Vansh.
-                          </Text>
-                        </View>
-                      ) : null}
-                      {snapshot.role === "guardian" ? (
-                        <View style={{ flexDirection: "row", gap: 8, marginTop: 2 }}>
-                          <PressableSurface
-                            accessibilityRole="button"
-                            accessibilityLabel={`Edit ${selectedFamilyMember.name}`}
-                            onPress={() => beginEditFamilyMember(selectedFamilyMember)}
-                            style={{ minHeight: MIN_TOUCH_TARGET, flex: 1, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 7, borderRadius: RADII.md, borderWidth: 1, borderColor: theme.brand, backgroundColor: theme.brandSoft, paddingHorizontal: 10 }}
-                          >
-                            <Feather name="edit-2" size={15} color={theme.brand} />
-                            <Text style={{ ...TYPE.caption, fontFamily: FONTS.sansSemiBold, color: theme.brand }}>Edit person</Text>
-                          </PressableSurface>
-                          <PressableSurface
-                            accessibilityRole="button"
-                            accessibilityLabel={`Remove ${selectedFamilyMember.name} from family tree`}
-                            onPress={() => removeFamilyRecord(selectedFamilyMember)}
-                            style={{ minHeight: MIN_TOUCH_TARGET, flex: 1, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 7, borderRadius: RADII.md, borderWidth: 1, borderColor: theme.border, paddingHorizontal: 10 }}
-                          >
-                            <Feather name="trash-2" size={15} color={theme.dim} />
-                            <Text style={{ ...TYPE.caption, color: theme.dim }}>Remove</Text>
-                          </PressableSurface>
-                        </View>
-                      ) : null}
-                    </View>
-                  ) : null}
-                  {snapshot.familyMembers.length >= 100 ? (
-                    <Text
-                      style={{
-                        ...TYPE.caption,
-                        color: theme.dim,
-                        textAlign: "center",
-                      }}
-                    >
-                      Showing up to 100 family records.
-                    </Text>
-                  ) : null}
-                </Card>
-
-                {/* Card 2: Kul Parampara & Gotra */}
-                <Card
-                  tone="auto"
-                  style={{
-                    backgroundColor: theme.card,
-                    borderColor: theme.border,
-                    gap: 12,
-                  }}
-                >
-                  <SectionHeading
-                    title="Kul Parampara & Gotra"
-                    theme={theme}
-                    action={snapshot.role === "guardian" ? showLineageForm ? "Close" : "Edit lineage" : undefined}
-                    onAction={snapshot.role === "guardian" ? () => showLineageForm ? setShowLineageForm(false) : beginEditLineage() : undefined}
-                  />
-                  <Text style={{ ...TYPE.caption, color: theme.dim }}>Private family archive · shared only with Kutumb members</Text>
-                  {showLineageForm && lineageDraft ? (
-                    <View style={{ gap: 9 }}>
-                      <Field accessibilityLabel="Gotra" value={lineageDraft.gotra ?? ""} onChangeText={(value) => setLineageDraft((current) => current ? { ...current, gotra: value || null } : current)} placeholder="Gotra" theme={theme} maxLength={120} />
-                      <Field accessibilityLabel="Pravara" value={lineageDraft.pravara ?? ""} onChangeText={(value) => setLineageDraft((current) => current ? { ...current, pravara: value || null } : current)} placeholder="Pravara" theme={theme} maxLength={240} />
-                      <Field accessibilityLabel="Kuldevi" value={lineageDraft.kuldeviName ?? ""} onChangeText={(value) => setLineageDraft((current) => current ? { ...current, kuldeviName: value || null } : current)} placeholder="Kuldevi name" theme={theme} maxLength={120} />
-                      <Field accessibilityLabel="Kuldevta" value={lineageDraft.kuldevtaName ?? ""} onChangeText={(value) => setLineageDraft((current) => current ? { ...current, kuldevtaName: value || null } : current)} placeholder="Kuldevta name" theme={theme} maxLength={120} />
-                      <Field accessibilityLabel="Ancestral origin" value={lineageDraft.ancestralOrigin ?? ""} onChangeText={(value) => setLineageDraft((current) => current ? { ...current, ancestralOrigin: value || null } : current)} placeholder="Ancestral village / region" theme={theme} maxLength={160} />
-                      <Field accessibilityLabel="Kulachara notes" value={lineageDraft.kulacharaNotes ?? ""} onChangeText={(value) => setLineageDraft((current) => current ? { ...current, kulacharaNotes: value || null } : current)} placeholder="Family customs and observances" theme={theme} maxLength={2000} multiline />
-                      {tirthaSearchResults.length ? (
-                        <View style={{ gap: 6 }}>
-                          <Text style={{ ...TYPE.caption, color: theme.dim }}>Link a Tirtha place</Text>
-                          {tirthaSearchResults.slice(0, 8).map((place) => (
-                            <View key={`lineage-${place.id}`} style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
-                              <Text style={{ ...TYPE.caption, color: theme.text, flex: 1 }} numberOfLines={1}>{place.name}</Text>
-                              <Choice label="Kuldevi" selected={lineageDraft.kuldeviPlaceId === place.id} onPress={() => setLineageDraft((current) => current ? { ...current, kuldeviPlaceId: place.id } : current)} theme={theme} />
-                              <Choice label="Kuldevta" selected={lineageDraft.kuldevtaPlaceId === place.id} onPress={() => setLineageDraft((current) => current ? { ...current, kuldevtaPlaceId: place.id } : current)} theme={theme} />
-                            </View>
-                          ))}
-                        </View>
-                      ) : null}
-                      <Text style={{ ...TYPE.caption, color: theme.dim }}>Family lunar calendar reference</Text>
-                      <Field accessibilityLabel="Calendar reference label" value={calendarLabel} onChangeText={setCalendarLabel} placeholder="Reference place · e.g. Ujjain reference" theme={theme} maxLength={100} />
-                      <Field accessibilityLabel="Calendar timezone" value={calendarTimezone} onChangeText={setCalendarTimezone} placeholder="IANA timezone · Asia/Kolkata" theme={theme} maxLength={80} />
-                      <Field accessibilityLabel="Calendar latitude" value={calendarLatitude} onChangeText={setCalendarLatitude} placeholder="Latitude" theme={theme} maxLength={20} />
-                      <Field accessibilityLabel="Calendar longitude" value={calendarLongitude} onChangeText={setCalendarLongitude} placeholder="Longitude" theme={theme} maxLength={20} />
-                      <View style={{ flexDirection: "row", gap: 7 }}>
-                        <Choice label="Amanta" selected={calendarMonthSystem === "amanta"} onPress={() => setCalendarMonthSystem("amanta")} theme={theme} />
-                        <Choice label="Purnimanta" selected={calendarMonthSystem === "purnimanta"} onPress={() => setCalendarMonthSystem("purnimanta")} theme={theme} />
-                      </View>
-                      <ActionButton label={working ? "Saving…" : "Save lineage & calendar"} disabled={working} onPress={() => void saveLineage()} theme={theme} isDark={isDark} />
-                    </View>
-                  ) : (
-                    <View style={{ gap: 8 }}>
-                      <Text style={{ ...TYPE.body, color: theme.text }}>Gotra: {kul?.lineage.gotra || "Not added"}{kul?.lineage.pravara ? ` · Pravara: ${kul.lineage.pravara}` : ""}</Text>
-                      {kul?.lineage.gotra || kul?.lineage.pravara ? (
-                        <PressableSurface accessibilityLabel="Copy Gotra and Pravara for family sankalpa" onPress={() => void copyLineageForSankalpa()} style={{ minHeight: MIN_TOUCH_TARGET, flexDirection: "row", alignItems: "center", gap: 7 }}>
-                          <Feather name="copy" size={14} color={theme.brand} />
-                          <Text style={{ ...TYPE.caption, color: theme.brand, fontFamily: FONTS.sansSemiBold }}>Copy lineage details for sankalpa</Text>
-                        </PressableSurface>
-                      ) : null}
-                      <Text style={{ ...TYPE.body, color: theme.text }}>Kuldevi: {kul?.lineage.kuldeviName || "Not added"}</Text>
-                      {kul?.lineage.kuldeviPlaceId ? (
-                        <PressableSurface onPress={() => openPlaceInTirtha(kul.lineage.kuldeviPlaceId!)} style={{ minHeight: MIN_TOUCH_TARGET, flexDirection: "row", alignItems: "center", gap: 7 }}>
-                          <Feather name="map-pin" size={15} color={theme.brand} />
-                          <Text style={{ ...TYPE.caption, color: theme.brand, fontFamily: FONTS.sansSemiBold }}>View Kuldevi temple in Tirtha</Text>
-                        </PressableSurface>
-                      ) : null}
-                      <Text style={{ ...TYPE.body, color: theme.text }}>Kuldevta: {kul?.lineage.kuldevtaName || "Not added"}</Text>
-                      {kul?.lineage.kuldevtaPlaceId ? (
-                        <PressableSurface onPress={() => openPlaceInTirtha(kul.lineage.kuldevtaPlaceId!)} style={{ minHeight: MIN_TOUCH_TARGET, flexDirection: "row", alignItems: "center", gap: 7 }}>
-                          <Feather name="map-pin" size={15} color={theme.brand} />
-                          <Text style={{ ...TYPE.caption, color: theme.brand, fontFamily: FONTS.sansSemiBold }}>View Kuldevta temple in Tirtha</Text>
-                        </PressableSurface>
-                      ) : null}
-                      <Text style={{ ...TYPE.body, color: theme.text }}>Ancestral origin: {kul?.lineage.ancestralOrigin || "Not added"}</Text>
-                      {kul?.lineage.kulacharaNotes ? <Text style={{ ...TYPE.body, color: theme.dim }}>{kul.lineage.kulacharaNotes}</Text> : null}
-                      <Text style={{ ...TYPE.caption, color: theme.dim }}>Lunar dates use {kul?.calendarReference.label}, {kul?.calendarReference.timezone}, {kul?.calendarReference.monthSystem}. Resolve ceremonial timing with your family tradition.</Text>
-                    </View>
-                  )}
-                  <Field accessibilityLabel="Search sacred Tirtha places" value={tirthaQuery} onChangeText={setTirthaQuery} placeholder="Search Tirtha catalog to link a temple" theme={theme} maxLength={80} />
-                  {tirthaSearchLoading ? <ActivityIndicator color={theme.brand} /> : null}
-                </Card>
-
-                {/* Card 3: Family Yatra & Tirthas */}
-                <Card
-                  tone="auto"
-                  style={{
-                    backgroundColor: theme.card,
-                    borderColor: theme.border,
-                    gap: 12,
-                  }}
-                >
-                  <SectionHeading title="Family Yatra & Tirthas" theme={theme} />
-                  <Text style={{ ...TYPE.body, color: theme.dim }}>Build a shared pilgrimage list from the Tirtha catalog and record places your family has visited together.</Text>
-                  <Field accessibilityLabel="Search Tirtha catalog" value={tirthaQuery} onChangeText={setTirthaQuery} placeholder="Search temples, gurudwaras, viharas…" theme={theme} maxLength={80} />
-                  <ActionButton label="Browse nearby in Tirtha" icon="map-pin" secondary onPress={() => router.push("/(tabs)/tirtha")} theme={theme} isDark={isDark} />
-                  {tirthaSearchLoading ? <ActivityIndicator color={theme.brand} /> : null}
-                  {tirthaQuery.trim().length >= 2 && !tirthaSearchLoading && tirthaSearchResults.length === 0 ? <Text style={{ ...TYPE.caption, color: theme.dim }}>No catalog matches. Browse Tirtha to discover nearby places, then add one from its detail card.</Text> : null}
-                  {tirthaSearchResults.map((place) => {
-                    const added = snapshot.tirthaWishes.some((wish) => wish.placeId === place.id);
-                    return <View key={place.id} style={{ flexDirection: "row", alignItems: "center", gap: 8, paddingVertical: 5, borderTopWidth: 1, borderTopColor: theme.borderSoft }}>
-                      <View style={{ flex: 1 }}>
-                        <Text style={{ ...TYPE.label, color: theme.text }}>{place.name}</Text>
-                        <Text style={{ ...TYPE.caption, color: theme.dim }}>{place.tradition}{place.deity ? ` · ${place.deity}` : ""}{place.address ? ` · ${place.address}` : ""}</Text>
-                      </View>
-                      {showLineageForm && lineageDraft ? <View style={{ gap: 3 }}>
-                        <PressableSurface accessibilityLabel={`Link ${place.name} as Kuldevi temple`} onPress={() => setLineageDraft((current) => current ? { ...current, kuldeviPlaceId: place.id, kuldeviName: current.kuldeviName || place.name } : current)} style={{ minHeight: MIN_TOUCH_TARGET, justifyContent: "center" }}><Text style={{ ...TYPE.caption, color: theme.brand }}>Link Kuldevi</Text></PressableSurface>
-                        <PressableSurface accessibilityLabel={`Link ${place.name} as Kuldevta temple`} onPress={() => setLineageDraft((current) => current ? { ...current, kuldevtaPlaceId: place.id, kuldevtaName: current.kuldevtaName || place.name } : current)} style={{ minHeight: MIN_TOUCH_TARGET, justifyContent: "center" }}><Text style={{ ...TYPE.caption, color: theme.brand }}>Link Kuldevta</Text></PressableSurface>
-                      </View> : null}
-                      <PressableSurface accessibilityLabel={added ? `${place.name} is on family Yatra` : `Add ${place.name} to family Yatra`} disabled={added || working} onPress={() => void addSearchResultToYatra(place)} style={{ minHeight: MIN_TOUCH_TARGET, minWidth: MIN_TOUCH_TARGET, alignItems: "center", justifyContent: "center" }}><Feather name={added ? "check" : "plus-circle"} size={20} color={theme.brand} /></PressableSurface>
-                    </View>;
-                  })}
-                  <View style={{ flexDirection: "row", gap: 8, marginTop: 2 }}>
-                    <Choice label={`All · ${snapshot.tirthaWishes.length}`} selected={yatraFilter === "all"} onPress={() => setYatraFilter("all")} theme={theme} />
-                    <Choice label={`Wishlist · ${snapshot.tirthaWishes.filter((wish) => wish.status === "wishlist").length}`} selected={yatraFilter === "wishlist"} onPress={() => setYatraFilter("wishlist")} theme={theme} />
-                    <Choice label={`Visited · ${snapshot.tirthaWishes.filter((wish) => wish.status === "visited").length}`} selected={yatraFilter === "visited"} onPress={() => setYatraFilter("visited")} theme={theme} />
-                  </View>
-                  {snapshot.tirthaWishes.filter((wish) => yatraFilter === "all" || wish.status === yatraFilter).length ? snapshot.tirthaWishes.filter((wish) => yatraFilter === "all" || wish.status === yatraFilter).map((wish) => (
-                    <Card
-                      key={wish.id}
-                      tone="auto"
-                      style={{
-                        backgroundColor: theme.cardSoft,
-                        borderColor: theme.borderSoft,
-                        padding: 12,
-                        gap: 8,
-                        borderRadius: RADII.md,
-                      }}
-                    >
-                      <Text style={{ ...TYPE.label, color: theme.text, fontFamily: FONTS.serifBold }}>{wish.name}</Text>
-                      <Text style={{ ...TYPE.caption, color: theme.dim }}>{wish.tradition}{wish.deity ? ` · ${wish.deity}` : ""}{wish.status === "visited" && wish.visitedAt ? ` · Visited ${formatDate(wish.visitedAt)}` : " · On family wishlist"}</Text>
-                      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>
-                        <PressableSurface accessibilityLabel={`Open ${wish.name} in Tirtha`} onPress={() => openPlaceInTirtha(wish.placeId)} haptic="selection" style={{ minHeight: MIN_TOUCH_TARGET, flexDirection: "row", alignItems: "center", gap: 5, paddingHorizontal: 10, backgroundColor: theme.brandSoft, borderRadius: 12 }}><Feather name="map-pin" size={13} color={theme.brand} /><Text style={{ ...TYPE.caption, color: theme.brand, fontFamily: FONTS.sansSemiBold }}>Open in Tirtha</Text></PressableSurface>
-                        <PressableSurface accessibilityLabel={wish.status === "visited" ? `Move ${wish.name} to wishlist` : `Mark ${wish.name} visited`} onPress={() => setYatraStatus(wish.placeId, wish.status === "visited" ? "wishlist" : "visited")} haptic="selection" style={{ minHeight: MIN_TOUCH_TARGET, flexDirection: "row", alignItems: "center", gap: 5, paddingHorizontal: 10, borderWidth: 1, borderColor: theme.border, borderRadius: 12 }}><Feather name={wish.status === "visited" ? "rotate-ccw" : "check-circle"} size={13} color={theme.brand} /><Text style={{ ...TYPE.caption, color: theme.text }}>{wish.status === "visited" ? "Wishlist" : "Mark visited"}</Text></PressableSurface>
-                        <PressableSurface accessibilityLabel={`Remove ${wish.name} from family Yatra`} onPress={() => removeYatraPlace(wish.placeId, wish.name)} style={{ minHeight: MIN_TOUCH_TARGET, width: MIN_TOUCH_TARGET, alignItems: "center", justifyContent: "center" }}><Feather name="trash-2" size={14} color={theme.dim} /></PressableSurface>
-                      </View>
-                    </Card>
-                  )) : <Text style={{ ...TYPE.body, color: theme.dim }}>Your family Yatra list is empty. Search the catalog or add a temple from Tirtha.</Text>}
-                </Card>
-
-                {/* Card 4: Family Access */}
-                <Card
-                  tone="auto"
-                  style={{
-                    backgroundColor: theme.card,
-                    borderColor: theme.border,
-                    gap: 10,
-                  }}
-                >
-                  <SectionHeading title="Family access" theme={theme} />
-                  <Text style={{ ...TYPE.caption, color: theme.dim }}>A Kutumb has one guardian. If a guardian leaves, the oldest remaining member is promoted. The last member leaving deletes the private family space.</Text>
-                  <ActionButton label="Leave Kutumb" icon="log-out" secondary onPress={leaveFamilyCircle} theme={theme} isDark={isDark} disabled={working} />
-                </Card>
-              </>
+              <KulFamilySection
+                isDark={isDark}
+                theme={theme}
+                router={router}
+                snapshot={snapshot}
+                working={working}
+                setShowFamilyForm={setShowFamilyForm}
+                setEditingFamilyMemberId={setEditingFamilyMemberId}
+                vanshViewMode={vanshViewMode}
+                setVanshViewMode={setVanshViewMode}
+                selectedFamilyMemberId={selectedFamilyMemberId}
+                setSelectedFamilyMemberId={setSelectedFamilyMemberId}
+                showLineageForm={showLineageForm}
+                setShowLineageForm={setShowLineageForm}
+                lineageDraft={lineageDraft}
+                setLineageDraft={setLineageDraft}
+                calendarLabel={calendarLabel}
+                setCalendarLabel={setCalendarLabel}
+                calendarTimezone={calendarTimezone}
+                setCalendarTimezone={setCalendarTimezone}
+                calendarMonthSystem={calendarMonthSystem}
+                setCalendarMonthSystem={setCalendarMonthSystem}
+                calendarLatitude={calendarLatitude}
+                setCalendarLatitude={setCalendarLatitude}
+                calendarLongitude={calendarLongitude}
+                setCalendarLongitude={setCalendarLongitude}
+                tirthaQuery={tirthaQuery}
+                setTirthaQuery={setTirthaQuery}
+                tirthaSearchResults={tirthaSearchResults}
+                tirthaSearchLoading={tirthaSearchLoading}
+                yatraFilter={yatraFilter}
+                setYatraFilter={setYatraFilter}
+                kul={kul}
+                familyMemberById={familyMemberById}
+                familyTreeLayout={familyTreeLayout}
+                selectedFamilyMember={selectedFamilyMember}
+                selectedTreeNode={selectedTreeNode}
+                selectedHeritageLabel={selectedHeritageLabel}
+                beginEditFamilyMember={beginEditFamilyMember}
+                beginEditLineage={beginEditLineage}
+                saveLineage={saveLineage}
+                copyLineageForSankalpa={copyLineageForSankalpa}
+                openPlaceInTirtha={openPlaceInTirtha}
+                removeFamilyRecord={removeFamilyRecord}
+                addSearchResultToYatra={addSearchResultToYatra}
+                setYatraStatus={setYatraStatus}
+                removeYatraPlace={removeYatraPlace}
+                leaveFamilyCircle={leaveFamilyCircle}
+              />
             ) : null}
           </>
         ) : null}
