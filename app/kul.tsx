@@ -14,10 +14,7 @@ import { Screen } from "@/components/ui/Screen";
 import { AuthGate } from "@/components/ui/AuthGate";
 import { KulInviteModal } from "@/components/kul/KulInviteModal";
 import { VanshAddPersonModal } from "@/components/kul/VanshAddPersonModal";
-import {
-  computeVanshLayout,
-  formatVanshHeritageLabel,
-} from "@/lib/vanshLayout";
+import { computeVanshLayout } from "@/lib/vanshLayout";
 import { themeColor } from "@/lib/constants";
 import { NAV_BAR_CLEARANCE } from "@/lib/nav-bar";
 import { captureAppIdentity, useAppIdentity } from "@/lib/appIdentity";
@@ -37,7 +34,7 @@ import { describeFailure } from "@/lib/user-facing-error";
 import { localIsoDate, personLabel } from "@/lib/kulScreenData";
 import { type HubSection } from "@/components/kul/kulHubSections";
 import { KulVanshView } from "@/components/kul/KulVanshView";
-import { KulFamilySection } from "@/components/kul/KulFamilySection";
+import { KulFamilyCards } from "@/components/kul/KulFamilyCards";
 import { KulPracticeSection } from "@/components/kul/KulPracticeSection";
 import { KulSabhaSection } from "@/components/kul/KulSabhaSection";
 import { KulHomeSection } from "@/components/kul/KulHomeSection";
@@ -229,7 +226,6 @@ export default function KulScreen() {
   const selectedTreeNode = selectedFamilyMember
     ? familyTreeNodeById.get(selectedFamilyMember.id) ?? null
     : null;
-  const selectedHeritageLabel = formatVanshHeritageLabel(kul?.lineage);
   const upcomingEvents = useMemo(() => {
     const today = snapshot?.today ?? localIsoDate();
     return (snapshot?.events ?? [])
@@ -255,7 +251,8 @@ export default function KulScreen() {
   const tirthaSearchRequestRef = useRef(0);
   useEffect(() => {
     const query = tirthaQuery.trim();
-    if (identity.kind !== "authenticated" || activeSection !== "family" || query.length < 2) {
+    // The Tirtha search fields (lineage links and family Yatra) are in the Home section, and the Vansh view is "family".
+    if (identity.kind !== "authenticated" || (activeSection !== "home" && activeSection !== "family") || query.length < 2) {
       tirthaSearchRequestRef.current += 1;
       setTirthaSearchResults([]);
       setTirthaSearchLoading(false);
@@ -683,19 +680,14 @@ export default function KulScreen() {
               />
             ) : null}
 
-            {activeSection === "family" ? (
-              <KulFamilySection
+            {/* Lineage, family Yatra and Leave Kutumb: these lived in the hub's "family" section, which the Vansh view hides. */}
+            {activeSection === "home" ? (
+              <KulFamilyCards
                 isDark={isDark}
                 theme={theme}
                 router={router}
                 snapshot={snapshot}
                 working={working}
-                setShowFamilyForm={setShowFamilyForm}
-                setEditingFamilyMemberId={setEditingFamilyMemberId}
-                vanshViewMode={vanshViewMode}
-                setVanshViewMode={setVanshViewMode}
-                selectedFamilyMemberId={selectedFamilyMemberId}
-                setSelectedFamilyMemberId={setSelectedFamilyMemberId}
                 showLineageForm={showLineageForm}
                 setShowLineageForm={setShowLineageForm}
                 lineageDraft={lineageDraft}
@@ -717,17 +709,10 @@ export default function KulScreen() {
                 yatraFilter={yatraFilter}
                 setYatraFilter={setYatraFilter}
                 kul={kul}
-                familyMemberById={familyMemberById}
-                familyTreeLayout={familyTreeLayout}
-                selectedFamilyMember={selectedFamilyMember}
-                selectedTreeNode={selectedTreeNode}
-                selectedHeritageLabel={selectedHeritageLabel}
-                beginEditFamilyMember={beginEditFamilyMember}
                 beginEditLineage={beginEditLineage}
                 saveLineage={saveLineage}
                 copyLineageForSankalpa={copyLineageForSankalpa}
                 openPlaceInTirtha={openPlaceInTirtha}
-                removeFamilyRecord={removeFamilyRecord}
                 addSearchResultToYatra={addSearchResultToYatra}
                 setYatraStatus={setYatraStatus}
                 removeYatraPlace={removeYatraPlace}

@@ -793,3 +793,23 @@ Rules:
   Sikh one. Same class, found and not changed, Hindu content for its own review: "Dwarkadhish Aarti & Achyutashtakam" names two texts while its recording is
   filed as `001-Achyutashtakam.mp3` (what the recording holds was not listened to), and "Rama Setu & Shiva Stuti" names two texts over a one-line description.
   Guard: `__tests__/yatra-chant-cards.test.ts` pins the Sikh chant cards by shrine and title, bars "Ardas" and pins the recorded text (4 breaks each proven red).
+
+### 42. Giving One Mode of a Screen Its Own View Must Not Hide What the Old View Held
+- When a screen with sections gives one of them a full-screen view and returns early for it (`if (activeSection === "family") return <KulVanshView />`), everything
+  the hub drew for that section is gone from the app. It still compiles, lints and passes every test that reads source text or renders one piece alone. Moving a
+  section's content to a new view means moving, or deliberately removing, each feature it held, and saying which in the change.
+- Kutumb (`app/kul.tsx`): Leave Kutumb, the family Yatra list, the Kuldevi/Kuldevta place links and the lineage's calendar latitude and longitude lived in the hub's
+  "family" section, which was unreachable from 27b0127 (2026-11-06) to 2026-11-17. They are `KulLineageCard`, `KulYatraCard` and `KulFamilyAccessCard`
+  (`KulFamilyCards`), mounted in the Home section. The Vansh view's Gotra sheet (`KulLineageModal`) is a second, simpler lineage editor over the same state; a change to
+  lineage fields goes to both. The Tirtha search runs while the section is "home" or "family" (`app/kul.tsx`); a new section that shows a search field needs the same
+  line.
+- Guard: `__component_tests__/kul-screen-family-cards.test.tsx` renders the real screen as a guardian and reads and presses Leave Kutumb, the Yatra list and search, the
+  Kuldevi link and the lineage coordinates, and checks the Vansh tab still opens the full-screen view. 12 mutations on the real files each turn it red, including the
+  old bug (the cards mounted under "family"), which turns 5 of its 6 tests red. A guard written to read the source of the screen would have passed on the dead copy.
+- Sweep 2026-11-17 (a script over `app/` and `components/` for an early return keyed on `name === "value"` where the same comparison is rendered later in the file): the one
+  hit was this screen. The script reads only single-line conditions, so a multi-line `if` is not covered; a screen with several modes is best checked by rendering it.
+- Origin: found 2026-11-17 while splitting `app/kul.tsx`: the split moved the hub's family section verbatim and the type checker, the lint gate and 2,284 tests had nothing to say
+  about it, because it was dead code. The founder asked for the features back the same day. Placement in the Home section was chosen by the engineer, not designed or
+  reviewed: moving the three cards is a change to one conditional in `app/kul.tsx`.
+- Not verified on a device or simulator: how Home looks with three more cards, dark mode, large text, Android, or any of it against the real API. Leaving a Kutumb, Yatra
+  mutations and place search were exercised against mocked network calls only.
