@@ -19,10 +19,10 @@ if (typeof require !== 'undefined' && require.extensions) {
  * Allows zero-latency, 100% offline rendering without network roundtrips.
  */
 const LOCAL_DHARM_VEER_ARTWORK: Record<string, ImageSourcePropType> = {
-  'sri-krishna': require('@/assets/dharm-veer/sri-krishna.jpg'),
-  'sri-rama': require('@/assets/dharm-veer/sri-rama.jpg'),
-  'arjuna': require('@/assets/dharm-veer/arjuna.jpg'),
-  'chanakya': require('@/assets/dharm-veer/chanakya.jpg'),
+  'sri-krishna': require('@/assets/dharm-veer/sri-krishna.webp'),
+  'sri-rama': require('@/assets/dharm-veer/sri-rama.webp'),
+  'arjuna': require('@/assets/dharm-veer/arjuna.webp'),
+  'chanakya': require('@/assets/dharm-veer/chanakya.webp'),
 };
 
 /**
