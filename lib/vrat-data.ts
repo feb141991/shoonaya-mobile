@@ -1,35 +1,9 @@
-import type { TithiReminder, SpiritualPulse } from '@sangam/panchang-engine';
+import { EKADASHI_FASTING_GUIDANCE, SIKH_FASTING_GUIDANCE, UPOSATHA_FASTING_GUIDANCE } from './vrat-fasting-guidance';
 import { FESTIVAL_CONTENT_BY_SLUG, type FestivalContent } from './festival-content.generated';
 import { resolveFestivalText, resolveFestivalList, isFestivalPublishable } from './festival-content-helpers';
 
-export type FastingType = 'nirjala' | 'phalahar' | 'sattvic' | 'ekbhukta' | 'partial' | 'none';
-
-export interface VratData {
-  id: string;
-  emoji: string;
-  name: string;
-  nameLocal?: string;
-  tagline: string;
-  taglineLocal?: string;
-  significance: string;
-  significanceLocal?: string;
-  practice: string;
-  practiceLocal?: string;
-  mantra: string;
-  mantraLocal?: string;
-  // ── Enriched fields ──────────────────────────────────────────────────────
-  fastingType?: FastingType;
-  breakFastTime?: string;      // e.g. "After moonrise" / "Next day sunrise"
-  breakFastTimeLocal?: string;
-  dos?: string[];
-  dosLocal?: string[];
-  donts?: string[];
-  dontsLocal?: string[];
-  pujaItems?: string[];
-  pujaItemsLocal?: string[];
-  kathaId?: string;            // links to katha-library.ts katha ID
-  underReview?: boolean;       // true when narrative/editorial fields are withheld pending review
-}
+import type { VratData } from './vrat-types';
+export type { FastingType, VratData } from './vrat-types';
 
 export const VRAT_DATABASE: Record<string, VratData> = {
   'ekadashi': {
@@ -41,11 +15,12 @@ export const VRAT_DATABASE: Record<string, VratData> = {
     taglineLocal: 'आध्यात्मिक उपवास और भक्ति का दिन',
     significance: 'Ekadashi occurs on the eleventh day of both the waxing (Shukla) and waning (Krishna) phases of the moon. It is highly auspicious for fasting and purifying the body and mind. Observing Ekadashi helps cleanse karma and deepens spiritual connection.',
     significanceLocal: 'एकादशी चंद्रमा के शुक्ल और कृष्ण दोनों पक्षों के ग्यारहवें दिन होती है। यह उपवास और शरीर तथा मन को शुद्ध करने के लिए अत्यधिक शुभ है। एकादशी का पालन करने से कर्मों की शुद्धि होती है और आध्यात्मिक जुड़ाव गहरा होता है।',
-    practice: 'Avoid grains and beans. Observe a fast (either waterless, fruit-based, or light sattvic food). Increase chanting (Japa) and meditation. Give in charity if possible.',
-    practiceLocal: 'अनाज और बीन्स से बचें। उपवास रखें (या तो निर्जला, फलाहारी, या हल्का सात्विक भोजन)। जप और ध्यान बढ़ाएं। संभव हो तो दान दें।',
+    practice: 'In Vaishnava practice, avoid grains and beans. Fruit-based and other permitted non-grain foods are options; a waterless fast is not the default requirement. Follow your sampradaya and personal capacity. Increase chanting (Japa), meditation and charity.',
+    practiceLocal: 'वैष्णव परंपरा में अनाज और दालों से परहेज किया जाता है। फलाहार और परंपरा में अनुमत अन्य अनाज-रहित भोजन विकल्प हैं; निर्जला उपवास सामान्य अनिवार्यता नहीं है। अपनी संप्रदाय और क्षमता के अनुसार पालन करें। जप, ध्यान और दान बढ़ाएं।',
     mantra: 'Om Namo Bhagavate Vasudevaya',
     mantraLocal: 'ॐ नमो भगवते वासुदेवाय',
-    fastingType: 'nirjala',
+    fastingType: 'phalahar',
+    fastingGuidance: EKADASHI_FASTING_GUIDANCE,
     breakFastTime: 'Next day (Dwadashi) after sunrise within the parana window',
     breakFastTimeLocal: 'अगले दिन (द्वादशी) को सूर्योदय के उपरांत पारणा मुहूर्त में',
     dos: [
@@ -441,6 +416,8 @@ export const VRAT_DATABASE: Record<string, VratData> = {
     practiceLocal: 'ਗੁਰਦੁਆਰੇ ਜਾਓ, ਲੰਗਰ ਵਿੱਚ ਹਿੱਸਾ ਲਓ, ਅਤੇ ਗੁਰਬਾਣੀ ਕੀਰਤਨ ਵਿੱਚ ਆਪਣੇ ਆਪ ਨੂੰ ਲੀਨ ਕਰੋ।',
     mantra: 'Waheguru',
     mantraLocal: 'ਵਾਹਿਗੁਰੂ',
+    fastingType: 'none',
+    fastingGuidance: SIKH_FASTING_GUIDANCE,
   },
   'uposatha': {
     id: 'uposatha',
@@ -451,16 +428,15 @@ export const VRAT_DATABASE: Record<string, VratData> = {
     taglineLocal: 'अवलोकन और नवीकरण का दिन',
     significance: 'Uposatha days occur on the new moon, full moon, and quarter moons. For Buddhists, it is a time to renew commitment to the Dhamma, cleanse the defiled mind, and practice intensive meditation.',
     significanceLocal: 'उपोसथ के दिन नए चंद्रमा, पूर्णिमा और चौथाई चंद्रमा पर होते हैं। बौद्धों के लिए, यह धम्म के प्रति प्रतिबद्धता को नवीनीकृत करने, मन को शुद्ध करने और गहन ध्यान का अभ्यास करने का समय है।',
-    practice: 'Observe the Eight Precepts. Spend the day in meditation, listening to Dhamma talks, and maintaining mindful silence.',
-    practiceLocal: 'आठ शील का पालन करें। अपना दिन ध्यान में, धम्म वार्ता सुनने और मौन बनाए रखने में बिताएं।',
+    practice: 'In Theravada lay practice, those undertaking the Eight Precepts refrain from food from noon until the following dawn. This is not a requirement to eat only one meal. Follow your teacher and community guidance; spend the day in meditation and Dhamma study.',
+    practiceLocal: 'थेरवाद गृहस्थ परंपरा में आठ शील ग्रहण करने वाले दोपहर से अगली भोर तक भोजन से विरत रहते हैं। इसका अर्थ केवल एक समय भोजन करना अनिवार्य होना नहीं है। अपने शिक्षक और समुदाय के मार्गदर्शन में ध्यान और धम्म-अध्ययन करें।',
     mantra: 'Namo Tassa Bhagavato Arahato Samma Sambuddhassa',
     mantraLocal: 'नमो तस्स भगवतो अरहतो सम्मा सम्बुद्धस्स',
+    ...UPOSATHA_FASTING_GUIDANCE,
   }
 };
-
 // ── Additional named festivals ────────────────────────────────────────────────
 const NAMED_VRAT_DATABASE: Record<string, VratData> = {
-
   'vat-savitri': {
     id: 'vat-savitri',
     emoji: '🌳',
@@ -681,7 +657,8 @@ This observance is best treated as a named Vishnu festival, not merely a generic
 इसे केवल सामान्य उपवास-दिवस नहीं, बल्कि नामित विष्णु-उत्सव की तरह मानें। सटीक विधि में मंदिर-परंपरा और संप्रदाय का मार्गदर्शन प्रधान होना चाहिए।`,
     mantra: 'ॐ नमो नारायणाय।',
     mantraLocal: 'ॐ नमो नारायणाय।',
-    fastingType: 'nirjala',
+    fastingType: 'phalahar',
+    fastingGuidance: EKADASHI_FASTING_GUIDANCE,
     breakFastTime: 'Ekadashi parana on the following Dwadashi, per sampradaya',
     breakFastTimeLocal: 'अपनी संप्रदाय के अनुसार अगली द्वादशी को पारणा मुहूर्त में',
     dos: [
@@ -944,6 +921,7 @@ At home: light a diya, recite Japji Sahib (especially at dawn), and sing or list
     mantra: 'ਵਾਹਿਗੁਰੂ ਵਾਹਿਗੁਰੂ ਵਾਹਿਗੁਰੂ ਵਾਹਿਗੁਰੂ',
     mantraLocal: 'ਵਾਹਿਗੁਰੂ ਵਾਹਿਗੁਰੂ ਵਾਹਿਗੁਰੂ ਵਾਹਿਗੁਰੂ',
     fastingType: 'none',
+    fastingGuidance: SIKH_FASTING_GUIDANCE,
     dos: ['Attend the Gurdwara and listen to kirtan', 'Participate in langar seva (volunteering)', 'Recite Japji Sahib at dawn', 'Join or support the Prabhat Pheri', 'Share food and gifts with neighbours'],
     donts: ['Avoid tobacco and alcohol', 'Do not enter the Gurdwara with shoes or head uncovered', 'Avoid tamasic activities — this is a day of satvik joy and service'],
     pujaItems: ['Kada prasad ingredients (wheat, ghee, sugar)', 'Fresh flowers for the Gurdwara', 'Donation for langar'],
@@ -1051,8 +1029,8 @@ function resolveCanonicalVratKey(slug: string): string | null {
 
 function buildVratDataFromFestival(festival: FestivalContent): VratData {
   const isEkadashi = festival.definitionKey.includes('ekadashi');
+  const isNirjalaEkadashi = isEkadashi && festival.definitionKey.includes('nirjala');
   const publishable = isFestivalPublishable(festival);
-
   const nameEn = resolveFestivalText(festival.name, 'en') || festival.name.value.en || festival.definitionKey;
   const nameHi = resolveFestivalText(festival.name, 'hi') || festival.name.value.hi;
 
@@ -1089,7 +1067,8 @@ function buildVratDataFromFestival(festival: FestivalContent): VratData {
     practiceLocal: practiceHi,
     mantra: mantraText,
     mantraLocal: mantraText,
-    fastingType: isEkadashi ? 'nirjala' : undefined,
+    fastingType: isNirjalaEkadashi ? 'nirjala' : isEkadashi ? 'phalahar' : undefined,
+    fastingGuidance: isEkadashi && !isNirjalaEkadashi ? EKADASHI_FASTING_GUIDANCE : undefined,
     breakFastTime: isEkadashi ? 'Next day (Dwadashi) after sunrise within the parana window' : undefined,
     breakFastTimeLocal: isEkadashi ? 'अगले दिन (द्वादशी) को सूर्योदय के उपरांत पारणा मुहूर्त में' : undefined,
     dos: dosEn.length > 0 ? dosEn : undefined,

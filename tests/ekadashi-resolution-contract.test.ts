@@ -51,7 +51,8 @@ describe('Ekadashi Cross-Catalog Contract & Editorial Gating', () => {
       assert.notEqual(data.name, 'Ekadashi', `Named Ekadashi "${slug}" collapsed to generic "Ekadashi"`);
       assert.ok(data.name.length > 0, `Named Ekadashi "${slug}" has empty name`);
       assert.ok(data.nameLocal && data.nameLocal.length > 0, `Named Ekadashi "${slug}" missing Hindi name`);
-      assert.equal(data.fastingType, 'nirjala', `Expected fastingType nirjala for "${slug}"`);
+      const expectedFastingType = slug === 'nirjala-ekadashi' ? 'nirjala' : 'phalahar';
+      assert.equal(data.fastingType, expectedFastingType, `Expected fastingType ${expectedFastingType} for "${slug}"`);
       assert.ok(data.breakFastTime, `Expected breakFastTime for "${slug}"`);
     }
   });
@@ -84,6 +85,7 @@ describe('Ekadashi Cross-Catalog Contract & Editorial Gating', () => {
     assert.equal(generic.id, 'ekadashi');
     assert.equal(generic.name, 'Ekadashi');
     assert.equal(generic.nameLocal, 'एकादशी');
+    assert.equal(generic.fastingType, 'phalahar');
     assert.ok(generic.significance.length > 50, 'Generic Ekadashi must have full recurring significance');
     assert.ok(generic.practice.length > 20, 'Generic Ekadashi must have full recurring practice');
     assert.ok(generic.dos && generic.dos.length > 0, 'Generic Ekadashi must have dos list');
