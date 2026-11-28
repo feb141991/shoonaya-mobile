@@ -386,7 +386,7 @@ const MandaliPostCard = memo(function MandaliPostCard({
       </View>
 
       {post.mandali_prompt_id ? (
-        <Text style={{ color: theme.brand, ...TYPE.section, fontSize: 10 }}>Today&apos;s conversation</Text>
+        <Text style={{ color: theme.brand, ...TYPE.section, fontSize: 10 }}>This week&apos;s conversation</Text>
       ) : null}
 
       <Text style={{ color: theme.text, fontFamily: post.mandali_prompt_id ? FONTS.serif : FONTS.sans, fontSize: post.mandali_prompt_id ? 16 : 13.5, lineHeight: post.mandali_prompt_id ? 22 : 20 }}>
