@@ -536,6 +536,7 @@ export const NAMASTE_EMAIL = 'namaste@shoonaya.com';
 export const INFO_EMAIL = 'info@shoonaya.com';
 
 export const SOCIAL_LINKS = {
+  youtube: 'https://www.youtube.com/@shoonayaapp',
   instagram: 'https://www.instagram.com/shoonayaapp',
   facebook: 'https://www.facebook.com/profile.php?id=61590436598797',
   linkedin: 'https://www.linkedin.com/company/shoonaya',
