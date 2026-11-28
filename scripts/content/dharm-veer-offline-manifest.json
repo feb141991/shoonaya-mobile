@@ -1,0 +1,1538 @@
+{
+  "schemaVersion": 1,
+  "source": "src/lib/data/dharm-veer-365-snapshot.json (backend repository)",
+  "sourceSha256": "115ae31ad701cd962a52c90968b574be18e3c5283ceaa3314fc44f09192237ca",
+  "policy": "Existing Native IDs only; >=500 narrative words. No new source or council approval is implied.",
+  "activeIds": [
+    "sri-krishna",
+    "sri-rama",
+    "arjuna",
+    "karna",
+    "guru-nanak",
+    "adi-shankaracharya",
+    "guru-teg-bahadur",
+    "mahavira-trials",
+    "buddha",
+    "vivekananda",
+    "chanakya",
+    "banda-singh-bahadur",
+    "prahlad",
+    "rani-lakshmibai",
+    "chhatrapati-shivaji",
+    "maharana-pratap",
+    "guru-gobind-singh",
+    "baba-deep-singh",
+    "hanuman",
+    "bhishma",
+    "dhruv",
+    "savitri",
+    "shabari",
+    "valmiki",
+    "harishchandra",
+    "tulsidas",
+    "mirabai",
+    "tukaram",
+    "kabir",
+    "ramanujacharya",
+    "ramakrishna",
+    "ramana-maharshi",
+    "samarth-ramdas",
+    "guru-arjan-dev",
+    "mai-bhago",
+    "mata-gujri",
+    "bhai-taru-singh",
+    "bhai-mani-singh",
+    "bhai-gurdas",
+    "hari-singh-nalwa",
+    "akali-phula-singh",
+    "maharaja-ranjit-singh",
+    "nawab-jassa-singh",
+    "rishabhanatha",
+    "parshvanatha",
+    "bahubali",
+    "bhadrabahu",
+    "kundakunda",
+    "hemachandra",
+    "lonka-saha",
+    "shrimad-rajchandra",
+    "gautama-swami",
+    "chandanbala",
+    "sthulabhadra",
+    "haribhadra",
+    "yashovijaya",
+    "kumarpal",
+    "emperor-ashoka",
+    "ananda",
+    "sariputta",
+    "moggallana",
+    "mahapajapati-gotami",
+    "nagarjuna",
+    "bodhidharma",
+    "padmasambhava",
+    "atisha",
+    "thich-nhat-hanh",
+    "br-ambedkar",
+    "sanghamitra",
+    "milinda",
+    "xuanzang",
+    "eknath",
+    "maitreyi",
+    "markandeya",
+    "sister-nivedita",
+    "vyasa"
+  ],
+  "files": {
+    "lib/data/dharm-veer/order.json": "2c35c066cc9d363fafe7a67fa35688a3950df8e8c79a445a11e9888254399381",
+    "lib/data/dharm-veer/hindu.json": "708eed3bb3cc862b64ee262e1df9e14936c104c7c87a7b0bc97d33f61e420bd6",
+    "lib/data/dharm-veer/sikh.json": "58a97051d5b80a80cce477f94b9f0a395de01ebb1ba750b1c5ff139a7cbf2177",
+    "lib/data/dharm-veer/buddhist.json": "8eb917ad0be5853a5c0b6d3d7fb063f6161f4a79820a6625bb5c89abd5b8545f",
+    "lib/data/dharm-veer/jain.json": "c8d24dffc9c09a3b636723c7ae6b680e266066affdbceff0d0fe4cc62c4b0608"
+  },
+  "withheld": [
+    {
+      "id": "guru-angad-dev",
+      "narrativeWords": 149,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "guru-amar-das",
+      "narrativeWords": 143,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "guru-ram-das",
+      "narrativeWords": 177,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "guru-hargobind",
+      "narrativeWords": 218,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "guru-har-rai",
+      "narrativeWords": 208,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "guru-har-krishan",
+      "narrativeWords": 231,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-daya-singh",
+      "narrativeWords": 208,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-dharam-singh",
+      "narrativeWords": 184,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-himmat-singh",
+      "narrativeWords": 185,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-mohkam-singh",
+      "narrativeWords": 190,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-sahib-singh",
+      "narrativeWords": 199,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sahibzada-ajit-singh",
+      "narrativeWords": 220,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sahibzada-jujhar-singh",
+      "narrativeWords": 206,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sahibzada-zorawar-singh",
+      "narrativeWords": 209,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sahibzada-fateh-singh",
+      "narrativeWords": 195,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mata-tripta",
+      "narrativeWords": 211,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bebe-nanaki",
+      "narrativeWords": 196,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mata-khivi",
+      "narrativeWords": 217,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mata-bhani",
+      "narrativeWords": 202,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mata-ganga",
+      "narrativeWords": 242,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mata-sundari",
+      "narrativeWords": 207,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mata-sahib-devan",
+      "narrativeWords": 206,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bibi-sharan-kaur",
+      "narrativeWords": 223,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-mati-das",
+      "narrativeWords": 236,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-sati-das",
+      "narrativeWords": 237,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-dayala",
+      "narrativeWords": 257,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-kanhaiya",
+      "narrativeWords": 261,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-bachittar-singh",
+      "narrativeWords": 235,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-uday-singh",
+      "narrativeWords": 253,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-jaita",
+      "narrativeWords": 246,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-subeg-singh",
+      "narrativeWords": 222,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-shahbaz-singh",
+      "narrativeWords": 219,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "baba-gurbaksh-singh",
+      "narrativeWords": 253,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-sukha-singh",
+      "narrativeWords": 217,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-mehtab-singh",
+      "narrativeWords": 208,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sardar-baghel-singh",
+      "narrativeWords": 233,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "jassa-singh-ramgarhia",
+      "narrativeWords": 214,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "nawab-kapur-singh",
+      "narrativeWords": 265,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sham-singh-attariwala",
+      "narrativeWords": 217,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-bidhi-chand",
+      "narrativeWords": 222,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-mardana",
+      "narrativeWords": 203,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "baba-buddha",
+      "narrativeWords": 250,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-nand-lal",
+      "narrativeWords": 212,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-jagat-singh",
+      "narrativeWords": 236,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-lehna-disciple",
+      "narrativeWords": 201,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sardar-chattar-singh",
+      "narrativeWords": 222,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bibi-amro",
+      "narrativeWords": 221,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bota-singh-garja-singh",
+      "narrativeWords": 285,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhagat-namdev-gurbani",
+      "narrativeWords": 231,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhagat-ravidas-gurbani",
+      "narrativeWords": 210,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhagat-kabir-gurbani",
+      "narrativeWords": 247,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhagat-sheikh-farid",
+      "narrativeWords": 241,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhagat-dhanna",
+      "narrativeWords": 228,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhagat-pipa",
+      "narrativeWords": 223,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhagat-sain",
+      "narrativeWords": 262,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "kartar-singh-sarabha",
+      "narrativeWords": 255,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "shaheed-udham-singh",
+      "narrativeWords": 247,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-randhir-singh",
+      "narrativeWords": 247,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-vir-singh",
+      "narrativeWords": 224,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhai-kahn-singh-nabha",
+      "narrativeWords": 218,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "ajitanatha",
+      "narrativeWords": 211,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sambhavanatha",
+      "narrativeWords": 192,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "abhinandanatha",
+      "narrativeWords": 183,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sumatinatha",
+      "narrativeWords": 170,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "padmaprabha",
+      "narrativeWords": 187,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "suparshvanatha",
+      "narrativeWords": 190,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "chandraprabha",
+      "narrativeWords": 198,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "pushpadanta",
+      "narrativeWords": 190,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "shitalanatha",
+      "narrativeWords": 202,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "shreyamsanatha",
+      "narrativeWords": 163,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "vasupujya",
+      "narrativeWords": 185,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "vimalanatha",
+      "narrativeWords": 191,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "anantanatha",
+      "narrativeWords": 194,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "dharmanatha",
+      "narrativeWords": 185,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "shantinatha",
+      "narrativeWords": 222,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "kunthunatha",
+      "narrativeWords": 193,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "aranatha",
+      "narrativeWords": 220,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mallinatha",
+      "narrativeWords": 273,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "munisuvrata",
+      "narrativeWords": 197,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "naminatha",
+      "narrativeWords": 211,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "neminatha",
+      "narrativeWords": 292,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sudharmaswami",
+      "narrativeWords": 238,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "jambu-swami",
+      "narrativeWords": 257,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "arya-suhasti",
+      "narrativeWords": 189,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "arya-mahagiri",
+      "narrativeWords": 183,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-umasvati",
+      "narrativeWords": 205,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-samantabhadra",
+      "narrativeWords": 235,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "siddhasena-divakara",
+      "narrativeWords": 230,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-pujyapada",
+      "narrativeWords": 207,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-jinasena",
+      "narrativeWords": 195,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-gunabhadra",
+      "narrativeWords": 181,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-vidyananda",
+      "narrativeWords": 174,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-amitagati",
+      "narrativeWords": 171,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "somadeva-suri",
+      "narrativeWords": 198,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "vadiraja-suri",
+      "narrativeWords": 186,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-anandghan",
+      "narrativeWords": 215,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-shantisagar",
+      "narrativeWords": 249,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-tulsi",
+      "narrativeWords": 205,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-mahapragya",
+      "narrativeWords": 217,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "king-kharavela",
+      "narrativeWords": 250,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "general-chamundaraya",
+      "narrativeWords": 239,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "shrenika-bimbisara",
+      "narrativeWords": 232,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "queen-chelna",
+      "narrativeWords": 244,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "marudevi-mata",
+      "narrativeWords": 281,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "chandragupta-maurya-jain",
+      "narrativeWords": 263,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "king-samprati",
+      "narrativeWords": 239,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "vastupala-tejapala",
+      "narrativeWords": 221,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "merchant-jagdusha",
+      "narrativeWords": 263,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "pethad-shah",
+      "narrativeWords": 234,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "banarasidas",
+      "narrativeWords": 233,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "virchand-gandhi",
+      "narrativeWords": 274,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "barrister-champat-rai-jain",
+      "narrativeWords": 245,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "ilango-adigal",
+      "narrativeWords": 281,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "amarachandra-suri",
+      "narrativeWords": 227,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "shravika-sundari",
+      "narrativeWords": 265,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "upali-thera",
+      "narrativeWords": 249,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mahakassapa",
+      "narrativeWords": 270,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "anuruddha-thera",
+      "narrativeWords": 256,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "subhuti-thera",
+      "narrativeWords": 249,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mahakaccana-thera",
+      "narrativeWords": 257,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "angulimala-thera",
+      "narrativeWords": 300,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "punna-mantaniputta",
+      "narrativeWords": 258,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "khema-theri",
+      "narrativeWords": 307,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "uppalavanna-theri",
+      "narrativeWords": 269,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "patacara-theri",
+      "narrativeWords": 348,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "kisa-gotami",
+      "narrativeWords": 325,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "dhammadinna-theri",
+      "narrativeWords": 299,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "visakha-migaramata",
+      "narrativeWords": 332,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "anathapindika",
+      "narrativeWords": 304,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "jivaka-komarabhacca",
+      "narrativeWords": 268,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "king-pasenadi",
+      "narrativeWords": 287,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "yasa-thera",
+      "narrativeWords": 314,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "cunda-kammara-putta",
+      "narrativeWords": 290,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sona-kolivisa",
+      "narrativeWords": 329,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "rahula-thera",
+      "narrativeWords": 333,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "vasubandhu",
+      "narrativeWords": 254,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "asanga",
+      "narrativeWords": 356,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "shantideva",
+      "narrativeWords": 328,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "dignaga",
+      "narrativeWords": 261,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "dharmakirti",
+      "narrativeWords": 270,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "chandrakirti",
+      "narrativeWords": 238,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "aryadeva",
+      "narrativeWords": 310,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhaviveka",
+      "narrativeWords": 228,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "shantarakshita",
+      "narrativeWords": 271,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "kamalashila",
+      "narrativeWords": 280,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "buddhaghosa",
+      "narrativeWords": 291,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "dhammapala-thera",
+      "narrativeWords": 257,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "kumarajiva",
+      "narrativeWords": 316,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "faxian",
+      "narrativeWords": 293,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "marpa-lotsawa",
+      "narrativeWords": 269,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "milarepa",
+      "narrativeWords": 324,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "gampopa",
+      "narrativeWords": 302,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "tsongkhapa",
+      "narrativeWords": 301,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "naropa",
+      "narrativeWords": 329,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "saraha",
+      "narrativeWords": 314,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "huineng",
+      "narrativeWords": 361,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "dogen-zenji",
+      "narrativeWords": 336,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "eisai-zenji",
+      "narrativeWords": 308,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "kukai-kobo-daishi",
+      "narrativeWords": 333,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "shinran-shonin",
+      "narrativeWords": 341,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "hakuin-ekaku",
+      "narrativeWords": 334,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "longchenpa",
+      "narrativeWords": 299,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "tilopa",
+      "narrativeWords": 325,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "anagarika-dharmapala",
+      "narrativeWords": 311,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "rahul-sankrityayan",
+      "narrativeWords": 311,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "master-yin-shun",
+      "narrativeWords": 303,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "buddhadasa-bhikkhu",
+      "narrativeWords": 299,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mahasi-sayadaw",
+      "narrativeWords": 328,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "ajahn-chah",
+      "narrativeWords": 338,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sn-goenka",
+      "narrativeWords": 383,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-agastya",
+      "narrativeWords": 261,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-vashistha",
+      "narrativeWords": 291,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-vishvamitra",
+      "narrativeWords": 271,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-bharadvaja",
+      "narrativeWords": 250,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-gautama",
+      "narrativeWords": 254,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-atri",
+      "narrativeWords": 254,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mata-anasuya",
+      "narrativeWords": 311,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-jamadagni",
+      "narrativeWords": 273,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-kashyapa",
+      "narrativeWords": 248,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "lopamudra",
+      "narrativeWords": 248,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "gargi-vachaknavi",
+      "narrativeWords": 347,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-yajnavalkya",
+      "narrativeWords": 292,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-pippalada",
+      "narrativeWords": 287,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "arundhati",
+      "narrativeWords": 246,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "ghosha-rishika",
+      "narrativeWords": 274,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mata-sita",
+      "narrativeWords": 304,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bharata-ramayana",
+      "narrativeWords": 303,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "lakshmana",
+      "narrativeWords": 281,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "shatrughna",
+      "narrativeWords": 271,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sugriva",
+      "narrativeWords": 286,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "vibhishana",
+      "narrativeWords": 277,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "jatayu",
+      "narrativeWords": 318,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sampati",
+      "narrativeWords": 329,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "guha-nishadaraja",
+      "narrativeWords": 288,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "angada",
+      "narrativeWords": 310,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "yudhishthira",
+      "narrativeWords": 320,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhima",
+      "narrativeWords": 304,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "nakula",
+      "narrativeWords": 265,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sahadeva",
+      "narrativeWords": 287,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "draupadi",
+      "narrativeWords": 315,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "abhimanyu",
+      "narrativeWords": 338,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mata-kunti",
+      "narrativeWords": 338,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mata-gandhari",
+      "narrativeWords": 311,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "mahatma-vidura",
+      "narrativeWords": 302,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharyashreshtha-drona",
+      "narrativeWords": 292,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "satyaki",
+      "narrativeWords": 292,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "ghatotkacha",
+      "narrativeWords": 325,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "king-shibi",
+      "narrativeWords": 343,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "nachiketa",
+      "narrativeWords": 336,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "king-ambrisha",
+      "narrativeWords": 348,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-patanjali",
+      "narrativeWords": 242,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-panini",
+      "narrativeWords": 259,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-aryabhata",
+      "narrativeWords": 249,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-varahamihira",
+      "narrativeWords": 262,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-brahmagupta",
+      "narrativeWords": 298,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-bhaskaracharya",
+      "narrativeWords": 270,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-sushruta",
+      "narrativeWords": 282,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "maharishi-charaka",
+      "narrativeWords": 266,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-madhva",
+      "narrativeWords": 263,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-nimbarka",
+      "narrativeWords": 293,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-vallabha",
+      "narrativeWords": 301,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-abhinavagupta",
+      "narrativeWords": 262,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-kumarila-bhatta",
+      "narrativeWords": 301,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-vidyaranya",
+      "narrativeWords": 283,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "acharya-vachaspati-mishra",
+      "narrativeWords": 334,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "kavi-kalidasa",
+      "narrativeWords": 273,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "chaitanya-mahaprabhu",
+      "narrativeWords": 306,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sant-surdas",
+      "narrativeWords": 294,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sant-dnyaneshwar",
+      "narrativeWords": 322,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "andal-nachiyar",
+      "narrativeWords": 335,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "akka-mahadevi",
+      "narrativeWords": 309,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "jagadguru-basaveshwara",
+      "narrativeWords": 298,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "thirunavukkarasar-appar",
+      "narrativeWords": 328,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "thirugnana-sambandar",
+      "narrativeWords": 327,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sundaramurthi-nayanar",
+      "narrativeWords": 311,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "manikkavacakar",
+      "narrativeWords": 330,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "nammalvar",
+      "narrativeWords": 350,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "tirumangai-alvar",
+      "narrativeWords": 367,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "purandara-dasa",
+      "narrativeWords": 374,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "kanaka-dasa",
+      "narrativeWords": 347,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "saint-tyagaraja",
+      "narrativeWords": 322,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "muthuswami-dikshitar",
+      "narrativeWords": 312,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "syama-sastri",
+      "narrativeWords": 307,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "tallapaka-annamacharya",
+      "narrativeWords": 369,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "narsinh-mehta",
+      "narrativeWords": 322,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "ramprasad-sen",
+      "narrativeWords": 347,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "balarama-dasa",
+      "narrativeWords": 338,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "jagannatha-dasa",
+      "narrativeWords": 310,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sant-sena-nhavi",
+      "narrativeWords": 372,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bhakta-potana",
+      "narrativeWords": 341,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "samrat-chandragupta-maurya",
+      "narrativeWords": 241,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "samudragupta",
+      "narrativeWords": 198,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "chandragupta-vikramaditya",
+      "narrativeWords": 195,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "skandagupta",
+      "narrativeWords": 212,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "harshavardhana",
+      "narrativeWords": 203,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "raja-raja-chola",
+      "narrativeWords": 176,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "rajendra-chola",
+      "narrativeWords": 202,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "pulakeshin-ii",
+      "narrativeWords": 203,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "lalitaditya-muktapida",
+      "narrativeWords": 189,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bappa-rawal",
+      "narrativeWords": 210,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "prithviraj-chauhan",
+      "narrativeWords": 206,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "rana-sanga",
+      "narrativeWords": 223,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "rana-kumbha",
+      "narrativeWords": 206,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "lachit-borphukan",
+      "narrativeWords": 235,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "rani-durgavati",
+      "narrativeWords": 254,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "kittur-rani-chennamma",
+      "narrativeWords": 224,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "rani-abbakka-chowta",
+      "narrativeWords": 208,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "ahilyabai-holkar",
+      "narrativeWords": 239,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "velu-nachiyar",
+      "narrativeWords": 234,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "srikrishnadevaraya",
+      "narrativeWords": 219,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "lokmanya-tilak",
+      "narrativeWords": 233,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "subhas-chandra-bose",
+      "narrativeWords": 265,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sardar-vallabhbhai-patel",
+      "narrativeWords": 223,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "dayananda-saraswati",
+      "narrativeWords": 228,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "sri-aurobindo",
+      "narrativeWords": 245,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "paramahansa-yogananda",
+      "narrativeWords": 222,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bankim-chandra-chattopadhyay",
+      "narrativeWords": 226,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "subramania-bharati",
+      "narrativeWords": 218,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "madan-mohan-malaviya",
+      "narrativeWords": 255,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "veer-savarkar",
+      "narrativeWords": 243,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "vo-chidambaram-pillai",
+      "narrativeWords": 251,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "bagha-jatin",
+      "narrativeWords": 244,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "alluri-sitarama-raju",
+      "narrativeWords": 248,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "birsa-munda",
+      "narrativeWords": 253,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "rani-gaidinliu",
+      "narrativeWords": 215,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "tilka-manjhi",
+      "narrativeWords": 259,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "komaram-bheem",
+      "narrativeWords": 235,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "matangini-hazra",
+      "narrativeWords": 279,
+      "reason": "Outside existing Native roster; content review required"
+    },
+    {
+      "id": "pasumpon-muthuramalinga-thevar",
+      "narrativeWords": 240,
+      "reason": "Outside existing Native roster; content review required"
+    }
+  ]
+}
