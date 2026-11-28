@@ -27,4 +27,3 @@ export interface VratData {
   kathaId?: string;            // links to katha-library.ts katha ID
   underReview?: boolean;       // true when narrative/editorial fields are withheld pending review
 }
-

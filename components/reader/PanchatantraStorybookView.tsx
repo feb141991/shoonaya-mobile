@@ -1251,4 +1251,3 @@ export function PanchatantraStorybookView({
     </View>
   );
 }
-
