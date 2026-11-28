@@ -27,7 +27,6 @@ import { PressableSurface } from "@/components/ui/PressableSurface";
 import {
   COLORS, FEATURE_COLORS, OVERLAYS,
   FONTS,
-  RADII,
   SHADOWS,
   TYPE,
   KATHA_VIEW_ACCENT,
@@ -37,6 +36,8 @@ import {
   getPanchatantraArtworkSource,
   hasDedicatedSceneArtwork,
 } from "@/lib/panchatantraArtwork";
+import { PanchatantraFullscreenArtModal } from "./PanchatantraFullscreenArtModal";
+import { panchatantraStorybookStyles as styles } from "./panchatantraStorybookStyles";
 
 
 export interface StorybookKathaData {
@@ -142,7 +143,17 @@ export function PanchatantraStorybookView({
   const [pinned, setPinned] = useState(false);
   const [screenReader, setScreenReader] = useState(false);
   const [reduceMotion, setReduceMotion] = useState(false);
+  const [fullscreenModalVisible, setFullscreenModalVisible] = useState(false);
+  const [fullscreenSceneIndex, setFullscreenSceneIndex] = useState(0);
+  const [isSpreadMode, setIsSpreadMode] = useState(false);
   const controlsProgress = useRef(new Animated.Value(1)).current;
+
+  const handleOpenFullscreen = (index: number) => {
+    chrome.interact();
+    if (Platform.OS !== "web") void Haptics.selectionAsync();
+    setFullscreenSceneIndex(index);
+    setFullscreenModalVisible(true);
+  };
 
   const chromeRef = useRef<ReturnType<typeof createReaderChromeController> | null>(null);
   if (!chromeRef.current) {
@@ -570,6 +581,34 @@ export function PanchatantraStorybookView({
               />
             </View>
           </PressableSurface>
+
+          {/* Two-Page Illustrated Spread Toggle */}
+          <PressableSurface
+            haptic="selection"
+            onPress={() => {
+              chrome.interact();
+              setIsSpreadMode((prev) => !prev);
+            }}
+            style={styles.dharmBtnSmall}
+            accessibilityRole="button"
+            accessibilityLabel={isSpreadMode ? "Switch to vertical scroll" : "Switch to two-page illustrated spread"}
+          >
+            <View
+              style={[
+                styles.dharmBtnSmallInner,
+                {
+                  backgroundColor: isSpreadMode ? palette.accent : palette.well,
+                  borderColor: isSpreadMode ? palette.accent : palette.border,
+                },
+              ]}
+            >
+              <Feather
+                name={isSpreadMode ? "layout" : "columns"}
+                size={16}
+                color={isSpreadMode ? palette.onAccent : palette.accent}
+              />
+            </View>
+          </PressableSurface>
         </View>
       </Animated.View>
 
@@ -614,12 +653,48 @@ export function PanchatantraStorybookView({
             }
           }
 
+          const isLandscapeLayout = isSpreadMode || screenWidth > screenHeight;
+          const slideStyle = isSpreadMode && screenWidth < screenHeight
+            ? [
+                styles.pageSlide,
+                {
+                  width: screenHeight,
+                  height: screenWidth,
+                  position: 'absolute' as const,
+                  top: (screenHeight - screenWidth) / 2,
+                  left: (screenWidth - screenHeight) / 2,
+                  transform: [{ rotate: '90deg' as const }],
+                  flexDirection: 'row' as const,
+                },
+              ]
+            : [
+                styles.pageSlide,
+                {
+                  width: screenWidth,
+                  height: screenHeight,
+                  flexDirection: isLandscapeLayout ? ('row' as const) : ('column' as const),
+                },
+              ];
+
           return (
-            <View key={pageIndex} style={[styles.pageSlide, { width: screenWidth, height: screenHeight }]}>
-              {/* Top: Grand Edge-to-Edge Scene Illustration */}
-              <View style={[styles.illustrationStage, { height: artHeight, width: screenWidth }]}>
+            <View key={pageIndex} style={slideStyle}>
+              {/* Top (or Left in Spread): Grand Scene Illustration */}
+              <View
+                style={[
+                  styles.illustrationStage,
+                  isLandscapeLayout
+                    ? { width: '50%', height: '100%' }
+                    : { height: artHeight, width: screenWidth },
+                ]}
+              >
                 {sceneArt ? (
-                  <View style={StyleSheet.absoluteFill}>
+                  <PressableSurface
+                    haptic="selection"
+                    onPress={() => handleOpenFullscreen(pageIndex)}
+                    accessibilityRole="button"
+                    accessibilityLabel={`Expand scene ${pageIndex + 1} artwork full screen`}
+                    style={StyleSheet.absoluteFill}
+                  >
                     <Image
                       source={sceneArt}
                       style={[
@@ -657,6 +732,14 @@ export function PanchatantraStorybookView({
                       </Text>
                     </View>
 
+                    {/* Tap to Expand Hint Badge */}
+                    <View style={styles.imageExpandHintPill}>
+                      <Feather name="maximize-2" size={10} color={COLORS.onMediaWhite} />
+                      <Text style={styles.imageExpandHintText}>
+                        {localizedLabel(activeLanguage, "Expand", "बड़ा करें", "ਵੱਡਾ ਕਰੋ")}
+                      </Text>
+                    </View>
+
                     {/* Subtle Golden Aura overlay on single-masterwork wisdom finale */}
                     {!isMultiScene && isFinalPage ? (
                       <LinearGradient
@@ -671,16 +754,18 @@ export function PanchatantraStorybookView({
                     ) : null}
 
                     {/* Bottom Vignette Gradients blending into parchment below */}
-                    <LinearGradient
-                      colors={[
-                        "transparent",
-                        withAlpha(parchmentBg, 0.4),
-                        parchmentBg,
-                      ]}
-                      style={styles.imageBottomVignette}
-                      pointerEvents="none"
-                    />
-                  </View>
+                    {!isLandscapeLayout ? (
+                      <LinearGradient
+                        colors={[
+                          "transparent",
+                          withAlpha(parchmentBg, 0.4),
+                          parchmentBg,
+                        ]}
+                        style={styles.imageBottomVignette}
+                        pointerEvents="none"
+                      />
+                    ) : null}
+                  </PressableSurface>
                 ) : (
                   /* Authentic Indian Manuscript Folio Bookplate for unillustrated tales */
                   <View
@@ -738,14 +823,22 @@ export function PanchatantraStorybookView({
                 )}
               </View>
 
-              {/* Bottom: Parchment Story Card */}
+              {/* Bottom (or Right in Spread): Parchment Story Card */}
               <View
                 style={[
                   styles.parchmentPage,
-                  {
-                    backgroundColor: parchmentBg,
-                    borderTopColor: parchmentBorder,
-                  },
+                  isLandscapeLayout
+                    ? {
+                        width: '50%',
+                        height: '100%',
+                        borderTopWidth: 0,
+                        borderLeftWidth: 1,
+                        borderLeftColor: parchmentBorder,
+                      }
+                    : {
+                        borderTopColor: parchmentBorder,
+                      },
+                  { backgroundColor: parchmentBg },
                 ]}
               >
                 {/* Parchment Subheader with Scene Tag and [-- A ++] Font Controls */}
@@ -1140,410 +1233,22 @@ export function PanchatantraStorybookView({
         </View>
       ) : null}
 
+      {/* Fullscreen Artwork Viewer Modal (Option A) */}
+      <PanchatantraFullscreenArtModal
+        visible={fullscreenModalVisible}
+        onClose={() => setFullscreenModalVisible(false)}
+        artworkSource={getPanchatantraSceneArtwork(katha.id, fullscreenSceneIndex)}
+        title={title}
+        sceneIndex={fullscreenSceneIndex}
+        totalPages={totalPages}
+        paragraph={bodyParagraphs[fullscreenSceneIndex] ?? ''}
+        moralText={moralText}
+        isFinalPage={fullscreenSceneIndex === totalPages - 1}
+        activeLanguage={activeLanguage}
+        onPrevScene={fullscreenSceneIndex > 0 ? () => setFullscreenSceneIndex((p) => p - 1) : undefined}
+        onNextScene={fullscreenSceneIndex < totalPages - 1 ? () => setFullscreenSceneIndex((p) => p + 1) : undefined}
+      />
     </View>
   );
 }
 
-const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-  },
-  topBar: {
-    position: "absolute",
-    top: 0,
-    left: 0,
-    right: 0,
-    zIndex: 50,
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-between",
-    paddingHorizontal: 16,
-    paddingBottom: 12,
-  },
-  dharmBtnSmall: {
-    borderRadius: 20,
-    minHeight: 0,
-  },
-  dharmBtnSmallInner: {
-    width: 38,
-    height: 38,
-    borderRadius: 19,
-    borderWidth: 1,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  circleBtnWrapper: {
-    borderRadius: 20,
-  },
-  circleBtn: {
-    width: 36,
-    height: 36,
-    borderRadius: 18,
-    borderWidth: 1,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  topCenterInfo: {
-    flex: 1,
-    alignItems: "center",
-    paddingHorizontal: 12,
-  },
-  topStoryTitle: {
-    fontSize: 14.5,
-    textAlign: "center",
-    letterSpacing: -0.2,
-  },
-  scenePill: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 5,
-    marginTop: 2,
-  },
-  sceneDot: {
-    width: 5,
-    height: 5,
-    borderRadius: 2.5,
-  },
-  scenePillText: {
-    fontSize: 10,
-    letterSpacing: 0.6,
-    textTransform: "uppercase",
-  },
-  topRightControls: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 8,
-  },
-  langTrack: {
-    flexDirection: "row",
-    borderRadius: RADII.pill,
-    borderWidth: 1,
-    padding: 2,
-    alignItems: "center",
-  },
-  langSegment: {
-    paddingHorizontal: 9,
-    paddingVertical: 3.5,
-    borderRadius: RADII.pill,
-  },
-  langSegmentActive: {
-    shadowColor: COLORS.black,
-    shadowOffset: { width: 0, height: 1 },
-    shadowOpacity: 0.2,
-    shadowRadius: 2,
-    elevation: 2,
-  },
-  langSegmentText: {
-    fontSize: 11,
-  },
-  pagerScrollView: {
-    flex: 1,
-  },
-  pageSlide: {
-    flex: 1,
-  },
-  illustrationStage: {
-    overflow: "hidden",
-    position: "relative",
-  },
-  imageBottomVignette: {
-    position: "absolute",
-    left: 0,
-    right: 0,
-    bottom: 0,
-    height: 60,
-  },
-  cornerFiligree: {
-    position: "absolute",
-    zIndex: 10,
-    padding: 6,
-  },
-  cornerTL: { top: 52, left: 10 },
-  cornerTR: { top: 52, right: 10 },
-  folioCornerTL: { top: 8, left: 8 },
-  folioCornerTR: { top: 8, right: 8 },
-  folioCornerBL: { bottom: 8, left: 8 },
-  folioCornerBR: { bottom: 8, right: 8 },
-  filigreeSymbol: {
-    color: OVERLAYS.amber[0.75],
-    fontSize: 14,
-  },
-  imageSceneBadge: {
-    position: "absolute",
-    bottom: 12,
-    left: 14,
-    zIndex: 10,
-    backgroundColor: COLORS.deepModalScrim,
-    paddingHorizontal: 10,
-    paddingVertical: 4,
-    borderRadius: RADII.pill,
-    borderWidth: 1,
-    borderColor: OVERLAYS.white[0.2],
-  },
-  imageSceneBadgeText: {
-    color: COLORS.onMediaWhite,
-    fontSize: 10,
-    letterSpacing: 1,
-    fontFamily: FONTS.sansSemiBold,
-    textTransform: "uppercase",
-  },
-  folioBookplate: {
-    ...StyleSheet.absoluteFill,
-    padding: 16,
-    paddingTop: 60,
-    justifyContent: "center",
-  },
-  folioInnerBorder: {
-    flex: 1,
-    borderWidth: 1,
-    borderColor: OVERLAYS.amber[0.35],
-    borderRadius: 16,
-    alignItems: "center",
-    justifyContent: "center",
-    padding: 16,
-  },
-  folioHeader: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 8,
-    marginBottom: 8,
-  },
-  folioHeaderSymbol: {
-    color: COLORS.brandGoldLight,
-    fontSize: 10,
-  },
-  folioHeaderText: {
-    color: COLORS.brandGoldLight,
-    fontSize: 12,
-    letterSpacing: 1,
-  },
-  folioMedallion: {
-    width: 72,
-    height: 72,
-    borderRadius: 36,
-    borderWidth: 1.5,
-    borderColor: OVERLAYS.amber[0.5],
-    backgroundColor: OVERLAYS.amber[0.14],
-    alignItems: "center",
-    justifyContent: "center",
-    marginVertical: 10,
-  },
-  folioMedallionEmoji: {
-    fontSize: 36,
-  },
-  folioTitle: {
-    color: COLORS.storyParchment,
-    fontSize: 18,
-    textAlign: "center",
-    lineHeight: 24,
-    marginTop: 4,
-    paddingHorizontal: 12,
-  },
-  folioBottomBanner: {
-    marginTop: 10,
-    paddingHorizontal: 12,
-    paddingVertical: 4,
-    borderRadius: RADII.pill,
-    backgroundColor: OVERLAYS.amber[0.14],
-    borderWidth: 1,
-    borderColor: OVERLAYS.amber[0.25],
-  },
-  folioSubtext: {
-    color: COLORS.brandGoldLight,
-    fontSize: 9.5,
-    letterSpacing: 1.2,
-  },
-  parchmentPage: {
-    flex: 1,
-    borderTopWidth: 1,
-  },
-  parchmentHeaderBar: {
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-between",
-    paddingHorizontal: 20,
-    paddingTop: 10,
-    paddingBottom: 4,
-    zIndex: 15,
-  },
-  parchmentSceneTag: {
-    fontSize: 10.5,
-    letterSpacing: 1.2,
-    textTransform: "uppercase",
-  },
-  fontScalerPill: {
-    flexDirection: "row",
-    alignItems: "center",
-    borderWidth: 1,
-    borderRadius: RADII.pill,
-    height: 30,
-    paddingHorizontal: 4,
-  },
-  fontScaleBtn: {
-    paddingHorizontal: 8,
-    height: 28,
-    alignItems: "center",
-    justifyContent: "center",
-    minHeight: 0,
-  },
-  fontScaleSign: {
-    fontSize: 13,
-    letterSpacing: -0.5,
-  },
-  fontScaleCenterBadge: {
-    paddingHorizontal: 5,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  fontScaleBadgeText: {
-    fontSize: 12,
-  },
-  fontScaleDivider: {
-    width: 1,
-    height: 14,
-  },
-  parchmentScrollContent: {
-    flexGrow: 1,
-    paddingHorizontal: 20,
-    paddingTop: 10,
-    justifyContent: "center",
-  },
-  sceneBodyWrapper: {
-    justifyContent: "center",
-  },
-  dropCapRow: {
-    flexDirection: "row",
-    alignItems: "flex-start",
-    gap: 12,
-  },
-  dropCapBox: {
-    width: 44,
-    height: 44,
-    borderRadius: RADII.xs,
-    borderWidth: 1.5,
-    alignItems: "center",
-    justifyContent: "center",
-    marginTop: 2,
-  },
-  dropCapLetter: {
-    fontSize: 26,
-    lineHeight: 32,
-  },
-  bodyText: {
-    flex: 1,
-    letterSpacing: 0.15,
-  },
-  moralCelebrationContainer: {
-    alignItems: "center",
-    justifyContent: "center",
-    paddingVertical: 6,
-    gap: 10,
-  },
-  moralSealBadge: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 8,
-    paddingHorizontal: 14,
-    paddingVertical: 6,
-    borderRadius: RADII.pill,
-    borderWidth: 1,
-  },
-  moralSealInner: {
-    width: 30,
-    height: 30,
-    borderRadius: 15,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  moralSealTag: {
-    fontSize: 10.5,
-    letterSpacing: 1.2,
-    textTransform: "uppercase",
-  },
-  moralParagraph: {
-    textAlign: "center",
-    letterSpacing: -0.2,
-    paddingHorizontal: 8,
-  },
-  moralClosingBody: {
-    textAlign: "center",
-    paddingHorizontal: 12,
-    opacity: 0.85,
-  },
-  wisdomActionsContainer: {
-    width: "100%",
-    alignItems: "stretch",
-    gap: 10,
-    marginTop: 10,
-    paddingHorizontal: 6,
-  },
-  wisdomActionsRow: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 8,
-  },
-  wisdomActionSecondaryBtnWrap: {
-    flex: 1,
-    borderRadius: RADII.pill,
-  },
-  wisdomActionSecondaryBtn: {
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "center",
-    gap: 6,
-    paddingVertical: 9,
-    paddingHorizontal: 10,
-    borderRadius: RADII.pill,
-    borderWidth: 1,
-  },
-  wisdomActionSecondaryText: {
-    fontSize: 11.5,
-  },
-  bottomBar: {
-    position: "absolute",
-    bottom: 0,
-    left: 0,
-    right: 0,
-    zIndex: 50,
-    alignItems: "center",
-    justifyContent: "center",
-    paddingHorizontal: 18,
-    paddingTop: 10,
-  },
-  capsuleBar: {
-    flexDirection: "row",
-    alignItems: "center",
-    alignSelf: "center",
-    gap: 10,
-    paddingHorizontal: 10,
-    paddingVertical: 5,
-    borderRadius: RADII.pill,
-    borderWidth: 1,
-  },
-  capsuleBtn: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 4,
-    paddingHorizontal: 12,
-    paddingVertical: 6,
-    borderRadius: RADII.pill,
-    borderWidth: 1,
-    minHeight: 0,
-  },
-  capsuleBtnText: {
-    fontSize: 12,
-  },
-  beadsRow: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 6,
-    paddingHorizontal: 4,
-  },
-  beadTouch: {
-    padding: 4,
-  },
-  beadDot: {
-    height: 5,
-    borderRadius: 2.5,
-  },
-});

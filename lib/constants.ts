@@ -326,6 +326,17 @@ export const KATHA_VIEW_ACCENT = {
   heroes: '#D4643A',
 } as const;
 
+// Fullscreen immersive artwork viewer (Panchatantra's full-bleed scene
+// reader) — a deliberately pure, very dark warm-black behind the image,
+// darker than the templeNight reader paper (#0C0D0E) which is tuned for
+// extended reading text, not image immersion. Card text still uses
+// READER_PAPER.templeNight.text (near-identical cream, already a token).
+export const FULLSCREEN_VIEWER = {
+  bg: '#070503',
+  fallbackBg: '#120F0C',
+  drawerBg: 'rgba(24,18,14,0.88)',
+} as const;
+
 // Keep the Native token API here. Palette data lives in focused modules.
 export { OVERLAYS } from './design-tokens/overlays';
 export { JAPA_COLORS } from './design-tokens/japa-colors';

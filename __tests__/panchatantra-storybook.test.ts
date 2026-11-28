@@ -266,6 +266,9 @@ test('Panchatantra storybook font scaling controls', async (t) => {
     assert.match(src, /capsuleBar/);
     assert.match(src, /name=\{pinned \? "minimize-2" : "maximize-2"\}/);
   });
+
+  // Fullscreen artwork modal (tap-to-expand, two-page spread, rotation and text drawer) behavior
+  // is covered by __component_tests__/panchatantra-fullscreen-art-modal.test.tsx, not grepped here.
 });
 
 test('Panchatantra story sorting and visual tier priority', async (t) => {
