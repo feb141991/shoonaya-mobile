@@ -44,7 +44,7 @@ import {
 } from '@/lib/notifications';
 import { supabase } from '@/lib/supabase';
 import { setGuestMode } from '@/lib/guestSession';
-import { captureAppIdentity, getAppIdentity, isSameAppIdentity, useAppIdentity } from '@/lib/appIdentity';
+import { captureAppIdentity, getAppIdentity, isSameAppIdentity, setAppIdentity, useAppIdentity } from '@/lib/appIdentity';
 import { clearAllHomeCaches } from '@/lib/homeCache';
 import { replayHomeDiscovery } from '@/lib/homeDiscovery';
 import { resetFirstWeekGuideCue } from '@/lib/firstWeekGuideStorage';
@@ -1087,7 +1087,13 @@ export function SettingsDetailScreen({ section }: { section: SettingsSectionKey 
       await clearAllHomeCaches();
       await clearAllSettingsCaches();
       await clearAllOnboardingDrafts();
-      await signOutWithPushCleanup();
+      await setGuestMode(false);
+      if (appIdentity.kind === 'guest') {
+        setAppIdentity({ kind: 'unauthenticated' });
+        router.replace('/(auth)/login');
+      } else {
+        await signOutWithPushCleanup();
+      }
     } finally {
       setSigningOut(false);
     }

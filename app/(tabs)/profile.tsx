@@ -52,7 +52,7 @@ import { getUpdateCopy } from '@/lib/updateCopy';
 import { apiFetch } from '@/lib/api';
 import { supabase } from '@/lib/supabase';
 import { setGuestMode } from '@/lib/guestSession';
-import { useAppIdentity, getAppIdentity, captureAppIdentity } from '@/lib/appIdentity';
+import { useAppIdentity, getAppIdentity, captureAppIdentity, setAppIdentity } from '@/lib/appIdentity';
 import {
   getProfileCacheSnapshot,
   getOrReadProfileCache,
@@ -762,7 +762,13 @@ export default function ProfileScreen() {
       await clearAllHomeCaches();
       await clearAllProfileCaches();
       await clearAllOnboardingDrafts();
-      await signOutWithPushCleanup();
+      await setGuestMode(false);
+      if (isGuest) {
+        setAppIdentity({ kind: 'unauthenticated' });
+        router.replace('/(auth)/login');
+      } else {
+        await signOutWithPushCleanup();
+      }
     } finally {
       setSigningOut(false);
     }
@@ -1730,14 +1736,14 @@ export default function ProfileScreen() {
         <Card tone="auto" style={{ backgroundColor: theme.card, borderColor: theme.border, gap: 18 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 16 }}>
             <View style={{ flex: 1, gap: 6 }}>
-              <Text style={{ ...TYPE.body, color: theme.dim }}>Connected email</Text>
+              <Text style={{ ...TYPE.body, color: theme.dim }}>{isGuest ? 'Session mode' : 'Connected email'}</Text>
               <Text numberOfLines={2} style={{ ...TYPE.cardHeading, color: theme.text }}>
-                {email || 'Email unavailable'}
+                {isGuest ? 'Atithi (Guest)' : (email || 'Email unavailable')}
               </Text>
             </View>
             <PressableSurface
               haptic="selection"
-              accessibilityLabel="Sign out"
+              accessibilityLabel={isGuest ? 'Exit Atithi mode' : 'Sign out'}
               onPress={() => { void handleSignOut(); }}
               disabled={signingOut}
               style={{
