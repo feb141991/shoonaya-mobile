@@ -1066,6 +1066,36 @@ export default function LoginScreen() {
                 <PressableSurface
                   haptic="selection"
                   accessibilityRole="link"
+                  accessibilityLabel="Shoonaya on YouTube"
+                  hitSlop={8}
+                  onPress={() => { void Linking.openURL(SOCIAL_LINKS.youtube); }}
+                  style={{
+                    minWidth: MIN_TOUCH_TARGET,
+                    minHeight: MIN_TOUCH_TARGET,
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                  }}
+                >
+                  <FontAwesome name="youtube-play" size={17} color={theme.dim} />
+                </PressableSurface>
+                <PressableSurface
+                  haptic="selection"
+                  accessibilityRole="link"
+                  accessibilityLabel="Shoonaya on Pinterest"
+                  hitSlop={8}
+                  onPress={() => { void Linking.openURL(SOCIAL_LINKS.pinterest); }}
+                  style={{
+                    minWidth: MIN_TOUCH_TARGET,
+                    minHeight: MIN_TOUCH_TARGET,
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                  }}
+                >
+                  <FontAwesome name="pinterest" size={17} color={theme.dim} />
+                </PressableSurface>
+                <PressableSurface
+                  haptic="selection"
+                  accessibilityRole="link"
                   accessibilityLabel="Shoonaya on Instagram"
                   hitSlop={8}
                   onPress={() => { void Linking.openURL(SOCIAL_LINKS.instagram); }}
