@@ -37,14 +37,14 @@ import {
   openNotificationSettings,
   registerPushToken,
   requestNotificationPermission,
-  signOutWithPushCleanup,
   unregisterPushToken,
   getPushRegistrationStatus,
   subscribePushRegistrationStatus,
 } from '@/lib/notifications';
 import { supabase } from '@/lib/supabase';
 import { setGuestMode } from '@/lib/guestSession';
-import { captureAppIdentity, getAppIdentity, isSameAppIdentity, setAppIdentity, useAppIdentity } from '@/lib/appIdentity';
+import { exitSession } from '@/lib/exitSession';
+import { captureAppIdentity, getAppIdentity, isSameAppIdentity, useAppIdentity } from '@/lib/appIdentity';
 import { clearAllHomeCaches } from '@/lib/homeCache';
 import { replayHomeDiscovery } from '@/lib/homeDiscovery';
 import { resetFirstWeekGuideCue } from '@/lib/firstWeekGuideStorage';
@@ -1087,13 +1087,7 @@ export function SettingsDetailScreen({ section }: { section: SettingsSectionKey 
       await clearAllHomeCaches();
       await clearAllSettingsCaches();
       await clearAllOnboardingDrafts();
-      await setGuestMode(false);
-      if (appIdentity.kind === 'guest') {
-        setAppIdentity({ kind: 'unauthenticated' });
-        router.replace('/(auth)/login');
-      } else {
-        await signOutWithPushCleanup();
-      }
+      await exitSession(appIdentity.kind === 'guest', () => router.replace('/(auth)/login'));
     } finally {
       setSigningOut(false);
     }

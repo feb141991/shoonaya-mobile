@@ -15,7 +15,6 @@ import {
 import { Image } from 'expo-image';
 import Feather from '@expo/vector-icons/Feather';
 import { useRouter, type Href } from 'expo-router';
-import { signOutWithPushCleanup } from '@/lib/notifications';
 import * as Sharing from 'expo-sharing';
 import * as Clipboard from 'expo-clipboard';
 import * as ImagePicker from 'expo-image-picker';
@@ -52,7 +51,8 @@ import { getUpdateCopy } from '@/lib/updateCopy';
 import { apiFetch } from '@/lib/api';
 import { supabase } from '@/lib/supabase';
 import { setGuestMode } from '@/lib/guestSession';
-import { useAppIdentity, getAppIdentity, captureAppIdentity, setAppIdentity } from '@/lib/appIdentity';
+import { exitSession } from '@/lib/exitSession';
+import { useAppIdentity, getAppIdentity, captureAppIdentity } from '@/lib/appIdentity';
 import {
   getProfileCacheSnapshot,
   getOrReadProfileCache,
@@ -762,13 +762,7 @@ export default function ProfileScreen() {
       await clearAllHomeCaches();
       await clearAllProfileCaches();
       await clearAllOnboardingDrafts();
-      await setGuestMode(false);
-      if (isGuest) {
-        setAppIdentity({ kind: 'unauthenticated' });
-        router.replace('/(auth)/login');
-      } else {
-        await signOutWithPushCleanup();
-      }
+      await exitSession(isGuest, () => router.replace('/(auth)/login'));
     } finally {
       setSigningOut(false);
     }
