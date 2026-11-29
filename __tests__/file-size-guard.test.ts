@@ -63,7 +63,7 @@ const OVER_LIMIT_CEILINGS: Record<string, number> = {
   'app/pathshala/[pathId]/[lessonId].tsx': 1555,
   'components/reader/PanchatantraStorybookView.tsx': 1255,
   'app/(tabs)/tirtha.tsx': 1524,
-  'app/(auth)/login.tsx': 1455,
+  'app/(auth)/login.tsx': 1372,
   'app/sankalpa.tsx': 1431,
   'app/kul/sanskara.tsx': 1380,
   'app/mood.tsx': 1360,

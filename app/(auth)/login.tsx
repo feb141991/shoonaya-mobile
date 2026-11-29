@@ -21,6 +21,7 @@ import * as WebBrowser from 'expo-web-browser';
 import { GoogleSignin, statusCodes } from '@react-native-google-signin/google-signin';
 import Feather from '@expo/vector-icons/Feather';
 import FontAwesome from '@expo/vector-icons/FontAwesome';
+import { LoginSocialLinks } from '@/components/auth/LoginSocialLinks';
 import Svg, { Defs, RadialGradient, Rect, Stop } from 'react-native-svg';
 
 import { useRouter } from 'expo-router';
@@ -32,7 +33,7 @@ import { PressableSurface } from '@/components/ui/PressableSurface';
 import { Screen } from '@/components/ui/Screen';
 import { exchangeOAuthUrlIfPresent, getOAuthRedirectUri, waitForStoredSession } from '@/lib/authRedirect';
 import { transmitAppleAuthorizationCode } from '@/lib/appleAuthToken';
-import { FEATURE_COLORS, API_BASE, COLORS, FONTS, MIN_TOUCH_TARGET, SHADOWS, SOCIAL_LINKS, TYPE, themeColor } from '@/lib/constants';
+import { FEATURE_COLORS, API_BASE, COLORS, FONTS, MIN_TOUCH_TARGET, SHADOWS, TYPE, themeColor } from '@/lib/constants';
 import { supabase } from '@/lib/supabase';
 import {
   classifySignInErrorMessage,
@@ -1054,121 +1055,7 @@ export default function LoginScreen() {
                   </PressableSurface>
 
                   {helpOpen ? (
-              <View
-                style={{
-                  flexDirection: 'row',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: 12,
-                  marginTop: 6,
-                }}
-              >
-                <PressableSurface
-                  haptic="selection"
-                  accessibilityRole="link"
-                  accessibilityLabel="Shoonaya on YouTube"
-                  hitSlop={8}
-                  onPress={() => { void Linking.openURL(SOCIAL_LINKS.youtube); }}
-                  style={{
-                    minWidth: MIN_TOUCH_TARGET,
-                    minHeight: MIN_TOUCH_TARGET,
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                  }}
-                >
-                  <FontAwesome name="youtube-play" size={17} color={theme.dim} />
-                </PressableSurface>
-                <PressableSurface
-                  haptic="selection"
-                  accessibilityRole="link"
-                  accessibilityLabel="Shoonaya on Pinterest"
-                  hitSlop={8}
-                  onPress={() => { void Linking.openURL(SOCIAL_LINKS.pinterest); }}
-                  style={{
-                    minWidth: MIN_TOUCH_TARGET,
-                    minHeight: MIN_TOUCH_TARGET,
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                  }}
-                >
-                  <FontAwesome name="pinterest" size={17} color={theme.dim} />
-                </PressableSurface>
-                <PressableSurface
-                  haptic="selection"
-                  accessibilityRole="link"
-                  accessibilityLabel="Shoonaya on Instagram"
-                  hitSlop={8}
-                  onPress={() => { void Linking.openURL(SOCIAL_LINKS.instagram); }}
-                  style={{
-                    minWidth: MIN_TOUCH_TARGET,
-                    minHeight: MIN_TOUCH_TARGET,
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                  }}
-                >
-                  <FontAwesome name="instagram" size={17} color={theme.dim} />
-                </PressableSurface>
-                <PressableSurface
-                  haptic="selection"
-                  accessibilityRole="link"
-                  accessibilityLabel="Shoonaya on Facebook"
-                  hitSlop={8}
-                  onPress={() => { void Linking.openURL(SOCIAL_LINKS.facebook); }}
-                  style={{
-                    minWidth: MIN_TOUCH_TARGET,
-                    minHeight: MIN_TOUCH_TARGET,
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                  }}
-                >
-                  <FontAwesome name="facebook-square" size={17} color={theme.dim} />
-                </PressableSurface>
-                <PressableSurface
-                  haptic="selection"
-                  accessibilityRole="link"
-                  accessibilityLabel="Shoonaya on LinkedIn"
-                  hitSlop={8}
-                  onPress={() => { void Linking.openURL(SOCIAL_LINKS.linkedin); }}
-                  style={{
-                    minWidth: MIN_TOUCH_TARGET,
-                    minHeight: MIN_TOUCH_TARGET,
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                  }}
-                >
-                  <FontAwesome name="linkedin-square" size={17} color={theme.dim} />
-                </PressableSurface>
-                <PressableSurface
-                  haptic="selection"
-                  accessibilityRole="link"
-                  accessibilityLabel="Email Shoonaya Support"
-                  hitSlop={8}
-                  onPress={() => { void Linking.openURL(SOCIAL_LINKS.email); }}
-                  style={{
-                    minWidth: MIN_TOUCH_TARGET,
-                    minHeight: MIN_TOUCH_TARGET,
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                  }}
-                >
-                  <Feather name="mail" size={16} color={theme.dim} />
-                </PressableSurface>
-                <PressableSurface
-                  haptic="selection"
-                  accessibilityRole="link"
-                  accessibilityLabel="Shoonaya Website"
-                  hitSlop={8}
-                  onPress={() => { void Linking.openURL(SOCIAL_LINKS.website); }}
-                  style={{
-                    minWidth: MIN_TOUCH_TARGET,
-                    minHeight: MIN_TOUCH_TARGET,
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                  }}
-                >
-                  <Feather name="globe" size={16} color={theme.dim} />
-                </PressableSurface>
-              </View>
+                    <LoginSocialLinks color={theme.dim} />
                   ) : null}
                 </View>
 
