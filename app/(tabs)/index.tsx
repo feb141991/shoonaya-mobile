@@ -33,6 +33,7 @@ import { HomeSkeleton } from '@/components/home/HomeSkeleton';
 import { ShimmerBlock } from '@/components/ui/SkeletonLoader';
 import { QuizSparkCard } from '@/components/home/QuizSparkCard';
 import { FestivalQuizBanner } from '@/components/home/FestivalQuizBanner';
+import { MorningBlessingPrompt } from '@/components/home/MorningBlessingPrompt';
 import { BrahmaMuhurtaPrompt } from '@/components/home/BrahmaMuhurtaPrompt';
 import { FirstWeekGuide } from '@/components/home/FirstWeekGuide';
 import { SacredDaysCarousel } from '@/components/home/SacredDaysCarousel';
@@ -81,7 +82,7 @@ import { readMoodStatusCache } from '@/lib/moodStatusCache';
 import { isMoodStatusOwnedBy, shouldShowMoodPulse } from '@/lib/moodPulsePolicy';
 import { isRashiphalNudgeDismissed, setRashiphalNudgeDismissed } from '@/lib/rashiphalPreference';
 import { AuthGate } from '@/components/ui/AuthGate';
-import { useAppIdentity } from '@/lib/appIdentity';
+import { getAppIdentity, useAppIdentity } from '@/lib/appIdentity';
 import { getDharmVeerCardCopy } from '@/lib/dharm-veer';
 import {
   recordHomeFocusSession,
@@ -872,6 +873,7 @@ function HomeContent() {
   const [state, setState] = useState<HomeSummary>(() =>
     initialSnapshot ? buildHomeStateFromPayload(initialSnapshot.payload) : INITIAL_STATE
   );
+  const [blessingOwnerUserId, setBlessingOwnerUserId] = useState<string | null>(() => initialSnapshot && appIdentity.kind === 'authenticated' ? appIdentity.userId : null);
   const homeStateRef = useRef(state);
   homeStateRef.current = state;
   const [loadError, setLoadError] = useState(false);
@@ -1181,6 +1183,7 @@ function HomeContent() {
   const reducedMotion = useReducedMotion();
 
   const applyPayload = useCallback((payload: HomeSummary | CachedHomeRenderModel) => {
+    const owner = getAppIdentity(); setBlessingOwnerUserId(owner.kind === 'authenticated' ? owner.userId : null);
     setState(buildHomeStateFromPayload(payload));
     hasValidStateRef.current = true;
   }, []);
@@ -2313,12 +2316,9 @@ function HomeContent() {
         </View>
 
         <View style={{ paddingHorizontal: 20, marginTop: 0, gap: 12 }}>
-          {/* ── Below-fold PWA-parity sections — additive only, hero above
-              is untouched. Order mirrors the PWA's own HomeDashboard: a
-              Brahma Muhurta prompt (skipped once japa is done today),
-              first-week guidance for brand-new users, then upcoming sacred
-              days — all ahead of the existing next-practice card so the
-              time-sensitive nudge surfaces first, same as PWA. ── */}
+          <MorningBlessingPrompt ownerUserId={blessingOwnerUserId} calendarStatus={state.panchang.calendarStatus}
+            calendarDate={state.date.iso} timezone={state.date.timezone} latitude={state.date.latitude} longitude={state.date.longitude} calendarProfile={state.panchang.calendarProfile} sampradaya={state.panchang.sampradaya}
+            tradition={state.profile.tradition} language={state.profile.appLanguage} tithiName={state.panchang.tithiLabel} cityName={state.profile.city} sacredText={state.sacredText} />
           {panchang.brahmaMuhurta && panchang.sunrise ? (
             <BrahmaMuhurtaPrompt
               brahmaMuhurta={panchang.brahmaMuhurta}
