@@ -101,7 +101,6 @@ const SOURCE_TEXT_CEILINGS: Record<string, number> = {
   '__tests__/japa-bead-ring.test.ts': 9,
   '__tests__/kul-universal-invitation-contract.test.ts': 9,
   '__tests__/mood-navigation-clearance.test.ts': 9,
-  '__tests__/onboarding-marketing-optin-contract.test.ts': 9,
   '__tests__/android-pressable-surface-flex-and-nav-clearance.test.ts': 8,
   '__tests__/auth-lifecycle-contract.test.ts': 8,
   '__tests__/dharma-mitra-chat-sheet-visibility.test.ts': 8,

@@ -3,6 +3,7 @@ import {
   AppState,
   Linking,
   ActivityIndicator,
+  Alert,
   Pressable,
   ScrollView,
   Share,
@@ -46,6 +47,9 @@ import {
   registerPushToken,
 } from '@/lib/notifications';
 import { captureDeviceLocation } from '@/lib/locationSync';
+import { useEmailConsentWording, useOnboardingEmailChoice } from '@/hooks/useEmailConsentWording';
+import { recordOnboardingEmailOptIn } from '@/lib/emailOnboardingConsent';
+import { EmailOptInCard } from '@/components/onboarding/EmailOptInCard';
 import {
   type Step,
   type NotificationChoice,
@@ -290,7 +294,8 @@ export default function OnboardingScreen() {
   );
   // Optional email updates: off unless the person turns it on, and deliberately not kept in the onboarding
   // draft, so a resumed session never starts from a remembered "yes".
-  const [marketingOptIn, setMarketingOptIn] = useState(false);
+  const [marketingOptIn, setMarketingOptIn] = useOnboardingEmailChoice();
+  const emailWording = useEmailConsentWording(step === 'notifications' && !marketingOptIn);
   // "Help improve reminders": never pre-selected, never kept in the draft, and sent only after the profile is saved (it needs the
   // newer backend column; a failure here must never fail onboarding). AGENTS.md section 28.
   const [tapConsentOptIn, setTapConsentOptIn] = useState(false);
@@ -832,7 +837,6 @@ export default function OnboardingScreen() {
         calendarScope,
         goals,
         notificationCategories: notificationChoice === 'enabled' ? notificationCategories : NO_NOTIFICATION_CATEGORY_CHOICES,
-        marketingOptIn,
         religiousDataConsent,
         consentRecordedAt: new Date().toISOString(),
         location: capturedLocation,
@@ -869,6 +873,12 @@ export default function OnboardingScreen() {
       if (identityChanged(identityAtStart, getAppIdentity())) {
         setSaving(false);
         return;
+      }
+
+      if (marketingOptIn) {
+        const recorded = await recordOnboardingEmailOptIn(user.id, emailWording);
+        if (identityChanged(identityAtStart, getAppIdentity())) { setSaving(false); return; }
+        if (!recorded) Alert.alert('Email choice not saved', 'You can finish setup now and update your email choices in Settings → Email.');
       }
 
       if (pushEligible) {
@@ -1853,42 +1863,8 @@ export default function OnboardingScreen() {
                 </Text>
               </View>
             ) : null}
-            <Pressable
-              onPress={() => setMarketingOptIn((value) => !value)}
-              accessibilityRole="switch"
-              accessibilityState={{ checked: marketingOptIn }}
-              accessibilityLabel={translated('Occasional email from Shoonaya', 'Shoonaya से कभी-कभार ईमेल')}
-              accessibilityHint={translated('Optional. Off unless you turn it on.', 'वैकल्पिक। आप चालू न करें तो बंद रहेगा।')}
-              style={{
-                flexDirection: 'row',
-                alignItems: 'center',
-                gap: 12,
-                minHeight: 56,
-                borderRadius: RADII.xl,
-                borderWidth: 1,
-                borderColor: border,
-                backgroundColor: cardBg,
-                paddingVertical: 12,
-                paddingHorizontal: 16,
-              }}
-            >
-              <View style={{ flex: 1, gap: 2 }}>
-                <Text style={{ fontFamily: isHindi ? FONTS.devanagariBold : FONTS.sansSemiBold, fontSize: 14, lineHeight: isHindi ? 21 : undefined, color: text }}>
-                  {translated('Occasional email from Shoonaya', 'Shoonaya से कभी-कभार ईमेल')}
-                </Text>
-                <Text style={{ fontFamily: FONTS.sans, fontSize: 12, lineHeight: 18, color: dim }}>
-                  New features, festival guides and a weekly newsletter. Optional, and you can unsubscribe at any time.
-                </Text>
-              </View>
-              <Switch
-                value={marketingOptIn}
-                onValueChange={setMarketingOptIn}
-                trackColor={{ true: accent }}
-                pointerEvents="none"
-                accessible={false}
-                importantForAccessibility="no-hide-descendants"
-              />
-            </Pressable>
+            <EmailOptInCard value={marketingOptIn} onChange={setMarketingOptIn} wording={emailWording}
+              isHindi={isHindi} text={text} dim={dim} border={border} cardBg={cardBg} brand={accent} />
             <Pressable
               onPress={() => setTapConsentOptIn((value) => !value)}
               accessibilityRole="switch"

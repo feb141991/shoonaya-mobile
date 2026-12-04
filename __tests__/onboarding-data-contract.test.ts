@@ -765,10 +765,10 @@ describe('4. Marketing email consent from onboarding', () => {
     }
   });
 
-  it('the profile payload has no marketing keys unless the person opted in', () => {
+  it('the profile payload never writes email consent; the separate API owns it', () => {
     for (const payload of [
       buildOnboardingProfilePayload(base),
-      buildOnboardingProfilePayload({ ...base, marketingOptIn: false }),
+      buildOnboardingProfilePayload({ ...base, ...{ marketingOptIn: false } }),
     ]) {
       for (const key of MARKETING_KEYS) assert.equal(key in payload, false, `${key} must be absent`);
     }
@@ -781,11 +781,10 @@ describe('4. Marketing email consent from onboarding', () => {
   });
 
   it('turning marketing on does not turn reminders on', () => {
-    const payload = buildOnboardingProfilePayload({ ...base, notificationCategories: ALL_CATEGORIES_FALSE, marketingOptIn: true });
+    const payload = buildOnboardingProfilePayload({ ...base, notificationCategories: ALL_CATEGORIES_FALSE, ...{ marketingOptIn: true } });
     assert.equal(payload.wants_festival_reminders, false);
-    assert.equal(payload.marketing_consent, true);
-    assert.equal(payload.email_newsletter, true);
-    assert.ok(!Number.isNaN(Date.parse(String(payload.consent_updated_at))));
+    assert.equal('marketing_consent' in payload, false);
+    assert.equal('email_newsletter' in payload, false);
   });
 
   it('the email choice itself does not touch the other consent columns (religious data, activity, analytics)', () => {
@@ -802,11 +801,11 @@ describe('4. Marketing email consent from onboarding', () => {
           ...base,
           tradition: 'hindu',
           religiousDataConsent: religious,
-          marketingOptIn: email,
+          ...{ marketingOptIn: email },
         }) as Record<string, unknown>;
         assert.equal(p.consent_religious_data, religious, `religious=${religious} email=${email}`);
-        assert.equal('marketing_consent' in p, email, `religious=${religious} email=${email}`);
-        assert.equal('email_newsletter' in p, email, `religious=${religious} email=${email}`);
+        assert.equal('marketing_consent' in p, false, `religious=${religious} email=${email}`);
+        assert.equal('email_newsletter' in p, false, `religious=${religious} email=${email}`);
         assert.equal(p.tradition, religious ? 'hindu' : 'none', `religious=${religious} email=${email}`);
       }
     }

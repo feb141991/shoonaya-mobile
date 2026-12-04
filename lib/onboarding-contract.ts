@@ -205,7 +205,7 @@ export function getNotificationPersistencePayload(
 }
 
 /**
- * Marketing email consent from the optional onboarding switch.
+ * Legacy profile-write shape retained for compatibility tests. New onboarding uses the consent-ledger API.
  *
  * It is separate from the reminder choice above and off unless the person turns it on: nothing here is ever
  * inferred from another answer. When they opt in, both columns the campaign audience reads are set together
@@ -237,7 +237,6 @@ export function buildOnboardingProfilePayload({
   calendarScope,
   goals,
   notificationCategories,
-  marketingOptIn = false,
   religiousDataConsent,
   consentRecordedAt,
   location,
@@ -255,8 +254,6 @@ export function buildOnboardingProfilePayload({
   calendarScope: CalendarScopeSlug | '';
   goals: string[];
   notificationCategories: NotificationCategoryChoices;
-  /** Optional email updates switch. Absent means no consent. */
-  marketingOptIn?: boolean;
   /** The switch the person turned on (or not) when choosing a tradition. Required so no caller can forget it. */
   religiousDataConsent: boolean;
   /** When that choice was saved, as an ISO string. Passed in so this stays pure. */
@@ -290,7 +287,7 @@ export function buildOnboardingProfilePayload({
     calendar_scope: isHinduProfile ? calendarScope || null : null,
     onboarding_goal: goals.join(','),
     ...getNotificationPersistencePayload(notificationCategories),
-    ...getMarketingConsentPayload(marketingOptIn),
+    // Email opt-in is recorded separately through the consent-ledger API.
     // Omitted entirely (not written as null) when the user skipped or denied
     // location during onboarding -- never overwrite an existing value with
     // nothing, and never substitute a default location here either; a
