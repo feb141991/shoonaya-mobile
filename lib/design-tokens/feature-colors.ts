@@ -276,7 +276,8 @@ export const FEATURE_COLORS = {
     guidanceText: 'rgba(253,230,180,0.85)',
     guidanceHeading: '#FDE6B4',
   },
-  // components/reader/PanchatantraStorybookView.tsx
+  // components/reader/StorybookSceneIllustration.tsx and components/reader/StorybookParchmentCard.tsx
+  // (split out of PanchatantraStorybookView.tsx on 2026-11-13)
   panchatantraStorybookView: {
     surfaceDark: '#17120D',
     surfaceLight: '#241810',
@@ -447,7 +448,8 @@ export const FEATURE_COLORS = {
     pressableSurfaceDark2: 'rgba(217, 119, 6, 0.2)',
     pressableSurfaceLight2: 'rgba(254, 226, 226, 0.9)',
   },
-  // components/tirtha/VirtualSanctumModal.tsx
+  // components/tirtha/VirtualSanctumModal.tsx and the VirtualSanctum* components it renders
+  // (Stage, Actions, TabBar, TabContent), split out of it on 2026-11-15.
   virtualSanctumModal: {
     cardSurfaceDark: 'rgba(30, 26, 20, 0.95)',
     sanctumBgDarkStart: '#1a120b',

@@ -756,3 +756,118 @@ Rules:
   (checks the backend's own pattern and limit; four mutations proven red). Not verified on a device or in a release build: until a build
   or OTA update carrying this ships, production keeps receiving `1.0.0`. No native module was added (`expo-updates` was already
   installed), so an OTA update can deliver it.
+
+### 42. A Shrine's Mantra Is a Recorded Fact, Not a Default for Every Shrine
+- The virtual sanctum's floor line (`components/tirtha/VirtualSanctumStage.tsx`) renders `TempleSanctumNode.sanctumFloorMantra` and nothing else; a shrine
+  with none shows no line. Never type a mantra, a deity symbol or any tradition-specific phrase into a component that renders for more than one shrine, and
+  never fall back to another tradition's text (section 3). Record it on the node, with its tradition and, once one is supplied, its reviewed source.
+- Recorded today on the eight shrines of Shiva only (the seven Jyotirlinga nodes and Rameswaram in the Char Dham circuit), with the exact text the stage
+  used to print. That choice was made from each node's own deity and Sthala Purana text; no source or council review of the mantra itself is recorded.
+  The other seven shrines (Badrinath, Dwarka, Puri Jagannath, the four Panj Takht gurdwaras) now show no floor line: withheld, not filled in.
+- Origin: 2026-11-16. The line was hard-coded in the modal for all 15 shrines in three circuits, so Badrinath, Dwarka, Puri and four Gurdwara shrines
+  printed "Om Namah Shivaya, Har Har Mahadev". Found while splitting the modal (the split moved it verbatim and flagged it). Guard:
+  `__tests__/yatra-sanctum-mantra.test.ts` (which shrines record it, by count and by id) and the "sanctum floor line" render tests in
+  `__component_tests__/virtual-sanctum-modal.test.tsx` (seven mutations, each proven red).
+- Same class, not changed at the time, needed a founder decision: the Om glyph on the stage was shown for every shrine including the Sikh ones (the app already uses
+  the Khanda symbol for Sikh in `app/bhakti/browse.tsx`), and the diya, bell, parikrama and pushpam actions were offered on Gurdwara nodes. The shrine
+  node has no tradition field of its own; only its circuit does. Decided and changed 2026-11-17: section 41. Not verified on a device, in dark mode, or with large text.
+
+### 43. A Modal's State Lives in Its Children, So Closing It Starts It Over
+- React Native's `Modal` renders nothing while it is hidden: its children are discarded on Android as soon as `visible` is false, and on iOS once the
+  dismissal finishes (`node_modules/react-native/Libraries/Modal/Modal.js`, `_shouldShowModal`). A screen that mounts a modal component once and only flips
+  `visible` keeps that component's own state across openings, while the modal's pager, scroll position and inputs start fresh. State that describes what is
+  on screen (a slide index, a step, a count, a draft, an error line) belongs in a component rendered **inside** the `<Modal>`, so it is built again with the
+  content (`AppTourModal` and `AppTourContent`; `VanshAddPersonModal` does the same by returning null before its content component).
+- A sheet that keeps such state outside its Modal must reset it on every way of closing, including a parent that flips `visible` itself, or say why carrying
+  it over is intended (`MemberInfoSheet` caches its last subject so the closing animation keeps its content). A reset in `onShow`
+  (`CalendarDatePicker.handleOpen`) runs after the first frame has been drawn with the old values.
+- Test it by re-rendering with `visible` false and then true, and prove each test red against the old structure. Also re-render the open modal with a new
+  `onClose` function and a changed language and assert nothing restarts: Profile, Onboarding and Settings pass a new arrow on every render, and a fix that
+  remounts on a prop change would restart the tour under the person's finger.
+- Origin: 2026-11-16, found while reviewing the tour split; fixed 2026-11-17. `AppTourModal` kept its slide index and bead count in the component that
+  Profile, Onboarding and Settings leave mounted. Finishing the tour and opening it again on the same screen showed "TOUR 4 OF 4" and Enter Sanctuary over
+  a pager that had restarted on slide 1, and Previous then scrolled to slide 3. The original file behaved the same way; the split moved it unchanged.
+  Reproduced in a render test; what the pager does on a device is inferred from `Modal.js`, not observed.
+- Sweep, 2026-11-17 (52 files render a Modal, one component each, grouped by structure with a script, then the risky ones read): besides the tour, 11 take a
+  visibility prop and keep state outside the Modal with no effect on that prop. Not this defect: `VanshAddPersonModal` (content remounts), `CalendarDatePicker`
+  (resets in `onShow`), `AddChildSheet` and `SanskaraHandoverModal` (reset every field in `handleClose`, which a parent that flips `visible` itself would
+  skip; the hand-over code stays in memory until then), `ConnectionRequestsSheet`, `SharingSheet`, `PathshalaCompletionModal` and `QuoteCardSheet` (only
+  in-flight flags and a format choice), `MemberInfoSheet` (deliberate). Weaker instances left alone, each its own behaviour change: `AuthGate` keeps its last
+  "Could not leave guest mode" line until the next attempt, and `SanskaraNodeSheet` keeps unsaved edits to the same record across a close. 11 more reset in
+  an effect that mentions `visible`, 7 hold no state, and 22 own their visibility (screens, pickers, buttons); those 22 were grouped, not read one by one.
+- Guard: the "opening it again" tests in `__component_tests__/app-tour-modal.test.tsx` (3 red against the old structure, the 4th red against fixes that
+  remount on a re-render). Not verified on a device (iOS or Android), in dark mode, or with large text.
+
+### 44. A Shrine's Ritual Controls Follow the Tradition of Its Circuit
+- The virtual sanctum (`components/tirtha/VirtualSanctum*`) was written for a Hindu mandir. What it offers is chosen by `sanctumProfileFor(tradition)`
+  (`lib/yatra-sanctum-profile.ts`): the symbol over the deity, the mandir ritual set (hanging bell, two diyas, Light Diya, Offer Pushpam, Ring Bell), the
+  parikrama tally, the name of the history tab and the line above the circuit map. A shrine records no tradition; its circuit does, so
+  `app/yatra/[id].tsx` passes `yatra.tradition` to the modal as a required prop, and the modal hands one `profile` to its four pieces.
+- `sanatan` is exactly what the sanctum showed before profiles existed (Om, every ritual control, "Sthala Purana", "SACRED TIRTHA"). `sikh` shows the Khanda (the symbol the
+  app already uses for Sikh in `lib/traditions.ts` and `app/bhakti/browse.tsx`), no mandir ritual set, and "History" for the second tab. Any other value
+  (Jain has a type but no circuit; a missing or unexpected value) gets the neutral profile: no ritual set, no tally, no symbol. Showing too little is the safe
+  failure; never let an unknown tradition fall through to the Hindu profile. A new tradition is a new reviewed profile, and a new circuit is a decision in
+  `__tests__/yatra-sanctum-profile.test.ts` (circuits are pinned by id and tradition).
+- NOT reviewed by a Sikh reviewer: which sanctum actions, if any, belong at a gurdwara. The mandir ritual set is withheld, not ruled out, and the parikrama
+  tally stays on Sikh shrines only because the approved change did not hide it. Do not describe this as a Sikh-approved design. Gurmukhi or Punjabi wording
+  needs native review (section 27) and none was written.
+- Origin: 2026-11-16 review. After the Shaiva mantra was withheld from non-Shaiva shrines (section 39), the same stage still drew an Om, a hanging bell, two
+  ghee diyas, flowers and a parikrama tally on the four Sikh Panj Takht shrines, called their history "Sthala Purana", and the circuit banner said "diya
+  lighting" on every circuit. The founder approved withholding the ritual set and swapping the symbol on 2026-11-17.
+- Sweep, 2026-11-17: no other screen offers Light Diya, Ring Bell, Offer Pushpam or the Sthala Purana label (searched `app/`, `components/`, `lib/`); the
+  other Om glyphs are tradition lookup tables on unrelated screens. Same class, found and not changed, each its own content decision: the Sikh shrine names
+  are written in Devanagari, not Gurmukhi; the Akal Takht chant card was titled "Mool Mantar & Ardas" but holds only a Roman-letter Mool Mantar (title closed
+  2026-11-17, below), and its recording (Wikimedia Commons) has no rights note recorded (still open); a chant without a recording is read aloud with a Sanskrit voice (`sa-IN`); the modal's
+  header tag said "SACRED TIRTHA" for every shrine (closed 2026-11-17, below); and the sanctum's counters (diya, flowers, bell, parikrama) are state of the modal, which the screen
+  keeps mounted, so they carry from one shrine to the next (section 40; reproduced in a render test on 2026-11-17 and closed the same day: see the
+  "Closed 2026-11-17" bullet at the end of this section).
+- Guard: `__tests__/yatra-sanctum-profile.test.ts` (profile table, circuit by id, unknown values), `__component_tests__/virtual-sanctum-modal.test.tsx`
+  ("what a shrine offers follows the tradition of its circuit", rendering the same fixture shrine under each tradition and each flag alone) and
+  `__component_tests__/yatra-detail-screen.test.tsx` (renders the real screen for each circuit; a screen that hard-codes `tradition="sanatan"` compiles and
+  passes every modal test). 21 mutations each proven red (the early return in `VirtualSanctumActions` that avoids an empty row is not covered). The wiring
+  test also fails if a piece is not given `profile`. Not verified on a device or simulator: how the stage looks without the bell and diyas (it keeps a
+  210-point minimum height with `space-between`), the Khanda glyph on Android fonts, dark mode, or large text.
+- Closed 2026-11-17 (counters): the diya, flower, bell and parikrama counts, the open tab and the chant state now live in `SanctumSheet`, rendered inside the
+  `<Modal>` of `VirtualSanctumModal` and keyed by shrine id and by an opening count, so a count never carries from one shrine, or one visit, to the next.
+  The opening count is what makes it hold on iOS, where the Modal keeps its children while it slides away: a key by shrine alone still reused the old sheet when
+  a sanctum was opened again in that moment. State must not be moved back up into `VirtualSanctumModal`. Reproduced first (3 of 4 new render tests red on the
+  old structure; the 4th, counts survive a parent re-render, guards against a fix that restarts on every prop change). Guard: "opening a shrine starts the
+  sanctum over" in `__component_tests__/virtual-sanctum-modal.test.tsx` and `__component_tests__/virtual-sanctum-modal-lingering.test.tsx` (a Modal that keeps
+  its children, as iOS does); 9 breaks each proven red. One behaviour moved, not removed: the Android back button now reaches `onClose` directly, and the chant
+  stops one render later, when the sheet is hidden or unmounted (before, the modal stopped it first). Not verified on a device: what the real iOS Modal does
+  during its dismissal (read from `Modal.js`, mimicked by a mock), or on Android.
+- Closed 2026-11-17 (header tag): the sheet's header reads `<REGION> · <profile.headerTag>`. The Hindu profile keeps exactly "SACRED TIRTHA"; the Sikh and the
+  neutral profile say "SACRED SITE", in plain English like the circuit hint, not in a Gurmukhi or Punjabi term (none is reviewed, section 27). "Tirtha" is a
+  Hindu word. The English wording was chosen by the engineer, not reviewed by a Sikh reviewer; replace it in `lib/yatra-sanctum-profile.ts` if the reviewer
+  prefers another. Sweep (grep for "tirtha" in `app/` and `components/`, 16 files, the
+  user-facing strings read): every other hit is the name of the whole feature (the Tirtha tab, catalog and Passport, the `— Shoonaya Tirtha` page title of the
+  yatra screen, the Kul links into it) and was left alone, not a label put on one shrine. Same class, not changed, a feature-level wording call: the
+  catalog's loader reads "Locating Sacred Tirthas" (`app/(tabs)/tirtha.tsx:815`) and its places carry a `tradition` column (which traditions it holds was not
+  checked). Guard: `__tests__/yatra-sanctum-profile.test.ts` and the sanctum render test
+  (`expectSacredSiteHeader`); 7 breaks each proven red. Not verified on a device.
+- Closed 2026-11-17 (chant title, not the rights note): the Akal Takht card is titled "Mool Mantar", which is what its text and its recording hold; no Ardas text
+  is recorded anywhere and none was written (section 3). Still open and not touched: the recording's rights status is not recorded (the file is on Wikimedia
+  Commons; its licence page was not checked), and the Mool Mantar's Roman spelling has not had a Sikh reviewer. Sweep of all 11 chant cards: Akal Takht is the only
+  Sikh one. Same class, found and not changed, Hindu content for its own review: "Dwarkadhish Aarti & Achyutashtakam" names two texts while its recording is
+  filed as `001-Achyutashtakam.mp3` (what the recording holds was not listened to), and "Rama Setu & Shiva Stuti" names two texts over a one-line description.
+  Guard: `__tests__/yatra-chant-cards.test.ts` pins the Sikh chant cards by shrine and title, bars "Ardas" and pins the recorded text (4 breaks each proven red).
+
+### 45. Giving One Mode of a Screen Its Own View Must Not Hide What the Old View Held
+- When a screen with sections gives one of them a full-screen view and returns early for it (`if (activeSection === "family") return <KulVanshView />`), everything
+  the hub drew for that section is gone from the app. It still compiles, lints and passes every test that reads source text or renders one piece alone. Moving a
+  section's content to a new view means moving, or deliberately removing, each feature it held, and saying which in the change.
+- Kutumb (`app/kul.tsx`): Leave Kutumb, the family Yatra list, the Kuldevi/Kuldevta place links and the lineage's calendar latitude and longitude lived in the hub's
+  "family" section, which was unreachable from 27b0127 (2026-11-06) to 2026-11-17. They are `KulLineageCard`, `KulYatraCard` and `KulFamilyAccessCard`
+  (`KulFamilyCards`), mounted in the Home section. The Vansh view's Gotra sheet (`KulLineageModal`) is a second, simpler lineage editor over the same state; a change to
+  lineage fields goes to both. The Tirtha search runs while the section is "home" or "family" (`app/kul.tsx`); a new section that shows a search field needs the same
+  line.
+- Guard: `__component_tests__/kul-screen-family-cards.test.tsx` renders the real screen as a guardian and reads and presses Leave Kutumb, the Yatra list and search, the
+  Kuldevi link and the lineage coordinates, and checks the Vansh tab still opens the full-screen view. 12 mutations on the real files each turn it red, including the
+  old bug (the cards mounted under "family"), which turns 5 of its 6 tests red. A guard written to read the source of the screen would have passed on the dead copy.
+- Sweep 2026-11-17 (a script over `app/` and `components/` for an early return keyed on `name === "value"` where the same comparison is rendered later in the file): the one
+  hit was this screen. The script reads only single-line conditions, so a multi-line `if` is not covered; a screen with several modes is best checked by rendering it.
+- Origin: found 2026-11-17 while splitting `app/kul.tsx`: the split moved the hub's family section verbatim and the type checker, the lint gate and 2,284 tests had nothing to say
+  about it, because it was dead code. The founder asked for the features back the same day. Placement in the Home section was chosen by the engineer, not designed or
+  reviewed: moving the three cards is a change to one conditional in `app/kul.tsx`.
+- Not verified on a device or simulator: how Home looks with three more cards, dark mode, large text, Android, or any of it against the real API. Leaving a Kutumb, Yatra
+  mutations and place search were exercised against mocked network calls only.

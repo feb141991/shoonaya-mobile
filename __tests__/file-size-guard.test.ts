@@ -54,14 +54,12 @@ export function findSizeViolations(files: Array<{ path: string; lines: number }>
 
 // Files over their limit on 2026-11-12, with their line counts then. This list may only shrink.
 const OVER_LIMIT_CEILINGS: Record<string, number> = {
-  'app/kul.tsx': 3532,
   'app/(tabs)/mandali.tsx': 2933,
   'app/(tabs)/index.tsx': 2910,
   'app/(tabs)/profile.tsx': 2197,
   'app/(auth)/onboarding.tsx': 2011,
   'app/settings/detail-screen.tsx': 1674,
   'app/pathshala/[pathId]/[lessonId].tsx': 1555,
-  'components/reader/PanchatantraStorybookView.tsx': 1255,
   'app/(tabs)/tirtha.tsx': 1524,
   'app/(auth)/login.tsx': 1372,
   'app/sankalpa.tsx': 1431,
@@ -75,9 +73,7 @@ const OVER_LIMIT_CEILINGS: Record<string, number> = {
   'app/quiz.tsx': 1147,
   'app/panchang.tsx': 1100,
   'app/vrat/[slug].tsx': 1007,
-  'components/tirtha/VirtualSanctumModal.tsx': 983,
   'app/name-story.tsx': 952,
-  'app/dyuta.tsx': 947,
   'app/nitya-plans.tsx': 936,
   'lib/mandali.ts': 932,
   'lib/panchatantraArtwork.ts': 876,
@@ -94,11 +90,9 @@ const OVER_LIMIT_CEILINGS: Record<string, number> = {
   'components/mandali/PostComments.tsx': 727,
   'lib/ashrama.ts': 701,
   'components/ui/CalendarDatePicker.tsx': 692,
-  'components/tour/AppTourModal.tsx': 691,
   'components/settings/AccountDeletionSheet.tsx': 688,
   'lib/lineage-data.ts': 671,
   'components/sanskara/SanskaraNodeSheet.tsx': 645,
-  'lib/diaspora-temples.ts': 622,
   'components/vrat/VratFastingCard.tsx': 611,
 };
 
