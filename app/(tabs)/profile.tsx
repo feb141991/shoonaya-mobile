@@ -23,6 +23,7 @@ import { decode } from 'base64-arraybuffer';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { ShoonayaShareCard } from '@/components/share/ShoonayaShareCard';
+import { shouldOfferAvatarMenu } from '@/lib/avatarPhotoAccess';
 import { shareCapturedShoonayaCard } from '@/lib/share-card';
 import { SADHANA_REPORT_NAME } from '@/lib/privateExportFiles';
 import { removeImagePickerCopies, sharePrivateExport } from '@/lib/privateExportFilesDevice';
@@ -808,7 +809,7 @@ export default function ProfileScreen() {
       const permission = await ImagePicker.requestMediaLibraryPermissionsAsync();
       if (!isCurrent()) return;
       if (!permission.granted) {
-        Alert.alert('Permission needed', 'Allow photo access to update your profile picture.');
+        Alert.alert('Photo access is off', 'To choose a profile picture, allow photo access for Shoonaya in Settings.', [{ text: 'Not now', style: 'cancel' }, { text: 'Open Settings', onPress: () => { void Linking.openSettings(); } }]);
         return;
       }
 
@@ -897,14 +898,13 @@ export default function ProfileScreen() {
     }
   };
 
-  const openAvatarActions = () => {
+  const openAvatarActions = async () => {
     if (!profile || avatarUploading) return;
-
+    const access = await ImagePicker.getMediaLibraryPermissionsAsync().catch(() => null);
+    if (!shouldOfferAvatarMenu(Boolean(profile.avatar_url), access?.status ?? null)) { void pickAvatar(); return; }
     Alert.alert('Profile picture', 'Choose how your public profile photo should appear.', [
       { text: 'Choose photo', onPress: () => { void pickAvatar(); } },
-      ...(profile.avatar_url
-        ? [{ text: 'Remove photo', style: 'destructive' as const, onPress: () => { void removeAvatar(); } }]
-        : []),
+      { text: 'Remove photo', style: 'destructive', onPress: () => { void removeAvatar(); } },
       { text: 'Cancel', style: 'cancel' },
     ]);
   };

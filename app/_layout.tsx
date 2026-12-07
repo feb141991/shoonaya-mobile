@@ -111,8 +111,10 @@ import {
   resetNotificationTapState,
 } from '@/lib/notificationTap';
 import {
+  buildPermissionPrimer,
   claimNotificationPermissionPrompt,
-  dismissNotificationPermissionPrompt,
+  NOTIFICATION_PRIMER_MESSAGE,
+  NOTIFICATION_PRIMER_TITLE,
 } from '@/lib/notificationPermissionPrompt';
 import { syncDeviceTimezone } from '@/lib/timezoneSync';
 import { syncDeviceLocationIfPermitted } from '@/lib/locationSync';
@@ -462,25 +464,13 @@ function RootLayout() {
     setTimeout(() => {
       void supabase.auth.getSession().then(({ data }) => {
         if (data.session?.user.id !== userId) return;
-        Alert.alert(
-          'Stay connected to your practice',
-          'Allow Shoonaya to deliver the festival, vrat and practice reminders you choose. You can change each reminder in Settings.',
-          [
-            {
-              text: 'Not now',
-              style: 'cancel',
-              onPress: () => { void dismissNotificationPermissionPrompt(userId); },
-            },
-            {
-              text: 'Enable notifications',
-              onPress: () => {
-                void requestNotificationPermission().then((granted) => {
-                  if (granted) void registerPushToken(userId);
-                });
-              },
-            },
-          ],
-        );
+        // A primer must lead to the system request, with no way to skip it (lib/permissionPrimer.ts).
+        const primer = buildPermissionPrimer(NOTIFICATION_PRIMER_TITLE, NOTIFICATION_PRIMER_MESSAGE, () => {
+          void requestNotificationPermission().then((granted) => {
+            if (granted) void registerPushToken(userId);
+          });
+        });
+        Alert.alert(primer.title, primer.message, primer.buttons, primer.options);
       });
     }, 900);
   }, []);

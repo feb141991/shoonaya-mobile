@@ -871,3 +871,21 @@ Rules:
   reviewed: moving the three cards is a change to one conditional in `app/kul.tsx`.
 - Not verified on a device or simulator: how Home looks with three more cards, dark mode, large text, Android, or any of it against the real API. Leaving a Kutumb, Yatra
   mutations and place search were exercised against mocked network calls only.
+
+### 46. Nothing of Ours Comes Before a System Permission Request Unless It Leads Straight to It
+- App Store guideline 5.1.1(iv): a message the app shows before a system permission request (a "primer") has exactly one button, it leads
+  to the system request, and it cannot be dismissed (`buildPermissionPrimer`, `lib/permissionPrimer.ts`, used by the post-sign-in
+  notification message in `app/_layout.tsx`). Never give a primer "Not now", "Cancel", "Later" or a tap-outside dismissal: the system's own
+  dialog is where the person says no.
+- A menu that can be cancelled (Choose / Remove / Cancel) appears only after the system has already asked. The profile picture's menu is
+  offered only when there is a photo to remove and photo access is granted or denied (`shouldOfferAvatarMenu`, `lib/avatarPhotoAccess.ts`);
+  otherwise the camera goes straight to the picker, which makes the system ask first. After a refusal, explain how to turn access on and
+  offer Open Settings, as Apple suggests.
+- A button the person taps for that purpose ("Detect my location", turning a reminder on) may call the system request directly; that is not
+  a primer. In-page suggestion cards with a dismiss control were reviewed and kept; reconsider them if App Review names one.
+- Origin: App Store rejection of 2026-12-06 (5.1.1(iv)): "Profile picture: Choose how your public profile photo should appear" with Cancel
+  appeared before the photo-library request. Sweep of all 13 permission requests found the same shape in the post-sign-in notification
+  message ("Not now" / "Enable notifications"); both fixed 2026-12-07. The same review (Guideline 4, iPad Air 11-inch M3) showed a Dharma
+  Mitra screen that exists only in iOS builds 28 and earlier, so check which build is attached in App Store Connect before resubmitting.
+  Guards: `__tests__/avatar-photo-access.test.ts` and `__tests__/permission-primer.test.ts` (six mutations proven red). Not verified on a
+  device or on iPad: simulator access was not granted.

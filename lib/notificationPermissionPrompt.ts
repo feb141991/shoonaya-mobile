@@ -43,3 +43,6 @@ export function clearNotificationPromptClaimsForTests(): void {
   claimedUsers.clear();
   checkingUsers.clear();
 }
+
+// The message shown before the system request lives in lib/permissionPrimer.ts (no React Native imports, so it is unit-tested directly).
+export { buildPermissionPrimer, NOTIFICATION_PRIMER_MESSAGE, NOTIFICATION_PRIMER_TITLE } from './permissionPrimer';
