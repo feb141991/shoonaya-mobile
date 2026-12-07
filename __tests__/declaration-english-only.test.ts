@@ -43,12 +43,6 @@ describe('consent explanations are English only', () => {
     assert.ok(!/translated\(/.test(body), 'the explanation must not go through translated()');
   });
 
-  it('the onboarding e-mail opt-in explanation is plain English text, not a translated pair', () => {
-    const body = elementAround(read('app/(auth)/onboarding.tsx'), 'New features, festival guides and a weekly newsletter', 'Text');
-    assert.equal(DEVANAGARI.test(body), false);
-    assert.ok(!/translated\(/.test(body), 'the explanation must not go through translated()');
-  });
-
   it('the Settings explanation is English', () => {
     const source = read('app/settings/detail-screen.tsx');
     const at = source.indexOf('label="Help improve reminders"');
@@ -66,9 +60,9 @@ describe('titles, labels, hints and buttons on those screens stay translated', (
     assert.match(card, /\{t\('Could not save your choice right now\. Nothing was turned on\.', '[^']*[ऀ-ॿ][^']*'\)\}/);
   });
 
-  it('both onboarding switches keep their title, label and hint in Hindi', () => {
+  it('the onboarding tap-consent switch keeps its title, label and hint in Hindi', () => {
     const source = read('app/(auth)/onboarding.tsx');
-    for (const english of ['Help improve reminders', 'Occasional email from Shoonaya']) {
+    for (const english of ['Help improve reminders']) {
       const pair = new RegExp(`translated\\('${english}', '[^']*[\\u0900-\\u097F][^']*'\\)`, 'g');
       assert.ok((source.match(pair) ?? []).length >= 2, `${english}: title and accessibility label are translated`);
     }

@@ -133,7 +133,7 @@ describe('email preference identity and operation isolation', () => {
 
   it('retains reviewed English consent explanations alongside a Hindi title', async () => {
     await render(<OptInHarness hindi />);
-    expect(screen.getByRole('switch', { name: 'Shoonaya से कभी-कभार ईमेल' })).toBeTruthy();
+    expect(screen.getByRole('switch', { name: 'Shoonaya से कभी-कभार ईमेल' }).props.accessibilityHint).toBe('वैकल्पिक। आप चालू न करें तो बंद रहेगा।');
     expect(screen.getByText(/Optional: we email you only if you turn this on/)).toBeTruthy();
   });
 

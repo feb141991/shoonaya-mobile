@@ -392,7 +392,7 @@ export function PanchatantraStorybookView({
               ];
 
           return (
-            <View key={pageIndex} style={{ width: screenWidth, height: screenHeight }}>
+            <View key={pageIndex} testID={`storybook-page-${pageIndex}`} style={{ width: screenWidth, height: screenHeight }}>
             <View style={slideStyle}>
 
               {/* Top: Grand Edge-to-Edge Scene Illustration */}

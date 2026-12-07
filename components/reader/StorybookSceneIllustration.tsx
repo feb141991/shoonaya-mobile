@@ -1,4 +1,5 @@
-import { StyleSheet, Text, View } from "react-native";
+import { Pressable, StyleSheet, Text, View } from "react-native";
+import Feather from "@expo/vector-icons/Feather";
 import { Image } from "expo-image";
 import { LinearGradient } from "expo-linear-gradient";
 
@@ -14,6 +15,10 @@ import { withAlpha } from "@/lib/readerAppearance";
 
 type StorybookSceneIllustrationProps = {
   artHeight: number;
+  screenHeight: number;
+  isSpreadMode: boolean;
+  isLandscapeLayout: boolean;
+  onOpenArtwork: () => void;
   screenWidth: number;
   sceneArt: ReturnType<typeof getPanchatantraSceneArtwork>;
   isMultiScene: boolean;
@@ -32,6 +37,10 @@ type StorybookSceneIllustrationProps = {
 
 export function StorybookSceneIllustration({
   artHeight,
+  screenHeight,
+  isSpreadMode,
+  isLandscapeLayout,
+  onOpenArtwork,
   screenWidth,
   sceneArt,
   isMultiScene,
@@ -47,10 +56,14 @@ export function StorybookSceneIllustration({
   headingFontFamily,
   totalPages,
 }: StorybookSceneIllustrationProps) {
+  const rotated = isSpreadMode && screenWidth < screenHeight;
+  const width = isLandscapeLayout ? (rotated ? screenHeight : screenWidth) / 2 : screenWidth;
+  const height = isLandscapeLayout ? (rotated ? screenWidth : screenHeight) : artHeight;
   return (
-    <View style={[styles.illustrationStage, { height: artHeight, width: screenWidth }]}>
+    <View style={[styles.illustrationStage, { height, width }]}>
       {sceneArt ? (
-        <View style={StyleSheet.absoluteFill}>
+        <Pressable style={StyleSheet.absoluteFill} onPress={onOpenArtwork} accessibilityRole="button"
+          accessibilityLabel={`Expand scene ${pageIndex + 1} artwork full screen`}>
           <Image
             source={sceneArt}
             style={[
@@ -88,6 +101,15 @@ export function StorybookSceneIllustration({
             </Text>
           </View>
 
+                    {/* Tap to Expand Hint Badge */}
+                    <View style={styles.imageExpandHintPill}>
+                      <Feather name="maximize-2" size={10} color={COLORS.onMediaWhite} />
+                      <Text style={styles.imageExpandHintText}>
+                        {localizedLabel(activeLanguage, "Expand", "बड़ा करें", "ਵੱਡਾ ਕਰੋ")}
+                      </Text>
+                    </View>
+
+
           {/* Subtle Golden Aura overlay on single-masterwork wisdom finale */}
           {!isMultiScene && isFinalPage ? (
             <LinearGradient
@@ -102,16 +124,12 @@ export function StorybookSceneIllustration({
           ) : null}
 
           {/* Bottom Vignette Gradients blending into parchment below */}
-          <LinearGradient
-            colors={[
-              "transparent",
-              withAlpha(parchmentBg, 0.4),
-              parchmentBg,
-            ]}
+          {!isLandscapeLayout ? <LinearGradient
+            colors={["transparent", withAlpha(parchmentBg, 0.4), parchmentBg]}
             style={styles.imageBottomVignette}
             pointerEvents="none"
-          />
-        </View>
+          /> : null}
+        </Pressable>
       ) : (
         /* Authentic Indian Manuscript Folio Bookplate for unillustrated tales */
         <View
@@ -172,6 +190,28 @@ export function StorybookSceneIllustration({
 }
 
 const styles = StyleSheet.create({
+  imageExpandHintPill: {
+    position: 'absolute',
+    bottom: 14,
+    right: 14,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    backgroundColor: OVERLAYS.black[0.65],
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+    borderRadius: RADII.pill,
+    borderWidth: 1,
+    borderColor: OVERLAYS.white[0.2],
+    zIndex: 10,
+  },
+  imageExpandHintText: {
+    color: COLORS.onMediaWhite,
+    fontSize: 10,
+    fontFamily: FONTS.sansSemiBold,
+    letterSpacing: 0.5,
+  },
+
   illustrationStage: {
     overflow: "hidden",
     position: "relative",

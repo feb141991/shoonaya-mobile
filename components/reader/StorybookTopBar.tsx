@@ -15,6 +15,8 @@ type StorybookTopBarProps = {
   insets: EdgeInsets;
   palette: ReturnType<typeof readerControlsPalette>;
   pinned: boolean;
+  isSpreadMode: boolean;
+  toggleSpread: () => void;
   togglePin: () => void;
   onBack: (() => void) | undefined;
   title: string;
@@ -39,6 +41,8 @@ export function StorybookTopBar({
   insets,
   palette,
   pinned,
+  isSpreadMode,
+  toggleSpread,
   togglePin,
   onBack,
   title,
@@ -280,6 +284,30 @@ export function StorybookTopBar({
             />
           </View>
         </PressableSurface>
+          {/* Two-Page Illustrated Spread Toggle */}
+          <PressableSurface
+            haptic="selection"
+            onPress={toggleSpread}
+            style={styles.dharmBtnSmall}
+            accessibilityRole="button"
+            accessibilityLabel={isSpreadMode ? "Switch to vertical scroll" : "Switch to two-page illustrated spread"}
+          >
+            <View
+              style={[
+                styles.dharmBtnSmallInner,
+                {
+                  backgroundColor: isSpreadMode ? palette.accent : palette.well,
+                  borderColor: isSpreadMode ? palette.accent : palette.border,
+                },
+              ]}
+            >
+              <Feather
+                name={isSpreadMode ? "layout" : "columns"}
+                size={16}
+                color={isSpreadMode ? palette.onAccent : palette.accent}
+              />
+            </View>
+          </PressableSurface>
       </View>
     </Animated.View>
   );
