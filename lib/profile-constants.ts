@@ -79,8 +79,9 @@ export function nextLifeStageAfterDobChange(
 // remain unratified pending D38's solar day-assignment sourcing, and were
 // removed from web's onboarding/profile pickers the same day. Kept out of
 // mobile's list too so both clients offer the same 8 selectable, ratified
-// profiles. The ninth ratified profile, kannada_telugu_amanta, is retained in
-// the backend profile model but is not exposed as a separate picker option.
+// profiles. The old combined kannada_telugu_amanta profile (split into the
+// Kannada and Telugu ones) was never offered here and is removed from the
+// backend by migration 20261209100000 (founder decision 2026-12-08).
 export const CALENDAR_PROFILES = [
   { slug: 'north_indian_purnimanta', label: 'North Indian', system: 'Purnimanta (Month ends on Purnima)', era: 'Vikram Samvat' },
   { slug: 'gujarati_amanta', label: 'Gujarati', system: 'Amanta (Month ends on Amavasya)', era: 'Vikram Samvat' },

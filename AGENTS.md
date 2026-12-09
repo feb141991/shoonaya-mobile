@@ -889,3 +889,12 @@ Rules:
   Mitra screen that exists only in iOS builds 28 and earlier, so check which build is attached in App Store Connect before resubmitting.
   Guards: `__tests__/avatar-photo-access.test.ts` and `__tests__/permission-primer.test.ts` (six mutations proven red). Not verified on a
   device or on iPad: simulator access was not granted.
+
+### 47. A Sampradaya Choice Says Whose Festival Dates It Sees
+- Profile's sampradaya choices show one line under them (`sampradayaDateMethodNote`, `lib/sampradayaDateMethod.ts`): the Smarta or
+  Vaishnava date where traditions keep different dates, and "your tradition's own calendar may differ" for a choice with no method of its
+  own. The method comes from `/api/traditions` (the backend's `tradition-profile-lookup.ts`). Never keep a copy of the sampradaya-to-method
+  mapping here (section 1); when the server sends no method (offline, an older server), show nothing rather than a guess.
+- Origin: 2026-12-08. Ten Hindu choices quietly meant two methods, and six of them meant none (backend `AGENTS.md`, "A Sampradaya Choice
+  Always Resolves to a Date Method"). Guard: `__tests__/sampradaya-date-method.test.ts` (4 mutations proven red). Not verified on a device,
+  in dark mode or with large text.

@@ -1,5 +1,8 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { apiFetch } from './api';
+import { toSampradayaOption, type SampradayaDateMethod } from './sampradayaDateMethod';
+
+export { sampradayaDateMethodNote, type SampradayaDateMethod } from './sampradayaDateMethod';
 
 export type TraditionKey = 'hindu' | 'sikh' | 'buddhist' | 'jain' | 'none';
 
@@ -24,6 +27,9 @@ export function getTraditionAccent(tradition: string | null | undefined): string
 export type TraditionOption = {
   value: string;
   label: string;
+  /** Sent by /api/traditions (server lookup); absent offline or from an older server. */
+  dateMethod?: SampradayaDateMethod | null;
+  dateMethodIsFallback?: boolean;
 };
 
 export type IshtaOption = TraditionOption & {
@@ -234,6 +240,9 @@ export interface DynamicTraditionCategory {
     label_hi: string;
     description_en?: string | null;
     description_hi?: string | null;
+    /** Worked out by the server from tradition_profiles; the app keeps no copy of the mapping. */
+    date_method?: SampradayaDateMethod | null;
+    date_method_is_fallback?: boolean;
   }>;
 }
 
@@ -310,20 +319,14 @@ export function getSampradayasForTradition(
   if (catalog && catalog.length > 0) {
     const found = catalog.find((c) => c.key === key);
     if (found && Array.isArray(found.subcategories) && found.subcategories.length > 0) {
-      return found.subcategories.map((s) => ({
-        value: s.key,
-        label: s.label_en || s.key,
-      }));
+      return found.subcategories.map(toSampradayaOption);
     }
   }
 
   if (inMemoryCatalog && inMemoryCatalog.length > 0) {
     const found = inMemoryCatalog.find((c) => c.key === key);
     if (found && Array.isArray(found.subcategories) && found.subcategories.length > 0) {
-      return found.subcategories.map((s) => ({
-        value: s.key,
-        label: s.label_en || s.key,
-      }));
+      return found.subcategories.map(toSampradayaOption);
     }
   }
 

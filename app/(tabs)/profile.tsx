@@ -75,13 +75,8 @@ import { NAV_BAR_CLEARANCE } from '@/lib/nav-bar';
 import { navScrollHandler } from '@/lib/navScrollBus';
 import { describeFailure, requestErrorFromResponse } from '@/lib/user-facing-error';
 import {
-  getIshtaDevataLabel,
-  getSampradayaLabel,
-  getSampradayasForTradition,
-  fetchTraditionsCatalog,
-  ISHTA_DEVATAS_BY_TRADITION,
-  SAMPRADAYAS_BY_TRADITION,
-  type TraditionKey,
+  getIshtaDevataLabel, getSampradayaLabel, getSampradayasForTradition, fetchTraditionsCatalog,
+  ISHTA_DEVATAS_BY_TRADITION, SAMPRADAYAS_BY_TRADITION, sampradayaDateMethodNote, type TraditionKey,
 } from '@/lib/traditions';
 
 type Tradition = 'hindu' | 'sikh' | 'buddhist' | 'jain' | 'none';
@@ -708,6 +703,7 @@ export default function ProfileScreen() {
   const sampradayaLabel = profile ? getSampradayaLabel(profile.tradition) : 'Sampradaya';
   const ishtaDevataLabel = profile ? getIshtaDevataLabel(profile.tradition) : 'Ishta Devata';
   const sampradayaOptions = profile ? getSampradayasForTradition(profile.tradition, catalog) : [];
+  const sampradayaMethodNote = sampradayaDateMethodNote(sampradayaOptions.find((o) => o.value === editState.sampradaya));
   const ishtaDevataOptions = profile ? ISHTA_DEVATAS_BY_TRADITION[profile.tradition] : [];
 
   const handleSave = async () => {
@@ -2041,6 +2037,7 @@ export default function ProfileScreen() {
                     );
                   })}
                 </View>
+                {sampradayaMethodNote ? <Text style={{ ...TYPE.caption, color: theme.dim }}>{sampradayaMethodNote}</Text> : null}
               </View>
 
               <View style={{ gap: 8 }}>

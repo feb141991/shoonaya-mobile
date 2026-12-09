@@ -56,7 +56,7 @@ export function findSizeViolations(files: Array<{ path: string; lines: number }>
 const OVER_LIMIT_CEILINGS: Record<string, number> = {
   'app/(tabs)/mandali.tsx': 2933,
   'app/(tabs)/index.tsx': 2910,
-  'app/(tabs)/profile.tsx': 2197,
+  'app/(tabs)/profile.tsx': 2194,
   'app/(auth)/onboarding.tsx': 2011,
   'app/settings/detail-screen.tsx': 1674,
   'app/pathshala/[pathId]/[lessonId].tsx': 1555,
