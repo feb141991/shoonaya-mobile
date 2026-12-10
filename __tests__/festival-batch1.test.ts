@@ -170,6 +170,15 @@ const ALL_AUTHORED_SLUGS = [
   ...ALL_SHARED_SLUGS,
 ];
 
+// Approved 2026-12-11 (backend docs/content-reviews/jain-festivals-2026-12-pilot.md). Only these fields
+// are published; every other field of these festivals stays withheld.
+const JAIN_PILOT_REVIEW_REF = 'docs/content-reviews/jain-festivals-2026-12-pilot.md';
+const JAIN_PILOT_REVIEWED_FIELDS: Record<string, string[]> = {
+  'samvatsari-paryushana-ends': ['name', 'tagline', 'significance', 'rituals', 'dos', 'donts'],
+  'paryushana-parva-begins': ['name', 'tagline', 'significance', 'rituals'],
+  'kartik-purnima-jain': ['name', 'tagline', 'significance', 'rituals'],
+};
+
 describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () => {
   it('contains all 125 authored festival entries in snapshot', () => {
     assert.equal(FESTIVAL_CONTENT_SNAPSHOT.festivals.length, 125);
@@ -215,7 +224,10 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
     for (const slug of ALL_AUTHORED_SLUGS) {
       const festival = lookupFestivalContent(slug)!;
       assert.ok(festival.name.value.en.length > 0, `Missing EN draft name for ${slug}`);
-      assert.ok(festival.name.value.hi && festival.name.value.hi.length > 0, `Missing HI draft name for ${slug}`);
+      const jainReviewed = JAIN_PILOT_REVIEWED_FIELDS[slug];
+      if (!jainReviewed) {
+        assert.ok(festival.name.value.hi && festival.name.value.hi.length > 0, `Missing HI draft name for ${slug}`);
+      }
       assert.ok(festival.significance.value.en.length > 20, `Significance EN draft too short for ${slug}`);
       assert.ok(festival.rituals.value.en.length >= 3, `Expected at least 3 EN draft rituals for ${slug}`);
 
@@ -235,6 +247,11 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
           assert.equal(field.status, 'council_reviewed_editorial', `${slug}.${fieldName} should be council reviewed`);
           assert.ok(field.sourceRefs.length > 0, `${slug}.${fieldName} missing source metadata`);
           assert.equal(field.reviewRef, 'docs/content-reviews/ekadashi-series-2026-v1.md', `${slug}.${fieldName} missing reviewRef`);
+        } else if (jainReviewed?.includes(fieldName)) {
+          assert.equal(field.status, 'council_reviewed_editorial', `${slug}.${fieldName} should be council reviewed`);
+          assert.ok(field.sourceRefs.length > 0, `${slug}.${fieldName} missing source metadata`);
+          assert.equal(field.reviewRef, JAIN_PILOT_REVIEW_REF, `${slug}.${fieldName} missing reviewRef`);
+          assert.equal(field.translationStatus?.hi, 'pending', `${slug}.${fieldName} must not show an unreviewed Hindi translation`);
         } else {
           assert.equal(field.status, 'pending_source', `${slug}.${fieldName} must remain withheld`);
           assert.deepEqual(field.sourceRefs, [], `${slug}.${fieldName} carries unverified source metadata`);
@@ -242,7 +259,7 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
         }
       }
 
-      if (isEkadashi) {
+      if (isEkadashi || jainReviewed) {
         assert.ok(resolveFestivalText(festival.name, 'en').length > 0, `${slug} failed to resolve name`);
         assert.ok(resolveFestivalText(festival.significance, 'hi').length > 0, `${slug} failed to resolve hi significance`);
         assert.ok(resolveFestivalList(festival.rituals, 'en').length >= 3, `${slug} failed to resolve rituals`);
