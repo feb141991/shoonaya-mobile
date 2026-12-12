@@ -185,7 +185,23 @@ const SIKH_GURPURAB_REVIEWED_FIELDS: Record<string, string[]> = {
   'guru-gobind-singh-gurpurab': ['name', 'tagline', 'significance', 'rituals'],
   'guru-ram-das-gurpurab': ['name', 'tagline', 'significance', 'rituals'],
 };
-const reviewRefFor = (slug: string) => (JAIN_PILOT_REVIEWED_FIELDS[slug] ? JAIN_PILOT_REVIEW_REF : SIKH_GURPURAB_REVIEW_REF);
+
+// Approved 2026-12-11 (backend docs/content-reviews/non-hindu-festivals-2026-12-batch2.md).
+const NON_HINDU_BATCH2_REVIEW_REF = 'docs/content-reviews/non-hindu-festivals-2026-12-batch2.md';
+const NON_HINDU_BATCH2_REVIEWED_FIELDS: Record<string, string[]> = {
+  'vesak-buddha-purnima': ['name', 'tagline', 'significance', 'rituals'],
+  'asalha-puja': ['name', 'tagline', 'significance', 'rituals'],
+  baisakhi: ['name', 'tagline', 'significance', 'rituals'],
+  'guru-nanak-gurpurab': ['name', 'tagline', 'significance', 'rituals'],
+  'mahavir-jayanti': ['name', 'tagline', 'significance', 'rituals'],
+};
+
+const reviewRefFor = (slug: string): string =>
+  JAIN_PILOT_REVIEWED_FIELDS[slug]
+    ? JAIN_PILOT_REVIEW_REF
+    : SIKH_GURPURAB_REVIEWED_FIELDS[slug]
+      ? SIKH_GURPURAB_REVIEW_REF
+      : NON_HINDU_BATCH2_REVIEW_REF;
 
 describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () => {
   it('contains all 125 authored festival entries in snapshot', () => {
@@ -232,7 +248,10 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
     for (const slug of ALL_AUTHORED_SLUGS) {
       const festival = lookupFestivalContent(slug)!;
       assert.ok(festival.name.value.en.length > 0, `Missing EN draft name for ${slug}`);
-      const jainReviewed = JAIN_PILOT_REVIEWED_FIELDS[slug] ?? SIKH_GURPURAB_REVIEWED_FIELDS[slug];
+      const jainReviewed =
+        JAIN_PILOT_REVIEWED_FIELDS[slug] ??
+        SIKH_GURPURAB_REVIEWED_FIELDS[slug] ??
+        NON_HINDU_BATCH2_REVIEWED_FIELDS[slug];
       if (!jainReviewed) {
         assert.ok(festival.name.value.hi && festival.name.value.hi.length > 0, `Missing HI draft name for ${slug}`);
       }
