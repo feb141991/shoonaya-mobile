@@ -73,14 +73,3 @@ export function ritualWindowNote(observance: ObservanceLike, timeZone: string): 
       : `Tie Rakhi in the last part of Bhadra (Bhadra-puccha), from ${time}.`,
   };
 }
-
-/** A calculation reason's heading and text, whichever shape the API sent (`code`/`text` or `label`/`description`). */
-export function reasonLines(reason: unknown): { label: string; description: string } | null {
-  if (!reason || typeof reason !== 'object') return null;
-  const r = reason as { label?: unknown; description?: unknown; code?: unknown; text?: unknown };
-  const description = typeof r.description === 'string' ? r.description : typeof r.text === 'string' ? r.text : '';
-  const rawLabel = typeof r.label === 'string' ? r.label : typeof r.code === 'string' ? r.code : '';
-  const label = rawLabel.replace(/_/g, ' ').replace(/^\w/, (c) => c.toUpperCase());
-  if (!label && !description) return null;
-  return { label, description };
-}

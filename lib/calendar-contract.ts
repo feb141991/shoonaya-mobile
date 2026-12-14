@@ -1,18 +1,29 @@
 import type { ObservanceSeries } from './observance-series-contract.generated';
 
+/** The backend's `SourceReference` (packages/dharma-rules/src/conditions/types.ts), as the calendar routes send it. */
 export interface SourceReference {
-  code: string;
-  tradition?: string;
-  source_tier?: string;
-  source_name?: string;
-  chapter_verse?: string;
-  notes?: string;
+  id?: string;
+  sourceName: string;
+  textName?: string | null;
+  publisher?: string | null;
+  edition?: string | null;
+  pageOrSection?: string | null;
+  /** 1 (highest) to 6. */
+  tier: number;
+  tradition?: string | null;
+  region?: string | null;
+  scholarNotes?: string | null;
+  copyrightStatus?: string | null;
+  usagePermitted?: string | null;
+  url?: string | null;
+  /** Present on published rows, not in the backend interface. */
+  confidence?: string | null;
 }
 
 export interface EvaluationReason {
   code: string;
   text: string;
-  source_ref?: SourceReference;
+  details?: Record<string, unknown>;
 }
 
 export interface ObservanceAlternative {
@@ -72,10 +83,10 @@ export interface ClientObservanceResult {
   };
   reasons: EvaluationReason[];
   monthLabel?: {
-    month_name: string;
-    paksha: string;
-    year: number;
-    label: string;
+    monthName: string;
+    monthSystem: 'amanta' | 'purnimanta';
+    formattedLabel: string;
+    isDivergentFromRuleDefault: boolean;
   } | null;
   alternatives: ObservanceAlternative[];
   confidence: 'high' | 'medium' | 'low';

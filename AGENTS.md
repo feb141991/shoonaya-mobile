@@ -739,7 +739,8 @@ Rules:
   next such year at Ujjain is 2029 (23 Aug, from 19:01 IST). Any other engine branch that sets a ritual start belongs in the
   same module and its test.
 - The "Why today?" sheet reads calculation reasons as the API sends them (`code`, `text`); it had read `label` and
-  `description`, so every reason card rendered blank.
+  `description`, so every reason card rendered blank. Since 2026-12-14 the `text` is not shown at all (section 49): the
+  ritual line above is what tells a person about the Bhadra window.
 - Origin: 2026-11-26. Guards: `__tests__/ritual-window.test.ts` and `__component_tests__/why-today-ritual-window.test.tsx`
   (both proven red against the previous code). Not verified on a device: no live observance carries the flag before 2029.
 
@@ -898,3 +899,42 @@ Rules:
 - Origin: 2026-12-08. Ten Hindu choices quietly meant two methods, and six of them meant none (backend `AGENTS.md`, "A Sampradaya Choice
   Always Resolves to a Date Method"). Guard: `__tests__/sampradaya-date-method.test.ts` (4 mutations proven red). Not verified on a device,
   in dark mode or with large text.
+
+### 48. A Calendar Screen Reads the API's Field Names, From the Contract
+- What a calendar screen reads off an observance is typed from `lib/calendar-contract.ts`, which mirrors the backend's types
+  (`packages/dharma-rules/src/conditions/types.ts`, `observance-formatter.ts`, `month-label-resolver.ts`). Never declare a local
+  shape for it: `WhyTodayObservance` is a `Pick` of the contract so a field the API does not send fails the typecheck. A change to
+  the backend's shape changes the contract file in the same change (section 1).
+- The retired web app drew a mapped shape (`why-today-mapper.ts`: `label`, `description`, `title`, `citation`). Those are not the
+  API's names. A port reads the raw ones: a reason is `{ code, text, details }`, a source is `{ sourceName, tier, pageOrSection }`
+  (`factorLines` and `sourceLines`, `lib/calendarWords.ts`). An entry with nothing readable is dropped and an empty section is
+  hidden, never drawn as a blank card.
+- A heading over `alternatives` says "Other traditions and customs": the list holds sampradaya variants, candidates still under
+  review and family customs (`profile.tradition` "Family custom"), so it must not say "sampradaya" or "recognized". The Vrat screen
+  says it in English, Hindi and Punjabi (Punjabi not natively reviewed).
+- Origin: 2026-12-13. The "Why today?" sheet drew `title` and `citation` from `sourceRefs`, so every source card showed a bare
+  tier number. The same port had blanked the reason cards until 2026-11-26 (section 40), and only that one field was fixed then.
+  Guards: `__component_tests__/why-today-api-fields.test.tsx` and `__component_tests__/vrat-alternatives-heading.test.tsx` (7 tests,
+  all red against the previous code). Source field names were checked against `/api/calendar/upcoming` in production; the family
+  custom was not, because its backend change is unreleased. Not verified on a device, in dark mode or with large text.
+
+### 49. A Calendar Code, Slug or Log Line Is Never Shown
+- A value from the calendar API that a person reads goes through `lib/calendarWords.ts`: reasons (`factorLines`), diagnostics
+  (`disclosureLines`), sources (`sourceLines`), calendar and tradition names (`profileName`, `profileLabel`). A value with no
+  words shows nothing. Never print `reason.text`, a `diagnostics` string, a `variantKey` or a profile slug on a screen, and never
+  fall back to the raw value for a code you do not know: the backend adds codes and stores audit tags in the same fields.
+- Words are grounded, never invented (section 3). A factor sentence states only what the reason's `details` record, for a
+  condition the engine matched; its window names and presence verbs follow `computePeriodWindow` and the presence modes in the
+  backend's `evaluator.ts` (change them together, section 1). The engine's MATCHED verdict is only in its log line, so a presence
+  reason without it says nothing. A disclosure is the backend mapper's sentence, verbatim. A new sentence needs the founder's
+  approval; Hindi and Punjabi need native review, so these sentences are English only.
+- One sentence is knowingly imperfect: the incomplete-calendar disclosure says the Ujjain reference calendar is shown, which the
+  backend does not do in every case that sets the flag. The founder chose it on 2026-12-14; correct it in the backend mapper
+  and here together.
+- Origin: 2026-12-14. The "Why today?" sheet printed the engine's log line ("presence mode 'at' during 'sunrise' […]: MATCHED"),
+  and for dates under review an internal note; the Vrat screen printed `kshaya_tithi`, `legacy-ujjain` and `standard`; the
+  Festival screen printed variant keys. Production's published rows carried audit tags such as `fixture_scoped_approval` in
+  `diagnostics`. Guards: `__tests__/calendar-words.test.ts`, `__component_tests__/why-today-api-fields.test.tsx`,
+  `why-today-ritual-window.test.tsx`, `vrat-alternatives-heading.test.tsx` and `festival-variant-names.test.tsx` (render tests
+  red against the previous screens). Not verified on a device, in dark mode or with large text.
+

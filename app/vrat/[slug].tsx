@@ -26,6 +26,7 @@ import {
   matchesRequestedOccurrence,
 } from '@/lib/vrat-observation';
 import type { ClientObservanceResult } from '@/lib/calendar-contract';
+import { disclosureLines, profileLabel } from '@/lib/calendarWords';
 import { supabase } from '@/lib/supabase';
 import { isGuestMode } from '@/lib/guestSession';
 import { ReaderShell } from '@/components/reader/ReaderShell';
@@ -80,7 +81,7 @@ const VRAT_DETAIL_COPY = {
     allTime: 'All-time',
     seekersOnShoonaya: 'seekers on Shoonaya',
     observancesRecorded: 'observances recorded',
-    alternativeTraditions: 'Alternative Traditions / Dates:',
+    alternativeTraditions: 'Other traditions and customs:',
     markAsRead: 'Mark as Read',
     readingCompleted: 'Reading Completed ✓',
     readingCompletedToast: '🙏 Reading completed',
@@ -123,7 +124,7 @@ const VRAT_DETAIL_COPY = {
     allTime: 'कुल अब तक',
     seekersOnShoonaya: 'शून्या पर साधक',
     observancesRecorded: 'व्रत अनुष्ठान दर्ज',
-    alternativeTraditions: 'वैकल्पिक परंपराएं व तिथियां:',
+    alternativeTraditions: 'अन्य परंपराएं और रीति-रिवाज:',
     markAsRead: 'पठन पूर्ण अंकित करें',
     readingCompleted: 'पठन पूर्ण हुआ ✓',
     readingCompletedToast: '🙏 पठन पूर्ण दर्ज हुआ',
@@ -166,7 +167,7 @@ const VRAT_DETAIL_COPY = {
     allTime: 'ਹੁਣ ਤੱਕ ਕੁੱਲ',
     seekersOnShoonaya: 'ਸ਼ੂਨਯਾ ਤੇ ਸਾਧਕ',
     observancesRecorded: 'ਵਰਤ ਅਨੁਸ਼ਠਾਨ ਦਰਜ',
-    alternativeTraditions: 'ਹੋਰ ਪਰੰਪਰਾਵਾਂ ਅਤੇ ਤਾਰੀਖਾਂ:',
+    alternativeTraditions: 'ਹੋਰ ਪਰੰਪਰਾਵਾਂ ਅਤੇ ਰੀਤੀ-ਰਿਵਾਜ:',
     markAsRead: 'ਪੜ੍ਹਨਾ ਦਰਜ ਕਰੋ',
     readingCompleted: 'ਪੜ੍ਹਨਾ ਸੰਪੰਨ ਹੋਇਆ ✓',
     readingCompletedToast: '🙏 ਪੜ੍ਹਨਾ ਦਰਜ ਹੋਇਆ',
@@ -563,20 +564,16 @@ export default function VratDetailScreen() {
 
           {occurrence.profile?.calendar ? (
             <Text style={{ fontFamily: FONTS.sans, fontSize: 11, color: theme.dim, marginTop: 4 }}>
-              Profile: {occurrence.profile.calendar} · Tradition: {occurrence.profile.tradition}
+              {profileLabel(occurrence.profile.calendar, occurrence.profile.tradition)}
             </Text>
           ) : null}
 
-          {/* Diagnostics if present */}
-          {occurrence.diagnostics && occurrence.diagnostics.length > 0 ? (
-            <View style={{ marginTop: 6 }}>
-              {occurrence.diagnostics.map((d, i) => (
-                <Text key={i} style={{ fontFamily: FONTS.sans, fontSize: 11, color: theme.dim }}>
-                  ℹ {d}
-                </Text>
-              ))}
-            </View>
-          ) : null}
+          {/* Disclosures in reviewed words; an internal diagnostic code shows nothing */}
+          {disclosureLines(occurrence.diagnostics).map((line) => (
+            <Text key={line} style={{ fontFamily: FONTS.sans, fontSize: 11, lineHeight: 16, color: theme.dim, marginTop: 6 }}>
+              ℹ {line}
+            </Text>
+          ))}
 
           {/* Alternatives if present */}
           {occurrence.alternatives && occurrence.alternatives.length > 0 ? (
@@ -586,7 +583,7 @@ export default function VratDetailScreen() {
               </Text>
               {occurrence.alternatives.map((alt, i) => (
                 <Text key={i} style={{ fontFamily: FONTS.sans, fontSize: 11, color: theme.text, marginTop: 2 }}>
-                  • {alt.profile.tradition} ({alt.profile.calendar}): {alt.civilDate} {alt.note ? `— ${alt.note}` : ''}
+                  • {profileLabel(alt.profile.calendar, alt.profile.tradition)}: {alt.civilDate} {alt.note ? `— ${alt.note}` : ''}
                 </Text>
               ))}
             </View>

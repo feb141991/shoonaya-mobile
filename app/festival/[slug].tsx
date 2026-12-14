@@ -6,7 +6,7 @@ import * as Clipboard from 'expo-clipboard';
 import * as Haptics from 'expo-haptics';
 
 import { Card } from '@/components/ui/Card';
-import { apiFetch } from '@/lib/api';
+import { profileName } from '@/lib/calendarWords';
 import { fetchFestivalOccurrence } from '@/lib/festivalOccurrence';
 import { supabase } from '@/lib/supabase';
 import { FEATURE_COLORS, OVERLAYS, COLORS, FONTS, TYPE, RADII } from '@/lib/constants';
@@ -664,7 +664,7 @@ export default function FestivalDetailScreen() {
                   <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 6 }}>
                     {candidates.map((cand, idx) => {
                       const isSelected = cand.id === occurrence?.id || cand.variantKey === occurrence?.variantKey || cand.civilDate === occurrence?.civilDate;
-                      const label = cand.variantKey || cand.profile?.tradition || (cand.isPrimary ? 'Primary' : `Variant ${idx + 1}`);
+                      const label = profileName(cand.variantKey || cand.profile?.tradition) || (cand.isPrimary ? 'Primary' : `Variant ${idx + 1}`);
                       return (
                         <TouchableOpacity
                           key={cand.id ?? `${cand.slug}-${cand.civilDate}-${idx}`}
