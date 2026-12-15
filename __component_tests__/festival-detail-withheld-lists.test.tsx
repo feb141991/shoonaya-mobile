@@ -5,6 +5,7 @@ import FestivalDetailScreen from '@/app/festival/[slug]';
 import { FESTIVAL_CONTENT_SNAPSHOT, type FestivalContent } from '@/lib/festival-content.generated';
 import { resolveFestivalText } from '@/lib/festival-content-helpers';
 import { isEditorialFieldDisplayable } from '@/lib/observance-series-card-helpers';
+import { getNavratriConduct, getNavratriMantra, getNavratriPujaItems } from '@/lib/navratri-content';
 import { getSeriesChildContent, resolveLocalizedList } from '@/lib/observance-series-content';
 
 // AGENTS.md sections 3 and 48. The festival screen used to show a field's raw draft whenever the page counted as publishable, even
@@ -181,6 +182,38 @@ describe('a withheld list never reaches the page, even when the card is publishe
     for (const item of own) expect(text).toContain(item);
     expect(text).not.toContain('DRAFT ritual one');
     expect(text).not.toContain('Reviewed ritual one');
+  });
+});
+
+describe('hand-written Navratri and Pitru Paksha text never stands in for what a card withholds (AGENTS.md section 49)', () => {
+  it('a Navratri page whose card withholds its lists shows none of the hand-written ones', async () => {
+    const conduct = getNavratriConduct('navratri-begins', 'en');
+    const items = getNavratriPujaItems('navratri-begins', 'en');
+    const mantra = getNavratriMantra('navratri-begins', 'en');
+    expect(conduct.dos.length + conduct.donts.length + items.length).toBeGreaterThan(0); // there is hand-written text to keep out
+    mockFixtures['navratri-begins'] = card({
+      definitionKey: 'navratri-begins',
+      dos: withheld(DRAFT.dos),
+      donts: withheld(DRAFT.donts),
+      pujaItems: withheld(DRAFT.puja),
+    });
+    await open('navratri-begins');
+    const text = shown();
+    expect(text).toContain('Reviewed significance text');
+    for (const line of [...conduct.dos, ...conduct.donts, ...items, ...(mantra ? [mantra.sanskrit] : [])]) expect(text).not.toContain(line);
+  });
+
+  it('a Pitru Paksha page that has a card shows none of the hand-written lists or mantra', async () => {
+    mockFixtures['mahalaya-amavasya'] = card({ definitionKey: 'mahalaya-amavasya', dos: withheld(DRAFT.dos), donts: withheld(DRAFT.donts), pujaItems: withheld(DRAFT.puja) });
+    await open('mahalaya-amavasya');
+    const text = shown();
+    expect(text).toContain('Reviewed significance text');
+    for (const line of [
+      'Perform Tarpan in the afternoon during Kutup or Rohina Muhurta facing South',
+      'Do not perform Pitru Shraddha rites during dawn, dusk, or nighttime',
+      'Pure Water (Ganga Jal or well water)',
+      'ॐ देवताभ्यः पितृभ्यश्च महायोगिभ्य एव च। नमः स्वाहायै स्वधायै नित्यमेव नमो नमः॥',
+    ]) expect(text).not.toContain(line);
   });
 });
 

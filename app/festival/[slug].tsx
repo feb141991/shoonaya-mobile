@@ -26,7 +26,9 @@ import {
   resolveFestivalText,
   resolveFestivalList,
   isFestivalPublishable,
-  resolveFestivalShareHeadline, resolveFestivalMantraVerse,
+  resolveFestivalShareHeadline,
+  resolveFestivalMantraVerse,
+  repeatsWithheldList,
 } from '@/lib/festival-content-helpers';
 import type { ClientObservanceResult } from '@/lib/calendar-contract';
 import { spiritualDate } from '@/lib/spiritualDate';
@@ -337,18 +339,18 @@ export default function FestivalDetailScreen() {
 
   const publishable = Boolean(liveStory) || Boolean(seriesChild) || (festival ? isFestivalPublishable(festival) : false);
 
-  // A list that is withheld or pending resolves to [] — a published page never falls back to its raw draft (AGENTS.md sections 3 and 48).
-  const resolveListContent = (field: any): string[] => resolveFestivalList(field, resolvedLang);
+  // Card lists go through the editorial gate only; a withheld list is never read from `field.value` (AGENTS.md §49).
+  const cardRituals = resolveFestivalList(festival?.rituals, resolvedLang);
+  // Published stories can copy a withheld card list, in one language or all: then no language of that story's list is used.
+  const storyRitualLists = Object.values(liveStory?.translations ?? {}).map((t) => t.rituals);
+  const storyRituals = repeatsWithheldList(festival?.rituals, storyRitualLists) ? undefined : liveTranslation?.rituals;
+  const rituals = storyRituals?.length
+    ? storyRituals
+    : (cardRituals.length > 0 ? cardRituals
+      : resolveLocalizedList(seriesChild?.rituals, resolvedLang as SupportedLanguage, editorialContext));
 
-  const seriesChildRituals = resolveLocalizedList(seriesChild?.rituals,
-    resolvedLang as SupportedLanguage, editorialContext);
-
-  const festivalRituals = festival ? resolveListContent(festival.rituals) : [];
-  const rituals = (liveTranslation?.rituals && liveTranslation.rituals.length > 0)
-    ? liveTranslation.rituals
-    : (festivalRituals.length > 0 ? festivalRituals : seriesChildRituals);
-
-  const isPitruSlug = slug === 'pitru-paksha' || slug.startsWith('pitru-paksha-') || slug === 'mahalaya-amavasya';
+  // Hand-written Pitru Paksha and Navratri text never stands in for something a festival card withholds.
+  const isPitruSlug = !festival && (slug === 'pitru-paksha' || slug.startsWith('pitru-paksha-'));
 
   const pitruDos = resolvedLang === 'pa'
     ? [
@@ -405,21 +407,24 @@ export default function FestivalDetailScreen() {
       ? 'समस्त देवताओं, पितरों और महायोगियों को बारंबार नमस्कार। स्वाहा और स्वधा स्वरूपिणी शक्तियों को नित्य नमन।'
       : 'Salutations to the revered deities, ancestors, and great yogis. Forever reverence to Svaha and Svadha.';
 
-  const navratriConduct = useMemo(() => isNavratri ? getNavratriConduct(slug, resolvedLang) : null, [isNavratri, slug, resolvedLang]);
-  const navratriItems = useMemo(() => isNavratri ? getNavratriPujaItems(slug, resolvedLang) : null, [isNavratri, slug, resolvedLang]);
-  const navratriMantra = useMemo(() => isNavratri ? getNavratriMantra(slug, resolvedLang) : null, [isNavratri, slug, resolvedLang]);
+  const handWrittenNavratri = isNavratri && !festival;
+  const navratriConduct = useMemo(() => handWrittenNavratri ? getNavratriConduct(slug, resolvedLang) : null, [handWrittenNavratri, slug, resolvedLang]);
+  const navratriItems = useMemo(() => handWrittenNavratri ? getNavratriPujaItems(slug, resolvedLang) : null, [handWrittenNavratri, slug, resolvedLang]);
+  const navratriMantra = useMemo(() => handWrittenNavratri ? getNavratriMantra(slug, resolvedLang) : null, [handWrittenNavratri, slug, resolvedLang]);
 
-  const canonicalDos = festival ? resolveListContent(festival.dos) : [];
-  const dos = canonicalDos.length > 0
-    ? canonicalDos
+  const cardDos = resolveFestivalList(festival?.dos, resolvedLang);
+  const cardDonts = resolveFestivalList(festival?.donts, resolvedLang);
+  const cardPujaItems = resolveFestivalList(festival?.pujaItems, resolvedLang);
+  const dos = cardDos.length > 0
+    ? cardDos
     : (liveTranslation?.personalPractice
       ? [liveTranslation.personalPractice]
       : (isPitruSlug ? pitruDos : (navratriConduct ? navratriConduct.dos : [])));
-  const donts = (festival && resolveListContent(festival.donts).length > 0)
-    ? resolveListContent(festival.donts)
+  const donts = cardDonts.length > 0
+    ? cardDonts
     : (isPitruSlug ? pitruDonts : (navratriConduct ? navratriConduct.donts : []));
-  const pujaItems = (festival && resolveListContent(festival.pujaItems).length > 0)
-    ? resolveListContent(festival.pujaItems)
+  const pujaItems = cardPujaItems.length > 0
+    ? cardPujaItems
     : (isPitruSlug ? pitruPujaItems : (navratriItems || []));
   const mantraText = liveTranslation?.verse?.original || resolveFestivalMantraVerse(festival?.mantra).sanskrit || (isPitruSlug ? pitruMantraSanskrit : (navratriMantra ? navratriMantra.sanskrit : ''));
   const mantraTranslation = liveTranslation?.verse?.translation || (festival?.mantra ? resolveFestivalText(festival.mantra.translation, resolvedLang) : (isPitruSlug ? pitruMantraTranslation : (navratriMantra ? navratriMantra.translation : '')));

@@ -25,6 +25,26 @@ export function resolveFestivalList(
   return field.value.en || [];
 }
 
+/**
+ * True when any of `lists` repeats a line the card has not cleared. A published story can carry a copy of a withheld
+ * list, and the story's own approval does not clear the card's record (AGENTS.md section 49).
+ */
+export function repeatsWithheldList(
+  field: LocalizedEditorialField<{ en: string[]; hi?: string[]; pa?: string[] }> | undefined,
+  lists: (string[] | undefined)[],
+): boolean {
+  if (!field) return false;
+  const displayable = isEditorialFieldDisplayable(field);
+  const tidy = (line: string) => line.replace(/\s+/g, ' ').trim();
+  const withheld = new Set(
+    (['en', 'hi', 'pa'] as const)
+      .filter((lang) => !displayable || field.translationStatus?.[lang] === 'pending')
+      .flatMap((lang) => field.value[lang] ?? [])
+      .map(tidy),
+  );
+  return lists.some((list) => list?.some((line) => withheld.has(tidy(line))));
+}
+
 /** Only a festival whose core narrative fields have cleared editorial review is safe to show. */
 export function isFestivalPublishable(festival: {
   significance: LocalizedEditorialField<{ en: string }>;
