@@ -29,6 +29,8 @@ import {
   resolveFestivalShareHeadline,
   resolveFestivalMantraVerse,
   repeatsWithheldList,
+  repeatsWithheldText,
+  repeatsWithheldVerse,
 } from '@/lib/festival-content-helpers';
 import type { ClientObservanceResult } from '@/lib/calendar-contract';
 import { spiritualDate } from '@/lib/spiritualDate';
@@ -37,12 +39,6 @@ import { ShoonayaShareCard } from '@/components/share/ShoonayaShareCard';
 import { shareCapturedShoonayaCard } from '@/lib/share-card';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 import { FestivalEmblem } from '@/components/festivals/FestivalEmblem';
-import {
-  isNavratriObservance,
-  getNavratriConduct,
-  getNavratriPujaItems,
-  getNavratriMantra,
-} from '@/lib/navratri-content';
 import { useReaderAppearance } from '@/lib/useReaderAppearance';
 
 const FONT_PRESETS = [
@@ -106,7 +102,6 @@ export default function FestivalDetailScreen() {
   const festival = useMemo(() => lookupFestivalContent(slug), [slug]);
   const seriesChild = useMemo(() => getSeriesChildContent(slug), [slug]);
   const seriesGroup = useMemo(() => getSeriesGroupContent(slug), [slug]);
-  const isNavratri = useMemo(() => isNavratriObservance(slug), [slug]);
 
   useEffect(() => {
     if (seriesGroup && seriesGroup.children.length > 0 && slug === seriesGroup.definitionKey) {
@@ -311,6 +306,12 @@ export default function FestivalDetailScreen() {
 
   const liveTranslation = liveStory?.translations?.[resolvedLang] ?? liveStory?.translations?.['en'];
 
+  // A story that repeats, word for word and in any language, what the card withholds is not used for that field (AGENTS.md section 49).
+  const storyTranslations = Object.values(liveStory?.translations ?? {});
+  const storyTagline = repeatsWithheldText(festival?.tagline, storyTranslations.map((t) => t.teaser)) ? undefined : liveTranslation?.teaser;
+  const storySignificance = repeatsWithheldText(festival?.significance, storyTranslations.map((t) => t.significance)) ? undefined : liveTranslation?.significance;
+  const storyVerse = repeatsWithheldVerse(festival?.mantra, storyTranslations.map((t) => t.verse)) ? undefined : liveTranslation?.verse;
+
   const editorialContext: EditorialApplicabilityContext = {
     tradition: occurrence?.tradition ?? liveStory?.tradition ?? seriesContext?.tradition ?? 'hindu',
     calendarProfile: occurrence?.profile?.calendar ?? 'legacy-ujjain',
@@ -328,12 +329,12 @@ export default function FestivalDetailScreen() {
     slug;
 
   const tagline =
-    liveTranslation?.teaser ||
+    storyTagline ||
     (festival ? resolveFestivalText(festival.tagline, resolvedLang) : '') ||
     getSeriesChildValue(seriesChild?.deityOrTheme);
 
   const significance =
-    liveTranslation?.significance ||
+    storySignificance ||
     (festival ? resolveFestivalText(festival.significance, resolvedLang) : '') ||
     getSeriesChildValue(seriesChild?.significance);
 
@@ -342,92 +343,22 @@ export default function FestivalDetailScreen() {
   // Card lists go through the editorial gate only; a withheld list is never read from `field.value` (AGENTS.md §49).
   const cardRituals = resolveFestivalList(festival?.rituals, resolvedLang);
   // Published stories can copy a withheld card list, in one language or all: then no language of that story's list is used.
-  const storyRitualLists = Object.values(liveStory?.translations ?? {}).map((t) => t.rituals);
+  const storyRitualLists = storyTranslations.map((t) => t.rituals);
   const storyRituals = repeatsWithheldList(festival?.rituals, storyRitualLists) ? undefined : liveTranslation?.rituals;
   const rituals = storyRituals?.length
     ? storyRituals
     : (cardRituals.length > 0 ? cardRituals
       : resolveLocalizedList(seriesChild?.rituals, resolvedLang as SupportedLanguage, editorialContext));
 
-  // Hand-written Pitru Paksha and Navratri text never stands in for something a festival card withholds.
-  const isPitruSlug = !festival && (slug === 'pitru-paksha' || slug.startsWith('pitru-paksha-'));
-
-  const pitruDos = resolvedLang === 'pa'
-    ? [
-        'ਦੁਪਹਿਰ ਵੇਲੇ (ਕੁਤੁਪ ਜਾਂ ਰੋਹਿਣ ਮੁਹੂਰਤ) ਦੱਖਣ ਵੱਲ ਮੁੱਖ ਕਰਕੇ ਸ਼ਰਧਾ ਨਾਲ ਤਰਪਣ ਕਰੋ',
-        'ਸਾਫ ਕੱਪੜੇ ਅਤੇ ਹੱਥ ਵਿੱਚ ਕੁਸ਼ਾ ਧਾਰਨ ਕਰਕੇ ਪਿਤਰਾਂ ਨੂੰ ਯਾਦ ਕਰੋ',
-        'ਭੋਜਨ ਤੋਂ ਪਹਿਲਾਂ ਗਊ, ਕਾਂ, ਕੁੱਤੇ ਅਤੇ ਕੀੜੀਆਂ ਨੂੰ ਪੰਚਬਲੀ ਦਾ ਅੰਨ ਅਰਪਣ ਕਰੋ',
-        'ਲੋੜਵੰਦਾਂ ਜਾਂ ਬ੍ਰਾਹਮਣ ਨੂੰ ਸਾਤਵਿਕ ਅੰਨ, ਬਸਤਰ ਅਤੇ ਦਾਨ ਦਿਓ',
-      ]
-    : resolvedLang === 'hi'
-      ? [
-          'अपराह्न काल (कुतुप या रोहिण मुहूर्त) में दक्षिण दिशा की ओर मुख कर तर्पण करें',
-          'श्वेत अथवा सात्विक वस्त्र और अनामिका में कुश की पवित्री धारण करें',
-          'भोजन से पूर्व पंचबलि (गाय, कौवा, कुत्ता, देव व चींटियों) का भाग अवश्य निकालें',
-          'ब्राह्मण अथवा जरूरतमंदों को श्रद्धापूर्वक अन्नदान व दक्षिणा दें',
-        ]
-      : [
-          'Perform Tarpan in the afternoon during Kutup or Rohina Muhurta facing South',
-          'Wear clean white or light-coloured attire with Kusha grass Pavitri on the ring finger',
-          'Offer Panchabali (food portions to cow, crow, dog, gods, and ants) before eating',
-          'Offer Anna Daan (satvik meal) and dakshina to Brahmins or the needy with deep reverence',
-        ];
-
-  const pitruDonts = resolvedLang === 'pa'
-    ? [
-        'ਸਵੇਰੇ, ਸ਼ਾਮ ਜਾਂ ਰਾਤ ਵੇਲੇ ਸਰਾਧ ਕਰਮ ਨਾ ਕਰੋ; ਸਿਰਫ ਦੁਪਹਿਰ ਵੇਲੇ ਕਰੋ',
-        'ਲੋਹੇ ਦੇ ਭਾਂਡਿਆਂ ਦੀ ਵਰਤੋਂ ਤੋਂ ਬਚੋ; ਤਾਂਬਾ, ਪਿੱਤਲ ਜਾਂ ਚਾਂਦੀ ਵਰਤੋ',
-        'ਲਸਣ, ਪਿਆਜ਼, ਮਸਰਾਂ ਦੀ ਦਾਲ ਜਾਂ ਤਾਮਸਿਕ ਭੋਜਨ ਨਾ ਖਾਓ',
-        'ਸਰਾਧ ਦੇ ਦਿਨ ਕ੍ਰੋਧ, ਲੜਾਈ-ਝਗੜੇ ਅਤੇ ਸ਼ੁਭ ਕਾਰਜਾਂ ਤੋਂ ਪਰਹੇਜ਼ ਕਰੋ',
-      ]
-    : resolvedLang === 'hi'
-      ? [
-          'प्रातःकाल, सांध्यकाल अथवा रात्रि में श्राद्ध व तर्पण कदापि न करें',
-          'श्राद्ध कर्म में लोहे के बर्तनों का प्रयोग न करें; तांबा, पीतल अथवा चांदी उत्तम है',
-          'प्याज, लहसुन, मसूर की दाल अथवा तामसिक अन्न का सेवन न करें',
-          'श्राद्ध के दिन क्रोध, कलह, बाल-नाखून काटना व मांगलिक उत्सव वर्जित हैं',
-        ]
-      : [
-          'Do not perform Pitru Shraddha rites during dawn, dusk, or nighttime',
-          'Do not use iron utensils for Shraddha cooking or water offerings; prefer copper, brass, or silver',
-          'Do not consume or serve tamasic food containing onion, garlic, or masoor dal',
-          'Avoid anger, disputes, cutting hair/nails, or celebrating auspicious occasions on Shraddha day',
-        ];
-
-  const pitruPujaItems = resolvedLang === 'pa'
-    ? ['ਪਵਿੱਤਰ ਜਲ / ਗੰਗਾ ਜਲ', 'ਕਾਲੇ ਤਿਲ (ਕਾਲਾ ਤਿਲ)', 'ਕੁਸ਼ਾ ਘਾਹ ਤੇ ਪਵਿਤਰੀ', 'ਜੌਂ ਅਤੇ ਚੌਲ (ਅਕਸ਼ਤ)', 'ਗਾਂ ਦਾ ਦੁੱਧ, ਦਹੀਂ, ਘਿਓ ਤੇ ਸ਼ਹਿਦ', 'ਚਿੱਟੇ ਫੁੱਲ ਅਤੇ ਚੰਦਨ']
-    : resolvedLang === 'hi'
-      ? ['शुद्ध जल (गंगाजल अथवा स्वच्छ जल)', 'काले तिल (काला तिल)', 'कुशा एवं कुशा पवित्री', 'जौ (यव) एवं अक्षत', 'गाय का कच्चा दूध, दही, घी व शहद', 'सफेद पुष्प एवं श्वेत चंदन']
-      : ['Pure Water (Ganga Jal or well water)', 'Black Sesame Seeds (Kala Til)', 'Kusha Grass and Kusha Pavitri', 'Barley (Jau) and Akshat (unbroken rice)', 'Cow Milk, Curd, Ghee, and Honey', 'White Flowers and White Sandalwood Paste (Chandan)'];
-
-  const pitruMantraSanskrit = 'ॐ देवताभ्यः पितृभ्यश्च महायोगिभ्य एव च। नमः स्वाहायै स्वधायै नित्यमेव नमो नमः॥';
-  const pitruMantraTranslation = resolvedLang === 'pa'
-    ? 'ਸਾਰੇ ਦੇਵਤਿਆਂ, ਪਿਤਰਾਂ ਅਤੇ ਮਹਾਂਯੋਗੀਆਂ ਨੂੰ ਪ੍ਰਣਾਮ। ਸਵਾਹਾ ਅਤੇ ਸਵਧਾ ਨੂੰ ਸਦਾ ਨਮਸਕਾਰ।'
-    : resolvedLang === 'hi'
-      ? 'समस्त देवताओं, पितरों और महायोगियों को बारंबार नमस्कार। स्वाहा और स्वधा स्वरूपिणी शक्तियों को नित्य नमन।'
-      : 'Salutations to the revered deities, ancestors, and great yogis. Forever reverence to Svaha and Svadha.';
-
-  const handWrittenNavratri = isNavratri && !festival;
-  const navratriConduct = useMemo(() => handWrittenNavratri ? getNavratriConduct(slug, resolvedLang) : null, [handWrittenNavratri, slug, resolvedLang]);
-  const navratriItems = useMemo(() => handWrittenNavratri ? getNavratriPujaItems(slug, resolvedLang) : null, [handWrittenNavratri, slug, resolvedLang]);
-  const navratriMantra = useMemo(() => handWrittenNavratri ? getNavratriMantra(slug, resolvedLang) : null, [handWrittenNavratri, slug, resolvedLang]);
-
+  // Hand-written Pitru Paksha and Navratri lists and mantras are withheld on every page: none has a review record (AGENTS.md section 49).
   const cardDos = resolveFestivalList(festival?.dos, resolvedLang);
   const cardDonts = resolveFestivalList(festival?.donts, resolvedLang);
   const cardPujaItems = resolveFestivalList(festival?.pujaItems, resolvedLang);
-  const dos = cardDos.length > 0
-    ? cardDos
-    : (liveTranslation?.personalPractice
-      ? [liveTranslation.personalPractice]
-      : (isPitruSlug ? pitruDos : (navratriConduct ? navratriConduct.dos : [])));
-  const donts = cardDonts.length > 0
-    ? cardDonts
-    : (isPitruSlug ? pitruDonts : (navratriConduct ? navratriConduct.donts : []));
-  const pujaItems = cardPujaItems.length > 0
-    ? cardPujaItems
-    : (isPitruSlug ? pitruPujaItems : (navratriItems || []));
-  const mantraText = liveTranslation?.verse?.original || resolveFestivalMantraVerse(festival?.mantra).sanskrit || (isPitruSlug ? pitruMantraSanskrit : (navratriMantra ? navratriMantra.sanskrit : ''));
-  const mantraTranslation = liveTranslation?.verse?.translation || (festival?.mantra ? resolveFestivalText(festival.mantra.translation, resolvedLang) : (isPitruSlug ? pitruMantraTranslation : (navratriMantra ? navratriMantra.translation : '')));
+  const dos = cardDos.length > 0 ? cardDos : (liveTranslation?.personalPractice ? [liveTranslation.personalPractice] : []);
+  const donts = cardDonts;
+  const pujaItems = cardPujaItems;
+  const mantraText = storyVerse?.original || resolveFestivalMantraVerse(festival?.mantra).sanskrit;
+  const mantraTranslation = storyVerse?.translation || (festival?.mantra ? resolveFestivalText(festival.mantra.translation, resolvedLang) : '');
 
   const traditionKey = festival?.tradition || liveStory?.tradition || seriesContext?.tradition || '';
   const traditionLabel =
@@ -444,15 +375,13 @@ export default function FestivalDetailScreen() {
   const hasHindiFestival = Boolean(
     liveStory?.translations?.hi?.significance ||
     (festival && resolveFestivalText(festival.name, 'hi') && resolveFestivalText(festival.significance, 'hi')) ||
-    Boolean(seriesChild?.significance?.value?.hi) ||
-    isNavratri
+    Boolean(seriesChild?.significance?.value?.hi)
   );
 
   const hasPunjabiFestival = Boolean(
     liveStory?.translations?.pa?.significance ||
     (festival && resolveFestivalText(festival.name, 'pa') && resolveFestivalText(festival.significance, 'pa')) ||
-    Boolean(seriesChild?.significance?.value?.pa) ||
-    isNavratri
+    Boolean(seriesChild?.significance?.value?.pa)
   );
 
   const availableLanguages = [

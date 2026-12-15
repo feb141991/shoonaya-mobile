@@ -929,15 +929,11 @@ Rules:
   story's own approval does not clear the card's record.
 - A withheld card list shows the approved series list if there is one, otherwise nothing. Hand-written app text (the Pitru Paksha
   block in `app/festival/[slug].tsx`, `lib/navratri-content.ts`) never fills a page that has a festival card.
-- The card's mantra verse was open here until 2026-12-16 and is closed by section 48 (the festival screen and the Vrat builder). Still
-  open, each needing the founder's decision: the hand-written Pitru Paksha and Navratri lists and mantras still show on pages with no
-  card, and no approval of them is on record; Chhath series text is approved for named regions only and the app passes no region, so
-  those four pages show no lists.
-- Open, the published stories (read from production 2026-12-14: 31 published, each marked approved in the story table, with notes
-  "Manually verified by admin", "bulk approval" or, on 5, "Council verified"): 23 copied the card's withheld rituals; on 23 the story's
-  significance and tagline are word for word the card's withheld ones; 27 pages show a mantra translation the card withholds; every
-  story adds a generic "Do" line. Whether a story's approval counts is the founder's decision, and the data, not only the app,
-  is where installed versions can be corrected.
+- The card's mantra verse was open here until 2026-12-16 and is closed by section 48 (the festival screen and the Vrat builder). The
+  hand-written Pitru Paksha and Navratri text, a story's copies of other withheld fields and Chhath's region scoping are dealt with
+  in the "Closed 2026-12-16 (second change)" bullets at the end of this section.
+- Published stories, as read from production on 2026-12-14: 31 published, each marked approved in the story table, with notes
+  "Manually verified by admin", "bulk approval" or, on 5, "Council verified". Re-read on 2026-12-16 (see the second change below).
 - Why this rule exists: on 2026-12-14 the festival screen was found returning the raw value of a withheld list whenever the page was
   a series day, had a published story or was partly approved (added in `d556e1c`, 2026-09-16): 37 pages rendered 136 withheld lists,
   including Jain and Sikh lists the founder had deliberately withheld. Found by reading code, not reported from a device. Guard:
@@ -961,3 +957,33 @@ Rules:
   days) instead of naming one. When the held cards are approved, the story tests move to the next such page, or fail loudly if none is left.
 - Still ungated and left alone, each a title or a toggle rather than drafted prose: the series group's name (`seriesName` in the screen), the
   Hindi and Punjabi toggle's presence check, and the card name fallback in `lib/vrat-data.ts` (`festival.name.value.en`).
+- Closed 2026-12-16 (second change, after the merge above). A story that repeats, word for word and in any one of its languages,
+  what the card has not cleared is not used for that field: significance, tagline and the verse (its Sanskrit, transliteration or
+  translation) as well as lists (`repeatsWithheldText`, `repeatsWithheldVerse` in `lib/festival-content-helpers.ts`, wired in the
+  screen as `storySignificance`, `storyTagline`, `storyVerse`). A story's own text is still shown. Sweep of production on 2026-12-16
+  (read only; normalised text compared by hash with what the cards still withhold): of the 31 published stories, 27 repeat a
+  withheld mantra verse; nine (the Ganeshotsav days 2 to 10) also repeat the withheld significance and ritual list; ten repeat a
+  withheld tagline (those nine and Guru Nanak Gurpurab); four repeat nothing (`aja-ekadashi`, `ekadashi`, `parivartini-ekadashi`,
+  `dussehra`). The 12-14 count of 23 copied ritual lists fell to nine because the 15 December sync approved the other cards' lists.
+- What a story's "approval" is, read from production on 2026-12-16: 30 of the 31 are `legacy_curated` (`curated-json-v1`) and were
+  approved by the shared `admin` login in batches (15 and 16 September, 22 September, 14 October); none records a named reviewer, a
+  source or a `reviewRef`, and the five noted "Council verified and published for Ganeshotsav parity" carry no council reference.
+  Only `dussehra` was approved by a named person (21 October). So no story's approval is treated as council review of anything a card
+  withholds. Still the founder's decision, and a production write that app code cannot do for installed versions: whether to
+  unpublish or correct those story rows. Nothing was changed in the database.
+- Closed 2026-12-16: hand-written Pitru Paksha and Navratri lists and mantras are shown on no page (section 3: no review record, and
+  `lib/navratri-content.ts` says so in its own header). The Pitru block is deleted from the screen (a verbatim copy is kept in a
+  private review sheet outside this repository, since it is public); `lib/navratri-content.ts` and its test stay but the screen no
+  longer uses them. Those pages keep their reviewed series significance and rituals. Reviewed text comes back through the card data,
+  not through the screen. The Hindi and Punjabi toggles no longer treat a Navratri page as having its own text: `sharad-navratri` and
+  `chaitra-navratri` now offer English only, because their reviewed content has no Hindi or Punjabi. 35 pages lost the extra lists
+  (21 Navratri pages without a card, Sharad and Chaitra, and 14 Pitru Paksha pages, counted from the generated content on 2026-12-16);
+  this was a choice made by the engineer on the founder's standing rule, not a reviewed decision, and is undone by reverting one commit.
+- Determined 2026-12-16, not a defect: Chhath series text is approved for Bihar, Jharkhand, Eastern Uttar Pradesh and Nepal Terai
+  only. A profile holds no region of that kind (its calendar profiles are conventions such as North Indian or Gujarati, and a city is
+  not a region). Mapping either to those regions would be a new tradition-and-region claim (section 3), so the screen passes none and
+  those four pages show no lists. Closing it takes a region the person states, which is a product decision, not a code change.
+- Guard for the second change: the new cases in `__component_tests__/festival-unapproved-content.test.tsx` (a copy in another language
+  refuses the list, text and verse; a story's own text and verse are shown; no hand-written text on a Navratri or Pitru Paksha page;
+  the toggles) and the two hand-written cases in `festival-detail-withheld-lists.test.tsx`; eight mutations of the screen and helper
+  each proven red. Not verified on a device.

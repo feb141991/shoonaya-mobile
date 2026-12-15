@@ -4,6 +4,7 @@ import { render, screen } from '@testing-library/react-native';
 
 import FestivalDetailScreen from '@/app/festival/[slug]';
 import { FESTIVAL_CONTENT_SNAPSHOT, type FestivalContent } from '@/lib/festival-content.generated';
+import { getNavratriConduct, getNavratriMantra, getNavratriPujaItems } from '@/lib/navratri-content';
 import { OBSERVANCE_SERIES_CHILD_CONTENT_BY_SLUG, OBSERVANCE_SERIES_CONTENT_SNAPSHOT } from '@/lib/observance-series-content.generated';
 
 // The festival screen must never show a list, or card text, that the content files mark as withheld or pending a source
@@ -25,10 +26,12 @@ jest.mock('expo-router', () => ({
   useLocalSearchParams: () => mockParams,
 }));
 jest.mock('@/components/reader/ReaderShell', () => ({
-  ReaderShell: ({ title, subtitle, children }: { title: string; subtitle?: string; children?: unknown }) => {
+  ReaderShell: ({ title, subtitle, languages, children }: { title: string; subtitle?: string; languages?: { code: string; label: string }[]; children?: unknown }) => {
     const React = require('react');
     const { Text, View } = require('react-native');
-    return React.createElement(View, null, React.createElement(Text, null, title), subtitle ? React.createElement(Text, null, subtitle) : null, children);
+    // The language toggle is a prop of the real shell; draw its labels so a test can see which languages the screen offers.
+    const toggle = (languages ?? []).map((language) => React.createElement(Text, { key: language.code }, language.label));
+    return React.createElement(View, null, React.createElement(Text, null, title), subtitle ? React.createElement(Text, null, subtitle) : null, ...toggle, children);
   },
 }));
 jest.mock('@/components/share/ShoonayaShareCard', () => ({
@@ -129,6 +132,10 @@ const WITHHELD_MANTRA_SLUG = FESTIVAL_CONTENT_SNAPSHOT.festivals
   })
   .map((f) => f.definitionKey)[0];
 
+const WITHHELD_TEXT_SLUG = FESTIVAL_CONTENT_SNAPSHOT.festivals
+  .filter((f) => isWithheld(f.significance as unknown as Field) && isWithheld(f.tagline as unknown as Field) && strings((f.significance.value as Field['value']).en)[0] && strings((f.tagline.value as Field['value']).en)[0] && strings((f.significance.value as Field['value']).hi)[0] && strings((f.tagline.value as Field['value']).hi)[0])
+  .map((f) => f.definitionKey)[0];
+
 const WITHHELD_SERIES_SLUG = FESTIVAL_CONTENT_SNAPSHOT.festivals
   .filter((f) => (f.rituals as unknown as Field).status === 'pending_source' && f.rituals.value.hi?.length && OBSERVANCE_SERIES_CHILD_CONTENT_BY_SLUG[f.definitionKey]?.rituals)
   .map((f) => f.definitionKey)[0];
@@ -209,6 +216,50 @@ describe('what an affected page shows instead', () => {
 
 });
 
+// Hand-written Navratri and Pitru Paksha lists and mantras have no review record, so no page shows them (AGENTS.md section 49).
+describe('hand-written text is withheld on pages that have no card', () => {
+  const NAVRATRI_PAGE = 'navratri-day-1-shailaputri';
+  const PITRU_PAGE = 'pitru-paksha-day-1';
+
+  it('the pages have no card, which is why they reached the hand-written text', () => {
+    expect(FESTIVAL_CONTENT_SNAPSHOT.festivals.some((f) => f.definitionKey === NAVRATRI_PAGE || f.definitionKey === PITRU_PAGE)).toBe(false);
+  });
+
+  it('a Navratri day page shows none of the hand-written conduct, samagri or dhyana verse, and keeps its series rituals', async () => {
+    const conduct = getNavratriConduct(NAVRATRI_PAGE, 'en');
+    const mantra = getNavratriMantra(NAVRATRI_PAGE, 'en');
+    expect(conduct.dos.length).toBeGreaterThan(0); // there is hand-written text to keep out
+    const page = await open(NAVRATRI_PAGE);
+    for (const line of [...conduct.dos, ...conduct.donts, ...getNavratriPujaItems(NAVRATRI_PAGE, 'en'), ...(mantra ? [mantra.sanskrit, mantra.translation] : [])]) {
+      expect(page.text).not.toContain(line);
+    }
+    for (const heading of LIST_HEADINGS) expect(page.text).not.toContain(heading);
+    for (const ritual of seriesRituals(NAVRATRI_PAGE)) expect(page.text).toContain(ritual);
+  });
+
+  it('a Pitru Paksha day page shows none of the hand-written lists or mantra, and keeps its series rituals', async () => {
+    const page = await open(PITRU_PAGE);
+    for (const line of [
+      'Perform Tarpan in the afternoon during Kutup or Rohina Muhurta facing South',
+      'Do not perform Pitru Shraddha rites during dawn, dusk, or nighttime',
+      'Pure Water (Ganga Jal or well water)',
+      'ॐ देवताभ्यः पितृभ्यश्च महायोगिभ्य एव च। नमः स्वाहायै स्वधायै नित्यमेव नमो नमः॥',
+    ]) expect(page.text).not.toContain(line);
+    for (const heading of LIST_HEADINGS) expect(page.text).not.toContain(heading);
+    for (const ritual of seriesRituals(PITRU_PAGE)) expect(page.text).toContain(ritual);
+  });
+
+  it('a Navratri group page with no Hindi or Punjabi text of its own no longer offers those toggles', async () => {
+    // sharad-navratri has neither language in its reviewed content; the toggle used to appear because of the hand-written text.
+    const page = await open('sharad-navratri');
+    expect(page.text.size).toBeGreaterThan(5); // the page rendered; with one language left the screen draws no toggle at all
+    expect(page.text.has('HI')).toBe(false);
+    expect(page.text.has('PA')).toBe(false);
+    const conduct = getNavratriConduct('sharad-navratri', 'en');
+    for (const line of [...conduct.dos, ...conduct.donts]) expect(page.text).not.toContain(line);
+  });
+});
+
 // Several published stories hold a word-for-word copy of the card's withheld ritual list, under their own approval note
 // (found on the simulator, 2026-12-14). A story takes priority on screen, so it has to be checked too.
 describe('a published story cannot bring back a list the card withholds', () => {
@@ -219,13 +270,22 @@ describe('a published story cannot bring back a list the card withholds', () => 
   const MARKER = 'Story significance marker';
   const PUNJABI_SLOT = 'Story line in the Punjabi slot';
 
-  function publishStory(slug: string, rituals: Record<'en' | 'hi' | 'pa', string[]>, verse?: { original: string; translation: string }) {
+  type PerLanguage = string | Partial<Record<'en' | 'hi' | 'pa', string>>;
+  type StoryExtras = { verse?: { original?: string; translation?: string }; significance?: PerLanguage; teaser?: PerLanguage };
+  const forLanguage = (value: PerLanguage | undefined, language: 'en' | 'hi' | 'pa') => (typeof value === 'object' ? value[language] : value);
+  function publishStory(slug: string, rituals: Record<'en' | 'hi' | 'pa', string[]>, extras: StoryExtras = {}) {
     mockStory.row = {
       id: 'story-version',
       version: 1,
       published_at: '2026-10-14T00:00:00Z',
       observance_definitions: { id: 'definition', slug, display_name: 'Story title', tradition: card(slug).tradition },
-      observance_story_translations: LANGUAGES.map((language) => ({ language, significance: MARKER, rituals: rituals[language], verse })),
+      observance_story_translations: LANGUAGES.map((language) => ({
+        language,
+        significance: forLanguage(extras.significance, language) ?? MARKER,
+        teaser: forLanguage(extras.teaser, language),
+        rituals: rituals[language],
+        verse: extras.verse,
+      })),
     };
   }
 
@@ -264,11 +324,48 @@ describe('a published story cannot bring back a list the card withholds', () => 
     // The story's verse opens the mantra section, which also prints the card's Sanskrit and transliteration when the card allows them.
     const slug = WITHHELD_MANTRA_SLUG;
     const mantra = card(slug).mantra as unknown as { sanskrit: string; transliteration: string };
-    publishStory(slug, { en: [], hi: [], pa: [] }, { original: 'Story verse original', translation: 'Story verse translation' });
+    publishStory(slug, { en: [], hi: [], pa: [] }, { verse: { original: 'Story verse original', translation: 'Story verse translation' } });
     const page = await open(slug);
     expect(page.text).toContain('Story verse original'); // the story's verse loaded and the mantra section is on screen
     expect(page.text).not.toContain(mantra.transliteration);
     expect(page.text).not.toContain(mantra.sanskrit);
+  });
+
+  it('a story that copies the card\'s withheld significance and tagline, in any one language, is not used for them', async () => {
+    const festival = card(WITHHELD_TEXT_SLUG);
+    const significanceHi = strings((festival.significance.value as Field['value']).hi)[0];
+    const taglineHi = strings((festival.tagline.value as Field['value']).hi)[0];
+    // The reader is on English and the story's English text is its own; only the Hindi slot repeats the card's withheld Hindi.
+    publishStory(WITHHELD_TEXT_SLUG, { en: [], hi: [], pa: [] }, {
+      significance: { en: 'A significance only the story has', hi: significanceHi },
+      teaser: { en: 'A tagline only the story has', hi: taglineHi },
+    });
+    const page = await open(WITHHELD_TEXT_SLUG, 'en');
+    expect(page.text).not.toContain('A significance only the story has');
+    expect(page.text).not.toContain('A tagline only the story has');
+    expect(page.text).not.toContain(significanceHi);
+    expect(page.text).not.toContain(taglineHi);
+  });
+
+  it('a story with its own significance and tagline is shown on a card that withholds them', async () => {
+    publishStory(WITHHELD_TEXT_SLUG, { en: [], hi: [], pa: [] }, { significance: 'A significance only the story has', teaser: 'A tagline only the story has' });
+    const page = await open(WITHHELD_TEXT_SLUG);
+    expect(page.text).toContain('A significance only the story has');
+    expect(page.text).toContain('A tagline only the story has');
+  });
+
+  it('a story that copies the card\'s withheld verse is not used for it, and its own verse is', async () => {
+    const mantra = card(WITHHELD_MANTRA_SLUG).mantra as unknown as { sanskrit: string; transliteration: string };
+    publishStory(WITHHELD_MANTRA_SLUG, { en: [], hi: [], pa: [] }, { verse: { original: mantra.sanskrit, translation: 'Translation beside the copy' } });
+    const copied = await open(WITHHELD_MANTRA_SLUG);
+    expect(copied.text).toContain(MARKER);
+    expect(copied.text).not.toContain(mantra.sanskrit);
+    expect(copied.text).not.toContain('Translation beside the copy');
+    await copied.unmount();
+    publishStory(WITHHELD_MANTRA_SLUG, { en: [], hi: [], pa: [] }, { verse: { original: 'Verse only the story has', translation: 'Translation only the story has' } });
+    const own = await open(WITHHELD_MANTRA_SLUG);
+    expect(own.text).toContain('Verse only the story has');
+    expect(own.text).toContain('Translation only the story has');
   });
 
   it('a story with its own ritual lines is still shown, on a withheld card and on an approved one', async () => {
