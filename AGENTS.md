@@ -913,7 +913,22 @@ Rules:
   re-applied here; the unsourced-text label and its source-grepping tests were left out, because no card in the snapshot is
   reviewed-without-sources today and `main` now forbids new tests that grep source. The label and the screen's size ceiling need their own
   change when such a card exists.
-- Not fixed, found in the same read: `app/festival/[slug].tsx` `resolveListContent` falls back to `field.value` whenever the festival has a
-  series child, even when the field is withheld, so a series-child card (Diwali, Dhanteras, Ganesh Chaturthi and the others) can show its old
-  unreviewed do's, don'ts and puja drafts for the fields the approval did not cover. It predates this sync and is by code reading only;
-  fix it as its own change with a test. Not verified on a device, in light and dark mode, with large text, or in Hindi.
+- A card's lists (rituals, do's, don'ts, puja items) are shown only through `resolveFestivalList`, which returns nothing for a withheld or
+  pending field. A screen never falls back to `field.value`: a page counting as published (a reviewed summary and rituals, or being a
+  series day) is not a review of the lists beside them. When a card's own rituals are withheld, a series day shows the rituals the series
+  gives that day (`resolveLocalizedList`), as it already did for the name, tagline and summary, never the card's draft.
+- Closed 2026-12-16 (it was first reported as a series-card problem; it was wider): `resolveListContent` in `app/festival/[slug].tsx` fell
+  back to the raw draft whenever the page counted as published. Run over the snapshot after the 15 December sync, 85 cards would have shown
+  a withheld draft: 59 ordinary published cards (do's, don'ts and puja items marked `pending_source`) and 26 series pages, among them the
+  nine held Ganeshotsav days, whose withheld rituals, do's, don'ts and puja items were shown. The sync widened it: it made 76 more cards
+  published, so 111 cards could show their drafts (by running the screen's logic on the snapshot and by render tests on Node, not on a
+  device). The fix makes `resolveListContent` a single call to `resolveFestivalList` and lets a series day fall through to its own rituals;
+  the screen shrank by 7 lines, and its size ceiling went down with it. Guard: `__component_tests__/festival-detail-withheld-lists.test.tsx`
+  renders the real screen, a fixture card in each situation and then every card in the snapshot that holds a withheld list, in English and
+  Hindi, and also checks every reviewed list still appears. Proven red against the old screen (175 of 188 fail) and against three breaks
+  of the fix. Sweep: the vrat builder, the Sacred Days card and the Kumbh pages already read through the gate. Still ungated and left alone,
+  each a title or a toggle, not drafted prose: the series group's name (`seriesName` in the screen), the Hindi/Punjabi toggle's presence
+  check, and the card name fallback in `lib/vrat-data.ts` (`festival.name.value.en`). A card's lists written into the screen itself for
+  Pitru Paksha and Navratri (hand-written do's, don'ts and puja items in three languages) are separate content with no review record here.
+  Not verified on a device, in light and dark mode, with large text, or on Android; a live story from the server has its own text and
+  was not part of this.

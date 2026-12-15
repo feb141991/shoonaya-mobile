@@ -337,23 +337,16 @@ export default function FestivalDetailScreen() {
 
   const publishable = Boolean(liveStory) || Boolean(seriesChild) || (festival ? isFestivalPublishable(festival) : false);
 
-  const resolveListContent = (field: any): string[] => {
-    if (!field) return [];
-    const canonical = resolveFestivalList(field, resolvedLang);
-    if (canonical.length > 0) return canonical;
-    if (publishable && field.value) {
-      if (resolvedLang === 'hi' && Array.isArray(field.value.hi) && field.value.hi.length > 0) return field.value.hi;
-      if (Array.isArray(field.value.en) && field.value.en.length > 0) return field.value.en;
-    }
-    return [];
-  };
+  // A list that is withheld or pending resolves to [] — a published page never falls back to its raw draft (AGENTS.md sections 3 and 48).
+  const resolveListContent = (field: any): string[] => resolveFestivalList(field, resolvedLang);
 
   const seriesChildRituals = resolveLocalizedList(seriesChild?.rituals,
     resolvedLang as SupportedLanguage, editorialContext);
 
+  const festivalRituals = festival ? resolveListContent(festival.rituals) : [];
   const rituals = (liveTranslation?.rituals && liveTranslation.rituals.length > 0)
     ? liveTranslation.rituals
-    : (festival ? resolveListContent(festival.rituals) : seriesChildRituals);
+    : (festivalRituals.length > 0 ? festivalRituals : seriesChildRituals);
 
   const isPitruSlug = slug === 'pitru-paksha' || slug.startsWith('pitru-paksha-') || slug === 'mahalaya-amavasya';
 
