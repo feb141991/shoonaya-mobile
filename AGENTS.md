@@ -898,3 +898,22 @@ Rules:
 - Origin: 2026-12-08. Ten Hindu choices quietly meant two methods, and six of them meant none (backend `AGENTS.md`, "A Sampradaya Choice
   Always Resolves to a Date Method"). Guard: `__tests__/sampradaya-date-method.test.ts` (4 mutations proven red). Not verified on a device,
   in dark mode or with large text.
+
+### 48. A Mantra Verse Has Its Own Gate, and a Snapshot Sync Must Check It
+- A festival mantra's Sanskrit and transliteration are shown only through `resolveFestivalMantraVerse`
+  (`lib/festival-content-helpers.ts`), which gates them on the mantra's own translation field. Never read `festival.mantra.sanskrit` or
+  `.transliteration` directly. Reviewing a card's prose does not review its verse.
+- Regenerating `lib/festival-content.generated.ts` can make many cards publishable at once, and a publishable card shows whatever the
+  screen reads from it. Before a snapshot sync, confirm the branch holds the gate and that `__tests__/festival-batch1.test.ts` names every
+  reviewed card and field. `__tests__/festival-mantra-verse-gate.test.ts` runs the vrat builder over every published card and fails if one
+  shows its withheld verse.
+- Origin: 2026-12-15, syncing the snapshot with the 15 December card texts (111 publishable cards, 75 of them new). The gate existed only on
+  a local branch (`claude/goofy-hawking-81f3a2`, first written 2026-11-15 as 93df356 with a label for reviewed-but-unsourced text), so a sync
+  made on `main` would have put 75 more cards on screen with their unreviewed verses (by code reading, not on a device). The gate alone was
+  re-applied here; the unsourced-text label and its source-grepping tests were left out, because no card in the snapshot is
+  reviewed-without-sources today and `main` now forbids new tests that grep source. The label and the screen's size ceiling need their own
+  change when such a card exists.
+- Not fixed, found in the same read: `app/festival/[slug].tsx` `resolveListContent` falls back to `field.value` whenever the festival has a
+  series child, even when the field is withheld, so a series-child card (Diwali, Dhanteras, Ganesh Chaturthi and the others) can show its old
+  unreviewed do's, don'ts and puja drafts for the fields the approval did not cover. It predates this sync and is by code reading only;
+  fix it as its own change with a test. Not verified on a device, in light and dark mode, with large text, or in Hindi.

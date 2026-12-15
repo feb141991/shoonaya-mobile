@@ -26,7 +26,7 @@ import {
   resolveFestivalText,
   resolveFestivalList,
   isFestivalPublishable,
-  resolveFestivalShareHeadline,
+  resolveFestivalShareHeadline, resolveFestivalMantraVerse,
 } from '@/lib/festival-content-helpers';
 import type { ClientObservanceResult } from '@/lib/calendar-contract';
 import { spiritualDate } from '@/lib/spiritualDate';
@@ -428,7 +428,7 @@ export default function FestivalDetailScreen() {
   const pujaItems = (festival && resolveListContent(festival.pujaItems).length > 0)
     ? resolveListContent(festival.pujaItems)
     : (isPitruSlug ? pitruPujaItems : (navratriItems || []));
-  const mantraText = liveTranslation?.verse?.original || festival?.mantra?.sanskrit || (isPitruSlug ? pitruMantraSanskrit : (navratriMantra ? navratriMantra.sanskrit : ''));
+  const mantraText = liveTranslation?.verse?.original || resolveFestivalMantraVerse(festival?.mantra).sanskrit || (isPitruSlug ? pitruMantraSanskrit : (navratriMantra ? navratriMantra.sanskrit : ''));
   const mantraTranslation = liveTranslation?.verse?.translation || (festival?.mantra ? resolveFestivalText(festival.mantra.translation, resolvedLang) : (isPitruSlug ? pitruMantraTranslation : (navratriMantra ? navratriMantra.translation : '')));
 
   const traditionKey = festival?.tradition || liveStory?.tradition || seriesContext?.tradition || '';
@@ -1046,7 +1046,7 @@ export default function FestivalDetailScreen() {
                 </Text>
               ) : null}
 
-              {festival?.mantra?.transliteration ? (
+              {resolveFestivalMantraVerse(festival?.mantra).transliteration ? (
                 <Text
                   style={{
                     fontFamily: FONTS.sans,
@@ -1058,7 +1058,7 @@ export default function FestivalDetailScreen() {
                     marginBottom: 8,
                   }}
                 >
-                  {festival.mantra.transliteration}
+                  {resolveFestivalMantraVerse(festival?.mantra).transliteration}
                 </Text>
               ) : null}
 
@@ -1206,7 +1206,7 @@ export default function FestivalDetailScreen() {
               layout: 'sacredText',
               headlineValue: resolveFestivalShareHeadline({
                 publishable,
-                mantraText: mantraText || festival?.mantra?.sanskrit,
+                mantraText,
                 mantraTranslation,
                 tagline,
               }),

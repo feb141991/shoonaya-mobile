@@ -33,6 +33,28 @@ export function isFestivalPublishable(festival: {
   return isEditorialFieldDisplayable(festival.significance) && isEditorialFieldDisplayable(festival.rituals);
 }
 
+/**
+ * A mantra verse (Sanskrit and transliteration) is shown only when its own
+ * editorial field is displayable. The verse carries no status of its own; the
+ * mantra's translation field is the only review record it has. Reviewing a
+ * card's prose does not review its verse (AGENTS.md section 48).
+ */
+export function resolveFestivalMantraVerse(
+  mantra:
+    | {
+        sanskrit: string;
+        transliteration: string;
+        translation: LocalizedEditorialField<{ en: string; hi?: string; pa?: string }>;
+      }
+    | null
+    | undefined,
+): { sanskrit: string; transliteration: string } {
+  if (!mantra || !isEditorialFieldDisplayable(mantra.translation)) {
+    return { sanskrit: '', transliteration: '' };
+  }
+  return { sanskrit: mantra.sanskrit, transliteration: mantra.transliteration };
+}
+
 /** Raw mantra drafts must never bypass the editorial gate through share-card rendering. */
 export function resolveFestivalShareHeadline(input: {
   publishable: boolean;
