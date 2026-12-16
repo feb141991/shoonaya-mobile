@@ -15,9 +15,10 @@ import type {
   KulRole,
   KulTaskType,
   KulTithi,
+  KulTithiRule,
 } from "@/lib/kul-types";
 
-export type { KulDateSystem, KulEventType, KulMonthSystem, KulPaksha, KulRole, KulTaskType, KulTithi } from "@/lib/kul-types";
+export type { KulDateSystem, KulEventType, KulMonthSystem, KulPaksha, KulRole, KulTaskType, KulTithi, KulTithiRule } from "@/lib/kul-types";
 export { isKulSnapshot } from "@/lib/kulSnapshotContract";
 
 export type KulMember = {
@@ -98,7 +99,7 @@ export type KulEvent = {
   tithi: number | null;
   month_system: KulMonthSystem | null;
   masa_is_adhika: boolean;
-  tithi_resolution: "sunrise";
+  tithi_resolution: KulTithiRule;
   tithi_label: string | null;
   calculation_location: string | null;
   recurring: boolean;

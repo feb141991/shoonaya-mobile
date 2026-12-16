@@ -1,4 +1,4 @@
-import type { KulEventType, KulRole, KulTaskType } from "./kul-types";
+import type { KulEventType, KulRole, KulTaskType, KulTithiRule } from "./kul-types";
 import type {
   KulFamilyMember,
   KulMember,
@@ -22,6 +22,7 @@ const isRole = (value: unknown): value is KulRole => value === "guardian" || val
 const EVENT_TYPES = new Set<KulEventType>(["birthday", "anniversary", "death_anniversary", "puja", "satsang", "custom"]);
 const TASK_TYPES = new Set<KulTaskType>(["read", "recite", "practice", "memorise"]);
 const TRADITIONS = new Set(["hindu", "sikh", "buddhist", "jain", "other"]);
+const TITHI_RULES = new Set<KulTithiRule>(["sunrise", "afternoon"]);
 
 function isNullableNumber(value: unknown): value is number | null {
   return value === null || (typeof value === "number" && Number.isFinite(value));
@@ -117,7 +118,7 @@ export function isKulSnapshot(value: unknown): value is KulSnapshot {
       (raw.date_system !== "gregorian" && raw.date_system !== "tithi") ||
       !isNullableString(raw.description) || !isNullableString(raw.member_id) ||
       typeof raw.recurring !== "boolean" || typeof raw.masa_is_adhika !== "boolean" ||
-      raw.tithi_resolution !== "sunrise" || !isNullableString(raw.tithi_label) ||
+      !TITHI_RULES.has(raw.tithi_resolution as KulTithiRule) || !isNullableString(raw.tithi_label) ||
       !isNullableString(raw.calculation_location)) return false;
     if (raw.date_system === "gregorian") return raw.masa === null && raw.paksha === null && raw.tithi === null && raw.month_system === null && !raw.masa_is_adhika;
     return typeof raw.masa === "number" && Number.isInteger(raw.masa) && raw.masa >= 1 && raw.masa <= 12 &&
