@@ -1,7 +1,7 @@
 // Moved verbatim from app/kul.tsx (file-size split, AGENTS.md section 32). Small form pieces shared by the Kutumb screen; no behaviour change.
 
 import { themeColor, MIN_TOUCH_TARGET, FONTS, SHADOWS, COLORS, TYPE } from "@/lib/constants";
-import { TextInput, Text, View } from "react-native";
+import { TextInput, Text, View, type KeyboardTypeOptions } from "react-native";
 import Feather from "@expo/vector-icons/Feather";
 import { PressableSurface } from "@/components/ui/PressableSurface";
 
@@ -13,6 +13,8 @@ export function Field({
   multiline = false,
   accessibilityLabel,
   maxLength,
+  keyboardType,
+  autoCorrect,
 }: {
   value: string;
   onChangeText: (value: string) => void;
@@ -21,6 +23,8 @@ export function Field({
   multiline?: boolean;
   accessibilityLabel: string;
   maxLength?: number;
+  keyboardType?: KeyboardTypeOptions;
+  autoCorrect?: boolean;
 }) {
   return (
     <TextInput
@@ -30,6 +34,8 @@ export function Field({
       placeholder={placeholder}
       placeholderTextColor={theme.dim}
       maxLength={maxLength}
+      keyboardType={keyboardType}
+      autoCorrect={autoCorrect}
       multiline={multiline}
       textAlignVertical={multiline ? "top" : "center"}
       style={{
@@ -144,11 +150,14 @@ export function SectionHeading({
 
 export function Choice({
   label,
+  accessibilityLabel = label,
   selected,
   onPress,
   theme,
 }: {
   label: string;
+  /** A fuller spoken name, where the short label is shared with another control. */
+  accessibilityLabel?: string;
   selected: boolean;
   onPress: () => void;
   theme: ReturnType<typeof themeColor>;
@@ -156,6 +165,8 @@ export function Choice({
   return (
     <PressableSurface
       accessibilityRole="button"
+      // The tappable layer sits beside the text, not around it, so it needs the name itself.
+      accessibilityLabel={accessibilityLabel}
       accessibilityState={{ selected }}
       onPress={onPress}
       haptic="selection"
