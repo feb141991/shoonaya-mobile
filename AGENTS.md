@@ -987,3 +987,26 @@ Rules:
   refuses the list, text and verse; a story's own text and verse are shown; no hand-written text on a Navratri or Pitru Paksha page;
   the toggles) and the two hand-written cases in `festival-detail-withheld-lists.test.tsx`; eight mutations of the screen and helper
   each proven red. Not verified on a device.
+
+### 50. An Over-the-Air Update Is Built With Its Channel's Profile, and Checked Before Upload
+- Publish with `npm run eas:update -- --channel <channel> --message "<msg>"`, never bare `eas update` and never a hand-run
+  export. `eas update` takes `EXPO_PUBLIC_*` values from the shell and the local `.env` files, or with `--environment` from
+  the EAS server; the `env` blocks in `eas.json` reach it through neither. `scripts/eas-update.ts` (rules in
+  `lib/updatePublish.ts`) bundles into a new temporary folder with the settings of the profile that owns the channel and
+  nothing else, checks every bundle, and uploads only that folder (`--skip-bundler`), so `eas-cli` never bundles.
+- The check refuses a bundle that lacks one of the profile's values or holds another profile's (values of 16 characters or
+  more; shorter ones are ordinary words). A setting the app stops reading is then reported as missing: remove it from
+  `eas.json`. A profile missing a setting that another has, or profiles on one channel that disagree, are refused.
+- The bundler cache is always cleared: its key does not include setting values, so a bundle exported with a new value still
+  held the previous one (reproduced 2026-12-17).
+- Only `--channel`, `--message`, `--platform`, `--rollout-percentage` and a few harmless switches are accepted. `--branch`,
+  `--auto`, `--environment`, `--skip-bundler` and `--input-dir` are refused.
+- A new setting the app reads goes in the `env` of every `eas.json` build profile. In builds, `eas.json` values win over
+  EAS server variables of the same name, so it is the one source for updates too. A variable set only on the server
+  reaches builds but not updates. Do not change server variables without the founder's approval.
+- Origin: 2026-12-17, found while preparing a release. The local `.env` and the server's `production` environment each held
+  a Google web client ID that differs from the `production` profile's, and the server environment has no API address or iOS
+  client ID. A production update published either usual way would have carried other settings than the store build
+  (`app/(auth)/login.tsx` configures Google sign-in with that ID). Not verified: whether sign-in fails with the other ID, and
+  what earlier updates contained. Guard: `__tests__/eas-update-publish.test.ts` (runs the npm script against stand-ins for
+  `expo` and `eas`; 17 breaks each proven red). No update has been uploaded by this script yet.

@@ -101,7 +101,7 @@
     "eas:android:store": "npm run prebuild:release && eas build --platform android --profile production",
     "eas:ios:simulator": "npm run prebuild:verify && eas build --platform ios --profile development-simulator",
     "eas:ios:store": "npm run prebuild:release && eas build --platform ios --profile production",
-    "eas:update": "npm run prebuild:release && eas update",
+    "eas:update": "npm run prebuild:release && tsx scripts/eas-update.ts",
     "test:components": "jest",
     "build:solar-scene": "node scripts/solar-scene/build.mjs"
   },
