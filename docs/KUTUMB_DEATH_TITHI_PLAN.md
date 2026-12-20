@@ -3,6 +3,11 @@
 16 December 2026. Asked for by Pt. Prince Sharma, who approved building Step 1 the same day ("Yes, build it"). Step 1 is
 being built in the Kutumb build session; Steps 2 and 3 are not approved.
 
+**Update, 20 December 2026.** Pt. Prince Sharma approved Steps 2 and 3 on 17 December. Both are built, not released, and
+not checked on a phone. The reminder uses the existing family remembrance setting. A guardian can change the day, which
+needs one database column (backend `20261220090000`, not applied). The three open points under "Still to read" were read:
+backend `docs/content-reviews/pitru-paksha-family-day-2026-12-17.md`. Not pandit-checked.
+
 ## The idea
 
 When a family adds a yearly death anniversary in Kutumb, they must already know the tithi. This adds a helper:

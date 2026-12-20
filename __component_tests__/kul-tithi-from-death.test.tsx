@@ -57,7 +57,7 @@ function Harness({ userId, dateSystem = 'gregorian' }: { userId: string; dateSys
     eventMonthSystem, setEventMonthSystem, eventMasaIsAdhika, setEventMasaIsAdhika,
     editingEventId: null, setEditingEventId: noop, currentUserId: userId, memberNameById: new Map(),
     deceasedFamilyMembers: [], familyMemberById: new Map(), upcomingEvents: [], pendingTasks: [],
-    handleAddEvent: async () => {}, beginEditEvent: noop, removeFamilyEvent: noop, manageKulMember: noop,
+    handleAddEvent: async () => {}, beginEditEvent: noop, removeFamilyEvent: noop, savePitruDay: async () => true, manageKulMember: noop,
   };
   return <KulHomeSection {...props} />;
 }

@@ -105,6 +105,20 @@ export type KulEvent = {
   recurring: boolean;
   description: string | null;
   member_id: string | null;
+  /** The family's day in Pitru Paksha, on a lunar death anniversary, for a Hindu or unset profile. */
+  pitru_paksha?: KulPitruPakshaDay;
+};
+export type KulPitruPakshaDay = {
+  date: string;
+  /** 0 Purnima, 1 to 14 Pratipada to Chaturdashi of the dark fortnight, 15 Sarva Pitru Amavasya. */
+  day: number;
+  label: string;
+  /** Why this day: a code the server owns. An unknown one shows no note. */
+  reason: string;
+  book_day: number;
+  book_label: string;
+  chosen_day: number | null;
+  provisional: boolean;
 };
 
 export type KulTirthaItem = {
@@ -300,6 +314,10 @@ export function saveKulEvent(userId: string, input: KulEventInput, eventId?: str
     method: eventId ? "PATCH" : "POST",
     body: JSON.stringify({ ...input, ...(eventId ? { eventId } : {}) }),
   });
+}
+/** `null` goes back to the day the book gives. */
+export function saveKulPitruDay(userId: string, eventId: string, day: number | null) {
+  return requestJson<{ success: true }>("/api/native/kul/events/pitru-day", userId, { method: "PATCH", body: JSON.stringify({ eventId, day }) });
 }
 export function deleteKulEvent(userId: string, eventId: string) {
   return requestJson<{ success: true }>("/api/native/kul/events", userId, { method: "DELETE", body: JSON.stringify({ eventId }) });

@@ -10,6 +10,7 @@ import Feather from "@expo/vector-icons/Feather";
 import { DatePickerField } from "@/components/ui/DatePickerField";
 import { TaskRow } from "@/components/kul/KulRows";
 import { KulTithiFromDeathSheet } from "@/components/kul/KulTithiFromDeathSheet";
+import { KulPitruDay, type KulPitruDayProps } from "@/components/kul/KulPitruDay";
 import {
   getKulTaskHref,
   type KulSnapshot,
@@ -77,6 +78,7 @@ export interface KulHomeSectionProps {
   handleAddEvent: () => Promise<void>;
   beginEditEvent: (event: KulEvent) => void;
   removeFamilyEvent: (event: KulEvent) => void;
+  savePitruDay: KulPitruDayProps["onSave"];
   manageKulMember: (member: KulSnapshot["members"][number]) => void;
 }
 
@@ -125,6 +127,7 @@ export function KulHomeSection({
   handleAddEvent,
   beginEditEvent,
   removeFamilyEvent,
+  savePitruDay,
   manageKulMember,
 }: KulHomeSectionProps) {
   // Who opened the tithi helper: another account signing in closes it.
@@ -437,6 +440,7 @@ export function KulHomeSection({
                     {TITHI_RULE_NOTES[event.tithi_resolution]}
                   </Text>
                 ) : null}
+                <KulPitruDay event={event} canChange={snapshot.role === "guardian"} theme={theme} isDark={isDark} onSave={savePitruDay} />
               </View>
               {snapshot.role === "guardian" ? <View style={{ flexDirection: "row", gap: 4 }}>
                 <PressableSurface accessibilityLabel={`Edit ${event.title}`} onPress={() => beginEditEvent(event)} style={{ minHeight: MIN_TOUCH_TARGET, width: MIN_TOUCH_TARGET, alignItems: "center", justifyContent: "center" }}><Feather name="edit-2" size={15} color={theme.dim} /></PressableSurface>

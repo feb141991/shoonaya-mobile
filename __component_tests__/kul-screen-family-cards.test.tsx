@@ -71,6 +71,7 @@ const mockSearchKulTirtha = jest.fn(async (..._args: unknown[]) => [mockPlace]);
 const mockAddWish = jest.fn(async (..._args: unknown[]) => ({ ...mockWish, id: 'w2', placeId: 'place-kashi', name: 'Kashi Vishwanath' }));
 const mockUpdateWish = jest.fn(async (..._args: unknown[]) => ({ ...mockWish, status: 'visited' as const, visitedAt: '2026-11-17' }));
 const mockLeave = jest.fn(async (..._args: unknown[]) => undefined);
+const mockSavePitruDay = jest.fn(async (..._args: unknown[]) => ({ success: true }));
 
 jest.mock('@/lib/kul', () => {
   const overrides: Record<string, unknown> = {
@@ -80,6 +81,7 @@ jest.mock('@/lib/kul', () => {
     addExistingKulTirthaWish: (...args: unknown[]) => mockAddWish(...args),
     updateKulTirthaWish: (...args: unknown[]) => mockUpdateWish(...args),
     leaveOrRemoveKulMember: (...args: unknown[]) => mockLeave(...args),
+    saveKulPitruDay: (...args: unknown[]) => mockSavePitruDay(...args),
   };
   // Every other export the screen imports is a function it never reaches here.
   return new Proxy(overrides, { get: (target, key: string) => (key in target ? target[key] : jest.fn()) });
@@ -99,6 +101,27 @@ describe('the Kutumb screen, signed in as a guardian', () => {
   beforeEach(() => {
     mockParams.section = 'home';
     jest.spyOn(Alert, 'alert').mockImplementation(() => undefined);
+  });
+
+  it('saves a changed Pitru Paksha day for the signed-in guardian', async () => {
+    const events = mockSnapshot.events as unknown[];
+    events.push({
+      id: 'e1', title: 'Dadaji', event_type: 'death_anniversary', event_date: '2027-04-12', resolved_civil_date: '2027-04-12',
+      date_system: 'tithi', masa: 1, paksha: 'shukla', tithi: 6, month_system: 'amanta', masa_is_adhika: false,
+      tithi_resolution: 'afternoon', tithi_label: 'Chaitra Shukla Shashthi', calculation_location: 'Ujjain reference',
+      recurring: true, description: null, member_id: null,
+      pitru_paksha: { date: '2027-09-21', day: 6, label: 'Shashthi of Pitru Paksha', reason: 'same_tithi', book_day: 6, book_label: 'Shashthi of Pitru Paksha', chosen_day: null, provisional: false },
+    });
+    try {
+      await render(<KulScreen />);
+      await fireEvent.press(await screen.findByLabelText('Change Pitru Paksha day for Dadaji'));
+      await fireEvent.press(screen.getByLabelText('Keep it on Navami'));
+      await fireEvent.press(screen.getByLabelText('Save day'));
+      await waitFor(() => expect(mockSavePitruDay).toHaveBeenCalledWith('u1', 'e1', 9));
+      await waitFor(() => expect(screen.queryByLabelText('Save day')).toBeNull());
+    } finally {
+      events.length = 0;
+    }
   });
 
   it('shows Leave Kutumb in the Home section and asks before leaving', async () => {

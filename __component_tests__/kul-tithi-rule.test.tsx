@@ -85,6 +85,7 @@ function props(overrides: Partial<KulHomeSectionProps>): KulHomeSectionProps {
     handleAddEvent: async () => undefined,
     beginEditEvent: noop,
     removeFamilyEvent: noop,
+    savePitruDay: async () => true,
     manageKulMember: noop,
     ...overrides,
   };

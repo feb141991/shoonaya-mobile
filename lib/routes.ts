@@ -113,9 +113,9 @@ export function resolveNativeRoute(path: string, fallback: Href = '/(tabs)/paths
   if (pathname.startsWith('/nitya-plans')) return '/nitya-plans' as Href;
   if (pathname.startsWith('/sankalpa')) return '/sankalpa';
   if (pathname === '/mandali') return path as Href;
-  // Annual KUL family-remembrance notifications target this exact route with
-  // `?section=family`; preserve its query so the hub opens the family dates
-  // section instead of falling back to the notification inbox.
+  // KUL family-remembrance notifications target this route with `?section=home`,
+  // where the family dates are; preserve the query so the hub opens that section
+  // instead of falling back to the notification inbox.
   if (pathname === '/kul') return path as Href;
   // The family-invitation screen exists (app/kul/join.tsx). /kul/sanskara has no screen of its own; the sanskara
   // reminders belong to the Kul hub, so it lands there rather than in the inbox.
