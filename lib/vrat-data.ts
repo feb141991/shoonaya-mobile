@@ -1,6 +1,6 @@
 import { EKADASHI_FASTING_GUIDANCE, SIKH_FASTING_GUIDANCE, UPOSATHA_FASTING_GUIDANCE } from './vrat-fasting-guidance';
 import { FESTIVAL_CONTENT_BY_SLUG, type FestivalContent } from './festival-content.generated';
-import { resolveFestivalText, resolveFestivalList, isFestivalPublishable } from './festival-content-helpers';
+import { resolveFestivalText, resolveFestivalList, isFestivalPublishable, resolveFestivalMantraVerse } from './festival-content-helpers';
 
 import type { VratData } from './vrat-types';
 export type { FastingType, VratData } from './vrat-types';
@@ -1052,7 +1052,7 @@ function buildVratDataFromFestival(festival: FestivalContent): VratData {
   const pujaItemsEn = resolveFestivalList(festival.pujaItems, 'en');
   const pujaItemsHi = resolveFestivalList(festival.pujaItems, 'hi');
 
-  const mantraText = festival.mantra && isFestivalPublishable(festival) ? festival.mantra.sanskrit : '';
+  const mantraText = isFestivalPublishable(festival) ? resolveFestivalMantraVerse(festival.mantra).sanskrit : '';
 
   return {
     id: festival.definitionKey,

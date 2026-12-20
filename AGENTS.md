@@ -898,3 +898,115 @@ Rules:
 - Origin: 2026-12-08. Ten Hindu choices quietly meant two methods, and six of them meant none (backend `AGENTS.md`, "A Sampradaya Choice
   Always Resolves to a Date Method"). Guard: `__tests__/sampradaya-date-method.test.ts` (4 mutations proven red). Not verified on a device,
   in dark mode or with large text.
+
+### 48. A Mantra Verse Has Its Own Gate, and a Snapshot Sync Must Check It
+- A festival mantra's Sanskrit and transliteration are shown only through `resolveFestivalMantraVerse`
+  (`lib/festival-content-helpers.ts`), which gates them on the mantra's own translation field. Never read `festival.mantra.sanskrit` or
+  `.transliteration` directly. Reviewing a card's prose does not review its verse.
+- Regenerating `lib/festival-content.generated.ts` can make many cards publishable at once, and a publishable card shows whatever the
+  screen reads from it. Before a snapshot sync, confirm the branch holds the gate and that `__tests__/festival-batch1.test.ts` names every
+  reviewed card and field. `__tests__/festival-mantra-verse-gate.test.ts` runs the vrat builder over every published card and fails if one
+  shows its withheld verse.
+- Origin: 2026-12-15, syncing the snapshot with the 15 December card texts (111 publishable cards, 75 of them new). The gate existed only on
+  a local branch (`claude/goofy-hawking-81f3a2`, first written 2026-11-15 as 93df356 with a label for reviewed-but-unsourced text), so a sync
+  made on `main` would have put 75 more cards on screen with their unreviewed verses (by code reading, not on a device). The gate alone was
+  re-applied here; the unsourced-text label and its source-grepping tests were left out, because no card in the snapshot is
+  reviewed-without-sources today and `main` now forbids new tests that grep source. The label and the screen's size ceiling need their own
+  change when such a card exists.
+- A card's lists (rituals, do's, don'ts, puja items) are the same kind of rule, with its own section: 49. A published page, a series day or
+  a published story never clears a field the card withholds.
+- The verse gate has a screen-level guard: the sweep in `__component_tests__/festival-unapproved-content.test.tsx` renders every card's page
+  and fails if a withheld mantra's Sanskrit or transliteration appears (the helper and the vrat builder are covered by
+  `__tests__/festival-mantra-verse-gate.test.ts`). The first version of this section said the screen wiring was verified by reading code
+  only; it is now rendered.
+
+### 49. A Withheld List Is Never Read Around the Editorial Gate
+- Festival and series text reaches a screen only through the gate helpers (`resolveFestivalText`/`resolveFestivalList`,
+  `resolveLocalizedText`/`resolveLocalizedList`, `melaText`/`melaList`). Never read `field.value` to render it. Approval is per
+  field: a page with approved significance and rituals (`publishable`), a series day or a published story approves nothing else.
+- A published story can carry a copy of a withheld list, and a story takes priority on screen. When any line of a story's
+  list, in any language, repeats a line the card has not cleared, that story list is not used (`repeatsWithheldList`). The
+  story's own approval does not clear the card's record.
+- A withheld card list shows the approved series list if there is one, otherwise nothing. Hand-written app text (the Pitru Paksha
+  block in `app/festival/[slug].tsx`, `lib/navratri-content.ts`) never fills a page that has a festival card.
+- The card's mantra verse was open here until 2026-12-16 and is closed by section 48 (the festival screen and the Vrat builder). The
+  hand-written Pitru Paksha and Navratri text, a story's copies of other withheld fields and Chhath's region scoping are dealt with
+  in the "Closed 2026-12-16 (second change)" bullets at the end of this section.
+- Published stories, as read from production on 2026-12-14: 31 published, each marked approved in the story table, with notes
+  "Manually verified by admin", "bulk approval" or, on 5, "Council verified". Re-read on 2026-12-16 (see the second change below).
+- Why this rule exists: on 2026-12-14 the festival screen was found returning the raw value of a withheld list whenever the page was
+  a series day, had a published story or was partly approved (added in `d556e1c`, 2026-09-16): 37 pages rendered 136 withheld lists,
+  including Jain and Sikh lists the founder had deliberately withheld. Found by reading code, not reported from a device. Guard:
+  `__component_tests__/festival-unapproved-content.test.tsx` renders every festival page, plus pages with a published story, and
+  fails on any withheld card list (eight breaks each proven red, including restoring the old screen).
+- The first version of this fix passed its tests and was still wrong: the tests mocked "no story", and the simulator showed
+  `paryushana-day-2` with all four withheld lines, from its published story. A content test must include every source the screen
+  reads, and the screen is checked against real data. iOS Simulator, guest, 2026-12-14: that page now shows the approved series
+  rituals. Android, dark mode, large text and the other pages were not checked on a device.
+- Merged 2026-12-16 from two fixes of this one defect. The first was written on 2026-12-14 in a separate session (worktree
+  `distracted-perlman-b63f5d`, never committed there): the screen, `repeatsWithheldList` and `festival-unapproved-content.test.tsx`. The
+  second was written on 2026-12-16 on `festival-card-sync` and fixed card lists only, with a test that mocked "no story"; it was dropped
+  in favour of the first, whose story handling it lacked, and its fixture tests were kept in `festival-detail-withheld-lists.test.tsx`
+  (fixtures for each situation, hand-written Navratri and Pitru text, and every reviewed list still appearing).
+- The 15 December card sync made 76 more cards published, so a withheld list that was already reachable became reachable on many more
+  pages: run over the post-sync snapshot, 85 cards would have shown a withheld draft before the fix (59 ordinary published cards and 26
+  series pages, among them the nine held Ganeshotsav days). By running the screen's logic and rendering it on Node, not on a device.
+- A test about one page is a test about that page's data. The sync approved lists for `diwali`, `paryushana-day-2`, `mahalaya-amavasya` and
+  both Navratri pages, which made nine of the first fix's tests fail for the right reason. They now read each card's own status
+  from the data, and the story tests find a page that still has a withheld card and approved series rituals (today the held Ganeshotsav
+  days) instead of naming one. When the held cards are approved, the story tests move to the next such page, or fail loudly if none is left.
+- Still ungated and left alone, each a title or a toggle rather than drafted prose: the series group's name (`seriesName` in the screen), the
+  Hindi and Punjabi toggle's presence check, and the card name fallback in `lib/vrat-data.ts` (`festival.name.value.en`).
+- Closed 2026-12-16 (second change, after the merge above). A story that repeats, word for word and in any one of its languages,
+  what the card has not cleared is not used for that field: significance, tagline and the verse (its Sanskrit, transliteration or
+  translation) as well as lists (`repeatsWithheldText`, `repeatsWithheldVerse` in `lib/festival-content-helpers.ts`, wired in the
+  screen as `storySignificance`, `storyTagline`, `storyVerse`). A story's own text is still shown. Sweep of production on 2026-12-16
+  (read only; normalised text compared by hash with what the cards still withhold): of the 31 published stories, 27 repeat a
+  withheld mantra verse; nine (the Ganeshotsav days 2 to 10) also repeat the withheld significance and ritual list; ten repeat a
+  withheld tagline (those nine and Guru Nanak Gurpurab); four repeat nothing (`aja-ekadashi`, `ekadashi`, `parivartini-ekadashi`,
+  `dussehra`). The 12-14 count of 23 copied ritual lists fell to nine because the 15 December sync approved the other cards' lists.
+- What a story's "approval" is, read from production on 2026-12-16: 30 of the 31 are `legacy_curated` (`curated-json-v1`) and were
+  approved by the shared `admin` login in batches (15 and 16 September, 22 September, 14 October); none records a named reviewer, a
+  source or a `reviewRef`, and the five noted "Council verified and published for Ganeshotsav parity" carry no council reference.
+  Only `dussehra` was approved by a named person (21 October). So no story's approval is treated as council review of anything a card
+  withholds. Still the founder's decision, and a production write that app code cannot do for installed versions: whether to
+  unpublish or correct those story rows. Nothing was changed in the database.
+- Closed 2026-12-16: hand-written Pitru Paksha and Navratri lists and mantras are shown on no page (section 3: no review record, and
+  `lib/navratri-content.ts` says so in its own header). The Pitru block is deleted from the screen (a verbatim copy is kept in a
+  private review sheet outside this repository, since it is public); `lib/navratri-content.ts` and its test stay but the screen no
+  longer uses them. Those pages keep their reviewed series significance and rituals. Reviewed text comes back through the card data,
+  not through the screen. The Hindi and Punjabi toggles no longer treat a Navratri page as having its own text: `sharad-navratri` and
+  `chaitra-navratri` now offer English only, because their reviewed content has no Hindi or Punjabi. 35 pages lost the extra lists
+  (21 Navratri pages without a card, Sharad and Chaitra, and 14 Pitru Paksha pages, counted from the generated content on 2026-12-16);
+  this was a choice made by the engineer on the founder's standing rule, not a reviewed decision, and is undone by reverting one commit.
+- Determined 2026-12-16, not a defect: Chhath series text is approved for Bihar, Jharkhand, Eastern Uttar Pradesh and Nepal Terai
+  only. A profile holds no region of that kind (its calendar profiles are conventions such as North Indian or Gujarati, and a city is
+  not a region). Mapping either to those regions would be a new tradition-and-region claim (section 3), so the screen passes none and
+  those four pages show no lists. Closing it takes a region the person states, which is a product decision, not a code change.
+- Guard for the second change: the new cases in `__component_tests__/festival-unapproved-content.test.tsx` (a copy in another language
+  refuses the list, text and verse; a story's own text and verse are shown; no hand-written text on a Navratri or Pitru Paksha page;
+  the toggles) and the two hand-written cases in `festival-detail-withheld-lists.test.tsx`; eight mutations of the screen and helper
+  each proven red. Not verified on a device.
+
+### 50. An Over-the-Air Update Is Built With Its Channel's Profile, and Checked Before Upload
+- Publish with `npm run eas:update -- --channel <channel> --message "<msg>"`, never bare `eas update` and never a hand-run
+  export. `eas update` takes `EXPO_PUBLIC_*` values from the shell and the local `.env` files, or with `--environment` from
+  the EAS server; the `env` blocks in `eas.json` reach it through neither. `scripts/eas-update.ts` (rules in
+  `lib/updatePublish.ts`) bundles into a new temporary folder with the settings of the profile that owns the channel and
+  nothing else, checks every bundle, and uploads only that folder (`--skip-bundler`), so `eas-cli` never bundles.
+- The check refuses a bundle that lacks one of the profile's values or holds another profile's (values of 16 characters or
+  more; shorter ones are ordinary words). A setting the app stops reading is then reported as missing: remove it from
+  `eas.json`. A profile missing a setting that another has, or profiles on one channel that disagree, are refused.
+- The bundler cache is always cleared: its key does not include setting values, so a bundle exported with a new value still
+  held the previous one (reproduced 2026-12-17).
+- Only `--channel`, `--message`, `--platform`, `--rollout-percentage` and a few harmless switches are accepted. `--branch`,
+  `--auto`, `--environment`, `--skip-bundler` and `--input-dir` are refused.
+- A new setting the app reads goes in the `env` of every `eas.json` build profile. In builds, `eas.json` values win over
+  EAS server variables of the same name, so it is the one source for updates too. A variable set only on the server
+  reaches builds but not updates. Do not change server variables without the founder's approval.
+- Origin: 2026-12-17, found while preparing a release. The local `.env` and the server's `production` environment each held
+  a Google web client ID that differs from the `production` profile's, and the server environment has no API address or iOS
+  client ID. A production update published either usual way would have carried other settings than the store build
+  (`app/(auth)/login.tsx` configures Google sign-in with that ID). Not verified: whether sign-in fails with the other ID, and
+  what earlier updates contained. Guard: `__tests__/eas-update-publish.test.ts` (runs the npm script against stand-ins for
+  `expo` and `eas`; 17 breaks each proven red). No update has been uploaded by this script yet.

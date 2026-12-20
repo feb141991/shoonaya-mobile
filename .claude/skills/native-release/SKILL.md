@@ -51,6 +51,12 @@ It fails if backend migrations are uncommitted and runs the backend's `verify:mi
 Never run bare `eas update` or `eas build`: the npm scripts run the gates first. Builds can sit in the EAS queue for
 hours; a gate failure locally costs seconds.
 
+Bare `eas update` also builds with the wrong settings (this machine's `.env`, or the EAS server's with `--environment`).
+`npm run eas:update` bundles with the `eas.json` profile that owns the channel, checks what the bundles hold, and uploads
+only that (AGENTS.md section 50). Do not add `--environment`, `--skip-bundler` or `--input-dir`: it refuses them, and
+there is no need to export by hand. Before reporting a publish, quote its `Checked:` line. If it says
+`Nothing was published`, report the reason; do not work around it.
+
 ## 4. Device verification
 
 - Android: `./scripts/android-smoke-checklist.sh` (or `SHOONAYA_SKIP_BUILD=1 ...` to reuse the APK); evidence lands

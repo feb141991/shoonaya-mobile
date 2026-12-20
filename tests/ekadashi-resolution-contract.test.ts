@@ -69,8 +69,9 @@ describe('Ekadashi Cross-Catalog Contract & Editorial Gating', () => {
     assert.ok(rama.practice.length > 20, 'Approved practice must be unwithheld');
     assert.ok(rama.mantra.length > 5, 'Approved mantra must be unwithheld');
 
-    // Pending source festival in catalog remains withheld
-    const pendingFestival = lookupVratData('dhanteras');
+    // A festival whose text is still withheld remains withheld. Shani Jayanti is one of the six 15 December texts held for
+    // lack of a book; Dhanteras was used here until its text was approved and placed that day.
+    const pendingFestival = lookupVratData('shani-jayanti');
     assert.ok(pendingFestival);
     assert.equal(pendingFestival.underReview, true, 'Expected underReview: true when fields are pending_source');
     assert.equal(pendingFestival.significance, '', 'Unapproved significance must be withheld (empty)');
