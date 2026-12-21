@@ -26,9 +26,9 @@ type PostReactionButtonProps = {
   showCount?: boolean;
 };
 
-// Same Facebook reaction-picker mechanism as FilterPicker (tap reveals a
-// small anchored popup of colored options) applied to post reactions
-// instead of the single upvote heart. Tapping the already-active reaction
+// The Facebook reaction-picker mechanism (tap reveals a small anchored popup
+// of colored options), applied to post reactions instead of the single upvote
+// heart. Tapping the already-active reaction
 // removes it; tapping a different one switches. No literal "dislike" --
 // deliberately a devotional set (pranam/love/insightful), not a general
 // social reaction bar.
@@ -64,7 +64,7 @@ export function PostReactionButton({ reaction, count, onSelect, onRemove, onView
 
   return (
     <>
-      {/* Unlike FilterPicker (a column-context trigger, where the default
+      {/* Unlike a column-context trigger (where the default
           alignSelf:'flex-start'-on-PressableSurface fix is enough), this
           trigger sits in a row alongside the Comment button. A row's
           non-flex children size to content, so PressableSurface's internal
