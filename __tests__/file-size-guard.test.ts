@@ -71,7 +71,7 @@ const OVER_LIMIT_CEILINGS: Record<string, number> = {
   'app/(tabs)/japa.tsx': 984,
   'lib/vrat-data.ts': 1149,
   'app/quiz.tsx': 1147,
-  'app/panchang.tsx': 1100,
+  'app/panchang.tsx': 1063,
   'app/vrat/[slug].tsx': 1007,
   'app/name-story.tsx': 952,
   'app/nitya-plans.tsx': 936,

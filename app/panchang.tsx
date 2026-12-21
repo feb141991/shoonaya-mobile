@@ -20,6 +20,7 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { useFallbackBackHandler } from '@/components/ui/BackButton';
 import { RitualWindowNote } from '@/components/calendar/RitualWindowNote';
+import { PakshaBanner } from '@/components/panchang/PakshaBanner';
 import { WhyTodayModal, type WhyTodayObservance } from '@/components/calendar/WhyTodayModal';
 import { CalendarDatePicker } from '@/components/ui/CalendarDatePicker';
 import { formatLocalDateOnly, parseDateOnly } from '@/lib/dateOnly';
@@ -782,27 +783,7 @@ export default function PanchangScreen() {
           </ScrollView>
         </View>
 
-        {/* Paksha banner */}
-        <View
-          style={{
-            borderRadius: 18, paddingHorizontal: 16, paddingVertical: 13, flexDirection: 'row', alignItems: 'center', gap: 12,
-            backgroundColor: `${tradMeta.accent}CC`, borderWidth: 1, borderColor: OVERLAYS.white[0.12],
-          }}
-        >
-          <Text style={{ fontSize: 22 }}>🪔</Text>
-          <View style={{ flex: 1 }}>
-            <Text style={{ color: COLORS.onMediaWhite, fontFamily: FONTS.sansSemiBold, fontSize: 14 }}>
-              {panchang.paksha} Paksha · {panchang.masaName}
-            </Text>
-            <Text style={{ color: OVERLAYS.white[0.65], fontFamily: FONTS.sans, fontSize: 11, marginTop: 2 }}>
-              {panchang.vara} · {panchang.samvatYear} {panchang.samvatName}
-            </Text>
-          </View>
-          <View style={{ alignItems: 'flex-end' }}>
-            <Text style={{ color: OVERLAYS.white[0.85], fontSize: 12, fontFamily: FONTS.sansSemiBold }}>{panchang.sunrise}</Text>
-            <Text style={{ color: OVERLAYS.white[0.45], fontFamily: FONTS.sans, fontSize: 10 }}>sunrise</Text>
-          </View>
-        </View>
+        <PakshaBanner date={selectedDate} tradition={profileState.tradition} panchang={panchang} accent={tradMeta.accent} />
 
         {isRealToday(selectedDate) ? (
           viewedToday ? (

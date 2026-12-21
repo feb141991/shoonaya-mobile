@@ -1010,3 +1010,17 @@ Rules:
   (`app/(auth)/login.tsx` configures Google sign-in with that ID). Not verified: whether sign-in fails with the other ID, and
   what earlier updates contained. Guard: `__tests__/eas-update-publish.test.ts` (runs the npm script against stand-ins for
   `expo` and `eas`; 17 breaks each proven red). No update has been uploaded by this script yet.
+
+### 51. The Month a Person Sees Is the Lunar Month, and No Year Name Is Shown Without a Source
+- `PanchangData.masaName` is the Sun's month, not the lunar month: on a Margashirsha day it says Kartika. Show the month with
+  `lunarMonthLabel(instant)` (`lib/lunarMonthLabel.ts`, the same rule as the website), solved for the same instant as the tithi beside
+  it: both names when the amanta and purnimanta calendars differ, nothing when it cannot be solved, and no month for a Sikh profile
+  (Nanakshahi months are not worked out).
+- `PanchangData.samvatName` counts the sixty-year cycle in a way that matches neither the northern nor the southern almanac. Show the
+  era and year ("Vikram Samvat 2083") with no year name until a book settles which count each tradition uses. Do not invent a formula.
+- ESLint (`no-restricted-syntax` in `eslint.config.js`) fails on either field in `app/`, `components/`, `hooks/` or `lib/`.
+- When a value is corrected in one repository, sweep both (section 1), and include routes and text outputs, not only screens.
+- Origin: 2026-12-21. The Panchang screen and the website's city pages printed "Kartika" and "Saumya" through Margashirsha. The website
+  got a correct month helper on 2026-11-26, the app never did, and the city pages added on 2026-12-11 read the old field again; the
+  website's guard read only `.tsx` files, so the text version served to AI tools was missed too. Guard:
+  `__component_tests__/paksha-banner.test.tsx` and the ESLint rule. Not verified on a device.

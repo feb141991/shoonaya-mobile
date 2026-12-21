@@ -47,6 +47,23 @@ module.exports = defineConfig([
     },
   },
   {
+    // PanchangData.masaName is the Sun's month and samvatName counts the sixty-year cycle wrongly, so neither is
+    // read anywhere in the app. Show the month with lib/lunarMonthLabel (AGENTS.md section 51).
+    files: ['app/**/*.{ts,tsx}', 'components/**/*.{ts,tsx}', 'hooks/**/*.{ts,tsx}', 'lib/**/*.{ts,tsx}'],
+    rules: {
+      'no-restricted-syntax': ['error',
+        {
+          selector: 'MemberExpression[property.name=/^(masaName|samvatName)$/]',
+          message: 'Never show these engine fields. Use lunarMonthLabel() for the month (AGENTS.md section 51).',
+        },
+        {
+          selector: 'ObjectPattern > Property[key.name=/^(masaName|samvatName)$/]',
+          message: 'Never show these engine fields. Use lunarMonthLabel() for the month (AGENTS.md section 51).',
+        },
+      ],
+    },
+  },
+  {
     // The TypeScript plugin is only loaded for TypeScript files by Expo's config.
     files: ['**/*.ts', '**/*.tsx'],
     rules: {
