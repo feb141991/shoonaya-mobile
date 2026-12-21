@@ -9,6 +9,8 @@ import { PressableSurface } from "@/components/ui/PressableSurface";
 import Feather from "@expo/vector-icons/Feather";
 import { DatePickerField } from "@/components/ui/DatePickerField";
 import { TaskRow } from "@/components/kul/KulRows";
+import { KulTithiFromDeathSheet } from "@/components/kul/KulTithiFromDeathSheet";
+import { KulPitruDay, type KulPitruDayProps } from "@/components/kul/KulPitruDay";
 import {
   getKulTaskHref,
   type KulSnapshot,
@@ -18,10 +20,18 @@ import {
   type KulEvent,
   type KulFamilyMember,
   type KulTask,
+  type KulTithiRule,
+  type KulDeathTithiCandidate,
 } from "@/lib/kul";
 import { type HubSection } from "@/components/kul/kulHubSections";
 import { useRouter } from "expo-router";
-import { type Dispatch, type SetStateAction } from "react";
+import { useState, type Dispatch, type SetStateAction } from "react";
+
+// How a saved lunar date was found. The server says which rule it used, so an older row never claims the newer one.
+const TITHI_RULE_NOTES: Record<KulTithiRule, string> = {
+  afternoon: "Date set by the afternoon (aparahna) tithi rule",
+  sunrise: "Date set by the tithi at sunrise",
+};
 
 export interface KulHomeSectionProps {
   isDark: boolean;
@@ -68,6 +78,7 @@ export interface KulHomeSectionProps {
   handleAddEvent: () => Promise<void>;
   beginEditEvent: (event: KulEvent) => void;
   removeFamilyEvent: (event: KulEvent) => void;
+  savePitruDay: KulPitruDayProps["onSave"];
   manageKulMember: (member: KulSnapshot["members"][number]) => void;
 }
 
@@ -116,8 +127,21 @@ export function KulHomeSection({
   handleAddEvent,
   beginEditEvent,
   removeFamilyEvent,
+  savePitruDay,
   manageKulMember,
 }: KulHomeSectionProps) {
+  // Who opened the tithi helper: another account signing in closes it.
+  const [tithiHelperOwner, setTithiHelperOwner] = useState<string | null>(null);
+  const applySuggestedTithi = (found: KulDeathTithiCandidate) => {
+    setEventDateSystem("tithi");
+    setEventRecurring(true);
+    setEventMasa(found.masa);
+    setEventPaksha(found.paksha);
+    setEventTithi(found.tithi);
+    setEventMonthSystem(found.monthSystem);
+    setEventMasaIsAdhika(found.masaIsAdhika);
+    setTithiHelperOwner(null);
+  };
   return (
     <>
       <Card
@@ -234,6 +258,26 @@ export function KulHomeSection({
                   </Text>
                 )}
                 <PressableSurface
+                  onPress={() => setTithiHelperOwner(currentUserId)}
+                  accessibilityLabel="Don't know the tithi? Work it out"
+                  style={{ minHeight: MIN_TOUCH_TARGET, flexDirection: "row", alignItems: "center", gap: 7 }}
+                >
+                  <Feather name="help-circle" size={15} color={theme.brand} />
+                  <Text style={{ ...TYPE.caption, color: theme.brand, flex: 1 }}>{"Don't know the tithi? Work it out"}</Text>
+                  <Feather name="chevron-right" size={15} color={theme.brand} />
+                </PressableSurface>
+                {currentUserId ? (
+                  <KulTithiFromDeathSheet
+                    visible={tithiHelperOwner === currentUserId}
+                    userId={currentUserId}
+                    monthSystem={eventDateSystem === "tithi" ? eventMonthSystem : kul.calendarReference.monthSystem}
+                    isDark={isDark}
+                    theme={theme}
+                    onClose={() => setTithiHelperOwner(null)}
+                    onChoose={applySuggestedTithi}
+                  />
+                ) : null}
+                <PressableSurface
                   onPress={() => router.push("/festival/pitru-paksha")}
                   accessibilityLabel="Read Hindu Pitru Paksha remembrance guidance"
                   style={{ minHeight: MIN_TOUCH_TARGET, flexDirection: "row", alignItems: "center", gap: 7 }}
@@ -262,8 +306,8 @@ export function KulHomeSection({
               <View style={{ gap: 8, borderRadius: 15, backgroundColor: theme.cardSoft, padding: 12 }}>
                 <Text style={{ ...TYPE.caption, color: theme.dim }}>
                   {eventType === "death_anniversary"
-                    ? "For a Pitru Paksha remembrance, enter the tithi your family follows. Kutumb resolves its civil date at sunrise for this family calendar; it does not calculate a Shraddha muhurta."
-                    : "The next date is calculated at sunrise using your family calendar reference. Confirm ritual timing with your tradition."}
+                    ? "Enter the lunar month and tithi of the passing. Kutumb works out the civil date for this family calendar and shows which rule it used. It does not calculate a Shraddha muhurta, and the Pitru Paksha shraddha is a separate observance."
+                    : "Kutumb works out the next date from your family calendar reference. Confirm ritual timing with your tradition."}
                 </Text>
                 <Text style={{ ...TYPE.caption, color: theme.dim }}>Lunar month</Text>
                 <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>
@@ -391,6 +435,12 @@ export function KulHomeSection({
                     : ""}
                   {event.calculation_location ? ` · ${event.calculation_location}` : ""}
                 </Text>
+                {date && event.date_system === "tithi" ? (
+                  <Text style={{ ...TYPE.caption, color: theme.dim }}>
+                    {TITHI_RULE_NOTES[event.tithi_resolution]}
+                  </Text>
+                ) : null}
+                <KulPitruDay event={event} canChange={snapshot.role === "guardian"} theme={theme} isDark={isDark} onSave={savePitruDay} />
               </View>
               {snapshot.role === "guardian" ? <View style={{ flexDirection: "row", gap: 4 }}>
                 <PressableSurface accessibilityLabel={`Edit ${event.title}`} onPress={() => beginEditEvent(event)} style={{ minHeight: MIN_TOUCH_TARGET, width: MIN_TOUCH_TARGET, alignItems: "center", justifyContent: "center" }}><Feather name="edit-2" size={15} color={theme.dim} /></PressableSurface>

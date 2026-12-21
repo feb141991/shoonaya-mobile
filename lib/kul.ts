@@ -15,9 +15,10 @@ import type {
   KulRole,
   KulTaskType,
   KulTithi,
+  KulTithiRule,
 } from "@/lib/kul-types";
 
-export type { KulDateSystem, KulEventType, KulMonthSystem, KulPaksha, KulRole, KulTaskType, KulTithi } from "@/lib/kul-types";
+export type { KulDateSystem, KulEventType, KulMonthSystem, KulPaksha, KulRole, KulTaskType, KulTithi, KulTithiRule } from "@/lib/kul-types";
 export { isKulSnapshot } from "@/lib/kulSnapshotContract";
 
 export type KulMember = {
@@ -98,12 +99,26 @@ export type KulEvent = {
   tithi: number | null;
   month_system: KulMonthSystem | null;
   masa_is_adhika: boolean;
-  tithi_resolution: "sunrise";
+  tithi_resolution: KulTithiRule;
   tithi_label: string | null;
   calculation_location: string | null;
   recurring: boolean;
   description: string | null;
   member_id: string | null;
+  /** The family's day in Pitru Paksha, on a lunar death anniversary, for a Hindu or unset profile. */
+  pitru_paksha?: KulPitruPakshaDay;
+};
+export type KulPitruPakshaDay = {
+  date: string;
+  /** 0 Purnima, 1 to 14 Pratipada to Chaturdashi of the dark fortnight, 15 Sarva Pitru Amavasya. */
+  day: number;
+  label: string;
+  /** Why this day: a code the server owns. An unknown one shows no note. */
+  reason: string;
+  book_day: number;
+  book_label: string;
+  chosen_day: number | null;
+  provisional: boolean;
 };
 
 export type KulTirthaItem = {
@@ -170,6 +185,30 @@ function isKulTirthaSearchPayload(value: unknown): value is { places: KulTirthaS
     typeof place.longitude === "number" && Number.isFinite(place.longitude) && place.longitude >= -180 && place.longitude <= 180);
 }
 
+/** One tithi that was running at a time of death: a suggestion for the family to confirm, never saved by itself. */
+export type KulDeathTithiCandidate = {
+  masa: number;
+  paksha: KulPaksha;
+  tithi: number;
+  monthSystem: KulMonthSystem;
+  masaIsAdhika: boolean;
+  /** `YYYY-MM-DD HH:MM` at the place of death. */
+  startsAt: string;
+  endsAt: string;
+  atRecordedTime: boolean;
+};
+
+const LOCAL_STAMP = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/;
+const isWholeBetween = (value: unknown, low: number, high: number) => Number.isInteger(value) && (value as number) >= low && (value as number) <= high;
+
+function isKulDeathTithiPayload(value: unknown): value is { candidates: KulDeathTithiCandidate[] } {
+  if (!isRecord(value) || !Array.isArray(value.candidates) || value.candidates.length === 0) return false;
+  return value.candidates.every((found) => isRecord(found) && isWholeBetween(found.masa, 1, 12) && isWholeBetween(found.tithi, 1, 15) &&
+    (found.paksha === "shukla" || found.paksha === "krishna") && (found.monthSystem === "amanta" || found.monthSystem === "purnimanta") &&
+    typeof found.masaIsAdhika === "boolean" && typeof found.atRecordedTime === "boolean" &&
+    typeof found.startsAt === "string" && LOCAL_STAMP.test(found.startsAt) && typeof found.endsAt === "string" && LOCAL_STAMP.test(found.endsAt));
+}
+
 async function requestJson<T>(
   path: string,
   userId: string,
@@ -189,6 +228,11 @@ async function requestJson<T>(
 export function fetchKulSnapshot(userId: string) {
   return requestJson<KulSnapshot>("/api/native/kul", userId, {},
     (value): value is KulSnapshot => isKulSnapshot(value) && value.userId === userId);
+}
+
+/** The date, time and time zone go in the body, never the address, and neither the app nor the server keeps them. */
+export function fetchDeathTithi(userId: string, input: { date: string; time: string; timeZone: string; monthSystem: KulMonthSystem }) {
+  return requestJson("/api/native/kul/death-tithi", userId, { method: "POST", body: JSON.stringify(input) }, isKulDeathTithiPayload);
 }
 
 export function createKul(userId: string, input: { name: string; emoji: string }) {
@@ -270,6 +314,10 @@ export function saveKulEvent(userId: string, input: KulEventInput, eventId?: str
     method: eventId ? "PATCH" : "POST",
     body: JSON.stringify({ ...input, ...(eventId ? { eventId } : {}) }),
   });
+}
+/** `null` goes back to the day the book gives. */
+export function saveKulPitruDay(userId: string, eventId: string, day: number | null) {
+  return requestJson<{ success: true }>("/api/native/kul/events/pitru-day", userId, { method: "PATCH", body: JSON.stringify({ eventId, day }) });
 }
 export function deleteKulEvent(userId: string, eventId: string) {
   return requestJson<{ success: true }>("/api/native/kul/events", userId, { method: "DELETE", body: JSON.stringify({ eventId }) });

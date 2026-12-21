@@ -397,6 +397,7 @@ export default function KulScreen() {
     openPlaceInTirtha,
     removeFamilyRecord,
     removeFamilyEvent,
+    savePitruDay,
     addSearchResultToYatra,
     setYatraStatus,
     removeYatraPlace,
@@ -636,6 +637,7 @@ export default function KulScreen() {
                 handleAddEvent={handleAddEvent}
                 beginEditEvent={beginEditEvent}
                 removeFamilyEvent={removeFamilyEvent}
+                savePitruDay={savePitruDay}
                 manageKulMember={manageKulMember}
               />
             ) : null}

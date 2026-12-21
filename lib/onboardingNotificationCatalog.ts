@@ -108,7 +108,7 @@ export const ONBOARDING_NOTIFICATION_GROUPS: readonly OnboardingNotificationGrou
         description: "Kul & lineage activity", descriptionHi: "कुल व वंश की गतिविधि" },
       { key: "familyRemembrance", icon: "heart", settingsKey: "wants_family_remembrance_reminders",
         title: "Family remembrance", titleHi: "पारिवारिक स्मृति",
-        description: "A yearly, private reminder for family dates you link to a deceased relative", descriptionHi: "किसी दिवंगत परिजन से जोड़ी गई पारिवारिक तिथि के लिए एक वार्षिक, निजी रिमाइंडर" },
+        description: "Private reminders for family dates you link to a deceased relative: the yearly day and the Pitru Paksha day", descriptionHi: "किसी दिवंगत परिजन से जोड़ी गई पारिवारिक तिथि के निजी रिमाइंडर: वार्षिक दिन और पितृ पक्ष का दिन" },
     ],
   },
   {

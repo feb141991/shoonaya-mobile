@@ -98,8 +98,8 @@ export function KulLineageCard({
               {tirthaSearchResults.slice(0, 8).map((place) => (
                 <View key={`lineage-${place.id}`} style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
                   <Text style={{ ...TYPE.caption, color: theme.text, flex: 1 }} numberOfLines={1}>{place.name}</Text>
-                  <Choice label="Kuldevi" selected={lineageDraft.kuldeviPlaceId === place.id} onPress={() => setLineageDraft((current) => current ? { ...current, kuldeviPlaceId: place.id } : current)} theme={theme} />
-                  <Choice label="Kuldevta" selected={lineageDraft.kuldevtaPlaceId === place.id} onPress={() => setLineageDraft((current) => current ? { ...current, kuldevtaPlaceId: place.id } : current)} theme={theme} />
+                  <Choice label="Kuldevi" accessibilityLabel={`Use ${place.name} as Kuldevi`} selected={lineageDraft.kuldeviPlaceId === place.id} onPress={() => setLineageDraft((current) => current ? { ...current, kuldeviPlaceId: place.id } : current)} theme={theme} />
+                  <Choice label="Kuldevta" accessibilityLabel={`Use ${place.name} as Kuldevta`} selected={lineageDraft.kuldevtaPlaceId === place.id} onPress={() => setLineageDraft((current) => current ? { ...current, kuldevtaPlaceId: place.id } : current)} theme={theme} />
                 </View>
               ))}
             </View>

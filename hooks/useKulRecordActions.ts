@@ -11,6 +11,7 @@ import {
   type KulCalendarReference,
   deleteKulFamilyMember,
   deleteKulEvent,
+  saveKulPitruDay,
   type KulTirthaSearchResult,
   addExistingKulTirthaWish,
   updateKulTirthaWish,
@@ -313,6 +314,10 @@ export function useKulRecordActions({
     ]);
   };
 
+  // The day, its date and the reason all come from the server, so the family is read again after saving.
+  const savePitruDay = (event: KulEvent, day: number | null) =>
+    runMutation((userId) => saveKulPitruDay(userId, event.id, day));
+
   const removeFamilyEvent = (event: KulEvent) => {
     Alert.alert("Delete family date?", `Remove ${event.title} from this family's calendar?`, [
       { text: "Cancel", style: "cancel" },
@@ -388,6 +393,7 @@ export function useKulRecordActions({
     openPlaceInTirtha,
     removeFamilyRecord,
     removeFamilyEvent,
+    savePitruDay,
     addSearchResultToYatra,
     setYatraStatus,
     removeYatraPlace,
