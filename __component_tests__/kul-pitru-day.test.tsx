@@ -46,14 +46,14 @@ describe('a family Pitru Paksha day', () => {
     expect(screen.getByText(/^Pitru Paksha: .*21.*2027 · Shashthi of Pitru Paksha$|^Pitru Paksha: .*2027.*21 · Shashthi of Pitru Paksha$/)).toBeTruthy();
     expect(screen.getByText('The same tithi as the death.')).toBeTruthy();
     expect(screen.getByText('Confirm with your tradition.')).toBeTruthy();
-    expect(screen.queryByText(/two days this year/)).toBeNull();
+    expect(screen.queryByText(/Two afternoons/)).toBeNull();
   });
 
   it.each([
     ['amavasya', 'The death tithi was Amavasya.'],
-    ['purnima', 'For a death on Purnima the book gives Amavasya (Dwadashi is also allowed).'],
-    ['chaturdashi', 'Chaturdashi is kept for deaths by weapon and the like, so the book gives Amavasya.'],
-    ['annual_in_fortnight', 'The yearly shraddha falls on the death tithi in this fortnight, so the book gives the Mahalaya Amavasya.'],
+    ['purnima', 'For a death on Purnima the book allows Amavasya or Dwadashi. The app shows Amavasya.'],
+    ['chaturdashi', 'Chaturdashi is kept for deaths by weapon and the like. The book allows Amavasya or Dwadashi; the app shows Amavasya.'],
+    ['annual_in_fortnight', 'The yearly shraddha falls on the death tithi in this fortnight, so the book puts the Mahalaya on another tithi. The app shows Amavasya.'],
     ['family_choice', 'Chosen by your family. The book gives Shashthi of Pitru Paksha.'],
   ])('says why for %s', async (reason, note) => {
     await show(event(pitru({ reason })));
@@ -62,8 +62,8 @@ describe('a family Pitru Paksha day', () => {
 
   it('shows no reason it does not know, and says when two days are possible', async () => {
     await show(event(pitru({ reason: 'something_new', provisional: true })));
-    expect(screen.getByText(/two days this year/)).toBeTruthy();
-    expect(screen.queryByText(/The same tithi|book gives/)).toBeNull();
+    expect(screen.getByText('Two afternoons hold this tithi alike this year. The book takes the earlier; families differ.')).toBeTruthy();
+    expect(screen.queryByText(/The same tithi|book (gives|allows|puts)/)).toBeNull();
   });
 
   it('shows nothing for a date without one', async () => {
@@ -83,7 +83,8 @@ describe('a family Pitru Paksha day', () => {
     expect(selected('Keep it on Navami')).toBe(true);
     expect(selected('As the book gives: Shashthi of Pitru Paksha')).toBe(false);
     expect(screen.getByText('A sannyasi: Dwadashi.')).toBeTruthy();
-    expect(screen.getByText('A married woman who died before her husband: Navami, while he is living.')).toBeTruthy();
+    expect(screen.getByText('A married woman who died before her husband: Navami instead, while he is living.')).toBeTruthy();
+    expect(screen.getByText('Bhadrapada Purnima: for ancestors above the great-grandfather, not for a death on Purnima.')).toBeTruthy();
     expect(screen.getByText('In the first year after a parent’s death: optional.')).toBeTruthy();
     // Fourteen tithis of the dark fortnight, Purnima and Amavasya.
     expect(screen.getAllByRole('button', { name: /^Keep it on / })).toHaveLength(16);

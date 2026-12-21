@@ -72,7 +72,8 @@ Letting a family change the day needs one new database field. The next Pitru Pak
 ## Pitru Paksha cases the note would list
 
 - A sannyasi: Dvadashi.
-- A married woman who died before her husband: Navami.
+- A married woman who died before her husband: Navami instead of her death tithi, while he is living.
+- Bhadrapada Purnima is for ancestors above the great-grandfather, not for a death on Purnima.
 - Chaturdashi is kept for deaths by weapon. Others who died on Chaturdashi: Dvadashi or Amavasya.
 - First year after a parent's death: optional.
 
@@ -82,11 +83,18 @@ The yearly rite is kept in the regular month of that name. In a year when that s
 the added month. Nothing else is done in an added month. The first anniversary, when an added month falls in between,
 is counted differently and is not built.
 
-## Still to read in the book (for Step 2)
+## Settled from the books (22 December 2026)
 
-- Death on Purnima: which day of Pitru Paksha.
-- Death by weapon on another tithi: whether it also moves to Chaturdashi.
-- How far the Navami rule for married women reaches.
+Read from OCR, not checked by a pandit. The full reading is in the backend repository,
+`docs/content-reviews/pitru-paksha-family-day-2026-12-17.md`.
+
+- Death on Purnima or Chaturdashi: Dvadashi, Amavasya or such a tithi. The books name no preference; the app shows
+  Amavasya and the family can choose.
+- Yearly shraddha inside the fortnight: the Mahalaya goes to another tithi, which is not named; the app shows Amavasya.
+- Married woman who died before her husband: Navami is her day while he lives.
+- Death in the bright fortnight: the same-named tithi of the fortnight.
+- Two days holding the tithi alike: the earlier. Madhava, quoted in the Dharmasindhu, can differ.
+- Death by weapon on another tithi: a Chaturdashi rite is also done; the Mahalaya day for the family does not move.
 
 ## Tests
 

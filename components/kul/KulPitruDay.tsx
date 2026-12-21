@@ -17,15 +17,16 @@ import { formatDate, TITHI_NAMES } from '@/lib/kulScreenData';
 const REASON_NOTES: Record<string, (day: KulPitruPakshaDay) => string> = {
   same_tithi: () => 'The same tithi as the death.',
   amavasya: () => 'The death tithi was Amavasya.',
-  purnima: () => 'For a death on Purnima the book gives Amavasya (Dwadashi is also allowed).',
-  chaturdashi: () => 'Chaturdashi is kept for deaths by weapon and the like, so the book gives Amavasya.',
-  annual_in_fortnight: () => 'The yearly shraddha falls on the death tithi in this fortnight, so the book gives the Mahalaya Amavasya.',
+  purnima: () => 'For a death on Purnima the book allows Amavasya or Dwadashi. The app shows Amavasya.',
+  chaturdashi: () => 'Chaturdashi is kept for deaths by weapon and the like. The book allows Amavasya or Dwadashi; the app shows Amavasya.',
+  annual_in_fortnight: () => 'The yearly shraddha falls on the death tithi in this fortnight, so the book puts the Mahalaya on another tithi. The app shows Amavasya.',
   family_choice: (day) => `Chosen by your family. The book gives ${day.book_label}.`,
 };
 
 const BOOK_CASES = [
   'A sannyasi: Dwadashi.',
-  'A married woman who died before her husband: Navami, while he is living.',
+  'A married woman who died before her husband: Navami instead, while he is living.',
+  'Bhadrapada Purnima: for ancestors above the great-grandfather, not for a death on Purnima.',
   'A death by weapon, poison, fire or water: also a rite on Chaturdashi, whatever the tithi of death.',
   'Any other death on Chaturdashi: Dwadashi or Amavasya.',
   'In the first year after a parent’s death: optional.',
@@ -59,7 +60,7 @@ export function KulPitruDay({ event, canChange, theme, isDark, onSave }: KulPitr
       <Text style={[TYPE.caption, { color: theme.text }]}>{`Pitru Paksha: ${formatDate(pitru.date)} · ${pitru.label}`}</Text>
       {reason ? <Text style={[TYPE.caption, { color: theme.dim }]}>{reason}</Text> : null}
       {pitru.provisional ? (
-        <Text style={[TYPE.caption, { color: theme.dim }]}>The afternoon has this tithi on two days this year, and families differ.</Text>
+        <Text style={[TYPE.caption, { color: theme.dim }]}>Two afternoons hold this tithi alike this year. The book takes the earlier; families differ.</Text>
       ) : null}
       <Text style={[TYPE.caption, { color: theme.dim }]}>Confirm with your tradition.</Text>
       {canChange ? (
