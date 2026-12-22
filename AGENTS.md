@@ -36,6 +36,15 @@ Read the exact versioned docs at https://docs.expo.dev/versions/v57.0.0/ before 
   source, page number, source tier, rights status or council approval.
 - Separate verbatim public-domain text, licensed text, sourced translation
   and Shoonaya-curated explanation.
+- A public-domain original does not make a modern English translation of it free. Quote scripture English verbatim
+  from a translation whose rights allow it, and name the translator where the field can carry a name. Text bundled
+  from the backend is corrected there first, then rebuilt here with its generator. Before rebuilding a snapshot,
+  check that the backend checkout holds everything the committed file already has: an older one silently removes
+  approved content. Origin: on 2026-12-22 Dhammapada English shipped here was found following Acharya
+  Buddharakkhita's (c) 1985 translation (free distribution only): a guest verse (defined but not reachable on screen),
+  two bundled Dharm Veer quotes, their source data and a withheld festival card mantra. It is now F. Max Müller's
+  (Project Gutenberg ebook 2017). The card's mantra has no translator field. Guard:
+  `__tests__/dhammapada-translations.test.ts`.
 - Unsupported content must remain withheld or explicitly labelled, never
   filled with generic prose.
 - Tradition-specific claims must carry applicable tradition, sampradaya,

@@ -44,7 +44,7 @@ Sitting beneath the sacred pipal tree (Bodhi tree) at Bodh Gaya, Siddhartha made
     ],
     quote: {
       text: 'Atta hi attano natho, ko hi natho paro siya; attana hi sudantena, natham labhati dullabham.',
-      attribution: 'One truly is the protector of oneself; who else could the protector be? With oneself thoroughly tamed, one discovers a refuge that is hard to find. — The Buddha, Dhammapada (Verse 160)',
+      attribution: 'Self is the lord of self, who else could be the lord? With self well subdued, a man finds a lord such as few can find. — The Buddha, Dhammapada (Verse 160), tr. F. Max Müller',
     },
     quoteLocal: {
       text: 'अत्ता हि अत्तनो नाथो को हि नाथो परो सिया। अत्तना हि सुदन्तेन नाथं लभति दुल्लभं॥',
