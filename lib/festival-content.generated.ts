@@ -3920,7 +3920,6 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "donts": {
         "value": {
           "en": [
-            "Do not take the Navami joined with Ashtami when the next day has Navami for at least three muhurtas",
             "Do not keep this vrat in an extra (mala) month"
           ],
           "hi": [

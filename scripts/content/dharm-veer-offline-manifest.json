@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "src/lib/data/dharm-veer-365-snapshot.json (backend repository)",
-  "sourceSha256": "115ae31ad701cd962a52c90968b574be18e3c5283ceaa3314fc44f09192237ca",
+  "sourceSha256": "e1ee4f2048508ed3e59d6ea1fb88afffcafce62d0f0e3f2179a504d93ad3f029",
   "policy": "Existing Native IDs only; >=500 narrative words. No new source or council approval is implied.",
   "activeIds": [
     "sri-krishna",
@@ -85,7 +85,7 @@
     "lib/data/dharm-veer/order.json": "2c35c066cc9d363fafe7a67fa35688a3950df8e8c79a445a11e9888254399381",
     "lib/data/dharm-veer/hindu.json": "708eed3bb3cc862b64ee262e1df9e14936c104c7c87a7b0bc97d33f61e420bd6",
     "lib/data/dharm-veer/sikh.json": "58a97051d5b80a80cce477f94b9f0a395de01ebb1ba750b1c5ff139a7cbf2177",
-    "lib/data/dharm-veer/buddhist.json": "8eb917ad0be5853a5c0b6d3d7fb063f6161f4a79820a6625bb5c89abd5b8545f",
+    "lib/data/dharm-veer/buddhist.json": "6844288df0cf5b32df58ec4e158d3714fc62cc9ba52cdf7eed5541b28ef7981e",
     "lib/data/dharm-veer/jain.json": "c8d24dffc9c09a3b636723c7ae6b680e266066affdbceff0d0fe4cc62c4b0608"
   },
   "withheld": [
@@ -486,7 +486,7 @@
     },
     {
       "id": "naminatha",
-      "narrativeWords": 211,
+      "narrativeWords": 212,
       "reason": "Outside existing Native roster; content review required"
     },
     {

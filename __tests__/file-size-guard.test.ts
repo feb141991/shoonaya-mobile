@@ -83,7 +83,6 @@ const OVER_LIMIT_CEILINGS: Record<string, number> = {
   'lib/homeCoordinator.ts': 876,
   'lib/telemetry.ts': 856,
   'components/reader/ReaderShell.tsx': 826,
-  'app/shloka.tsx': 824,
   'lib/heroPreference.ts': 802,
   'components/ui/TimePickerField.tsx': 782,
   'lib/homeCache.ts': 780,
