@@ -68,7 +68,7 @@ const OVER_LIMIT_CEILINGS: Record<string, number> = {
   'app/_layout.tsx': 1342,
   'app/(tabs)/pathshala.tsx': 1234,
   'app/festival/[slug].tsx': 1150,
-  'app/(tabs)/japa.tsx': 984,
+  'app/(tabs)/japa.tsx': 982,
   'lib/vrat-data.ts': 1149,
   'app/quiz.tsx': 1147,
   'app/panchang.tsx': 1063,
