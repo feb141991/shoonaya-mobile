@@ -3923,7 +3923,6 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Do not keep this vrat in an extra (mala) month"
           ],
           "hi": [
-            "यदि अगले दिन नवमी कम से कम तीन मुहूर्त रहे तो अष्टमी से युक्त नवमी न लें",
             "अधिक (मल) मास में यह व्रत न रखें"
           ]
         },
