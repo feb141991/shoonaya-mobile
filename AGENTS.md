@@ -1085,3 +1085,12 @@ Rules:
   `why-today-ritual-window.test.tsx`, `vrat-alternatives-heading.test.tsx` and `festival-variant-names.test.tsx` (render tests
   red against the previous screens). Not verified on a device, in dark mode or with large text.
 
+
+### 55. A Day Is Called Today Only When It Is Today
+- A screen or sheet that can show a date other than today (the Panchang screen's chosen date, the "Why ...?" sheet opened from
+  the upcoming list) says "today" only after comparing that date with today's civil date in the person's time zone; otherwise it
+  names the date or says "this day". That sheet writes its date in words, not as `YYYY-MM-DD`.
+- Origin: 2026-12-22. On the simulator the sheet for the Ekadashi of 3 January asked "Why Ekadashi Today?", and Panchang headed
+  any chosen date's guidance "Today's guidance". Sweep of on-screen "today" wording: the other uses belong to places that show
+  only today, or already switch (`VratFastingCard`). Guard: `__component_tests__/today-wording.test.tsx` (3 of its 4 tests
+  fail against the old wording).

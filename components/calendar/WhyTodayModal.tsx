@@ -4,6 +4,8 @@ import Feather from '@expo/vector-icons/Feather';
 import type { ClientObservanceResult } from '@/lib/calendar-contract';
 import { disclosureLines, factorLines, profileName, sourceLines } from '@/lib/calendarWords';
 import { FEATURE_COLORS, OVERLAYS, COLORS, FONTS } from '@/lib/constants';
+import { civilDateIn } from '@/lib/melaSchedule';
+import { safeTimezone } from '@/lib/spiritualDate';
 
 import { RitualWindowNote } from './RitualWindowNote';
 
@@ -72,11 +74,15 @@ export function WhyTodayModal({ visible, observance, onClose, timeZone = 'Asia/K
   const disclosures = disclosureLines(observance.diagnostics);
   const sources = sourceLines(observance.sourceRefs);
   const alternatives = observance.alternatives ?? [];
+  // The list behind this sheet is mostly coming days: say "Today" only on the day itself, in the person's time zone.
+  const day = new Date(`${observance.date}T12:00:00Z`);
+  const sayDay = (options: Intl.DateTimeFormatOptions) => day.toLocaleDateString('en-IN', { ...options, timeZone: 'UTC' });
+  const when = observance.date === civilDateIn(safeTimezone(timeZone)) ? 'Today' : `on ${sayDay({ day: 'numeric', month: 'long' })}`;
 
   return (
     <Modal transparent visible={visible} animationType="fade" onRequestClose={onClose}>
       <View style={{ flex: 1, backgroundColor: COLORS.bottomSheetScrim, justifyContent: 'flex-end' }}>
-        <Pressable style={{ flex: 1 }} onPress={onClose} accessibilityLabel="Close why today explanation" />
+        <Pressable style={{ flex: 1 }} onPress={onClose} accessibilityLabel="Close explanation" />
         <View
           style={{
             maxHeight: '82%',
@@ -110,10 +116,10 @@ export function WhyTodayModal({ visible, observance, onClose, timeZone = 'Asia/K
               </View>
               <View style={{ flex: 1 }}>
                 <Text style={{ color: CREAM, fontFamily: FONTS.serifBold, fontSize: 17 }} numberOfLines={2}>
-                  Why {observance.display_name} Today?
+                  Why {observance.display_name} {when}?
                 </Text>
                 <Text style={{ color: OVERLAYS.white[0.45], fontFamily: FONTS.sans, fontSize: 11, marginTop: 2 }}>
-                  {observance.date}
+                  {sayDay({ weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
                 </Text>
               </View>
             </View>
