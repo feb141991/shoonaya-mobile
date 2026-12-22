@@ -40,6 +40,10 @@ Read the exact versioned docs at https://docs.expo.dev/versions/v57.0.0/ before 
   filled with generic prose.
 - Tradition-specific claims must carry applicable tradition, sampradaya,
   region and source metadata.
+- A verse carries a book, chapter or page credit only when it has been read at that place; a source that is right for a
+  story or a ritual is not evidence for the verse beside it. Card text is owned by the backend: fix it there and
+  regenerate the snapshot. Origin: 2026-12-22, none of the 25 verses shown on the Ekadashi cards was in the Padma Purana
+  chapter it was credited to. Guard: `__tests__/festival-batch1.test.ts` here and the backend's `card-verse-credits.test.ts`.
 
 ### 4. Database and Auth Safety
 - Derive user identity server-side; never trust a request-body user ID.

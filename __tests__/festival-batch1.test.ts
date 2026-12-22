@@ -159,8 +159,9 @@ const ALL_SHARED_SLUGS = [
 // initiation-only content stays withheld). Ashadha Gupt Navratri's Navarna (Chamunda)
 // mantra is traditionally received from one's own teacher, so the content now says
 // to chant "the mantra given by one's own teacher" instead of publishing one.
+// Lohri's two lines were withdrawn on 2026-12-22: they are not in Gurbani as written.
 // A listed slug may have no mantra; if it has one, it is checked like any other.
-const MANTRA_WITHHELD_SLUGS = new Set(['gupt-navratri-ashadha-begins']);
+const MANTRA_WITHHELD_SLUGS = new Set(['gupt-navratri-ashadha-begins', 'lohri']);
 
 const ALL_AUTHORED_SLUGS = [
   ...ALL_HINDU_SLUGS,
@@ -525,7 +526,14 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
 
       if (isEkadashi) {
         assert.equal(festival.mantra.translation.status, 'council_reviewed_editorial', `${slug} mantra should be council reviewed`);
-        assert.ok(festival.mantra.translation.sourceRefs.length > 0, `${slug} mantra missing source refs`);
+        // A verse carries a book credit only when it was read there (card-verse check, 2026-12-22):
+        // none of the 25 shown verses was in the chapter it had been credited to.
+        const credited = slug === 'devshayani-ekadashi' ? ['Adhyaya 64, verse 15'] : [];
+        assert.deepEqual(
+          festival.mantra.translation.sourceRefs.map((ref) => ref.pageOrSection),
+          credited,
+          `${slug} mantra credit`,
+        );
         assert.equal(festival.mantra.translation.reviewRef, 'docs/content-reviews/ekadashi-series-2026-v1.md', `${slug} mantra missing reviewRef`);
         assert.ok(transEn.length > 0, `Ekadashi ${slug} missing EN mantra translation`);
         assert.ok(transHi.length > 0, `Ekadashi ${slug} missing HI mantra translation`);

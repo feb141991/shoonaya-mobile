@@ -8008,21 +8008,6 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "applicability": {
           "universal": true
         }
-      },
-      "mantra": {
-        "sanskrit": "ਸਭੇ ਜੀਅ ਸਮਾਲਿ ਨਿਰੰਜਨੁ ਆਪਣਾ। ਜੀਅ ਜੰਤ ਸਭਿ ਤਿਸ ਕੇ ਸਭਨਾ ਰਿਜਕੁ ਦਿਤੋਨੁ ਅਪਾਰਾ॥",
-        "transliteration": "sabhe jīa samāli nirañjanu āpaṇā, jīa jaṃta sabhi tisa ke sabhanā rijaku ditonu apārā",
-        "translation": {
-          "value": {
-            "en": "The Immaculate Lord cherishes all His creatures. All beings belong to Him; He bestows boundless sustenance upon everyone.",
-            "hi": "निर्मल परमात्मा समस्त जीवों की रक्षा और पालन करते हैं। सभी प्राणी उन्हीं के हैं और वे ही सबको असीम अन्न-जल और पोषण प्रदान करते हैं।"
-          },
-          "status": "pending_source",
-          "sourceRefs": [],
-          "applicability": {
-            "universal": true
-          }
-        }
       }
     },
     {
@@ -21012,19 +20997,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "oṃ nārāyaṇāya vidmahe vāsudevāya dhīmahi, tanno viṣṇuḥ pracodayāt",
         "translation": {
           "value": {
-            "en": "Om, let us meditate upon Lord Narayana, the all-pervading Supreme Being Vasudeva. May Lord Vishnu inspire and illuminate our intellect.",
-            "hi": "हम सर्वव्यापी भगवान नारायण वासुदेव का ध्यान करते हैं। वे भगवान श्रीविष्णु हमारी बुद्धि को सत्कर्मों में प्रेरित करें।"
+            "en": "Om, let us meditate upon Lord Narayana, the all-pervading Supreme Being Vasudeva. May Lord Vishnu inspire us.",
+            "hi": "हम सर्वव्यापी भगवान नारायण वासुदेव का ध्यान करते हैं। वे भगवान श्रीविष्णु हमें प्रेरित करें।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 53 (Bhimseni Nirjala Ekadashi Vrata Katha; Mahabharata Ashvamedhika Parva)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -21217,15 +21194,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को नमस्कार। वैकुंठ के अधिपति श्रीहरि नारायण को बारम्बार प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 41 (Mokshada & Vaikunta Dvara Mahatmya)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -21408,19 +21377,19 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/ekadashi-series-2026-v1.md"
       },
       "mantra": {
-        "sanskrit": "सुप्ते त्वयि जगन्नाथ जगत् सुप्तं भवेदिदम्। विबुद्धे त्वयि बुद्धं च प्रसन्नो मे भवाच्युत॥",
-        "transliteration": "supte tvayi jagannātha jagat suptaṃ bhavedidam, vibuddhe tvayi buddhaṃ ca prasanno me bhavācyuta",
+        "sanskrit": "सुप्ते त्वयि जगन्नाथे जगत्सुप्तं भवेदिदम्। विबुद्धे त्वयि बुध्येत जगत्सर्वं चराचरम्॥",
+        "transliteration": "supte tvayi jagannāthe jagatsuptaṃ bhavedidam, vibuddhe tvayi budhyeta jagatsarvaṃ carācaram",
         "translation": {
           "value": {
-            "en": "O Lord of the Universe (Jagannatha)! When You sleep, the entire universe sleeps. When You awaken, the entire universe awakens. O Infallible Lord (Achyuta), be pleased with me.",
-            "hi": "हे जगन्नाथ! आपके शयन करने पर यह संपूर्ण जगत सो जाता है और आपके जागने पर पूरा संसार जागृत होता है। हे अच्युत! आप मुझ पर सदा प्रसन्न रहें।"
+            "en": "When You, the Lord of the Universe, are asleep, this world is asleep. When You awaken, the whole world, all that moves and all that does not, awakens.",
+            "hi": "आप जगन्नाथ के सो जाने पर यह जगत सो जाता है, और आपके जागने पर चर-अचर सारा संसार जाग उठता है।"
           },
           "status": "council_reviewed_editorial",
           "sourceRefs": [
             {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
+              "sourceName": "Padma Purana, Uttarakhanda",
               "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 55 (Shayani Ekadashi Vrata Katha & King Mandhata)",
+              "pageOrSection": "Adhyaya 64, verse 15",
               "usagePermitted": "public_domain",
               "tier": 2
             }
@@ -21611,19 +21580,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "uttiṣṭhottiṣṭha govinda tyaja nidrāṃ jagatpate, tvayi supte jagannātha jagat suptaṃ bhavedidam",
         "translation": {
           "value": {
-            "en": "Awaken! Awaken, O Govinda! Relinquish Your sleep, O Lord of the Universe! When You sleep, the entire cosmos is asleep; awaken and bring light to the three worlds!",
-            "hi": "हे गोविंद! उठिए, जागिए! हे जगत्पति! निद्रा का त्याग कीजिए। हे जगन्नाथ, आपके सोने पर यह संसार सो जाता है, अब जागकर संपूर्ण सृष्टि को प्रकाशित कीजिए।"
+            "en": "Awaken! Awaken, O Govinda! Relinquish Your sleep, O Lord of the Universe! When You sleep, the entire cosmos is asleep.",
+            "hi": "हे गोविंद! उठिए, जागिए! हे जगत्पति! निद्रा का त्याग कीजिए। हे जगन्नाथ, आपके सोने पर यह संसार सो जाता है।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 63 (Prabodhini/Devutthana Ekadashi Vrata Katha & Tulsi Vivah)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -21814,15 +21775,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को नमस्कार। सर्वव्यापक श्रीविष्णु भगवान को बारम्बार प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 49 (Kamada Ekadashi Vrata Katha & Lalit-Lalita)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -22013,15 +21966,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "संसार का पोषण करने वाली पावन आमलकी (धात्री) को नमस्कार। भगवान वासुदेव को बारम्बार प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 47 (Amalaki Ekadashi Vrata Katha & Parashurama)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -22212,15 +22157,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को नमस्कार। सर्वव्यापक श्रीविष्णु भगवान को बारम्बार प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 48 (Papmochani Ekadashi Vrata Katha & Medhavi Rishi)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -22411,15 +22348,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को नमस्कार। सर्वव्यापक श्रीविष्णु भगवान को बारम्बार प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 52 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -22610,15 +22539,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को नमस्कार। सर्वव्यापक श्रीविष्णु भगवान को बारम्बार प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 56 (Kamika Ekadashi Vrata Katha & Tulsi Mahima)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -22809,15 +22730,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "हे देवकी-नंदन गोविंद! हे वासुदेव जगत्पते! हे श्रीकृष्ण, मैं आपकी शरण में हूँ, मुझे सुयोग्य संतान का वरदान प्रदान कीजिए।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 57 (Shravana Putrada Ekadashi Vrata Katha & King Mahijit)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -23008,15 +22921,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को नमस्कार। सर्वव्यापक श्रीविष्णु भगवान को बारम्बार प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 58 (Aja/Annada Ekadashi Vrata Katha & King Harishchandra)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -23207,15 +23112,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वामन को नमस्कार। भगवान नारायण को बारम्बार प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 59 (Parivartini/Parsva Ekadashi Vrata Katha & Vamana Avatar)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -23402,19 +23299,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "oṃ śrīṃ hrīṃ klīṃ śrī lakṣmīnārāyaṇāya namaḥ",
         "translation": {
           "value": {
-            "en": "Om, salutations to Sri Lakshmi-Narayana, the supreme embodiments of grace, prosperity, and divine consciousness.",
+            "en": "Om, salutations to Sri Lakshmi-Narayana.",
             "hi": "माँ लक्ष्मी और भगवान नारायण के युगल स्वरूप को मेरा कोटिशः नमस्कार।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 62 (Rama Ekadashi Vrata Katha & Chandrasena)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -23605,15 +23494,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को नमस्कार। सर्वव्यापक श्रीविष्णु भगवान को बारम्बार प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 40 (Utpanna Ekadashi Vrata Katha & Origin)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -24016,15 +23897,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को नमस्कार। सर्वव्यापक श्रीविष्णु भगवान को बारम्बार प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 42 (Saphala Ekadashi Vrata Katha)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -24215,15 +24088,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान श्रीराम को नमस्कार। भगवान वासुदेव को बारम्बार प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 46 (Vijaya Ekadashi Vrata Katha & Sri Rama Setu)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -24414,15 +24279,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को नमस्कार। सर्वव्यापक श्रीविष्णु भगवान को बारम्बार प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 54 (Yogini Ekadashi Vrata Katha & Hemamali Yaksha)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -24613,15 +24470,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को नमस्कार। सर्वव्यापक श्रीविष्णु भगवान को बारम्बार प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyayas 38–39 & 64–65 (Universal Ekadashi Vrata Vidhi & Parana Rules)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -27810,15 +27659,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को सादर प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 43 (Putrada Ekadashi Vrata Katha)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -28009,15 +27850,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को नमन।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 44 (Shattila Ekadashi Vrata Katha & Tila Dana)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -28208,15 +28041,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान नारायण को सादर प्रणाम।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 45 (Jaya Ekadashi Vrata Katha & Malyavan)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -28407,15 +28232,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वामन को नमस्कार।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 50 (Varuthini Ekadashi Vrata Katha & Mandhata)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -28606,15 +28423,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को नमन।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 51 (Mohini Ekadashi Vrata Katha & Dhrishtabuddhi)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -28805,15 +28614,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान वासुदेव को नमन।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 60 (Indira Ekadashi Vrata Katha & Ancestral Mukti)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
@@ -29004,15 +28805,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "भगवान पद्मनाभ को सादर नमस्कार।"
           },
           "status": "council_reviewed_editorial",
-          "sourceRefs": [
-            {
-              "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-              "pageOrSection": "Adhyaya 61 (Papankusha Ekadashi Vrata Katha & Krodhana)",
-              "usagePermitted": "public_domain",
-              "tier": 2
-            }
-          ],
+          "sourceRefs": [],
           "applicability": {
             "universal": true
           },
