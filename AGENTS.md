@@ -44,6 +44,10 @@ Read the exact versioned docs at https://docs.expo.dev/versions/v57.0.0/ before 
   story or a ritual is not evidence for the verse beside it. Card text is owned by the backend: fix it there and
   regenerate the snapshot. Origin: 2026-12-22, none of the 25 verses shown on the Ekadashi cards was in the Padma Purana
   chapter it was credited to. Guard: `__tests__/festival-batch1.test.ts` here and the backend's `card-verse-credits.test.ts`.
+- The same holds for a list and for a sentence inside a description: a text is credited for a do's, don'ts or samagri list, or
+  for a legend, only when the page read gives it. A list kept by household custom carries no credit. Origin: 2026-12-22, the
+  Ekadashi cards credited Padma Purana chapters on 77 lists the chapters mostly do not give, and a temple gate legend on the
+  Vaikuntha card was credited to the same Purana, where it was not found. Guard: `__tests__/festival-batch1.test.ts`.
 
 ### 4. Database and Auth Safety
 - Derive user identity server-side; never trust a request-body user ID.
@@ -998,6 +1002,13 @@ Rules:
   refuses the list, text and verse; a story's own text and verse are shown; no hand-written text on a Navratri or Pitru Paksha page;
   the toggles) and the two hand-written cases in `festival-detail-withheld-lists.test.tsx`; eight mutations of the screen and helper
   each proven red. Not verified on a device.
+
+- The Vrat pages follow the same rule (2026-12-22): `lookupVratData` returns the card whenever the observance has one. A typed entry
+  for the same observance lends only its fasting notes, story link and history id (`TYPED_ENTRY_FOR_CARD`), never its text or
+  mantra, and a loose name match never lends another observance's name. Origin: typed entries were tried first and matched by
+  substring, so 38 observances with a card showed typed text; a Pitru Paksha Chaturthi shraddha and the waxing-moon Vinayaka
+  Chaturthi both appeared as "Sankashti Chaturthi". Guard: `__tests__/vrat-card-first.test.ts` (5 tests; the first four were red on the
+  old lookup). Observances with no card (Navratri days 1 to 7) still use typed text. Not verified on a device.
 
 ### 50. An Over-the-Air Update Is Built With Its Channel's Profile, and Checked Before Upload
 - Publish with `npm run eas:update -- --channel <channel> --message "<msg>"`, never bare `eas update` and never a hand-run

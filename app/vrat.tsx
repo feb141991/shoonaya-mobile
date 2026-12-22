@@ -16,6 +16,7 @@ import { PressableSurface } from '@/components/ui/PressableSurface';
 import { Screen } from '@/components/ui/Screen';
 import { apiFetch } from '@/lib/api';
 import { FEATURE_COLORS, COLORS, FONTS, TYPE, RADII, themeColor } from '@/lib/constants';
+import { withDateReading } from '@/lib/calendarWords';
 import { VRAT_DATABASE, lookupVratData, resolveVratSlug, type VratData } from '@/lib/vrat-data';
 import type { ClientObservanceResult } from '@/lib/calendar-contract';
 import { supabase } from '@/lib/supabase';
@@ -567,9 +568,7 @@ export default function VratScreen() {
               <View style={{ flex: 1 }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
                   <Text style={{ ...TYPE.section, color: theme.text }}>
-                    {isLocal
-                      ? (todayVratOccurrence.vratData.nameLocal || todayVratOccurrence.vratData.name)
-                      : todayVratOccurrence.vratData.name}
+                    {withDateReading(isLocal ? (todayVratOccurrence.vratData.nameLocal || todayVratOccurrence.vratData.name) : todayVratOccurrence.vratData.name, todayVratOccurrence.observance.display_name, Boolean(isLocal && todayVratOccurrence.vratData.nameLocal))}
                   </Text>
                   <View style={{ backgroundColor: FEATURE_COLORS.vrat.surface, paddingHorizontal: 6, paddingVertical: 2, borderRadius: 4 }}>
                     <Text style={{ fontSize: 10, color: COLORS.success, fontFamily: FONTS.sansSemiBold }}>{copy.canonicalToday}</Text>
@@ -624,9 +623,7 @@ export default function VratScreen() {
                 <Text style={{ fontSize: 24 }}>{upcoming.vratData.emoji}</Text>
                 <View style={{ flex: 1 }}>
                   <Text style={{ ...TYPE.section, fontSize: 14, color: theme.text }}>
-                    {isLocal
-                      ? (upcoming.vratData.nameLocal || upcoming.vratData.name)
-                      : upcoming.vratData.name}
+                    {withDateReading(isLocal ? (upcoming.vratData.nameLocal || upcoming.vratData.name) : upcoming.vratData.name, upcoming.observance.display_name, Boolean(isLocal && upcoming.vratData.nameLocal))}
                   </Text>
                   <Text style={{ ...TYPE.caption, color: theme.dim }}>{upcoming.date}</Text>
                 </View>

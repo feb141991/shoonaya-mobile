@@ -84,8 +84,9 @@ describe('Ekadashi Cross-Catalog Contract & Editorial Gating', () => {
     const generic = lookupVratData('ekadashi');
     assert.ok(generic);
     assert.equal(generic.id, 'ekadashi');
-    assert.equal(generic.name, 'Ekadashi');
-    assert.equal(generic.nameLocal, 'एकादशी');
+    // The page shows the approved card, so it carries the card's own name.
+    assert.equal(generic.name, 'Ekadashi (Fortnightly Vrata)');
+    assert.equal(generic.nameLocal, 'एकादशी (पाक्षिक हरि वासर व्रत)');
     assert.equal(generic.fastingType, 'phalahar');
     assert.ok(generic.significance.length > 50, 'Generic Ekadashi must have full recurring significance');
     assert.ok(generic.practice.length > 20, 'Generic Ekadashi must have full recurring practice');

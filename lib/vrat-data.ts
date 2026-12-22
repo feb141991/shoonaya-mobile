@@ -965,7 +965,7 @@ const NAMED_VRAT_ALIASES: Array<{ canonical: string; aliases: string[] }> = [
   { canonical: 'utpanna-ekadashi', aliases: ['utpanna ekadashi', 'utpanna-ekadashi'] },
   { canonical: 'saphala-ekadashi', aliases: ['saphala ekadashi', 'saphala-ekadashi'] },
   { canonical: 'nirjala-ekadashi', aliases: ['nirjala ekadashi', 'nirjala-ekadashi', 'bhimseni ekadashi', 'bhimseni-ekadashi', 'pandava nirjala ekadashi'] },
-  { canonical: 'vaikunta-ekadashi', aliases: ['vaikunta ekadashi', 'vaikuntha ekadashi', 'vaikunta-ekadashi', 'vaikuntha-ekadashi', 'mokshada ekadashi'] },
+  { canonical: 'vaikunta-ekadashi', aliases: ['vaikunta ekadashi', 'vaikuntha ekadashi', 'vaikunta-ekadashi', 'vaikuntha-ekadashi'] },
 ];
 
 const RECURRING_VRAT_ALIASES: Array<{ canonical: string; aliases: string[] }> = [
@@ -1081,34 +1081,39 @@ function buildVratDataFromFestival(festival: FestivalContent): VratData {
   };
 }
 
+/** Typed entries kept under a short name for an observance whose card has a longer one. */
+const TYPED_ENTRY_FOR_CARD: Record<string, string> = {
+  'purnima-vrat': 'purnima', 'amavasya-vrat': 'amavasya', 'pradosh-vrat': 'pradosh',
+  'sankashti-chaturthi': 'chaturthi', 'krishna-janmashtami': 'janmashtami',
+};
+
+/** The card is the page's text (AGENTS.md section 49). A typed entry for the same observance lends only its practice notes. */
+function cardVratData(key: string): VratData | null {
+  if (!(key in FESTIVAL_CONTENT_BY_SLUG)) return null;
+  const card = buildVratDataFromFestival(FESTIVAL_CONTENT_BY_SLUG[key]);
+  const typed = NAMED_VRAT_DATABASE[TYPED_ENTRY_FOR_CARD[key] ?? key] ?? VRAT_DATABASE[TYPED_ENTRY_FOR_CARD[key] ?? key];
+  if (!typed) return card;
+  return {
+    ...card,
+    id: typed.id, // observation history is stored under this id
+    kathaId: typed.kathaId,
+    fastingType: typed.fastingType ?? card.fastingType,
+    fastingGuidance: typed.fastingGuidance ?? card.fastingGuidance,
+    breakFastTime: typed.breakFastTime ?? card.breakFastTime,
+    breakFastTimeLocal: typed.breakFastTimeLocal ?? card.breakFastTimeLocal,
+  };
+}
+
 export function lookupVratData(slug: string): VratData | null {
-  if (slug in NAMED_VRAT_DATABASE) {
-    return NAMED_VRAT_DATABASE[slug as keyof typeof NAMED_VRAT_DATABASE];
-  }
-  if (slug in VRAT_DATABASE) {
-    return VRAT_DATABASE[slug as keyof typeof VRAT_DATABASE];
-  }
-
-  const canonical = resolveCanonicalVratKey(slug);
-  const targetKey = canonical ?? slug.toLowerCase().trim();
-
-  if (targetKey in NAMED_VRAT_DATABASE) {
-    return NAMED_VRAT_DATABASE[targetKey as keyof typeof NAMED_VRAT_DATABASE];
-  }
-  if (targetKey in VRAT_DATABASE) {
-    return VRAT_DATABASE[targetKey as keyof typeof VRAT_DATABASE];
-  }
-
-  if (targetKey in FESTIVAL_CONTENT_BY_SLUG) {
-    return buildVratDataFromFestival(FESTIVAL_CONTENT_BY_SLUG[targetKey]);
-  }
-
-  return null;
+  const asKey = slug.toLowerCase().trim().replace(/[\s_]+/g, '-');
+  const target = asKey in FESTIVAL_CONTENT_BY_SLUG || asKey in NAMED_VRAT_DATABASE || asKey in VRAT_DATABASE
+    ? asKey
+    : resolveCanonicalVratKey(slug) ?? asKey;
+  return cardVratData(target) ?? NAMED_VRAT_DATABASE[target] ?? VRAT_DATABASE[target] ?? null;
 }
 
 export function resolveVratSlug(slug: string): string | null {
-  const canonical = resolveCanonicalVratKey(slug);
-  return canonical && lookupVratData(canonical) ? canonical : null;
+  return lookupVratData(slug)?.id ?? null;
 }
 
 export function getVratData(slug: string): VratData | null {

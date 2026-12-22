@@ -200,3 +200,13 @@ export function profileLabel(calendar: string | null | undefined, tradition: str
   const calendarName = parts ? `${profileName(parts[1])} (${profileName(parts[2])})` : profileName(calendar);
   return [calendarName, profileName(tradition)].filter(Boolean).join(' · ');
 }
+
+/**
+ * The server ends a name with "(Smarta)" or "(Vaishnava)" when the two readings keep an Ekadashi on different days.
+ * A screen that shows its own name for the observance keeps that ending, or both days read the same.
+ */
+export function withDateReading(name: string, observanceName: string | null | undefined, hindi = false): string {
+  const reading = observanceName?.match(/\((Smarta|Vaishnava)\)$/)?.[1];
+  if (!reading || name.includes(`(${reading})`)) return name;
+  return `${name} (${hindi ? (reading === 'Smarta' ? 'स्मार्त' : 'वैष्णव') : reading})`;
+}

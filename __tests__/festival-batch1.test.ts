@@ -473,7 +473,16 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
         assert.ok(field, `Missing ${fieldName} draft for ${slug}`);
         if (isEkadashi) {
           assert.equal(field.status, 'council_reviewed_editorial', `${slug}.${fieldName} should be council reviewed`);
-          assert.ok(field.sourceRefs.length > 0, `${slug}.${fieldName} missing source metadata`);
+          // The do's, don'ts and puja items are household custom: the Padma Purana chapter once credited on them does
+          // not give those lists. The Vaikuntha card's name and rituals credited a chapter that has neither. Those
+          // carry no credit, and a Padma Purana credit must not come back to them without the page being read.
+          const uncredited = ['dos', 'donts', 'pujaItems'].includes(fieldName)
+            || (slug === 'vaikunta-ekadashi' && (fieldName === 'name' || fieldName === 'rituals'));
+          if (uncredited) {
+            assert.deepEqual(field.sourceRefs, [], `${slug}.${fieldName} carries a credit for a list nobody checked`);
+          } else {
+            assert.ok(field.sourceRefs.length > 0, `${slug}.${fieldName} missing source metadata`);
+          }
           assert.equal(field.reviewRef, 'docs/content-reviews/ekadashi-series-2026-v1.md', `${slug}.${fieldName} missing reviewRef`);
         } else if (jainReviewed?.includes(fieldName)) {
           assert.equal(field.status, 'council_reviewed_editorial', `${slug}.${fieldName} should be council reviewed`);
@@ -570,7 +579,7 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
       }
     }
 
-    // Every approved field is council reviewed with this record, is English only, and says where it came from.
+    // Every approved field is council reviewed with this record, shows English only, and says where it came from.
     for (const key of keys) {
       const card = lookupFestivalContent(key)!;
       const fields = CARD_APPROVAL_REVIEWED_FIELDS[key];
@@ -589,7 +598,11 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
           assert.ok(Object.keys(value).every((k) => ['en', 'hi', 'pa'].includes(k)), `${key}.name has an unknown language`);
           if (value.pa) assert.equal(field.translationStatus?.pa, 'pending', `${key}.name Gurmukhi`);
         } else {
-          assert.deepEqual(Object.keys(value), ['en'], `${key}.${fieldName} must be English only`);
+          // Hindi added on 22 December is stored but not shown (translationStatus below) until it is approved.
+          assert.deepEqual(Object.keys(value).filter((k) => k !== 'hi'), ['en'], `${key}.${fieldName} languages`);
+          if (Array.isArray(value.en) && value.hi) {
+            assert.equal((value.hi as string[]).length, value.en.length, `${key}.${fieldName} Hindi list length`);
+          }
         }
         assert.equal(field.translationStatus?.hi, 'pending', `${key}.${fieldName} Hindi`);
         assert.ok(field.sourceRefs.length > 0, `${key}.${fieldName} sources`);

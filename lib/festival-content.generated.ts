@@ -83,7 +83,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The protective thread of the Shravana full moon"
+          "en": "The protective thread of the Shravana full moon",
+          "hi": "श्रावण पूर्णिमा का रक्षा-सूत्र"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -119,7 +120,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On the full moon of Shravana a protective thread is tied, in the afternoon or evening and only when Bhadra is absent. Dharmasindhu says it is done even on the day of an eclipse or Sankranti."
+          "en": "On the full moon of Shravana a protective thread is tied, in the afternoon or evening and only when Bhadra is absent. Dharmasindhu says it is done even on the day of an eclipse or Sankranti.",
+          "hi": "श्रावण पूर्णिमा को रक्षा-सूत्र बाँधा जाता है, दोपहर बाद या शाम को, और केवल तब जब भद्रा न हो। धर्मसिन्धु के अनुसार ग्रहण या संक्रान्ति के दिन भी यह किया जाता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -159,6 +161,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Prepare the raksha with mustard and unbroken rice in a red cloth",
             "Worship it",
             "Have it tied on the wrist with the mantra"
+          ],
+          "hi": [
+            "लाल कपड़े में सरसों और अक्षत रखकर रक्षा तैयार करें",
+            "उसकी पूजा करें",
+            "मंत्र के साथ कलाई पर बँधवाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -197,6 +204,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Afterwards give dakshina to Brahmins"
+          ],
+          "hi": [
+            "इसके बाद ब्राह्मणों को दक्षिणा दें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -235,6 +245,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Do not tie it during Bhadra"
+          ],
+          "hi": [
+            "भद्रा में न बाँधें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -277,6 +290,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Red cloth",
             "Safflower-dyed thread",
             "Sandal paste or fragrance"
+          ],
+          "hi": [
+            "सरसों के दाने",
+            "अक्षत",
+            "लाल कपड़ा",
+            "कुसुम्भ से रँगा धागा",
+            "चन्दन या सुगन्ध"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -380,7 +400,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Siddhivinayaka worshipped at midday"
+          "en": "Siddhivinayaka worshipped at midday",
+          "hi": "मध्याह्न में पूजे जाने वाले सिद्धिविनायक"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -426,7 +447,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Bhadrapada Shukla Chaturthi is the Siddhivinayaka vrat. Dharmasindhu takes the Chaturthi present at midday."
+          "en": "Bhadrapada Shukla Chaturthi is the Siddhivinayaka vrat. Dharmasindhu takes the Chaturthi present at midday.",
+          "hi": "भाद्रपद शुक्ल चतुर्थी सिद्धिविनायक व्रत है। धर्मसिन्धु मध्याह्न में रहने वाली चतुर्थी लेता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -478,6 +500,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Offer twenty-one durva grass blades, in pairs, with his names",
             "Offer modaka",
             "Give ten modakas to a Brahmin and eat ten"
+          ],
+          "hi": [
+            "मिट्टी की या अन्य मूर्ति स्थापित कर प्राण-प्रतिष्ठा करें",
+            "सोलह उपचारों से विनायक की पूजा करें",
+            "इक्कीस दूर्वा, जोड़ों में, उनके नामों के साथ अर्पित करें",
+            "मोदक अर्पित करें",
+            "दस मोदक ब्राह्मण को दें और दस स्वयं खाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -527,6 +556,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Offer leaves with the twenty-one names, as the Narada Purana teaches",
             "If the Moon is seen, recite the Syamantaka verse"
+          ],
+          "hi": [
+            "नारद पुराण के अनुसार इक्कीस नामों के साथ पत्ते अर्पित करें",
+            "यदि चन्द्रमा दिख जाए तो स्यमन्तक का श्लोक पढ़ें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -575,6 +608,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Do not look at the Moon on this Chaturthi: it brings false accusation"
+          ],
+          "hi": [
+            "इस चतुर्थी को चन्द्रमा न देखें: इससे झूठा कलंक लगता है"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -627,6 +663,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Leaves (bilva, shami, apamarga and others)",
             "Modaka",
             "Fragrance, flowers"
+          ],
+          "hi": [
+            "मिट्टी की मूर्ति",
+            "दूर्वा",
+            "पत्ते (बिल्व, शमी, अपामार्ग और अन्य)",
+            "मोदक",
+            "सुगन्ध, पुष्प"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -750,7 +793,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The midnight birth of Shri Krishna"
+          "en": "The midnight birth of Shri Krishna",
+          "hi": "श्रीकृष्ण का मध्यरात्रि जन्म"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -806,7 +850,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Krishna appeared at midnight on the eighth of the dark fortnight of Shravana (Bhadrapada in the full-moon reckoning). Dharmasindhu counts it with Rama Navami and Narasimha Jayanti as a fast everyone keeps."
+          "en": "Krishna appeared at midnight on the eighth of the dark fortnight of Shravana (Bhadrapada in the full-moon reckoning). Dharmasindhu counts it with Rama Navami and Narasimha Jayanti as a fast everyone keeps.",
+          "hi": "श्रावण (पूर्णिमान्त गणना में भाद्रपद) के कृष्ण पक्ष की अष्टमी को मध्यरात्रि में श्रीकृष्ण प्रकट हुए। धर्मसिन्धु इसे रामनवमी और नरसिंह जयन्ती के साथ सबके रखने योग्य व्रत गिनता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -869,6 +914,14 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Offer arghya to the Moon with Rohini, then to Krishna",
             "Stay awake with praise, stories, song and dance",
             "Next day feed Brahmins and break the fast at the proper time"
+          ],
+          "hi": [
+            "प्रातः व्रत का संकल्प लें",
+            "परिवार की रीति के अनुसार बालकृष्ण को स्तनपान कराती देवकी की मूर्ति, साथ में वसुदेव, नन्द, यशोदा आदि, स्थापित करें",
+            "मध्यरात्रि से ठीक पहले स्नान करें और परिवार सहित कृष्ण की पूजा करें, मूर्ति को पंचामृत से स्नान कराएँ",
+            "रोहिणी सहित चन्द्रमा को, फिर कृष्ण को अर्घ्य दें",
+            "स्तुति, कथा, गीत और नृत्य के साथ जागरण करें",
+            "अगले दिन ब्राह्मणों को भोजन कराएँ और उचित समय पर पारण करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -927,6 +980,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "If unable to fast fully, take fruit"
+          ],
+          "hi": [
+            "पूरा उपवास न कर सकें तो फलाहार लें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -1007,6 +1063,14 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Cloth and sacred thread",
             "Fruit, betel and food offering",
             "Conch"
+          ],
+          "hi": [
+            "देवकी, कृष्ण और परिवार की मूर्तियाँ या चित्र",
+            "पंचामृत",
+            "चन्दन, पुष्प, धूप, दीप",
+            "वस्त्र और यज्ञोपवीत",
+            "फल, पान और नैवेद्य",
+            "शंख"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -1110,7 +1174,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Arghya to the setting Sun"
+          "en": "Arghya to the setting Sun",
+          "hi": "अस्त होते सूर्य को अर्घ्य"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -1136,7 +1201,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On Kartik Shukla Shashthi the Varsha Kritya gives the vrat of Vivasvat (the Sun): a fast, and arghya from the riverbank in the evening."
+          "en": "On Kartik Shukla Shashthi the Varsha Kritya gives the vrat of Vivasvat (the Sun): a fast, and arghya from the riverbank in the evening.",
+          "hi": "कार्तिक शुक्ल षष्ठी को वर्षकृत्य में विवस्वान् (सूर्य) का व्रत बताया गया है: उपवास, और शाम को नदी तट से अर्घ्य।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -1169,6 +1235,14 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Worship with red sandal, red rice, red flowers, durva, bel leaf, lamp and food",
             "Circle and bow",
             "Stay awake with songs"
+          ],
+          "hi": [
+            "निराहार उपवास करें",
+            "नदी तट पर आकर सूर्य के सामने अर्घ्य का संकल्प लें",
+            "ताँबे के पात्र से अर्घ्य दें",
+            "लाल चन्दन, लाल चावल, लाल फूल, दूर्वा, बेलपत्र, दीप और भोजन से पूजा करें",
+            "परिक्रमा करें और प्रणाम करें",
+            "गीतों के साथ जागरण करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -1197,6 +1271,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Cook the offering food in ghee with jaggery"
+          ],
+          "hi": [
+            "अर्घ्य का प्रसाद घी और गुड़ से पकाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -1246,6 +1323,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Durva, red sandal, unbroken rice, red flowers, bel leaf",
             "Food cooked in ghee with jaggery",
             "Cloth, sacred thread, incense, lamp, betel"
+          ],
+          "hi": [
+            "ताँबे का पात्र",
+            "फल",
+            "दूर्वा, लाल चन्दन, अक्षत, लाल फूल, बेलपत्र",
+            "घी और गुड़ में पका प्रसाद",
+            "वस्त्र, यज्ञोपवीत, धूप, दीप, पान"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -1275,8 +1359,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "oṃ ādityāya vidmahe mārtaṇḍāya dhīmahi tannaḥ sūryaḥ pracodayāt",
         "translation": {
           "value": {
-            "en": "Om, let us meditate on the cosmic radiant Sun, the creator and sustainer. May that divine solar consciousness inspire and illuminate our intellect.",
-            "hi": "हम सूर्य नारायण का ध्यान करते हैं, जो समस्त जगत के प्राण हैं। वे सूर्य देव हमारी बुद्धि को सत्य के मार्ग पर प्रेरित करें।"
+            "en": "Om. May we know Aditya and meditate on Martanda. May that Surya, the Sun, inspire us.",
+            "hi": "ॐ। हम आदित्य को जानें और मार्तण्ड का ध्यान करें। वे सूर्य हमें प्रेरित करें।"
           },
           "status": "pending_source",
           "sourceRefs": [],
@@ -1349,7 +1433,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The night of Shiva, worshipped in four watches"
+          "en": "The night of Shiva, worshipped in four watches",
+          "hi": "चार पहरों में पूजी जाने वाली शिव की रात्रि"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -1405,7 +1490,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Shivaratri is the dark fourteenth of Magha (Phalguna where months end at the full moon). Dharmasindhu takes the day whose midnight has the Chaturdashi."
+          "en": "Shivaratri is the dark fourteenth of Magha (Phalguna where months end at the full moon). Dharmasindhu takes the day whose midnight has the Chaturdashi.",
+          "hi": "शिवरात्रि माघ (पूर्णिमान्त गणना में फाल्गुन) के कृष्ण पक्ष की चतुर्दशी है। धर्मसिन्धु वह दिन लेता है जिसकी मध्यरात्रि में चतुर्दशी हो।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -1468,6 +1554,14 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Bathe at evening with black sesame, wear ash and rudraksha",
             "Worship the linga in each of the four watches",
             "Next day worship again, feed Brahmins and break the fast"
+          ],
+          "hi": [
+            "एक दिन पहले एक समय भोजन करें",
+            "चतुर्दशी की सुबह व्रत का संकल्प लें",
+            "चतुर्दशी को उपवास करें, नारद पुराण के अनुसार बिना जल के",
+            "शाम को काले तिल से स्नान करें, भस्म और रुद्राक्ष धारण करें",
+            "चारों पहरों में लिंग की पूजा करें",
+            "अगले दिन फिर पूजा करें, ब्राह्मणों को भोजन कराएँ और पारण करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -1527,6 +1621,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Where four worships are not possible, do one",
             "Offer bel leaves"
+          ],
+          "hi": [
+            "जहाँ चार पूजाएँ सम्भव न हों, वहाँ एक करें",
+            "बेलपत्र चढ़ाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -1606,6 +1704,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Panchamrita, fragrant water",
             "Sandal paste, incense, lamp, food offering",
             "Ash and rudraksha"
+          ],
+          "hi": [
+            "शिवलिंग (मिट्टी या अन्य)",
+            "बेलपत्र",
+            "पंचामृत, सुगन्धित जल",
+            "चन्दन, धूप, दीप, नैवेद्य",
+            "भस्म और रुद्राक्ष"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -1665,8 +1770,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "oṃ tryambakaṃ yajāmahe sugandhiṃ puṣṭivardhanam, urvārukamiva bandhanānmṛtyormukṣīya mā'mṛtāt",
         "translation": {
           "value": {
-            "en": "We worship the Three-Eyed Lord Shiva, who is fragrant and nourishes all beings. As a ripe cucumber is liberated from its stem, may He release us from the bondage of death and ignorance into immortality.",
-            "hi": "हम त्रिनेत्रधारी भगवान शिव की आराधना करते हैं, जो सुगंधित हैं और सबका पोषण करते हैं। जैसे पका हुआ फल बेल से मुक्त हो जाता है, वैसे ही हम मृत्यु और बंधनों से मुक्त होकर अमरता को प्राप्त हों।"
+            "en": "We worship the three-eyed Lord, fragrant, who nourishes all. As a ripe cucumber is freed from its stalk, may we be freed from death, not from immortality.",
+            "hi": "हम त्रिनेत्रधारी भगवान शिव की आराधना करते हैं, जो सुगंधित हैं और सबका पोषण करते हैं। जैसे पका हुआ फल बेल से छूट जाता है, वैसे ही हम मृत्यु के बंधन से छूटें, अमरता से नहीं।"
           },
           "status": "pending_source",
           "sourceRefs": [],
@@ -1719,7 +1824,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "A lamp for Yama at the door"
+          "en": "A lamp for Yama at the door",
+          "hi": "द्वार पर यम के लिए दीप"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -1755,7 +1861,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On the dark thirteenth of Kartik (Ashwin where months end at the new moon) a lamp is given to Yama outside the house at nightfall, to ward off untimely death."
+          "en": "On the dark thirteenth of Kartik (Ashwin where months end at the new moon) a lamp is given to Yama outside the house at nightfall, to ward off untimely death.",
+          "hi": "कार्तिक (अमान्त गणना में आश्विन) के कृष्ण पक्ष की त्रयोदशी को रात होते ही घर के बाहर यम को दीप दिया जाता है, अकाल मृत्यु से बचाव के लिए।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -1795,6 +1902,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Eat once that day",
             "At dusk light an oil lamp and worship it",
             "Place it outside the door, praying that Yama be pleased"
+          ],
+          "hi": [
+            "उस दिन एक समय भोजन करें",
+            "संध्या के समय तेल का दीप जलाकर उसकी पूजा करें",
+            "उसे द्वार के बाहर रखें और प्रार्थना करें कि यम प्रसन्न हों"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -1869,6 +1981,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Oil lamp"
+          ],
+          "hi": [
+            "तेल का दीप"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -1952,7 +2067,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The oil bath before dawn"
+          "en": "The oil bath before dawn",
+          "hi": "भोर से पहले अभ्यंग स्नान"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -1978,7 +2094,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On the dark fourteenth before Diwali an oil bath is taken while the Moon is up before sunrise. Dharmasindhu says those who fear hell must take it."
+          "en": "On the dark fourteenth before Diwali an oil bath is taken while the Moon is up before sunrise. Dharmasindhu says those who fear hell must take it.",
+          "hi": "दीपावली से पहले कृष्ण पक्ष की चतुर्दशी को, सूर्योदय से पहले चन्द्रमा के रहते तेल लगाकर स्नान किया जाता है। धर्मसिन्धु के अनुसार नरक से डरने वालों को यह अवश्य करना चाहिए।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -2009,6 +2126,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "During the bath pass a clod from a furrow, with apamarga, tumbi and chakramarda sprigs, around yourself three times",
             "Put on the forehead mark and offer sesame water to Yama by his fourteen names",
             "Light lamps in the evening"
+          ],
+          "hi": [
+            "चन्द्रोदय के समय, सूर्योदय से पहले, तिल के तेल से स्नान करें",
+            "स्नान करते समय हल की रेखा की मिट्टी का ढेला, अपामार्ग, तुम्बी और चक्रमर्द की टहनियों के साथ, अपने चारों ओर तीन बार घुमाएँ",
+            "तिलक लगाएँ और यम को उनके चौदह नामों से तिल-जल अर्पित करें",
+            "संध्या को दीप जलाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -2037,6 +2160,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "If the early time is missed, still bathe after sunrise"
+          ],
+          "hi": [
+            "यदि प्रातः का समय निकल जाए तो भी सूर्योदय के बाद स्नान करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -2086,6 +2212,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Clod from a ploughed furrow",
             "Sesame for the water offering",
             "Lamps"
+          ],
+          "hi": [
+            "तिल का तेल",
+            "अपामार्ग, तुम्बी और चक्रमर्द की टहनियाँ",
+            "जोते हुए खेत की मिट्टी का ढेला",
+            "तर्पण के लिए तिल",
+            "दीप"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -2115,8 +2248,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "datto dīpaścaturdaśyāṃ narakaprītaye mayā, caturvartisamāyuktaḥ sarvapāpāpanuttaye",
         "translation": {
           "value": {
-            "en": "I offer this four-wicked lamp on Chaturdashi to appease Lord Yama and illuminate the darkness, praying that all past sins and suffering be dispelled.",
-            "hi": "नरक चतुर्दशी के दिन मैं चार बत्तियों वाला यह दीपक यमराज की प्रसन्नता और अपने समस्त पापों के निवारण हेतु अर्पित करता हूँ।"
+            "en": "On this fourteenth day I have offered a lamp of four wicks to Naraka, for the removal of all sins.",
+            "hi": "चतुर्दशी के इस दिन मैंने नरक की प्रसन्नता और सब पापों के निवारण के लिए चार बत्तियों वाला दीप अर्पित किया है।"
           },
           "status": "pending_source",
           "sourceRefs": [],
@@ -2159,7 +2292,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Lamps and Lakshmi on the new-moon evening"
+          "en": "Lamps and Lakshmi on the new-moon evening",
+          "hi": "अमावस्या की संध्या को दीप और लक्ष्मी"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -2185,7 +2319,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On the Ashwin new moon (Kartik where months end at the full moon) Dharmasindhu gives an oil bath in the morning and, in the evening, lamps and the worship of Lakshmi."
+          "en": "On the Ashwin new moon (Kartik where months end at the full moon) Dharmasindhu gives an oil bath in the morning and, in the evening, lamps and the worship of Lakshmi.",
+          "hi": "आश्विन अमावस्या (पूर्णिमान्त गणना में कार्तिक) को धर्मसिन्धु प्रातः अभ्यंग स्नान और संध्या को दीप तथा लक्ष्मी पूजन बताता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -2217,6 +2352,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "In the evening give lamps and worship Lakshmi",
             "Then eat",
             "After midnight the women drive Alakshmi out of the house and courtyard"
+          ],
+          "hi": [
+            "प्रातः तेल लगाकर स्नान करें",
+            "अपराह्न में पितरों का श्राद्ध करें",
+            "संध्या को दीप जलाएँ और लक्ष्मी की पूजा करें",
+            "फिर भोजन करें",
+            "आधी रात के बाद स्त्रियाँ घर और आँगन से अलक्ष्मी को बाहर करती हैं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -2245,6 +2387,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Except children, the old and the like, do not eat by day; eat at night"
+          ],
+          "hi": [
+            "बच्चों, वृद्धों आदि को छोड़कर दिन में भोजन न करें; रात में करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -2294,6 +2439,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Lamps",
             "Image of Lakshmi",
             "Oil for the bath"
+          ],
+          "hi": [
+            "दीप",
+            "लक्ष्मी की मूर्ति",
+            "स्नान के लिए तेल"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -2323,8 +2473,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "oṃ śrīṃ hrīṃ śrīṃ kamale kamalālaye prasīda prasīda śrīṃ hrīṃ śrīṃ oṃ mahālakṣmyai namaḥ",
         "translation": {
           "value": {
-            "en": "Om, O Supreme Goddess Mahalakshmi, seated upon the pure lotus, be pleased and shower Your boundless grace, auspiciousness, and spiritual abundance upon us.",
-            "hi": "हे कमल पर विराजमान मां महालक्ष्मी! आप हम पर प्रसन्न हों और हमारे जीवन में शुचिता, शांति और कल्याण की वर्षा करें। हम आपको नमन करते हैं।"
+            "en": "Om shrim hrim shrim. O Kamala, who dwells in the lotus, be pleased, be pleased. Shrim hrim shrim om. Salutations to Mahalakshmi.",
+            "hi": "ॐ श्रीं ह्रीं श्रीं। हे कमला, कमल में निवास करने वाली, प्रसन्न हों, प्रसन्न हों। श्रीं ह्रीं श्रीं ॐ। महालक्ष्मी को नमस्कार।"
           },
           "status": "pending_source",
           "sourceRefs": [],
@@ -2377,7 +2527,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Worship of Govardhan, Gopala and the cow"
+          "en": "Worship of Govardhan, Gopala and the cow",
+          "hi": "गोवर्धन, गोपाल और गौ की पूजा"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -2413,7 +2564,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Govardhan is worshipped with Krishna as Gopala: the hill itself where it is near, otherwise a form made of cow dung or a mound of food."
+          "en": "Govardhan is worshipped with Krishna as Gopala: the hill itself where it is near, otherwise a form made of cow dung or a mound of food.",
+          "hi": "गोवर्धन की पूजा गोपाल रूप कृष्ण के साथ होती है: जहाँ पर्वत पास हो वहाँ स्वयं पर्वत की, अन्यथा गोबर या अन्न के ढेर से बने रूप की।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -2455,6 +2607,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Offer a great food offering (annakut)",
             "Worship a cow",
             "Walk around the cows, Brahmins, fire and hill"
+          ],
+          "hi": [
+            "गोबर या अन्न से गोवर्धन बनाएँ",
+            "सोलह उपचारों से गोपाल सहित उसकी पूजा करें",
+            "अन्नकूट का महाभोग लगाएँ",
+            "गौ की पूजा करें",
+            "गौ, ब्राह्मण, अग्नि और पर्वत की परिक्रमा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -2493,6 +2652,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Give grass to cows and food to Brahmins"
+          ],
+          "hi": [
+            "गायों को घास और ब्राह्मणों को भोजन दें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -2550,6 +2712,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Cow dung or cooked food for the mound",
             "Food dishes",
             "Grass for the cows"
+          ],
+          "hi": [
+            "ढेर के लिए गोबर या पका अन्न",
+            "भोजन के व्यंजन",
+            "गायों के लिए घास"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -2643,7 +2810,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "A meal from a sister’s hand"
+          "en": "A meal from a sister’s hand",
+          "hi": "बहन के हाथ का भोजन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -2679,7 +2847,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Yama ate at his sister Yamuna’s house on the bright second of Kartik. So on this day a brother eats at his sister’s home, not his own."
+          "en": "Yama ate at his sister Yamuna’s house on the bright second of Kartik. So on this day a brother eats at his sister’s home, not his own.",
+          "hi": "कार्तिक शुक्ल द्वितीया को यम ने अपनी बहन यमुना के घर भोजन किया था। इसलिए इस दिन भाई अपने घर नहीं, बहन के घर भोजन करता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -2719,6 +2888,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Eat from your sister’s hand",
             "Honour her with clothes and ornaments",
             "Worship Yama and Chitragupta in the afternoon and offer arghya to Yama"
+          ],
+          "hi": [
+            "बहन के हाथ से भोजन करें",
+            "वस्त्र और आभूषण देकर उसका सम्मान करें",
+            "अपराह्न में यम और चित्रगुप्त की पूजा करें और यम को अर्घ्य दें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -2758,6 +2932,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Without a sister of your own, honour a cousin or one who stands as a sister",
             "Bathe in the Yamuna where possible"
+          ],
+          "hi": [
+            "अपनी बहन न हो तो चचेरी-ममेरी बहन या बहन समान किसी का सम्मान करें",
+            "सम्भव हो तो यमुना में स्नान करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -2796,6 +2974,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Do not eat at your own house that day"
+          ],
+          "hi": [
+            "उस दिन अपने घर भोजन न करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -2835,6 +3016,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Meal",
             "Clothes or ornaments as a gift"
+          ],
+          "hi": [
+            "भोजन",
+            "उपहार में वस्त्र या आभूषण"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -2938,7 +3123,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The Holika fire on the Phalguna full moon"
+          "en": "The Holika fire on the Phalguna full moon",
+          "hi": "फाल्गुन पूर्णिमा की होलिका अग्नि"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -2984,7 +3170,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On the Phalguna full moon Holika is worshipped and burned, at dusk and clear of Bhadra."
+          "en": "On the Phalguna full moon Holika is worshipped and burned, at dusk and clear of Bhadra.",
+          "hi": "फाल्गुन पूर्णिमा को संध्या के समय, भद्रा से बचकर, होलिका की पूजा और दहन होता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -3036,6 +3223,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Light the fire",
             "Walk round it three times",
             "Sing and rejoice"
+          ],
+          "hi": [
+            "सूखी लकड़ी और गोबर के उपलों का ढेर लगाएँ",
+            "होलिका का आवाहन और पूजन करें",
+            "अग्नि प्रज्वलित करें",
+            "उसकी तीन बार परिक्रमा करें",
+            "गाएँ और आनन्द मनाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -3084,6 +3278,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Give gifts before lighting it"
+          ],
+          "hi": [
+            "जलाने से पहले दान दें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -3132,6 +3329,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Do not light it during Bhadra, except as the text’s cases allow"
+          ],
+          "hi": [
+            "भद्रा में न जलाएँ, सिवाय उन स्थितियों के जिनकी ग्रन्थ अनुमति देता है"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -3183,6 +3383,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Cow-dung cakes",
             "Ghee and milk, to sprinkle",
             "Coconuts and citron fruit"
+          ],
+          "hi": [
+            "सूखी लकड़ी",
+            "गोबर के उपले",
+            "छिड़कने के लिए घी और दूध",
+            "नारियल और बिजौरा फल"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -3232,8 +3438,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "vanditāsi surendreṇa brahmaṇā śaṅkareṇa ca, atastvaṃ pāhi no devi bhūte bhūtipradā bhava",
         "translation": {
           "value": {
-            "en": "O Holika deity, worshipped even by Indra, Brahma, and Shankara, protect us and bestow prosperity, vitality, and peace upon all beings.",
-            "hi": "हे देवी! ब्रह्मा, विष्णु और शंकर द्वारा पूजित, आप हम सबकी रक्षा करें और समस्त प्राणियों को सुख, शांति और ऐश्वर्य प्रदान करें।"
+            "en": "O sacred ash, you are honoured by Indra, Brahma and Shankara; therefore protect us, O goddess, and be the giver of prosperity.",
+            "hi": "हे विभूति देवी! आप इन्द्र, ब्रह्मा और शंकर द्वारा वन्दित हैं; इसलिए हमारी रक्षा करें और ऐश्वर्य प्रदान करें।"
           },
           "status": "pending_source",
           "sourceRefs": [],
@@ -3276,7 +3482,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The day of colour and rejoicing"
+          "en": "The day of colour and rejoicing",
+          "hi": "रंग और उल्लास का दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -3302,7 +3509,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Dharmasindhu gives a great festival on the dark second after Holika, with coloured powders, sandal, betel, dance and song, and says people now carry it on to the fifth."
+          "en": "Dharmasindhu gives a great festival on the dark second after Holika, with coloured powders, sandal, betel, dance and song, and says people now carry it on to the fifth.",
+          "hi": "धर्मसिन्धु होलिका के बाद कृष्ण पक्ष की द्वितीया को रंगीन चूर्ण, चन्दन, पान, नृत्य और गीत के साथ महोत्सव बताता है, और कहता है कि अब लोग इसे पंचमी तक मनाते हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -3332,6 +3540,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "The head of the town or village gathers the people and sprinkles sindur, sandal and other powders",
             "Give betel",
             "Dance and sing"
+          ],
+          "hi": [
+            "ग्राम या नगर का मुखिया लोगों को एकत्र कर सिन्दूर, चन्दन और अन्य चूर्ण छिड़कता है",
+            "पान दें",
+            "नाचें और गाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -3400,6 +3613,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Coloured powders",
             "Sandal",
             "Betel"
+          ],
+          "hi": [
+            "रंगीन चूर्ण",
+            "चन्दन",
+            "पान"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -3429,8 +3647,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "vanditāsi surendreṇa brahmaṇā śaṅkareṇa ca, atastvaṃ pāhi no devi bhūte bhūtipradā bhava",
         "translation": {
           "value": {
-            "en": "O Holika deity, worshipped even by Indra, Brahma, and Shankara, protect us and bestow prosperity, vitality, and peace upon all beings.",
-            "hi": "हे देवी! ब्रह्मा, विष्णु और शंकर द्वारा पूजित, आप हम सबकी रक्षा करें और समस्त प्राणियों को सुख, शांति और ऐश्वर्य प्रदान करें।"
+            "en": "O sacred ash, you are honoured by Indra, Brahma and Shankara; therefore protect us, O goddess, and be the giver of prosperity.",
+            "hi": "हे विभूति देवी! आप इन्द्र, ब्रह्मा और शंकर द्वारा वन्दित हैं; इसलिए हमारी रक्षा करें और ऐश्वर्य प्रदान करें।"
           },
           "status": "pending_source",
           "sourceRefs": [],
@@ -3493,7 +3711,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The midday birth of Shri Rama"
+          "en": "The midday birth of Shri Rama",
+          "hi": "श्रीराम का मध्याह्न जन्म"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -3539,7 +3758,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Rama was born on Chaitra Shukla Navami at midday. Dharmasindhu takes the Navami that covers midday and calls the fast both a standing duty and a wish-granting vrat."
+          "en": "Rama was born on Chaitra Shukla Navami at midday. Dharmasindhu takes the Navami that covers midday and calls the fast both a standing duty and a wish-granting vrat.",
+          "hi": "श्रीराम का जन्म चैत्र शुक्ल नवमी को मध्याह्न में हुआ। धर्मसिन्धु मध्याह्न में रहने वाली नवमी लेता है और इस व्रत को नित्य भी और काम्य भी कहता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -3593,6 +3813,15 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Offer arghya at midday from a conch holding water, flowers and fruit",
             "Stay awake at night",
             "Next morning offer homa and end the fast when Navami ends"
+          ],
+          "hi": [
+            "एक दिन पहले एक समय भोजन करें और व्रत का संकल्प लें",
+            "नवमी को उपवास करें",
+            "वेदी पर कलश स्थापित कर पुरुषसूक्त पढ़ते हुए सोलह उपचारों से श्रीराम की पूजा करें",
+            "कौसल्या और दशरथ की पूजा करें",
+            "मध्याह्न में जल, पुष्प और फल से भरे शंख से अर्घ्य दें",
+            "रात्रि में जागरण करें",
+            "अगली सुबह हवन करें और नवमी समाप्त होने पर पारण करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -3641,6 +3870,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Give the image of Rama to the teacher who guided the worship"
+          ],
+          "hi": [
+            "पूजा कराने वाले आचार्य को श्रीराम की प्रतिमा दें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -3690,6 +3922,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Do not take the Navami joined with Ashtami when the next day has Navami for at least three muhurtas",
             "Do not keep this vrat in an extra (mala) month"
+          ],
+          "hi": [
+            "यदि अगले दिन नवमी कम से कम तीन मुहूर्त रहे तो अष्टमी से युक्त नवमी न लें",
+            "अधिक (मल) मास में यह व्रत न रखें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -3742,6 +3978,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Conch",
             "Water, flowers, fruit",
             "Cloth"
+          ],
+          "hi": [
+            "कलश",
+            "श्रीराम की प्रतिमा",
+            "शंख",
+            "जल, पुष्प, फल",
+            "वस्त्र"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -3791,8 +4034,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "rāmāya rāmabhadrāya rāmacandrāya vedhase, raghunāthāya nāthāya sītāyāḥ pataye namaḥ",
         "translation": {
           "value": {
-            "en": "To Rama, the auspicious one, to Ramachandra, the creator of the world, to the Lord of the Raghus, the protector of all, the beloved consort of Sita — salutations to Him.",
-            "hi": "कल्याणकारी राम, चंद्रमा के समान शीतल रामचंद्र, सर्वज्ञ, रघुकुल के स्वामी और माता जानकी के प्रिय पति भगवान श्री राम को मेरा सादर प्रणाम है।"
+            "en": "Salutations to Rama, to Ramabhadra, to Ramachandra the Creator, to the lord of the Raghus, the protector, the husband of Sita.",
+            "hi": "राम, रामभद्र, रामचन्द्र, विधाता, रघुकुल के स्वामी, नाथ और सीता के पति को नमस्कार।"
           },
           "status": "pending_source",
           "sourceRefs": [],
@@ -3835,7 +4078,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The birth of Hanuman"
+          "en": "The birth of Hanuman",
+          "hi": "हनुमान जी का जन्म"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -3861,7 +4105,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Ananda Ramayana places Hanuman’s birth on the bright eleventh of Chaitra, under the star Magha, and notes that some say the full moon, by difference of kalpa. The app follows the full moon."
+          "en": "The Ananda Ramayana places Hanuman’s birth on the bright eleventh of Chaitra, under the star Magha, and notes that some say the full moon, by difference of kalpa. The app follows the full moon.",
+          "hi": "आनन्द रामायण हनुमान जी का जन्म चैत्र शुक्ल एकादशी को मघा नक्षत्र में बताता है, और लिखता है कि कल्प-भेद से कुछ लोग पूर्णिमा कहते हैं। यह ऐप पूर्णिमा को मानता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -3889,6 +4134,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Worship Hanuman as is the custom of the family or temple"
+          ],
+          "hi": [
+            "परिवार या मन्दिर की रीति के अनुसार हनुमान जी की पूजा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -4023,7 +4271,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The Sun enters Capricorn: a day of sesame"
+          "en": "The Sun enters Capricorn: a day of sesame",
+          "hi": "सूर्य का मकर में प्रवेश: तिल का दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -4049,7 +4298,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "When the Sun enters Capricorn, bathing and giving are done in the holy time that follows. Dharmasindhu makes the bath a duty for everyone."
+          "en": "When the Sun enters Capricorn, bathing and giving are done in the holy time that follows. Dharmasindhu makes the bath a duty for everyone.",
+          "hi": "सूर्य के मकर राशि में प्रवेश के बाद के पुण्यकाल में स्नान और दान किया जाता है। धर्मसिन्धु स्नान को सबका कर्तव्य बताता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -4081,6 +4331,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Worship Shiva, or the Sun with milk",
             "Give sesame and clothes",
             "Offer, give and eat sesame"
+          ],
+          "hi": [
+            "काले तिल से स्नान करें",
+            "देवताओं को (सफ़ेद) और पितरों को (काले) तिल सहित जल अर्पित करें",
+            "शिव की, या दूध से सूर्य की पूजा करें",
+            "तिल और वस्त्र दान करें",
+            "तिल अर्पित करें, दान करें और खाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -4110,6 +4367,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Light sesame-oil lamps in a Shiva temple",
             "Cloth gifts are held to bear great fruit"
+          ],
+          "hi": [
+            "शिव मन्दिर में तिल के तेल के दीप जलाएँ",
+            "वस्त्र-दान का बड़ा फल माना गया है"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -4139,6 +4400,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Do not give or do shraddha at night",
             "A householder with children does not keep the Sankranti fast"
+          ],
+          "hi": [
+            "रात में दान या श्राद्ध न करें",
+            "सन्तान वाले गृहस्थ संक्रान्ति का उपवास नहीं रखते"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -4170,6 +4435,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Sesame oil lamp",
             "Cloth",
             "Ghee"
+          ],
+          "hi": [
+            "तिल (काले और सफ़ेद)",
+            "तिल के तेल का दीप",
+            "वस्त्र",
+            "घी"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -4243,7 +4514,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The spring festival begins"
+          "en": "The spring festival begins",
+          "hi": "वसन्त उत्सव का आरम्भ"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -4269,7 +4541,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On Magha Shukla Panchami the spring festival begins. Dharmasindhu gives the worship of Rati and Kama on this day."
+          "en": "On Magha Shukla Panchami the spring festival begins. Dharmasindhu gives the worship of Rati and Kama on this day.",
+          "hi": "माघ शुक्ल पंचमी को वसन्त उत्सव आरम्भ होता है। धर्मसिन्धु इस दिन रति और काम की पूजा बताता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -4298,6 +4571,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Begin the spring festivities",
             "Worship Rati and Kama"
+          ],
+          "hi": [
+            "वसन्त का उत्सव आरम्भ करें",
+            "रति और काम की पूजा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -4432,7 +4709,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The first day of the new lunar year"
+          "en": "The first day of the new lunar year",
+          "hi": "नए चान्द्र वर्ष का पहला दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -4458,7 +4736,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Dharmasindhu begins the year on Chaitra Shukla Pratipada, taking the day whose sunrise has the tithi (the first if both or neither do). The Devi Navaratri also begins on this day."
+          "en": "Dharmasindhu begins the year on Chaitra Shukla Pratipada, taking the day whose sunrise has the tithi (the first if both or neither do). The Devi Navaratri also begins on this day.",
+          "hi": "धर्मसिन्धु वर्ष का आरम्भ चैत्र शुक्ल प्रतिपदा से मानता है और वह दिन लेता है जिसके सूर्योदय पर यह तिथि हो (दोनों दिन हो या किसी दिन न हो तो पहला)। देवी नवरात्र भी इसी दिन आरम्भ होता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -4489,6 +4768,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Raise a flag at the house",
             "Eat neem leaves",
             "Hear the forecast for the new year"
+          ],
+          "hi": [
+            "तेल लगाकर स्नान (तैल अभ्यंग) करें, जिसे ग्रन्थ अनिवार्य कहता है",
+            "घर पर ध्वज फहराएँ",
+            "नीम के पत्ते खाएँ",
+            "नए वर्ष का फल सुनें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -4517,6 +4802,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Start a free water stand, or give a pot of water daily to a Brahmin household, through the four hot months"
+          ],
+          "hi": [
+            "गर्मी के चार महीनों में निःशुल्क प्याऊ लगाएँ, या किसी ब्राह्मण परिवार को प्रतिदिन एक घड़ा जल दें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -4565,6 +4853,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Flag",
             "Neem leaves",
             "Water pot"
+          ],
+          "hi": [
+            "स्नान के लिए तेल",
+            "ध्वज",
+            "नीम के पत्ते",
+            "जल का घड़ा"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -4638,7 +4932,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The first day of the new lunar year"
+          "en": "The first day of the new lunar year",
+          "hi": "नए चान्द्र वर्ष का पहला दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -4664,7 +4959,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Dharmasindhu begins the year on Chaitra Shukla Pratipada, taking the day whose sunrise has the tithi (the first if both or neither do). The Devi Navaratri also begins on this day."
+          "en": "Dharmasindhu begins the year on Chaitra Shukla Pratipada, taking the day whose sunrise has the tithi (the first if both or neither do). The Devi Navaratri also begins on this day.",
+          "hi": "धर्मसिन्धु वर्ष का आरम्भ चैत्र शुक्ल प्रतिपदा से मानता है और वह दिन लेता है जिसके सूर्योदय पर यह तिथि हो (दोनों दिन हो या किसी दिन न हो तो पहला)। देवी नवरात्र भी इसी दिन आरम्भ होता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -4695,6 +4991,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Raise a flag at the house",
             "Eat neem leaves",
             "Hear the forecast for the new year"
+          ],
+          "hi": [
+            "तेल लगाकर स्नान (तैल अभ्यंग) करें, जिसे ग्रन्थ अनिवार्य कहता है",
+            "घर पर ध्वज फहराएँ",
+            "नीम के पत्ते खाएँ",
+            "नए वर्ष का फल सुनें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -4723,6 +5025,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Start a free water stand, or give a pot of water daily to a Brahmin household, through the four hot months"
+          ],
+          "hi": [
+            "गर्मी के चार महीनों में निःशुल्क प्याऊ लगाएँ, या किसी ब्राह्मण परिवार को प्रतिदिन एक घड़ा जल दें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -4771,6 +5076,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Flag",
             "Neem leaves",
             "Water pot"
+          ],
+          "hi": [
+            "स्नान के लिए तेल",
+            "ध्वज",
+            "नीम के पत्ते",
+            "जल का घड़ा"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -4854,7 +5165,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "What is given today does not run out"
+          "en": "What is given today does not run out",
+          "hi": "इस दिन का दिया हुआ क्षय नहीं होता"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -4890,7 +5202,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Vaishakha Shukla Tritiya is called Akshaya Tritiya: Dharmasindhu says that whatever japa, homa, offering to ancestors or gift is made on it is inexhaustible. It is counted as the first day of the Krita Yuga."
+          "en": "Vaishakha Shukla Tritiya is called Akshaya Tritiya: Dharmasindhu says that whatever japa, homa, offering to ancestors or gift is made on it is inexhaustible. It is counted as the first day of the Krita Yuga.",
+          "hi": "वैशाख शुक्ल तृतीया अक्षय तृतीया कहलाती है: धर्मसिन्धु के अनुसार इस दिन किया गया जप, हवन, पितरों का तर्पण या दान अक्षय होता है। इसे कृतयुग का पहला दिन गिना जाता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -4933,6 +5246,14 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Worship Krishna with sandal paste",
             "Give a pot of water, for the Lord or for the ancestors",
             "Offer shraddha without pindas, or at least sesame water, to the ancestors"
+          ],
+          "hi": [
+            "सम्भव हो तो गंगा में स्नान करें",
+            "अक्षत से विष्णु की पूजा करें",
+            "जौ से हवन करें, जौ दान करें और जौ खाएँ",
+            "चन्दन से कृष्ण की पूजा करें",
+            "भगवान के या पितरों के निमित्त जल का घड़ा दान करें",
+            "पितरों के लिए पिण्ड-रहित श्राद्ध करें, या कम से कम तिल-जल दें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -4971,6 +5292,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Do the ancestral rite within the Tritiya, in the first half of the day where possible"
+          ],
+          "hi": [
+            "पितृ-कर्म तृतीया के भीतर करें, सम्भव हो तो दिन के पहले भाग में"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -5030,6 +5354,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Sandal paste",
             "Water pot wrapped in thread, with fragrance",
             "Sesame"
+          ],
+          "hi": [
+            "जौ",
+            "अक्षत",
+            "चन्दन",
+            "सूत लपेटा हुआ सुगन्धित जल का घड़ा",
+            "तिल"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -5133,7 +5464,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The evening appearance of Narasimha"
+          "en": "The evening appearance of Narasimha",
+          "hi": "नरसिंह का सायंकालीन प्राकट्य"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -5179,7 +5511,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Narasimha appeared at evening on Vaishakha Shukla Chaturdashi. Dharmasindhu takes the Chaturdashi present at sunset, and counts this with Rama Navami and Janmashtami as a jayanti fast that everyone keeps."
+          "en": "Narasimha appeared at evening on Vaishakha Shukla Chaturdashi. Dharmasindhu takes the Chaturdashi present at sunset, and counts this with Rama Navami and Janmashtami as a jayanti fast that everyone keeps.",
+          "hi": "नरसिंह वैशाख शुक्ल चतुर्दशी को सायंकाल प्रकट हुए। धर्मसिन्धु सूर्यास्त के समय रहने वाली चतुर्दशी लेता है, और इसे रामनवमी और जन्माष्टमी के साथ सबके रखने योग्य जयन्ती-व्रत गिनता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -5231,6 +5564,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "In the evening worship Narasimha on a water pot with sixteen offerings and give arghya",
             "Stay awake at night",
             "Next morning worship again, give the image with a cow to the teacher, and end the fast"
+          ],
+          "hi": [
+            "त्रयोदशी को एक समय भोजन करें",
+            "चतुर्दशी को मध्याह्न में तिल और आँवले से स्नान कर व्रत का संकल्प लें",
+            "संध्या को कलश पर सोलह उपचारों से नरसिंह की पूजा करें और अर्घ्य दें",
+            "रात्रि में जागरण करें",
+            "अगली सुबह फिर पूजा करें, आचार्य को गौ सहित प्रतिमा दें और पारण करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -5317,6 +5657,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Water pot and grain",
             "Image of Narasimha",
             "Sesame and amalaka"
+          ],
+          "hi": [
+            "कलश और अन्न",
+            "नरसिंह की प्रतिमा",
+            "तिल और आँवला"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -5503,7 +5848,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "oṃ nīlāñjanasamābhāsaṃ raviputraṃ yamāgrajam, chāyāmārtaṇḍasambhūtaṃ taṃ namāmi śanaiścaram",
         "translation": {
           "value": {
-            "en": "I bow to Lord Shani, radiant as dark blue collyrium, the son of the Sun God, the elder brother of Yama, born of Chhaya and Martanda, the slow-moving arbiter of destiny.",
+            "en": "I bow to Shanaishchara, the slow-moving one, dark as blue collyrium, son of the Sun, elder brother of Yama, born of Chhaya and Martanda.",
             "hi": "नीले अंजन के समान कांति वाले, सूर्य के पुत्र, यमराज के अग्रज, माता छाया और मार्तण्ड से उत्पन्न, मंद गति से चलने वाले भगवान शनैश्चर को मैं प्रणाम करता हूँ।"
           },
           "status": "pending_source",
@@ -5548,7 +5893,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The chariot journey of the Lord"
+          "en": "The chariot journey of the Lord",
+          "hi": "भगवान की रथयात्रा"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -5575,7 +5921,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Nirnayasindhu quotes the Skanda Purana: on Ashadha Shukla Dvitiya with the star Pushya, Balarama and Subhadra are seated on the chariot for the procession; if the star is absent, it is still held on the tithi."
+          "en": "Nirnayasindhu quotes the Skanda Purana: on Ashadha Shukla Dvitiya with the star Pushya, Balarama and Subhadra are seated on the chariot for the procession; if the star is absent, it is still held on the tithi.",
+          "hi": "निर्णयसिन्धु स्कन्द पुराण का वचन देता है: आषाढ़ शुक्ल द्वितीया को पुष्य नक्षत्र में बलराम और सुभद्रा को रथ पर विराजमान कर यात्रा निकाली जाती है; नक्षत्र न हो तो भी तिथि पर यात्रा होती है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -5606,6 +5953,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Seat the deities on the chariot",
             "Hold the procession",
             "Please many Brahmins"
+          ],
+          "hi": [
+            "देवताओं को रथ पर विराजमान करें",
+            "यात्रा निकालें",
+            "अनेक ब्राह्मणों को तृप्त करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -5671,6 +6023,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Chariot"
+          ],
+          "hi": [
+            "रथ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -5745,7 +6100,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Worship of the Nagas on the fifth of Shravana"
+          "en": "Worship of the Nagas on the fifth of Shravana",
+          "hi": "श्रावण की पंचमी को नाग पूजा"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -5771,7 +6127,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Shravana Shukla Panchami is Nag Panchami. Dharmasindhu takes the Panchami that lasts three muhurtas after sunrise, joined with Shashthi."
+          "en": "Shravana Shukla Panchami is Nag Panchami. Dharmasindhu takes the Panchami that lasts three muhurtas after sunrise, joined with Shashthi.",
+          "hi": "श्रावण शुक्ल पंचमी नाग पंचमी है। धर्मसिन्धु सूर्योदय के बाद तीन मुहूर्त रहने वाली, षष्ठी से युक्त पंचमी लेता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -5799,6 +6156,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Worship the Nagas, drawn on a wall or made of clay, as is the custom of the family"
+          ],
+          "hi": [
+            "परिवार की रीति के अनुसार दीवार पर बने या मिट्टी के नागों की पूजा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -5863,6 +6223,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Drawing or clay image of the Nagas"
+          ],
+          "hi": [
+            "नागों का चित्र या मिट्टी की प्रतिमा"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -5946,7 +6309,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Women's fast for Shiva and Parvati"
+          "en": "Women's fast for Shiva and Parvati",
+          "hi": "शिव-पार्वती के लिए स्त्रियों का व्रत"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -5982,7 +6346,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Bhadrapada Shukla Tritiya is the Haritalika vrat. Dharmasindhu says the worship of Bhavani and Shiva with a fast is a standing duty for women, and takes the Tritiya joined with Chaturthi."
+          "en": "Bhadrapada Shukla Tritiya is the Haritalika vrat. Dharmasindhu says the worship of Bhavani and Shiva with a fast is a standing duty for women, and takes the Tritiya joined with Chaturthi.",
+          "hi": "भाद्रपद शुक्ल तृतीया हरितालिका व्रत है। धर्मसिन्धु के अनुसार उपवास सहित भवानी और शिव की पूजा स्त्रियों का नित्य कर्तव्य है, और वह चतुर्थी से युक्त तृतीया लेता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -6023,6 +6388,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Worship Shiva and Parvati",
             "Give food with fruit, cloth and dakshina in a vessel to a Brahmin",
             "Break the fast afterwards with family"
+          ],
+          "hi": [
+            "उपवास करें",
+            "शिव और पार्वती की पूजा करें",
+            "किसी ब्राह्मण को पात्र में फल, वस्त्र और दक्षिणा सहित भोजन दें",
+            "इसके बाद परिवार के साथ पारण करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -6061,6 +6432,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Where able, give sixteen bamboo vessels of saubhagya articles and cloth"
+          ],
+          "hi": [
+            "सामर्थ्य हो तो सौभाग्य-सामग्री और वस्त्र वाले सोलह बाँस के पात्र दें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -6118,6 +6492,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Water for padya and arghya",
             "Vessel of food, fruit, cloth",
             "Saubhagya articles"
+          ],
+          "hi": [
+            "पाद्य और अर्घ्य के लिए जल",
+            "भोजन, फल और वस्त्र का पात्र",
+            "सौभाग्य-सामग्री"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -6211,7 +6590,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Women's fast, ended at moonrise"
+          "en": "Women's fast, ended at moonrise",
+          "hi": "चन्द्रोदय पर पूरा होने वाला स्त्रियों का व्रत"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -6247,7 +6627,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On the dark fourth of Kartik (Ashwin where months end at the new moon) the Narada Purana teaches the Karaka vrat for women, for marital good fortune. Dharmasindhu takes the Chaturthi present at moonrise."
+          "en": "On the dark fourth of Kartik (Ashwin where months end at the new moon) the Narada Purana teaches the Karaka vrat for women, for marital good fortune. Dharmasindhu takes the Chaturthi present at moonrise.",
+          "hi": "कार्तिक (अमान्त गणना में आश्विन) के कृष्ण पक्ष की चतुर्थी को नारद पुराण स्त्रियों के लिए सौभाग्य हेतु करक व्रत बताता है। धर्मसिन्धु चन्द्रोदय के समय रहने वाली चतुर्थी लेता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -6290,6 +6671,14 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Offer them, then give them to married women and Brahmins",
             "At moonrise offer arghya",
             "Then eat"
+          ],
+          "hi": [
+            "स्नान कर शृंगार करें",
+            "गणेश की पूजा करें",
+            "उनके सामने पकवान से भरे दस करवे रखें",
+            "उन्हें अर्पित करें, फिर सुहागिन स्त्रियों और ब्राह्मणों को दें",
+            "चन्द्रोदय पर अर्घ्य दें",
+            "फिर भोजन करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -6329,6 +6718,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Instead of ten, one pot of milk or water with betel nut, rice and a gem may be given to a Brahmin",
             "Kept for twelve or sixteen years, or lifelong"
+          ],
+          "hi": [
+            "दस के स्थान पर सुपारी, अक्षत और एक रत्न सहित दूध या जल का एक पात्र ब्राह्मण को दिया जा सकता है",
+            "बारह या सोलह वर्ष तक, या आजीवन रखा जाता है"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -6388,6 +6781,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Ten karaka pots (or one with milk or water)",
             "Cooked food",
             "Betel nut, rice"
+          ],
+          "hi": [
+            "दस करवे (या दूध अथवा जल वाला एक)",
+            "पकवान",
+            "सुपारी, अक्षत"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -6444,7 +6842,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "tradition": "hindu",
       "name": {
         "value": {
-          "en": "Ahoi Ashtami"
+          "en": "Ahoi Ashtami",
+          "hi": "अहोई अष्टमी"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -6469,7 +6868,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "A mother's fast on the dark eighth of Kartik"
+          "en": "A mother's fast on the dark eighth of Kartik",
+          "hi": "कार्तिक के कृष्ण पक्ष की अष्टमी को माता का व्रत"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -6494,7 +6894,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On the eighth day of the dark fortnight of Kartik the Narada Purana teaches a vrat, called Karaka, with worship of Shiva and Uma and an offering at moonrise, for a son. Families keep this day as Ahoi Ashtami; the name and its customs come from family tradition."
+          "en": "On the eighth day of the dark fortnight of Kartik the Narada Purana teaches a vrat, called Karaka, with worship of Shiva and Uma and an offering at moonrise, for a son. Families keep this day as Ahoi Ashtami; the name and its customs come from family tradition.",
+          "hi": "कार्तिक के कृष्ण पक्ष के आठवें दिन नारद पुराण पुत्र के लिए करक नाम का व्रत बताता है, जिसमें शिव-उमा की पूजा और चन्द्रोदय पर अर्पण होता है। परिवार इस दिन को अहोई अष्टमी के रूप में रखते हैं; यह नाम और इसकी रीतियाँ कुल-परम्परा से आती हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -6523,6 +6924,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Keep the vrat",
             "Worship Shiva with Uma",
             "Offer arghya at moonrise"
+          ],
+          "hi": [
+            "व्रत रखें",
+            "उमा सहित शिव की पूजा करें",
+            "चन्द्रोदय पर अर्घ्य दें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -6719,7 +7125,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "name": {
         "value": {
           "en": "Vaisakhi",
-          "pa": "ਵੈਸਾਖੀ (ਖ਼ਾਲਸਾ ਸਾਜਣਾ ਦਿਵਸ)"
+          "pa": "ਵੈਸਾਖੀ (ਖ਼ਾਲਸਾ ਸਾਜਣਾ ਦਿਵਸ)",
+          "hi": "वैसाखी"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -6750,7 +7157,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "tagline": {
         "value": {
           "en": "Historical commemoration of the first of Vaisakh, 1699 at Anandpur Sahib when Guru Gobind Singh Ji initiated the Khalsa",
-          "pa": "ਫ਼ਸਲ ਦੀ ਵਾਢੀ ਅਤੇ 1699 ਵਿੱਚ ਖ਼ਾਲਸਾ ਪੰਥ ਦੇ ਸਾਜਣਾ ਦਿਵਸ ਦਾ ਪਵਿੱਤਰ ਤਿਉਹਾਰ"
+          "pa": "ਫ਼ਸਲ ਦੀ ਵਾਢੀ ਅਤੇ 1699 ਵਿੱਚ ਖ਼ਾਲਸਾ ਪੰਥ ਦੇ ਸਾਜਣਾ ਦਿਵਸ ਦਾ ਪਵਿੱਤਰ ਤਿਉਹਾਰ",
+          "hi": "1699 की पहली वैसाख का ऐतिहासिक स्मरण, जब आनन्दपुर साहिब में गुरु गोबिन्द सिंह जी ने खालसा की दीक्षा दी"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -6780,7 +7188,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Recorded by Sikh chronicles in M. A. Macauliffe's The Sikh Religion (Vol. V, pp. 90–96), on the first day of Vaisakh in Samvat 1756 (1699 CE), Guru Gobind Singh Ji assembled his Sikhs at Anandpur Sahib and tested their devotion five times. When five Sikhs—Daya Ram of Lahore, Dharm Das of Delhi, Muhakam Chand of Dwaraka, Sahib Chand of Bidar, and Himmat of Jagannath—offered their heads, the Guru initiated them with amrit (water stirred with a double-edged sword in an iron vessel with sugar patashas), conferred the name Singh and the five K's (kes, kangha, kirpan, kachh, and kara), and proclaimed one brotherhood above caste distinctions."
+          "en": "Recorded by Sikh chronicles in M. A. Macauliffe's The Sikh Religion (Vol. V, pp. 90–96), on the first day of Vaisakh in Samvat 1756 (1699 CE), Guru Gobind Singh Ji assembled his Sikhs at Anandpur Sahib and tested their devotion five times. When five Sikhs—Daya Ram of Lahore, Dharm Das of Delhi, Muhakam Chand of Dwaraka, Sahib Chand of Bidar, and Himmat of Jagannath—offered their heads, the Guru initiated them with amrit (water stirred with a double-edged sword in an iron vessel with sugar patashas), conferred the name Singh and the five K's (kes, kangha, kirpan, kachh, and kara), and proclaimed one brotherhood above caste distinctions.",
+          "hi": "एम. ए. मैकॉलिफ़ की द सिख रिलीजन (खण्ड 5, पृष्ठ 90–96) में दर्ज सिख इतिहास के अनुसार, संवत् 1756 (1699 ईस्वी) की पहली वैसाख को गुरु गोबिन्द सिंह जी ने आनन्दपुर साहिब में अपने सिखों को एकत्र कर पाँच बार उनकी निष्ठा की परीक्षा ली। जब पाँच सिखों, लाहौर के दया राम, दिल्ली के धरम दास, द्वारका के मोहकम चन्द, बीदर के साहिब चन्द और जगन्नाथ के हिम्मत, ने अपने शीश भेंट किए, तब गुरु जी ने उन्हें अमृत (लोहे के पात्र में पताशों वाला जल, जिसे दोधारी खंडे से हिलाया गया) की दीक्षा दी, सिंह नाम और पाँच ककार (केस, कंघा, किरपान, कछ और कड़ा) प्रदान किए, और जाति-भेद से ऊपर एक बिरादरी की घोषणा की।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -6814,6 +7223,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Gathering in congregation to sing and hear the Guru's hymns on the Guru's anniversary",
             "Recounting the history of the 1699 Vaisakhi gathering at Anandpur Sahib and the initiation of the Five Beloved (Panj Pyare)",
             "Sharing sacred food (prasad) and congregational meals in equal fellowship"
+          ],
+          "hi": [
+            "भोर में उठना, स्नान करना और गुरु के जपुजी का पाठ करना (भाई गुरदास की वार में दर्ज रीति)",
+            "गुरु के पर्व पर संगत में एकत्र होकर गुरुबाणी के शबद गाना और सुनना",
+            "1699 की वैसाखी के आनन्दपुर साहिब के समागम और पाँच प्यारों की दीक्षा का इतिहास सुनाना",
+            "समानता के भाव से प्रसाद और संगत का भोजन बाँटना"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -6935,7 +7350,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "name": {
         "value": {
           "en": "Guru Nanak Gurpurab",
-          "pa": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਪ੍ਰਕਾਸ਼ ਗੁਰਪੁਰਬ"
+          "pa": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਪ੍ਰਕਾਸ਼ ਗੁਰਪੁਰਬ",
+          "hi": "गुरु नानक गुरपुरब"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -6966,7 +7382,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "tagline": {
         "value": {
           "en": "Commemorating Sri Guru Nanak Dev Ji, born 1469 in Talwandi, founder of Sikhi",
-          "pa": "ਸਿੱਖ ਧਰਮ ਦੇ ਬਾਨੀ ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਪ੍ਰਕਾਸ਼ ਦਿਹਾੜਾ"
+          "pa": "ਸਿੱਖ ਧਰਮ ਦੇ ਬਾਨੀ ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਪ੍ਰਕਾਸ਼ ਦਿਹਾੜਾ",
+          "hi": "सिखी के संस्थापक, 1469 में तलवंडी में जन्मे श्री गुरु नानक देव जी का स्मरण"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -6996,7 +7413,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "As recorded in M. A. Macauliffe's The Sikh Religion (Vol. I, 1909), Sri Guru Nanak Dev Ji—founder of the Sikh faith—was born in Samvat 1526 (1469 CE) to Kalu and Tripta at Talwandi (modern Nankana Sahib). Macauliffe notes that while older Janamsakhis place his birth in Baisakh, later Sikh tradition and prevailing observance commemorate Guru Nanak Gurpurab on the full moon of Kartik. His earliest teachings proclaim One True Creator without fear or enmity (the Mul Mantar of the Japji) and shared human brotherhood (\"There is no Hindu and no Musalman\")."
+          "en": "As recorded in M. A. Macauliffe's The Sikh Religion (Vol. I, 1909), Sri Guru Nanak Dev Ji—founder of the Sikh faith—was born in Samvat 1526 (1469 CE) to Kalu and Tripta at Talwandi (modern Nankana Sahib). Macauliffe notes that while older Janamsakhis place his birth in Baisakh, later Sikh tradition and prevailing observance commemorate Guru Nanak Gurpurab on the full moon of Kartik. His earliest teachings proclaim One True Creator without fear or enmity (the Mul Mantar of the Japji) and shared human brotherhood (\"There is no Hindu and no Musalman\").",
+          "hi": "एम. ए. मैकॉलिफ़ की द सिख रिलीजन (खण्ड 1, 1909) के अनुसार, सिख धर्म के संस्थापक श्री गुरु नानक देव जी का जन्म संवत् 1526 (1469 ईस्वी) में तलवंडी (आज का ननकाना साहिब) में कालू और तृप्ता के घर हुआ। मैकॉलिफ़ लिखते हैं कि पुरानी जनमसाखियाँ उनका जन्म वैसाख में बताती हैं, पर बाद की सिख परम्परा और प्रचलित रीति गुरु नानक गुरपुरब कार्तिक पूर्णिमा को मनाती है। उनकी आरम्भिक शिक्षाएँ भय और वैर से रहित एक सच्चे कर्ता (जपुजी का मूल मंत्र) और मनुष्यमात्र के भाईचारे (\"न कोई हिन्दू, न कोई मुसलमान\") का उपदेश देती हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -7030,6 +7448,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Gathering in congregation to sing and listen to Gurbani hymns in remembrance of the Guru",
             "Reflecting on the Mul Mantar preamble of Japji Sahib and Sri Guru Nanak Dev Ji's teachings on truth and equality",
             "Reciting Sodar and Sohila and distributing sacred food (karah prasad)"
+          ],
+          "hi": [
+            "अमृत वेले उठना, स्नान करना और जपुजी का पाठ करना (भाई गुरदास की वार में दर्ज रीति)",
+            "गुरु की याद में संगत में एकत्र होकर गुरबाणी का कीर्तन गाना और सुनना",
+            "जपुजी साहिब के आरम्भ के मूल मंत्र और सत्य तथा समानता पर श्री गुरु नानक देव जी की शिक्षाओं पर विचार करना",
+            "सोदर और सोहिला का पाठ कर कड़ाह प्रसाद बाँटना"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -7151,7 +7575,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "name": {
         "value": {
           "en": "Guru Gobind Singh Gurpurab",
-          "pa": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦਾ ਪ੍ਰਕਾਸ਼ ਗੁਰਪੁਰਬ"
+          "pa": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦਾ ਪ੍ਰਕਾਸ਼ ਗੁਰਪੁਰਬ",
+          "hi": "गुरु गोबिन्द सिंह गुरपुरब"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -7181,7 +7606,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The birth of the tenth Guru, who created the Khalsa and named the Granth Sahib as Guru"
+          "en": "The birth of the tenth Guru, who created the Khalsa and named the Granth Sahib as Guru",
+          "hi": "दसवें गुरु का जन्म, जिन्होंने खालसा की रचना की और ग्रन्थ साहिब को गुरु घोषित किया"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -7223,7 +7649,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Guru Gobind Singh, the tenth Sikh Guru, was born at Patna three hours before sunrise on the seventh day of the light half of Poh, Sambat 1723 (A.D. 1666). He was the son of Guru Teg Bahadur, who had asked his wife Mata Gujari to name the child Gobind Rai. At Anandpur he began a new form of initiation with amrit and named those who received it the Khalsa; he then asked the first five initiated Sikhs to initiate him in the same way, saying, “The Khalsa is the Guru and the Guru is the Khalsa.” A newswriter’s report of his address that season is dated the first of Baisakh, Sambat 1756 (A.D. 1699). Before his death he bowed to the Granth Sahib as his successor and told the Sikhs, “let him who desireth to behold me, behold the Guru Granth.”"
+          "en": "Guru Gobind Singh, the tenth Sikh Guru, was born at Patna three hours before sunrise on the seventh day of the light half of Poh, Sambat 1723 (A.D. 1666). He was the son of Guru Teg Bahadur, who had asked his wife Mata Gujari to name the child Gobind Rai. At Anandpur he began a new form of initiation with amrit and named those who received it the Khalsa; he then asked the first five initiated Sikhs to initiate him in the same way, saying, “The Khalsa is the Guru and the Guru is the Khalsa.” A newswriter’s report of his address that season is dated the first of Baisakh, Sambat 1756 (A.D. 1699). Before his death he bowed to the Granth Sahib as his successor and told the Sikhs, “let him who desireth to behold me, behold the Guru Granth.”",
+          "hi": "दसवें सिख गुरु, गुरु गोबिन्द सिंह, का जन्म पटना में संवत् 1723 (1666 ईस्वी) की पोह सुदी सप्तमी को सूर्योदय से तीन घंटे पहले हुआ। वे गुरु तेग बहादुर के पुत्र थे, जिन्होंने अपनी पत्नी माता गुजरी से बालक का नाम गोबिन्द राय रखने को कहा था। आनन्दपुर में उन्होंने अमृत से दीक्षा की नई रीति आरम्भ की और इसे लेने वालों को खालसा कहा; फिर उन्होंने पहले पाँच दीक्षित सिखों से अपने को उसी रीति से दीक्षित करने को कहा और कहा, \"खालसा गुरु है और गुरु खालसा है।\" उस समय के उनके उपदेश पर एक अख़बारनवीस का विवरण संवत् 1756 (1699 ईस्वी) की पहली वैसाख का है। देह त्यागने से पहले उन्होंने ग्रन्थ साहिब को अपना उत्तराधिकारी मानकर माथा टेका और सिखों से कहा, \"जिसे गुरु के दर्शन की इच्छा हो, वह गुरु ग्रन्थ के दर्शन करे।\""
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -7283,6 +7710,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Going into the company of saints to sing and hear the Guru’s hymns",
             "Singing the Sodar together in the evening",
             "Reading the Sohila and making supplication at night, then distributing sacred food"
+          ],
+          "hi": [
+            "अमृत वेले उठना, स्नान करना और गुरु का जपुजी पढ़ना",
+            "साधसंगत में जाकर गुरु के शबद गाना और सुनना",
+            "शाम को मिलकर सोदर गाना",
+            "रात में सोहिला पढ़ना और अरदास करना, फिर प्रसाद बाँटना"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -7433,7 +7866,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The day Amritsar lit its lamps for Guru Hargobind"
+          "en": "The day Amritsar lit its lamps for Guru Hargobind",
+          "hi": "जिस दिन अमृतसर ने गुरु हरगोबिन्द के लिए दीप जलाए"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -7473,7 +7907,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Guru Hargobind was held in Gwalior Fort on the orders of the emperor Jahangir. When the time came for his release, he came out on condition that the other prisoners were freed too, and led fifty-two prisoners out of the fort. He is remembered as Bandi Chhor, the liberator. Sikhs lit up Amritsar when he reached it, and the day is still kept at Harimandar with lights and fireworks."
+          "en": "Guru Hargobind was held in Gwalior Fort on the orders of the emperor Jahangir. When the time came for his release, he came out on condition that the other prisoners were freed too, and led fifty-two prisoners out of the fort. He is remembered as Bandi Chhor, the liberator. Sikhs lit up Amritsar when he reached it, and the day is still kept at Harimandar with lights and fireworks.",
+          "hi": "बादशाह जहाँगीर के आदेश से गुरु हरगोबिन्द ग्वालियर के क़िले में रखे गए थे। रिहाई का समय आने पर वे इस शर्त पर बाहर आए कि अन्य क़ैदी भी छोड़े जाएँ, और बावन क़ैदियों को क़िले से साथ निकाल लाए। उन्हें बन्दी छोड़, मुक्तिदाता, के रूप में याद किया जाता है। उनके अमृतसर पहुँचने पर सिखों ने नगर में रोशनी की, और यह दिन आज भी हरिमन्दर में दीपों और आतिशबाज़ी के साथ मनाया जाता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -7517,6 +7952,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Gurdwaras and Sikh homes are lit on Divali night",
             "Large numbers gather at Amritsar",
             "Lights and fireworks at the Darbar Sahib"
+          ],
+          "hi": [
+            "दीवाली की रात गुरुद्वारे और सिख घर रोशन किए जाते हैं",
+            "बड़ी संख्या में लोग अमृतसर में एकत्र होते हैं",
+            "दरबार साहिब में रोशनी और आतिशबाज़ी"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -7667,7 +8107,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Martial skill on show after Holi"
+          "en": "Martial skill on show after Holi",
+          "hi": "होली के बाद शस्त्र-कौशल का प्रदर्शन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -7695,7 +8136,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Guru Gobind Singh held the first such march at Anandpur on Chet vadi 1, 1757 Bk (22 February 1701). Where Holi is played with colour, the Guru made the day an occasion for Sikhs to show their martial skills in mock battles. Sikhs still gather at Anandpur Sahib for a large procession with the Nihangs at its head."
+          "en": "Guru Gobind Singh held the first such march at Anandpur on Chet vadi 1, 1757 Bk (22 February 1701). Where Holi is played with colour, the Guru made the day an occasion for Sikhs to show their martial skills in mock battles. Sikhs still gather at Anandpur Sahib for a large procession with the Nihangs at its head.",
+          "hi": "गुरु गोबिन्द सिंह ने पहला ऐसा महल्ला आनन्दपुर में चेत वदी 1, 1757 बिक्रमी (22 फ़रवरी 1701) को निकाला। जहाँ होली रंगों से खेली जाती है, वहाँ गुरु ने इस दिन को सिखों के लिए नक़ली युद्धों में शस्त्र-कौशल दिखाने का अवसर बनाया। सिख आज भी आनन्दपुर साहिब में निहंगों की अगुवाई वाले बड़े महल्ले के लिए एकत्र होते हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -7727,6 +8169,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Gather at Anandpur Sahib",
             "Join or watch the procession, the mahalla",
             "Nihangs show their skill with arms, horsemanship and tent-pegging"
+          ],
+          "hi": [
+            "आनन्दपुर साहिब में एकत्र हों",
+            "महल्ले (शोभायात्रा) में शामिल हों या उसे देखें",
+            "निहंग शस्त्र, घुड़सवारी और नेज़ाबाज़ी का कौशल दिखाते हैं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -7865,7 +8312,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The bonfire on the eve of Maghi"
+          "en": "The bonfire on the eve of Maghi",
+          "hi": "माघी से पहली शाम का अलाव"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -7893,7 +8341,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Lohri is the eve of Maghi, the first day of the month of Magh. It is a common Indian festival, when bonfires are lit in Hindu homes to greet the birth of sons in the family and alms are given."
+          "en": "Lohri is the eve of Maghi, the first day of the month of Magh. It is a common Indian festival, when bonfires are lit in Hindu homes to greet the birth of sons in the family and alms are given.",
+          "hi": "लोहड़ी माघी, अर्थात माघ महीने के पहले दिन, से पहली शाम है। यह आम भारतीय पर्व है, जब हिन्दू घरों में पुत्र-जन्म के स्वागत में अलाव जलाए जाते हैं और दान दिया जाता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -7924,6 +8373,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Light a bonfire",
             "Give alms"
+          ],
+          "hi": [
+            "अलाव जलाएँ",
+            "दान दें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -8059,7 +8512,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The martyrdom of the fifth Guru"
+          "en": "The martyrdom of the fifth Guru",
+          "hi": "पाँचवें गुरु की शहीदी"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -8099,7 +8553,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Guru Arjan, the fifth Guru, was martyred on Jeth sudi 4, 1663 Bk (30 May 1606) after imprisonment and torture at Lahore, near the river Ravi. Dehra Sahib stands at the place, and pilgrims from all over the Sikh world gather there on the day each year."
+          "en": "Guru Arjan, the fifth Guru, was martyred on Jeth sudi 4, 1663 Bk (30 May 1606) after imprisonment and torture at Lahore, near the river Ravi. Dehra Sahib stands at the place, and pilgrims from all over the Sikh world gather there on the day each year.",
+          "hi": "पाँचवें गुरु, गुरु अरजन, लाहौर में रावी नदी के पास क़ैद और यातना के बाद जेठ सुदी 4, 1663 बिक्रमी (30 मई 1606) को शहीद हुए। उस स्थान पर डेहरा साहिब है, और संसार भर के सिख यात्री हर वर्ष इस दिन वहाँ एकत्र होते हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -8144,6 +8599,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Gurdwara assemblies with talks on the lives and teachings of the Gurus",
             "Processions singing the holy hymns",
             "Community langar for all who come"
+          ],
+          "hi": [
+            "अखंड पाठ, गुरु ग्रन्थ साहिब का 48 घंटे का निरन्तर पाठ",
+            "गुरुद्वारों में गुरुओं के जीवन और शिक्षाओं पर कथा-विचार वाले समागम",
+            "शबद-कीर्तन करती शोभायात्राएँ",
+            "आने वाले सभी के लिए संगत का लंगर"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -8306,7 +8767,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Dharam di Chadar, the protector of dharma"
+          "en": "Dharam di Chadar, the protector of dharma",
+          "hi": "धर्म की चादर, धर्म के रक्षक"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -8346,7 +8808,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "In May 1675 a group of Kashmiri pandits, driven to desperation by the Mughal governor, came to Guru Tegh Bahadur at Anandpur. Refusing to give up his faith or to perform a miracle, he was beheaded in Chandni Chowk, Delhi, on 11 November 1675. Guru Gobind Singh wrote of his father: “He protected their tilak and janeu”."
+          "en": "In May 1675 a group of Kashmiri pandits, driven to desperation by the Mughal governor, came to Guru Tegh Bahadur at Anandpur. Refusing to give up his faith or to perform a miracle, he was beheaded in Chandni Chowk, Delhi, on 11 November 1675. Guru Gobind Singh wrote of his father: “He protected their tilak and janeu”.",
+          "hi": "मई 1675 में मुग़ल सूबेदार के अत्याचार से व्याकुल कश्मीरी पंडितों का एक दल आनन्दपुर में गुरु तेग बहादुर के पास आया। धर्म छोड़ने या चमत्कार दिखाने से इनकार करने पर 11 नवम्बर 1675 को दिल्ली के चाँदनी चौक में उनका शीश काट दिया गया। गुरु गोबिन्द सिंह ने अपने पिता के विषय में लिखा: \"उन्होंने उनके तिलक और जनेऊ की रक्षा की\"।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -8391,6 +8854,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Gurdwara assemblies with talks on the lives and teachings of the Gurus",
             "Processions singing the holy hymns",
             "Community langar for all who come"
+          ],
+          "hi": [
+            "अखंड पाठ, गुरु ग्रन्थ साहिब का 48 घंटे का निरन्तर पाठ",
+            "गुरुद्वारों में गुरुओं के जीवन और शिक्षाओं पर कथा-विचार वाले समागम",
+            "शबद-कीर्तन करती शोभायात्राएँ",
+            "आने वाले सभी के लिए संगत का लंगर"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -8565,7 +9034,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The four sons of Guru Gobind Singh"
+          "en": "The four sons of Guru Gobind Singh",
+          "hi": "गुरु गोबिन्द सिंह के चार साहिबज़ादे"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -8617,7 +9087,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "All four sons of Guru Gobind Singh gave their lives in December 1705. Ajit Singh and Jujhar Singh fell fighting at Chamkaur on 7 December. Zorawar Singh and Fateh Singh, the two youngest, refused to give up their faith at Sirhind and were put to death on 12 December."
+          "en": "All four sons of Guru Gobind Singh gave their lives in December 1705. Ajit Singh and Jujhar Singh fell fighting at Chamkaur on 7 December. Zorawar Singh and Fateh Singh, the two youngest, refused to give up their faith at Sirhind and were put to death on 12 December.",
+          "hi": "गुरु गोबिन्द सिंह के चारों साहिबज़ादों ने दिसम्बर 1705 में अपने प्राण दिए। अजीत सिंह और जुझार सिंह 7 दिसम्बर को चमकौर में लड़ते हुए शहीद हुए। सबसे छोटे ज़ोरावर सिंह और फ़तेह सिंह ने सरहिन्द में अपना धर्म छोड़ने से इनकार किया और 12 दिसम्बर को शहीद किए गए।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -8671,6 +9142,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Gurdwara assemblies and reading of the Guru Granth Sahib"
+          ],
+          "hi": [
+            "गुरुद्वारों में समागम और गुरु ग्रन्थ साहिब का पाठ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -8857,7 +9331,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Ajit Singh and Jujhar Singh at Chamkaur"
+          "en": "Ajit Singh and Jujhar Singh at Chamkaur",
+          "hi": "चमकौर में अजीत सिंह और जुझार सिंह"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -8909,7 +9384,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Guru Gobind Singh took shelter at Chamkaur with his two elder sons and some forty Sikhs in a fortified house. In the battle of 7 December 1705, Ajit Singh led one of the sallies and laid down his life, and Jujhar Singh followed, leading the next. Gurdwara Qatalgarh marks the spot."
+          "en": "Guru Gobind Singh took shelter at Chamkaur with his two elder sons and some forty Sikhs in a fortified house. In the battle of 7 December 1705, Ajit Singh led one of the sallies and laid down his life, and Jujhar Singh followed, leading the next. Gurdwara Qatalgarh marks the spot.",
+          "hi": "गुरु गोबिन्द सिंह ने अपने दो बड़े पुत्रों और लगभग चालीस सिखों के साथ चमकौर की एक गढ़ी में शरण ली। 7 दिसम्बर 1705 के युद्ध में अजीत सिंह एक जत्थे की अगुवाई कर शहीद हुए, और जुझार सिंह अगले जत्थे की अगुवाई करते हुए उनके पीछे गए। गुरुद्वारा क़तलगढ़ उस स्थान को चिह्नित करता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -8964,6 +9440,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "An annual fair marks their martyrdom on 8 Poh of the Bikrami calendar",
             "Gurdwara assemblies and reading of the Guru Granth Sahib"
+          ],
+          "hi": [
+            "बिक्रमी पंचांग की 8 पोह को उनकी शहीदी का वार्षिक जोड़ मेला लगता है",
+            "गुरुद्वारों में समागम और गुरु ग्रन्थ साहिब का पाठ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -9140,7 +9620,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Zorawar Singh and Fateh Singh at Sirhind"
+          "en": "Zorawar Singh and Fateh Singh at Sirhind",
+          "hi": "सरहिन्द में ज़ोरावर सिंह और फ़तेह सिंह"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -9192,7 +9673,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Zorawar Singh, barely nine, and Fateh Singh, six, were separated from their father and taken with their grandmother Mata Gujari to the Cold Tower at Sirhind. They refused to give up their faith. On 11 December 1705 they were ordered to be sealed alive in a wall; by tradition the masonry crumbled when it reached their chests. The next day they were executed. The place is now called Fatehgarh Sahib and is marked by four Sikh shrines."
+          "en": "Zorawar Singh, barely nine, and Fateh Singh, six, were separated from their father and taken with their grandmother Mata Gujari to the Cold Tower at Sirhind. They refused to give up their faith. On 11 December 1705 they were ordered to be sealed alive in a wall; by tradition the masonry crumbled when it reached their chests. The next day they were executed. The place is now called Fatehgarh Sahib and is marked by four Sikh shrines.",
+          "hi": "मुश्किल से नौ वर्ष के ज़ोरावर सिंह और छह वर्ष के फ़तेह सिंह अपने पिता से बिछुड़ गए और दादी माता गुजरी के साथ सरहिन्द के ठंडे बुर्ज में ले जाए गए। उन्होंने अपना धर्म छोड़ने से इनकार किया। 11 दिसम्बर 1705 को उन्हें जीवित दीवार में चिनने का आदेश हुआ; परम्परा के अनुसार चिनाई छाती तक पहुँचने पर ढह गई। अगले दिन उन्हें शहीद कर दिया गया। वह स्थान आज फ़तेहगढ़ साहिब कहलाता है, जहाँ चार गुरुद्वारे हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -9246,6 +9728,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Gurdwara assemblies and reading of the Guru Granth Sahib"
+          ],
+          "hi": [
+            "गुरुद्वारों में समागम और गुरु ग्रन्थ साहिब का पाठ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -9398,7 +9883,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The saint-poet whose hymns are in the Guru Granth Sahib"
+          "en": "The saint-poet whose hymns are in the Guru Granth Sahib",
+          "hi": "वे संत-कवि जिनकी बाणी गुरु ग्रन्थ साहिब में है"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -9426,7 +9912,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Ravidas was born near Varanasi to a family of leather workers and followed that work. He turned to the worship of the one Supreme Being and rejected distinctions of caste and creed. Forty of his hymns are in the Guru Granth Sahib."
+          "en": "Ravidas was born near Varanasi to a family of leather workers and followed that work. He turned to the worship of the one Supreme Being and rejected distinctions of caste and creed. Forty of his hymns are in the Guru Granth Sahib.",
+          "hi": "रविदास का जन्म वाराणसी के पास चमड़े का काम करने वाले परिवार में हुआ और उन्होंने वही काम किया। वे एक परम सत्ता की उपासना में लगे और जाति तथा मत के भेद को नकारा। उनके चालीस पद गुरु ग्रन्थ साहिब में हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -9554,7 +10041,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "tradition": "buddhist",
       "name": {
         "value": {
-          "en": "Vesak (Buddha Purnima)"
+          "en": "Vesak (Buddha Purnima)",
+          "hi": "वेसाक (बुद्ध पूर्णिमा)"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -9582,7 +10070,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Commemorating the Birth, Supreme Awakening, and Final Parinibbana of Gautama Buddha"
+          "en": "Commemorating the Birth, Supreme Awakening, and Final Parinibbana of Gautama Buddha",
+          "hi": "गौतम बुद्ध के जन्म, सम्बोधि और महापरिनिर्वाण का स्मरण"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -9610,7 +10099,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Observed on the full moon of Vaisakha, Vesak (Buddha Purnima) is the central commemorative day of Buddhist tradition, honoring three defining moments of the Buddha's life: his birth (traditionally commemorated at Lumbini), his supreme Awakening (Bodh Gaya), and his final extinguishment (Parinibbana) in the sal forest of the Mallas at Upavattana near Kusinara. In the Mahaparinibbana Sutta (Digha Nikaya 16), the Buddha names these four sites of birth, awakening, first teaching, and final passing as the four inspiring places for faithful reflection, leaving disciples with the parting counsel: \"Conditions fall apart. Persist with diligence.\""
+          "en": "Observed on the full moon of Vaisakha, Vesak (Buddha Purnima) is the central commemorative day of Buddhist tradition, honoring three defining moments of the Buddha's life: his birth (traditionally commemorated at Lumbini), his supreme Awakening (Bodh Gaya), and his final extinguishment (Parinibbana) in the sal forest of the Mallas at Upavattana near Kusinara. In the Mahaparinibbana Sutta (Digha Nikaya 16), the Buddha names these four sites of birth, awakening, first teaching, and final passing as the four inspiring places for faithful reflection, leaving disciples with the parting counsel: \"Conditions fall apart. Persist with diligence.\"",
+          "hi": "वैशाख पूर्णिमा को मनाया जाने वाला वेसाक (बुद्ध पूर्णिमा) बौद्ध परम्परा का प्रमुख स्मरण-दिवस है, जो बुद्ध के जीवन के तीन निर्णायक क्षणों का सम्मान करता है: उनका जन्म (परम्परा से लुम्बिनी में), उनकी सम्बोधि (बोधगया) और कुसिनारा के पास उपवत्तन के मल्लों के साल-वन में उनका महापरिनिर्वाण। महापरिनिब्बान सुत्त (दीघ निकाय 16) में बुद्ध जन्म, सम्बोधि, प्रथम उपदेश और परिनिर्वाण के इन चार स्थानों को श्रद्धा से चिन्तन के चार प्रेरक स्थान बताते हैं, और शिष्यों को अन्तिम सीख देते हैं: \"संस्कार नाशवान हैं। अप्रमाद से लगे रहो।\""
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -9643,6 +10133,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Reciting passages from the Mahaparinibbana Sutta and reflecting on the Buddha's final counsel of diligence (appamada)",
             "Contemplating the Four Inspiring Places (Lumbini, Bodh Gaya, Isipatana/Sarnath, and Kusinara) described in Digha Nikaya 16",
             "Practicing generosity (dana) and ethical restraint in community remembrance"
+          ],
+          "hi": [
+            "विहारों और स्तूपों पर एकत्र होकर बुद्ध के जन्म, सम्बोधि और परिनिर्वाण का सजग स्मरण",
+            "महापरिनिब्बान सुत्त के अंशों का पाठ और अप्रमाद के विषय में बुद्ध की अन्तिम सीख पर चिन्तन",
+            "दीघ निकाय 16 में बताए चार प्रेरक स्थानों (लुम्बिनी, बोधगया, इसिपतन/सारनाथ और कुसिनारा) का ध्यान",
+            "सामुदायिक स्मरण में दान और शील का पालन"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -9750,7 +10246,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "tradition": "buddhist",
       "name": {
         "value": {
-          "en": "Asalha Puja (Dhamma Day)"
+          "en": "Asalha Puja (Dhamma Day)",
+          "hi": "आसल्ह पूजा (धम्म दिवस)"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -9778,7 +10275,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Commemorating the Buddha's first discourse at Isipatana (Sarnath) and the Rolling of the Wheel of Dhamma"
+          "en": "Commemorating the Buddha's first discourse at Isipatana (Sarnath) and the Rolling of the Wheel of Dhamma",
+          "hi": "इसिपतन (सारनाथ) में बुद्ध के प्रथम उपदेश और धम्मचक्र-प्रवर्तन का स्मरण"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -9806,7 +10304,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Asalha Puja, observed on the full moon of Ashadha, commemorates the Buddha's first discourse—the Dhammacakkappavattana Sutta (Samyutta Nikaya 56.11)—delivered to five mendicants at the deer park of Isipatana near Varanasi. Rejecting both sensual indulgence and self-mortification, the Buddha taught the Middle Way as the Noble Eightfold Path alongside the Four Noble Truths of suffering, its origin in craving, its cessation, and the path leading to peace. At the close of this teaching, Venerable Kondanna saw directly that \"everything that is liable to arise is liable to cease.\""
+          "en": "Asalha Puja, observed on the full moon of Ashadha, commemorates the Buddha's first discourse—the Dhammacakkappavattana Sutta (Samyutta Nikaya 56.11)—delivered to five mendicants at the deer park of Isipatana near Varanasi. Rejecting both sensual indulgence and self-mortification, the Buddha taught the Middle Way as the Noble Eightfold Path alongside the Four Noble Truths of suffering, its origin in craving, its cessation, and the path leading to peace. At the close of this teaching, Venerable Kondanna saw directly that \"everything that is liable to arise is liable to cease.\"",
+          "hi": "आषाढ़ पूर्णिमा को मनाई जाने वाली आसल्ह पूजा बुद्ध के प्रथम उपदेश, धम्मचक्कप्पवत्तन सुत्त (संयुत्त निकाय 56.11), का स्मरण करती है, जो वाराणसी के पास इसिपतन के मृगदाव में पाँच भिक्षुओं को दिया गया था। भोग-विलास और आत्म-पीड़न दोनों को छोड़कर बुद्ध ने मध्यम मार्ग को आर्य अष्टांगिक मार्ग के रूप में सिखाया, और चार आर्य सत्य बताए: दुःख, तृष्णा में उसका कारण, उसका निरोध और शान्ति की ओर ले जाने वाला मार्ग। इस उपदेश के अन्त में आयुष्मान कोण्डञ्ञ ने प्रत्यक्ष देखा कि \"जो कुछ उत्पन्न होने वाला है, वह सब निरुद्ध होने वाला है।\""
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -9839,6 +10338,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Reflecting on the Four Noble Truths and the eight factors of the Noble Eightfold Path",
             "Practicing mindfulness of avoiding extremes—neither sensual indulgence nor harsh self-mortification",
             "Gathering at local viharas for Dhamma study and meditation"
+          ],
+          "hi": [
+            "पाली या अनुवाद में धम्मचक्कप्पवत्तन सुत्त (संयुत्त निकाय 56.11) का पाठ या श्रवण",
+            "चार आर्य सत्यों और आर्य अष्टांगिक मार्ग के आठ अंगों पर चिन्तन",
+            "दोनों अतियों से बचने का सजग अभ्यास: न भोग-विलास, न कठोर आत्म-पीड़न",
+            "धम्म के अध्ययन और ध्यान के लिए स्थानीय विहारों में एकत्र होना"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -9981,7 +10486,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The gathering of 1,250 awakened disciples"
+          "en": "The gathering of 1,250 awakened disciples",
+          "hi": "1,250 सिद्ध शिष्यों का समागम"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -10017,7 +10523,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Digha Nikaya records one gathering of Gotama Buddha’s disciples: 1,250 mendicants who had ended their defilements. Magha Puja remembers that assembly and the teaching in brief: not to do any evil, to embrace the good, and to purify one’s mind."
+          "en": "The Digha Nikaya records one gathering of Gotama Buddha’s disciples: 1,250 mendicants who had ended their defilements. Magha Puja remembers that assembly and the teaching in brief: not to do any evil, to embrace the good, and to purify one’s mind.",
+          "hi": "दीघ निकाय में गौतम बुद्ध के शिष्यों के एक समागम का उल्लेख है: 1,250 भिक्षु, जिनके आस्रव क्षीण हो चुके थे। माघ पूजा उस सभा और संक्षिप्त शिक्षा को याद करती है: कोई बुराई न करना, भलाई अपनाना और मन को शुद्ध करना।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -10055,6 +10562,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Reflect on the teaching: do no evil, do good, purify the mind"
+          ],
+          "hi": [
+            "इस शिक्षा पर चिन्तन करें: बुराई न करें, भलाई करें, मन को शुद्ध करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -10151,7 +10661,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "sabbapāpassa akaraṇaṃ kusalassa upasampadā, sacittapariyodapanaṃ etaṃ buddhāna sāsanaṃ",
         "translation": {
           "value": {
-            "en": "To avoid all evil, to cultivate the good, and to purify one’s own mind — this is the teaching of all the Buddhas.",
+            "en": "Not to commit any sin, to do good, and to purify one's mind, that is the teaching of (all) the Awakened.",
             "hi": "सभी पापों से बचना, समस्त पुण्य/कुशल कर्मों का संचय करना, और अपने मन को पूर्णतया शुद्ध रखना — यही सभी बुद्धों का शाश्वत उपदेश है।"
           },
           "status": "pending_source",
@@ -10195,7 +10705,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The rains residence begins"
+          "en": "The rains residence begins",
+          "hi": "वर्षावास का आरम्भ"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -10221,7 +10732,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "People complained that monks wandered through the rains, trampling plants and harming small creatures, so the Buddha laid down the rains residence. It is entered on the day after the full moon of July (Asalha), or a month later."
+          "en": "People complained that monks wandered through the rains, trampling plants and harming small creatures, so the Buddha laid down the rains residence. It is entered on the day after the full moon of July (Asalha), or a month later.",
+          "hi": "लोगों ने शिकायत की कि भिक्षु वर्षा में घूमते हुए पौधों को रौंदते और छोटे जीवों को हानि पहुँचाते हैं, इसलिए बुद्ध ने वर्षावास का नियम बनाया। यह जुलाई (आसल्ह) की पूर्णिमा के अगले दिन, या एक महीने बाद, आरम्भ होता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -10250,6 +10762,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Monks settle in one place for the rains",
             "They do not go wandering during this time"
+          ],
+          "hi": [
+            "भिक्षु वर्षा भर एक स्थान पर रहते हैं",
+            "इस अवधि में वे भ्रमण पर नहीं जाते"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -10380,7 +10896,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Inviting correction at the end of the rains"
+          "en": "Inviting correction at the end of the rains",
+          "hi": "वर्षावास के अन्त में सुधार के लिए निमन्त्रण"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -10406,7 +10923,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "When the rains residence is complete, the Buddha told monks to invite one another’s correction about three things: what has been seen, heard or suspected. This helps them live together properly and clear themselves of offences."
+          "en": "When the rains residence is complete, the Buddha told monks to invite one another’s correction about three things: what has been seen, heard or suspected. This helps them live together properly and clear themselves of offences.",
+          "hi": "वर्षावास पूरा होने पर बुद्ध ने भिक्षुओं को कहा कि वे तीन बातों, जो देखा, सुना या जिस पर सन्देह हुआ, के विषय में एक-दूसरे से सुधार का निमन्त्रण दें। इससे वे ठीक प्रकार से साथ रह पाते हैं और अपने दोषों से मुक्त होते हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -10435,6 +10953,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "A competent monk informs the community",
             "Each monk invites the others to correct him"
+          ],
+          "hi": [
+            "एक योग्य भिक्षु संघ को सूचित करता है",
+            "प्रत्येक भिक्षु दूसरों को अपना दोष बताने का निमन्त्रण देता है"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -10565,7 +11087,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The robe ceremony after the rains"
+          "en": "The robe ceremony after the rains",
+          "hi": "वर्षा के बाद चीवर का अनुष्ठान"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -10591,7 +11114,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Buddha allowed monks who have completed the rains residence to take part in a robe-making ceremony, after which some rules are relaxed for them, among them how much robe-cloth they may have."
+          "en": "The Buddha allowed monks who have completed the rains residence to take part in a robe-making ceremony, after which some rules are relaxed for them, among them how much robe-cloth they may have.",
+          "hi": "बुद्ध ने वर्षावास पूरा करने वाले भिक्षुओं को चीवर बनाने के अनुष्ठान में भाग लेने की अनुमति दी, जिसके बाद उनके लिए कुछ नियम शिथिल हो जाते हैं, जैसे वे कितना चीवर-वस्त्र रख सकते हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -10620,6 +11144,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Robe-cloth is given to the community",
             "Monks who kept the rains take part in the robe-making ceremony"
+          ],
+          "hi": [
+            "संघ को चीवर का वस्त्र दिया जाता है",
+            "वर्षावास करने वाले भिक्षु चीवर बनाने के अनुष्ठान में भाग लेते हैं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -10751,7 +11279,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Offerings to the sangha for parents and ancestors"
+          "en": "Offerings to the sangha for parents and ancestors",
+          "hi": "माता-पिता और पूर्वजों के निमित्त संघ को दान"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -10778,7 +11307,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "In the Yulanpen Sutra, Maudgalyayana sees his mother among the hungry ghosts and cannot feed her. The Buddha tells him that only the strength of the assembled monks can free her: on the fifteenth day of the seventh month, when they end their retreat, offer to them on behalf of one’s parents and seven generations of ancestors."
+          "en": "In the Yulanpen Sutra, Maudgalyayana sees his mother among the hungry ghosts and cannot feed her. The Buddha tells him that only the strength of the assembled monks can free her: on the fifteenth day of the seventh month, when they end their retreat, offer to them on behalf of one’s parents and seven generations of ancestors.",
+          "hi": "युलानपेन सूत्र में मौद्गल्यायन अपनी माँ को प्रेतों के बीच देखते हैं और उन्हें भोजन नहीं करा पाते। बुद्ध बताते हैं कि एकत्र भिक्षु-संघ का बल ही उन्हें छुड़ा सकता है: सातवें महीने के पन्द्रहवें दिन, जब संघ का एकान्तवास पूरा हो, माता-पिता और सात पीढ़ियों के पूर्वजों की ओर से उन्हें दान दें।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -10808,6 +11338,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Offer food and other needs to the monastic community",
             "Dedicate the offering to parents and seven generations of ancestors"
+          ],
+          "hi": [
+            "भिक्षु-संघ को भोजन और अन्य आवश्यक वस्तुएँ अर्पित करें",
+            "यह दान माता-पिता और सात पीढ़ियों के पूर्वजों को समर्पित करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -10837,6 +11371,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Keep your parents in mind with loving care"
+          ],
+          "hi": [
+            "अपने माता-पिता को स्नेह और आदर से याद रखें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -10886,6 +11423,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Basins and water vessels",
             "Incense, oil and lamps",
             "Bedding"
+          ],
+          "hi": [
+            "चावल और अनेक प्रकार के भोजन, पाँच फल",
+            "पात्र और जल के बर्तन",
+            "धूप, तेल और दीप",
+            "बिछावन"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -10971,7 +11514,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The Buddha’s awakening"
+          "en": "The Buddha’s awakening",
+          "hi": "बुद्ध की सम्बोधि"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -11008,7 +11552,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Buddha tells how, after recalling his past lives in the first watch of the night, he reached the third knowledge in the last watch: the defilements ended and his mind was freed. Soto Zen keeps 8 December for this awakening."
+          "en": "The Buddha tells how, after recalling his past lives in the first watch of the night, he reached the third knowledge in the last watch: the defilements ended and his mind was freed. Soto Zen keeps 8 December for this awakening.",
+          "hi": "बुद्ध बताते हैं कि रात के पहले पहर में अपने पूर्वजन्मों का स्मरण करने के बाद अन्तिम पहर में उन्हें तीसरा ज्ञान प्राप्त हुआ: आस्रव क्षीण हुए और चित्त मुक्त हो गया। सोतो ज़ेन इस सम्बोधि के लिए 8 दिसम्बर मनाता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -11049,6 +11594,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Sit in meditation",
             "Temples hold a ceremony of gratitude",
             "Many monasteries keep a week of intensive zazen before it"
+          ],
+          "hi": [
+            "ध्यान में बैठें",
+            "मन्दिरों में कृतज्ञता का अनुष्ठान होता है",
+            "अनेक मठ इससे पहले एक सप्ताह गहन ज़ाज़ेन करते हैं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -11201,7 +11751,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The Buddha’s passing"
+          "en": "The Buddha’s passing",
+          "hi": "बुद्ध का महापरिनिर्वाण"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -11238,7 +11789,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On 15 February Soto Zen remembers that Shakyamuni died near Kushinagara. The Mahaparinibbana Sutta gives his counsel to the monks: “Conditions fall apart. Persist with diligence.”"
+          "en": "On 15 February Soto Zen remembers that Shakyamuni died near Kushinagara. The Mahaparinibbana Sutta gives his counsel to the monks: “Conditions fall apart. Persist with diligence.”",
+          "hi": "15 फ़रवरी को सोतो ज़ेन स्मरण करता है कि शाक्यमुनि का देहान्त कुशीनगर के पास हुआ। महापरिनिब्बान सुत्त भिक्षुओं को उनकी सीख देता है: \"संस्कार नाशवान हैं। अप्रमाद से लगे रहो।\""
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -11279,6 +11831,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Temples hang a scroll of the Buddha entering Nirvana",
             "A ceremony of gratitude is held",
             "In some districts of Japan, dumplings are offered and then shared"
+          ],
+          "hi": [
+            "मन्दिरों में महापरिनिर्वाण का चित्रपट टाँगा जाता है",
+            "कृतज्ञता का अनुष्ठान होता है",
+            "जापान के कुछ क्षेत्रों में पकौड़ी (दंगो) चढ़ाकर बाँटी जाती है"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -11421,7 +11978,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The first days of the Tibetan year"
+          "en": "The first days of the Tibetan year",
+          "hi": "तिब्बती वर्ष के पहले दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -11448,7 +12006,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Losar is the first day of the first month of the Tibetan lunar calendar. The first three days matter most: the first for monasteries, lamas and family, the second for official celebrations, the third for the guardian deities."
+          "en": "Losar is the first day of the first month of the Tibetan lunar calendar. The first three days matter most: the first for monasteries, lamas and family, the second for official celebrations, the third for the guardian deities.",
+          "hi": "लोसर तिब्बती चान्द्र पंचांग के पहले महीने का पहला दिन है। पहले तीन दिन सबसे महत्त्वपूर्ण हैं: पहला मठों, लामाओं और परिवार के लिए, दूसरा सरकारी उत्सवों के लिए, तीसरा रक्षक देवताओं के लिए।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -11479,6 +12038,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Clean, and set the household altar with offerings by New Year’s eve",
             "Visit monasteries and receive the lamas’ blessings on the first day",
             "Hoist prayer flags and pray to the guardian deities on the third day"
+          ],
+          "hi": [
+            "घर साफ़ करें और नववर्ष की पूर्वसंध्या तक घर की वेदी पर अर्पण सजाएँ",
+            "पहले दिन मठों में जाकर लामाओं का आशीर्वाद लें",
+            "तीसरे दिन प्रार्थना-पताकाएँ फहराएँ और रक्षक देवताओं की प्रार्थना करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -11546,6 +12110,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Altar offerings",
             "Khapse, Tibetan fried cookies",
             "Prayer flags"
+          ],
+          "hi": [
+            "वेदी के अर्पण",
+            "खपसे, तिब्बती तली हुई मिठाई",
+            "प्रार्थना-पताकाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -11643,7 +12212,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Lights on the water in the twelfth month"
+          "en": "Lights on the water in the twelfth month",
+          "hi": "बारहवें महीने में जल पर दीप"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -11692,7 +12262,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Loy Krathong is kept in Thailand on the full-moon night of the twelfth Thai lunar month, usually in November, when people float small lit offerings of banana stalks and leaves on rivers and canals, a custom tied to Phra Mae Khongkha, the goddess of water."
+          "en": "Loy Krathong is kept in Thailand on the full-moon night of the twelfth Thai lunar month, usually in November, when people float small lit offerings of banana stalks and leaves on rivers and canals, a custom tied to Phra Mae Khongkha, the goddess of water.",
+          "hi": "थाईलैंड में लोय क्रथोंग बारहवें थाई चान्द्र महीने की पूर्णिमा की रात, प्रायः नवम्बर में, मनाया जाता है, जब लोग केले के तने और पत्तों से बने छोटे दीप-युक्त अर्पण नदियों और नहरों में बहाते हैं। यह रीति जल की देवी फ्रा माए खोंगखा से जुड़ी है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -11743,6 +12314,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Float a krathong on a river or canal"
+          ],
+          "hi": [
+            "नदी या नहर में क्रथोंग बहाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -11869,7 +12443,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "tradition": "jain",
       "name": {
         "value": {
-          "en": "Mahavir Jayanti"
+          "en": "Mahavir Jayanti",
+          "hi": "महावीर जयन्ती"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -11897,7 +12472,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Janma Kalyanak of Vardhamana Mahavira, the 24th Tirthankara, narrated in the Kalpa Sutra"
+          "en": "Janma Kalyanak of Vardhamana Mahavira, the 24th Tirthankara, narrated in the Kalpa Sutra",
+          "hi": "चौबीसवें तीर्थंकर वर्धमान महावीर का जन्म कल्याणक, जैसा कल्पसूत्र में वर्णित है"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -11925,7 +12501,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Mahavir Jayanti (Mahavir Janma Kalyanak), celebrated in the lunar month of Chaitra (observed on Chaitra Shukla Trayodashi in living Jain calendars), honors the birth of Vardhamana Mahavira, the twenty-fourth Tirthankara. According to the Kalpa Sutra (SBE Vol. 22, trans. Hermann Jacobi, 1884), he was born at Kundagrama to King Siddhartha and Trisala, lived thirty years as a householder before distributing his possessions and renouncing worldly life, and meditated for twelve years until attaining Kevala—supreme, unobstructed omniscience—on the banks of the Rijupalika river."
+          "en": "Mahavir Jayanti (Mahavir Janma Kalyanak), celebrated in the lunar month of Chaitra (observed on Chaitra Shukla Trayodashi in living Jain calendars), honors the birth of Vardhamana Mahavira, the twenty-fourth Tirthankara. According to the Kalpa Sutra (SBE Vol. 22, trans. Hermann Jacobi, 1884), he was born at Kundagrama to King Siddhartha and Trisala, lived thirty years as a householder before distributing his possessions and renouncing worldly life, and meditated for twelve years until attaining Kevala—supreme, unobstructed omniscience—on the banks of the Rijupalika river.",
+          "hi": "चैत्र मास में मनाई जाने वाली महावीर जयन्ती (महावीर जन्म कल्याणक; प्रचलित जैन पंचांगों में चैत्र शुक्ल त्रयोदशी) चौबीसवें तीर्थंकर वर्धमान महावीर के जन्म का सम्मान करती है। कल्पसूत्र (एस.बी.ई. खण्ड 22, अनुवाद हरमन याकोबी, 1884) के अनुसार उनका जन्म कुण्डग्राम में राजा सिद्धार्थ और त्रिशला के घर हुआ, वे तीस वर्ष गृहस्थ रहे, फिर अपनी सम्पत्ति बाँटकर संसार त्याग दिया, और बारह वर्ष ध्यान कर ऋजुपालिका नदी के तट पर केवलज्ञान, परम और निर्बाध सर्वज्ञता, प्राप्त की।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -11958,6 +12535,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "In temple-going traditions (Stevenson, 1915), decorating temples with flags and offering morning Jala puja (bathing the image), Candana (sandalwood), Aksata (unbroken rice), evening Arati, and Stuti hymns",
             "In non-idolatrous Sthanakavasi practice (Stevenson, 1915), observing meditation, private devotions, and scripture study without image worship",
             "Reflecting upon Mahavira's five great vows (Akaranga Sutra II.15) rooted in non-injury (ahimsa) and truthfulness"
+          ],
+          "hi": [
+            "कल्पसूत्र से महावीर के जन्म और दीक्षा की कथा पढ़ना या सुनना",
+            "मन्दिर-मार्गी परम्परा में (स्टीवेन्सन, 1915): मन्दिरों को पताकाओं से सजाना और प्रातः जल पूजा (अभिषेक), चन्दन, अक्षत, सायं आरती और स्तुति-गान करना",
+            "अमूर्तिपूजक स्थानकवासी रीति में (स्टीवेन्सन, 1915): बिना मूर्ति-पूजा के ध्यान, निजी भक्ति और शास्त्र-स्वाध्याय करना",
+            "अहिंसा और सत्य पर आधारित महावीर के पाँच महाव्रतों (आचारांग सूत्र II.15) पर चिन्तन करना"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -12106,7 +12689,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The first alms given to Rishabha"
+          "en": "The first alms given to Rishabha",
+          "hi": "ऋषभदेव को पहली भिक्षा"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -12133,7 +12717,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Hemachandra tells how Rishabha, the first Tirthankara, went without food because people did not yet know how to give alms to a monk. Prince Shreyansa offered him fresh sugarcane juice, and the Lord broke his fast with it. That inexhaustible gift was made on the bright third of Vaishakha, the beginning of the festival of Akshaya Tritiya."
+          "en": "Hemachandra tells how Rishabha, the first Tirthankara, went without food because people did not yet know how to give alms to a monk. Prince Shreyansa offered him fresh sugarcane juice, and the Lord broke his fast with it. That inexhaustible gift was made on the bright third of Vaishakha, the beginning of the festival of Akshaya Tritiya.",
+          "hi": "हेमचन्द्र बताते हैं कि प्रथम तीर्थंकर ऋषभदेव को भोजन नहीं मिला, क्योंकि लोग अभी मुनि को भिक्षा देना नहीं जानते थे। राजकुमार श्रेयांस ने उन्हें ताज़ा गन्ने का रस दिया और प्रभु ने उससे पारणा किया। वह अक्षय दान वैशाख शुक्ल तृतीया को हुआ, और यहीं से अक्षय तृतीया पर्व आरम्भ हुआ।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -12162,6 +12747,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Give alms, remembering the first gift"
+          ],
+          "hi": [
+            "पहले दान को याद करते हुए भिक्षा दें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -12264,7 +12852,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "tradition": "jain",
       "name": {
         "value": {
-          "en": "Paryushana Parva begins"
+          "en": "Paryushana Parva begins",
+          "hi": "पर्युषण पर्व का आरम्भ"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -12293,7 +12882,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The start of Paryushana, the Jain season of fasting, confession and forgiveness that closes the religious year"
+          "en": "The start of Paryushana, the Jain season of fasting, confession and forgiveness that closes the religious year",
+          "hi": "पर्युषण का आरम्भ, जो जैनों का उपवास, आलोचना और क्षमा का पर्व है और धार्मिक वर्ष को पूरा करता है"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -12322,7 +12912,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Paryushana (Pajjusana in Prakrit) began as the monks' rainy-season retreat. The Kalpa Sutra says Mahavira began it \"when a month and twenty nights of the rainy season had elapsed\", and that his disciples, the elders and the monks of later times have done the same; during it monks and nuns stay within a fixed distance of their lodging. For lay Jains it became, in Margaret Stevenson's words, \"the solemn season which closes the Jaina year\": many fast for eight days or longer, attend special services, and take the vow of posadha, living as a monk for at least twenty-four hours. Svetambara Jains often carry the Kalpa Sutra in procession during the week. These sources describe Svetambara practice; Digambara observance is not covered here."
+          "en": "Paryushana (Pajjusana in Prakrit) began as the monks' rainy-season retreat. The Kalpa Sutra says Mahavira began it \"when a month and twenty nights of the rainy season had elapsed\", and that his disciples, the elders and the monks of later times have done the same; during it monks and nuns stay within a fixed distance of their lodging. For lay Jains it became, in Margaret Stevenson's words, \"the solemn season which closes the Jaina year\": many fast for eight days or longer, attend special services, and take the vow of posadha, living as a monk for at least twenty-four hours. Svetambara Jains often carry the Kalpa Sutra in procession during the week. These sources describe Svetambara practice; Digambara observance is not covered here.",
+          "hi": "पर्युषण (प्राकृत में पज्जुसणा) का आरम्भ मुनियों के वर्षावास के रूप में हुआ। कल्पसूत्र कहता है कि महावीर ने इसे \"वर्षा ऋतु के एक महीना और बीस रातें बीतने पर\" आरम्भ किया, और उनके शिष्यों, स्थविरों और बाद के मुनियों ने भी ऐसा ही किया; इस काल में साधु-साध्वियाँ अपने निवास से निश्चित दूरी के भीतर रहते हैं। गृहस्थ जैनों के लिए यह, मार्गरेट स्टीवेन्सन के शब्दों में, \"वह गम्भीर काल जो जैन वर्ष को पूरा करता है\" बना: अनेक लोग आठ दिन या अधिक उपवास करते हैं, विशेष प्रवचनों में जाते हैं और पौषध व्रत लेकर कम से कम चौबीस घंटे मुनि के समान रहते हैं। श्वेताम्बर जैन प्रायः सप्ताह में कल्पसूत्र की शोभायात्रा निकालते हैं। ये स्रोत श्वेताम्बर रीति का वर्णन करते हैं; दिगम्बर रीति यहाँ शामिल नहीं है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -12368,6 +12959,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Posadha: living as a monk in the upashraya for at least twenty-four hours, in meditation and fasting",
             "Special services at the upashraya",
             "A Svetambara procession in honour of the Kalpa Sutra"
+          ],
+          "hi": [
+            "आठ दिन या अधिक का उपवास",
+            "पौषध: उपाश्रय में कम से कम चौबीस घंटे मुनि के समान ध्यान और उपवास में रहना",
+            "उपाश्रय में विशेष प्रवचन",
+            "कल्पसूत्र के सम्मान में श्वेताम्बर शोभायात्रा"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -12474,7 +13071,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "tradition": "jain",
       "name": {
         "value": {
-          "en": "Samvatsari"
+          "en": "Samvatsari",
+          "hi": "संवत्सरी"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -12503,7 +13101,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The last day of Paryushana, when Jains fast, confess and ask forgiveness of everyone they may have wronged"
+          "en": "The last day of Paryushana, when Jains fast, confess and ask forgiveness of everyone they may have wronged",
+          "hi": "पर्युषण का अन्तिम दिन, जब जैन उपवास करते, आलोचना करते और उन सबसे क्षमा माँगते हैं जिनके प्रति उनसे भूल हुई हो"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -12532,7 +13131,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Samvatsari is the last day of Paryushana and the most solemn fast of the Jain year. Its theme comes from the Kalpa Sutra's rules for monks: if a quarrel arises during Paryushana, the young monk should ask forgiveness of the superior and the superior of the young monk, because \"they should forgive and ask forgiveness, appease and be appeased\", and \"peace is the essence of monachism\". Lay Jains keep the same aim for the whole community. Writing in 1915, Margaret Stevenson describes Jains fasting through the day from food and water, crowding the upashrayas to make their confessions, and resolving to carry no grudge and no quarrel into the next year."
+          "en": "Samvatsari is the last day of Paryushana and the most solemn fast of the Jain year. Its theme comes from the Kalpa Sutra's rules for monks: if a quarrel arises during Paryushana, the young monk should ask forgiveness of the superior and the superior of the young monk, because \"they should forgive and ask forgiveness, appease and be appeased\", and \"peace is the essence of monachism\". Lay Jains keep the same aim for the whole community. Writing in 1915, Margaret Stevenson describes Jains fasting through the day from food and water, crowding the upashrayas to make their confessions, and resolving to carry no grudge and no quarrel into the next year.",
+          "hi": "संवत्सरी पर्युषण का अन्तिम दिन और जैन वर्ष का सबसे गम्भीर उपवास है। इसका भाव कल्पसूत्र के मुनि-नियमों से आता है: यदि पर्युषण में कलह हो जाए तो छोटा साधु बड़े से और बड़ा छोटे से क्षमा माँगे, क्योंकि \"उन्हें क्षमा करना और क्षमा माँगनी चाहिए, शान्त करना और शान्त होना चाहिए\", और \"उपशम ही श्रमणत्व का सार है\"। गृहस्थ जैन यही भाव पूरे समाज के लिए रखते हैं। 1915 में मार्गरेट स्टीवेन्सन लिखती हैं कि जैन दिन भर अन्न-जल के बिना उपवास करते, आलोचना के लिए उपाश्रयों में भीड़ लगाते और अगले वर्ष में कोई वैर या कलह न ले जाने का संकल्प करते हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -12578,6 +13178,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "The yearly confession (Pratikramana) in the upashraya",
             "Asking forgiveness of everyone present, and writing to distant friends to ask theirs",
             "Confession uses the Magadhi formula \"Micchami dukkadam\" (Sanskrit: mithyā me duṣkṛtam)"
+          ],
+          "hi": [
+            "दिन भर अन्न और जल के बिना उपवास",
+            "उपाश्रय में वार्षिक प्रतिक्रमण",
+            "उपस्थित सभी से क्षमा माँगना, और दूर के मित्रों को पत्र लिखकर उनसे क्षमा माँगना",
+            "क्षमा-याचना में मागधी सूत्र \"मिच्छामि दुक्कडम्\" (संस्कृत: मिथ्या मे दुष्कृतम्) बोला जाता है"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -12623,6 +13229,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Ask forgiveness of anyone you may have offended, even unwittingly",
             "Settle quarrels: forgive, and ask forgiveness"
+          ],
+          "hi": [
+            "जिस किसी को आपसे अनजाने में भी ठेस पहुँची हो, उससे क्षमा माँगें",
+            "कलह मिटाएँ: क्षमा करें और क्षमा माँगें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -12667,6 +13277,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Do not carry a grudge or a quarrel into the new year",
             "Avoid harsh words: the Kalpa Sutra excludes from the community a monk or nun who keeps using them during Paryushana"
+          ],
+          "hi": [
+            "कोई वैर या कलह नए वर्ष में न ले जाएँ",
+            "कठोर वचन से बचें: पर्युषण में बार-बार कठोर वचन बोलने वाले साधु या साध्वी को कल्पसूत्र संघ से अलग करता है"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -12775,7 +13389,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Ten virtues that make up dharma"
+          "en": "Ten virtues that make up dharma",
+          "hi": "धर्म के दस लक्षण"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -12802,7 +13417,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Tattvartha Sutra, accepted by both Digambaras and Shvetambaras, names ten virtues that make up dharma: supreme forbearance, modesty, straightforwardness, purity, truthfulness, self-restraint, austerity, renunciation, non-attachment and celibacy."
+          "en": "The Tattvartha Sutra, accepted by both Digambaras and Shvetambaras, names ten virtues that make up dharma: supreme forbearance, modesty, straightforwardness, purity, truthfulness, self-restraint, austerity, renunciation, non-attachment and celibacy.",
+          "hi": "दिगम्बर और श्वेताम्बर दोनों को मान्य तत्त्वार्थ सूत्र धर्म के दस लक्षण बताता है: उत्तम क्षमा, मार्दव, आर्जव, शौच, सत्य, संयम, तप, त्याग, आकिंचन्य और ब्रह्मचर्य।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -12952,7 +13568,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The day after Mahavira’s nirvana night"
+          "en": "The day after Mahavira’s nirvana night",
+          "hi": "महावीर की निर्वाण-रात्रि के अगले दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -12980,7 +13597,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Mahavira attained nirvana on the new-moon night of Karttika, and that night his eldest disciple, Indrabhuti Gautama, attained omniscience. The Kalpa Sutra counts the years that follow from that nirvana."
+          "en": "Mahavira attained nirvana on the new-moon night of Karttika, and that night his eldest disciple, Indrabhuti Gautama, attained omniscience. The Kalpa Sutra counts the years that follow from that nirvana.",
+          "hi": "महावीर ने कार्तिक अमावस्या की रात निर्वाण प्राप्त किया, और उसी रात उनके ज्येष्ठ शिष्य इन्द्रभूति गौतम को केवलज्ञान हुआ। कल्पसूत्र बाद के वर्षों की गणना उसी निर्वाण से करता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -13143,7 +13761,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Lamps lit when the light of knowledge had gone"
+          "en": "Lamps lit when the light of knowledge had gone",
+          "hi": "ज्ञान का प्रकाश जाने पर जलाए गए दीप"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -13183,7 +13802,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Mahavira attained final liberation at Papa (Pavapuri), in the last night of the dark half of Karttika. That day was a fasting day, and the eighteen confederate kings made an illumination, saying that since the light of intelligence was gone they would make an illumination of material matter. That same night Indrabhuti Gautama attained omniscience."
+          "en": "Mahavira attained final liberation at Papa (Pavapuri), in the last night of the dark half of Karttika. That day was a fasting day, and the eighteen confederate kings made an illumination, saying that since the light of intelligence was gone they would make an illumination of material matter. That same night Indrabhuti Gautama attained omniscience.",
+          "hi": "महावीर ने कार्तिक के कृष्ण पक्ष की अन्तिम रात पापा (पावापुरी) में मोक्ष प्राप्त किया। वह उपवास का दिन था, और अठारह संघीय राजाओं ने यह कहकर दीपोत्सव किया कि ज्ञान का प्रकाश चला गया है, इसलिए हम द्रव्य का प्रकाश करेंगे। उसी रात इन्द्रभूति गौतम को केवलज्ञान हुआ।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -13226,6 +13846,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Light lamps",
             "Worship the account books, a custom Stevenson recorded"
+          ],
+          "hi": [
+            "दीप जलाएँ",
+            "बही-खातों की पूजा करें, जैसी रीति स्टीवेन्सन ने दर्ज की है"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -13339,7 +13963,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "tradition": "jain",
       "name": {
         "value": {
-          "en": "Kartik Purnima (Jain)"
+          "en": "Kartik Purnima (Jain)",
+          "hi": "कार्तिक पूर्णिमा (जैन)"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -13368,7 +13993,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The full moon that ends the monks' four-month rainy season, and a day of pilgrimage to Shatrunjaya"
+          "en": "The full moon that ends the monks' four-month rainy season, and a day of pilgrimage to Shatrunjaya",
+          "hi": "वह पूर्णिमा जिस पर मुनियों का चातुर्मास पूरा होता है, और शत्रुंजय की यात्रा का दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -13409,7 +14035,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Kartik Purnima falls at the end of the rainy season. The Akaranga Sutra tells monks and nuns not to wander from village to village during the rains but to remain in one place, and to set out again only after \"the four months of the rainy season are over\", and then only if the roads are free of living beings. Margaret Stevenson, writing in 1915, records that an ascetic must stay wherever he spends the Ashadha full moon until the rainy season is over, and that on the Kartik full moon Jains try if possible to visit the temple hill of Shatrunjaya. Pilgrims there remember two royal brothers, Dravida and Varikhilla, who gave up their kingdoms to free themselves from envy, became Jain monks at Shatrunjaya and attained moksha."
+          "en": "Kartik Purnima falls at the end of the rainy season. The Akaranga Sutra tells monks and nuns not to wander from village to village during the rains but to remain in one place, and to set out again only after \"the four months of the rainy season are over\", and then only if the roads are free of living beings. Margaret Stevenson, writing in 1915, records that an ascetic must stay wherever he spends the Ashadha full moon until the rainy season is over, and that on the Kartik full moon Jains try if possible to visit the temple hill of Shatrunjaya. Pilgrims there remember two royal brothers, Dravida and Varikhilla, who gave up their kingdoms to free themselves from envy, became Jain monks at Shatrunjaya and attained moksha.",
+          "hi": "कार्तिक पूर्णिमा वर्षा ऋतु के अन्त में आती है। आचारांग सूत्र साधु-साध्वियों को कहता है कि वर्षा में गाँव-गाँव न घूमें, एक स्थान पर रहें, और \"वर्षा ऋतु के चार महीने बीतने\" के बाद ही, वह भी मार्ग जीव-जन्तुओं से मुक्त होने पर, फिर विहार करें। 1915 में मार्गरेट स्टीवेन्सन लिखती हैं कि साधु को वर्षा ऋतु बीतने तक वहीं रहना होता है जहाँ वह आषाढ़ पूर्णिमा बिताता है, और कार्तिक पूर्णिमा को जैन यथासम्भव शत्रुंजय के मन्दिर-पर्वत के दर्शन करते हैं। वहाँ यात्री दो राजकुमार भाइयों, द्रविड़ और वारिखिल्ल, को याद करते हैं, जिन्होंने ईर्ष्या से मुक्त होने के लिए राज्य त्याग दिया, शत्रुंजय पर जैन मुनि बने और मोक्ष पाया।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -13467,6 +14094,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Pilgrimage to Shatrunjaya, which Jains try to make on this full moon",
             "Remembering Dravida and Varikhilla, who renounced envy and their kingdoms",
             "Monks and nuns may set out again once the rains are over and the roads are free of small living beings"
+          ],
+          "hi": [
+            "शत्रुंजय की तीर्थयात्रा, जो जैन इस पूर्णिमा को करने का प्रयास करते हैं",
+            "द्रविड़ और वारिखिल्ल का स्मरण, जिन्होंने ईर्ष्या और राज्य का त्याग किया",
+            "वर्षा बीतने और मार्ग छोटे जीवों से मुक्त होने पर साधु-साध्वियाँ फिर विहार कर सकते हैं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -13635,7 +14267,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Days of fasting, study and forgiveness"
+          "en": "Days of fasting, study and forgiveness",
+          "hi": "उपवास, स्वाध्याय और क्षमा के दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -13675,7 +14308,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness."
+          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness.",
+          "hi": "पर्युषण जैन उपवास का गम्भीर पर्व है। कल्पसूत्र कहता है कि महावीर ने इसे वर्षा ऋतु के एक महीना और बीस रातें बीतने पर आरम्भ किया। यह इस काल में साधु-साध्वियों को कठोर वचन से रोकता है, और कलह होने पर छोटे-बड़े एक-दूसरे से क्षमा माँगते हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -13719,6 +14353,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Fast, many for all eight days",
             "Attend the special services",
             "Keep posadha, living as a monk for at least twenty-four hours"
+          ],
+          "hi": [
+            "उपवास करें, अनेक लोग पूरे आठ दिन",
+            "विशेष प्रवचनों में जाएँ",
+            "पौषध करें, कम से कम चौबीस घंटे मुनि के समान रहें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -13761,6 +14400,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Ask forgiveness and give it"
+          ],
+          "hi": [
+            "क्षमा माँगें और क्षमा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -13803,6 +14445,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Monks and nuns: no harsh words"
+          ],
+          "hi": [
+            "साधु-साध्वी: कठोर वचन नहीं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -13923,7 +14568,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Days of fasting, study and forgiveness"
+          "en": "Days of fasting, study and forgiveness",
+          "hi": "उपवास, स्वाध्याय और क्षमा के दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -13963,7 +14609,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness."
+          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness.",
+          "hi": "पर्युषण जैन उपवास का गम्भीर पर्व है। कल्पसूत्र कहता है कि महावीर ने इसे वर्षा ऋतु के एक महीना और बीस रातें बीतने पर आरम्भ किया। यह इस काल में साधु-साध्वियों को कठोर वचन से रोकता है, और कलह होने पर छोटे-बड़े एक-दूसरे से क्षमा माँगते हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -14007,6 +14654,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Fast, many for all eight days",
             "Attend the special services",
             "Keep posadha, living as a monk for at least twenty-four hours"
+          ],
+          "hi": [
+            "उपवास करें, अनेक लोग पूरे आठ दिन",
+            "विशेष प्रवचनों में जाएँ",
+            "पौषध करें, कम से कम चौबीस घंटे मुनि के समान रहें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -14049,6 +14701,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Ask forgiveness and give it"
+          ],
+          "hi": [
+            "क्षमा माँगें और क्षमा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -14091,6 +14746,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Monks and nuns: no harsh words"
+          ],
+          "hi": [
+            "साधु-साध्वी: कठोर वचन नहीं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -14199,7 +14857,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Mahavira’s birth is celebrated"
+          "en": "Mahavira’s birth is celebrated",
+          "hi": "महावीर का जन्म मनाया जाता है"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -14227,7 +14886,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Stevenson records that on the fourth day of Paryushana, Shvetambaras hold a cradle procession for Mahavira’s birthday, conventionally fixed on this day, and decorate their temples with flags. Sthanakavasi Jains do not celebrate it."
+          "en": "Stevenson records that on the fourth day of Paryushana, Shvetambaras hold a cradle procession for Mahavira’s birthday, conventionally fixed on this day, and decorate their temples with flags. Sthanakavasi Jains do not celebrate it.",
+          "hi": "स्टीवेन्सन लिखती हैं कि पर्युषण के चौथे दिन श्वेताम्बर महावीर के जन्म के लिए पालना-यात्रा निकालते हैं, जो परम्परा से इसी दिन रखी गई है, और अपने मन्दिरों को पताकाओं से सजाते हैं। स्थानकवासी जैन इसे नहीं मनाते।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -14258,6 +14918,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Cradle procession for Mahavira’s birth",
             "Temples are decorated with flags"
+          ],
+          "hi": [
+            "महावीर के जन्म की पालना-यात्रा",
+            "मन्दिर पताकाओं से सजाए जाते हैं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -14400,7 +15064,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Days of fasting, study and forgiveness"
+          "en": "Days of fasting, study and forgiveness",
+          "hi": "उपवास, स्वाध्याय और क्षमा के दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -14440,7 +15105,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness."
+          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness.",
+          "hi": "पर्युषण जैन उपवास का गम्भीर पर्व है। कल्पसूत्र कहता है कि महावीर ने इसे वर्षा ऋतु के एक महीना और बीस रातें बीतने पर आरम्भ किया। यह इस काल में साधु-साध्वियों को कठोर वचन से रोकता है, और कलह होने पर छोटे-बड़े एक-दूसरे से क्षमा माँगते हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -14484,6 +15150,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Fast, many for all eight days",
             "Attend the special services",
             "Keep posadha, living as a monk for at least twenty-four hours"
+          ],
+          "hi": [
+            "उपवास करें, अनेक लोग पूरे आठ दिन",
+            "विशेष प्रवचनों में जाएँ",
+            "पौषध करें, कम से कम चौबीस घंटे मुनि के समान रहें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -14526,6 +15197,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Ask forgiveness and give it"
+          ],
+          "hi": [
+            "क्षमा माँगें और क्षमा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -14568,6 +15242,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Monks and nuns: no harsh words"
+          ],
+          "hi": [
+            "साधु-साध्वी: कठोर वचन नहीं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -14688,7 +15365,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Days of fasting, study and forgiveness"
+          "en": "Days of fasting, study and forgiveness",
+          "hi": "उपवास, स्वाध्याय और क्षमा के दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -14728,7 +15406,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness."
+          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness.",
+          "hi": "पर्युषण जैन उपवास का गम्भीर पर्व है। कल्पसूत्र कहता है कि महावीर ने इसे वर्षा ऋतु के एक महीना और बीस रातें बीतने पर आरम्भ किया। यह इस काल में साधु-साध्वियों को कठोर वचन से रोकता है, और कलह होने पर छोटे-बड़े एक-दूसरे से क्षमा माँगते हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -14772,6 +15451,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Fast, many for all eight days",
             "Attend the special services",
             "Keep posadha, living as a monk for at least twenty-four hours"
+          ],
+          "hi": [
+            "उपवास करें, अनेक लोग पूरे आठ दिन",
+            "विशेष प्रवचनों में जाएँ",
+            "पौषध करें, कम से कम चौबीस घंटे मुनि के समान रहें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -14814,6 +15498,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Ask forgiveness and give it"
+          ],
+          "hi": [
+            "क्षमा माँगें और क्षमा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -14856,6 +15543,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Monks and nuns: no harsh words"
+          ],
+          "hi": [
+            "साधु-साध्वी: कठोर वचन नहीं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -14976,7 +15666,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Days of fasting, study and forgiveness"
+          "en": "Days of fasting, study and forgiveness",
+          "hi": "उपवास, स्वाध्याय और क्षमा के दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -15016,7 +15707,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness."
+          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness.",
+          "hi": "पर्युषण जैन उपवास का गम्भीर पर्व है। कल्पसूत्र कहता है कि महावीर ने इसे वर्षा ऋतु के एक महीना और बीस रातें बीतने पर आरम्भ किया। यह इस काल में साधु-साध्वियों को कठोर वचन से रोकता है, और कलह होने पर छोटे-बड़े एक-दूसरे से क्षमा माँगते हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -15060,6 +15752,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Fast, many for all eight days",
             "Attend the special services",
             "Keep posadha, living as a monk for at least twenty-four hours"
+          ],
+          "hi": [
+            "उपवास करें, अनेक लोग पूरे आठ दिन",
+            "विशेष प्रवचनों में जाएँ",
+            "पौषध करें, कम से कम चौबीस घंटे मुनि के समान रहें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -15102,6 +15799,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Ask forgiveness and give it"
+          ],
+          "hi": [
+            "क्षमा माँगें और क्षमा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -15144,6 +15844,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Monks and nuns: no harsh words"
+          ],
+          "hi": [
+            "साधु-साध्वी: कठोर वचन नहीं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -15266,7 +15969,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Birth of the third Guru"
+          "en": "Birth of the third Guru",
+          "hi": "तीसरे गुरु का जन्म"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -15306,7 +16010,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Guru Amar Das, the third Guru, was born at Basarke near Amritsar on Baisakh sudi 14, 1536 Bk (5 May 1479). He served Guru Angad with total devotion, fetching water from the river before daybreak and working in the community kitchen. His best-known composition is the Anand. Before his death in 1574 he chose Bhai Jetha, who became Guru Ram Das."
+          "en": "Guru Amar Das, the third Guru, was born at Basarke near Amritsar on Baisakh sudi 14, 1536 Bk (5 May 1479). He served Guru Angad with total devotion, fetching water from the river before daybreak and working in the community kitchen. His best-known composition is the Anand. Before his death in 1574 he chose Bhai Jetha, who became Guru Ram Das.",
+          "hi": "तीसरे गुरु, गुरु अमरदास, का जन्म अमृतसर के पास बासरके में वैसाख सुदी 14, 1536 बिक्रमी (5 मई 1479) को हुआ। उन्होंने पूर्ण समर्पण से गुरु अंगद की सेवा की, भोर से पहले नदी से जल लाते और लंगर में काम करते थे। उनकी सबसे प्रसिद्ध रचना आनन्द साहिब है। 1574 में देह त्यागने से पहले उन्होंने भाई जेठा को चुना, जो गुरु रामदास बने।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -15352,6 +16057,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Processions singing the holy hymns",
             "Community langar for all who come",
             "Gurdwaras and homes may be lit up"
+          ],
+          "hi": [
+            "अखंड पाठ, गुरु ग्रन्थ साहिब का 48 घंटे का निरन्तर पाठ",
+            "गुरुद्वारों में गुरुओं के जीवन और शिक्षाओं पर कथा-विचार वाले समागम",
+            "शबद-कीर्तन करती शोभायात्राएँ",
+            "आने वाले सभी के लिए संगत का लंगर",
+            "गुरुद्वारों और घरों में रोशनी की जा सकती है"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -15511,7 +16223,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Birth of the eighth Guru"
+          "en": "Birth of the eighth Guru",
+          "hi": "आठवें गुरु का जन्म"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -15551,7 +16264,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Guru Har Krishan, the eighth Guru, was born at Kiratpur on 7 July 1656 and was given his father’s seat when barely five. When smallpox was raging in Delhi he came out to tend the sick, was himself infected, and passed away on 30 March 1664."
+          "en": "Guru Har Krishan, the eighth Guru, was born at Kiratpur on 7 July 1656 and was given his father’s seat when barely five. When smallpox was raging in Delhi he came out to tend the sick, was himself infected, and passed away on 30 March 1664.",
+          "hi": "आठवें गुरु, गुरु हरिक्रिशन, का जन्म 7 जुलाई 1656 को कीरतपुर में हुआ और मुश्किल से पाँच वर्ष की आयु में उन्हें पिता की गुरुगद्दी मिली। जब दिल्ली में चेचक फैली तो वे रोगियों की सेवा में निकले, स्वयं संक्रमित हुए और 30 मार्च 1664 को जोती-जोत समा गए।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -15597,6 +16311,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Processions singing the holy hymns",
             "Community langar for all who come",
             "Gurdwaras and homes may be lit up"
+          ],
+          "hi": [
+            "अखंड पाठ, गुरु ग्रन्थ साहिब का 48 घंटे का निरन्तर पाठ",
+            "गुरुद्वारों में गुरुओं के जीवन और शिक्षाओं पर कथा-विचार वाले समागम",
+            "शबद-कीर्तन करती शोभायात्राएँ",
+            "आने वाले सभी के लिए संगत का लंगर",
+            "गुरुद्वारों और घरों में रोशनी की जा सकती है"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -15712,7 +16433,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "name": {
         "value": {
           "en": "Guru Ram Das Gurpurab",
-          "pa": "ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਪ੍ਰਕਾਸ਼ ਗੁਰਪੁਰਬ"
+          "pa": "ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਪ੍ਰਕਾਸ਼ ਗੁਰਪੁਰਬ",
+          "hi": "गुरु रामदास गुरपुरब"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -15742,7 +16464,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The birth of the fourth Guru, who completed the tank of nectar at Amritsar"
+          "en": "The birth of the fourth Guru, who completed the tank of nectar at Amritsar",
+          "hi": "चौथे गुरु का जन्म, जिन्होंने अमृतसर का अमृत सरोवर पूरा किया"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -15771,7 +16494,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Guru Ram Das, the fourth Sikh Guru, was born into a Sodhi family of the Chuni Mandi quarter of Lahore, in the early morning of Thursday, the second day of the dark half of Kartik, Sambat 1591 (A.D. 1534). He was named Ram Das but was generally known as Jetha, “a name which means first-born”. He completed the Amritsar, the tank of nectar, as a place of pilgrimage for his followers, and said that whoever bathed in it “should obtain all spiritual and temporal advantages”. Dwellings rose around the tank for the Guru’s Sikhs, visitors and workmen, and the city that grew there was “at first called Ramdaspur, or the city of Ram Das, and finally Amritsar”."
+          "en": "Guru Ram Das, the fourth Sikh Guru, was born into a Sodhi family of the Chuni Mandi quarter of Lahore, in the early morning of Thursday, the second day of the dark half of Kartik, Sambat 1591 (A.D. 1534). He was named Ram Das but was generally known as Jetha, “a name which means first-born”. He completed the Amritsar, the tank of nectar, as a place of pilgrimage for his followers, and said that whoever bathed in it “should obtain all spiritual and temporal advantages”. Dwellings rose around the tank for the Guru’s Sikhs, visitors and workmen, and the city that grew there was “at first called Ramdaspur, or the city of Ram Das, and finally Amritsar”.",
+          "hi": "चौथे सिख गुरु, गुरु रामदास, का जन्म लाहौर की चूना मंडी के एक सोढी परिवार में संवत् 1591 (1534 ईस्वी) की कार्तिक वदी दूज, गुरुवार को भोर में हुआ। उनका नाम रामदास रखा गया, पर वे प्रायः जेठा कहलाते थे, \"जिस नाम का अर्थ है पहला जन्मा\"। उन्होंने अपने अनुयायियों के तीर्थ के लिए अमृतसर, अमृत का सरोवर, पूरा किया और कहा कि जो इसमें स्नान करेगा उसे \"सब आध्यात्मिक और सांसारिक लाभ प्राप्त होंगे\"। गुरु के सिखों, यात्रियों और कारीगरों के लिए सरोवर के चारों ओर घर बसे, और वहाँ जो नगर बढ़ा वह \"पहले रामदासपुर, अर्थात रामदास का नगर, और अन्त में अमृतसर कहलाया\"।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -15818,6 +16542,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Going into the company of saints to sing and hear the Guru’s hymns",
             "Singing the Sodar together in the evening",
             "Reading the Sohila and making supplication at night, then distributing sacred food"
+          ],
+          "hi": [
+            "अमृत वेले उठना, स्नान करना और गुरु का जपुजी पढ़ना",
+            "साधसंगत में जाकर गुरु के शबद गाना और सुनना",
+            "शाम को मिलकर सोदर गाना",
+            "रात में सोहिला पढ़ना और अरदास करना, फिर प्रसाद बाँटना"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -15949,7 +16679,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Giving up meat before Chhath"
+          "en": "Giving up meat before Chhath",
+          "hi": "छठ से पहले मांस का त्याग"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -15975,7 +16706,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Varsha Kritya says that in the bright fortnight of Kartik the person keeping the Sun’s Shashthi vrat takes no meat. The name Nahay Khay and its bath-and-meal day are custom."
+          "en": "The Varsha Kritya says that in the bright fortnight of Kartik the person keeping the Sun’s Shashthi vrat takes no meat. The name Nahay Khay and its bath-and-meal day are custom.",
+          "hi": "वर्षकृत्य कहता है कि कार्तिक के शुक्ल पक्ष में सूर्य की षष्ठी का व्रत रखने वाला मांस नहीं खाता। नहाय-खाय नाम और उस दिन का स्नान-भोजन लोक-रीति है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -16003,6 +16735,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Take no meat"
+          ],
+          "hi": [
+            "मांस न खाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -16050,6 +16785,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "No non-vegetarian food"
+          ],
+          "hi": [
+            "मांसाहार नहीं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -16098,8 +16836,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "oṃ ādityāya vidmahe mārtaṇḍāya dhīmahi, tannaḥ sūryaḥ pracodayāt",
         "translation": {
           "value": {
-            "en": "Om, let us meditate upon the divine Son of Aditi, the effulgent life-giver. May the Sun God inspire and illuminate our intellect.",
-            "hi": "हम अदिति-पुत्र भगवान सूर्य का ध्यान करते हैं जो संपूर्ण जगत के प्राण हैं। वे सूर्य देव हमारी बुद्धि को सत्कर्मों में प्रेरित करें।"
+            "en": "Om. May we know Aditya and meditate on Martanda. May that Surya, the Sun, inspire us.",
+            "hi": "ॐ। हम आदित्य को जानें और मार्तण्ड का ध्यान करें। वे सूर्य हमें प्रेरित करें।"
           },
           "status": "pending_source",
           "sourceRefs": [],
@@ -16142,7 +16880,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "One meal on Panchami"
+          "en": "One meal on Panchami",
+          "hi": "पंचमी को एक समय भोजन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -16168,7 +16907,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On Panchami the Varsha Kritya prescribes a single meal and restraint in speech and temper, before the fast of Shashthi."
+          "en": "On Panchami the Varsha Kritya prescribes a single meal and restraint in speech and temper, before the fast of Shashthi.",
+          "hi": "पंचमी को वर्षकृत्य षष्ठी के उपवास से पहले एक समय भोजन और वाणी तथा क्रोध पर संयम बताता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -16197,6 +16937,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Eat once",
             "Sleep on the ground"
+          ],
+          "hi": [
+            "एक बार भोजन करें",
+            "भूमि पर सोएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -16225,6 +16969,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Keep the mind clean and full of faith"
+          ],
+          "hi": [
+            "मन को शुद्ध और श्रद्धा से भरा रखें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -16255,6 +17002,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "No harsh or wicked words",
             "No anger",
             "No defiled food"
+          ],
+          "hi": [
+            "कठोर या बुरे वचन नहीं",
+            "क्रोध नहीं",
+            "दूषित भोजन नहीं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -16303,8 +17055,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "oṃ ādityāya vidmahe mārtaṇḍāya dhīmahi, tannaḥ sūryaḥ pracodayāt",
         "translation": {
           "value": {
-            "en": "Om, let us meditate upon the divine Son of Aditi, the effulgent life-giver. May the Sun God inspire and illuminate our intellect.",
-            "hi": "हम अदिति-पुत्र भगवान सूर्य का ध्यान करते हैं जो संपूर्ण जगत के प्राण हैं। वे सूर्य देव हमारी बुद्धि को सत्कर्मों में प्रेरित करें।"
+            "en": "Om. May we know Aditya and meditate on Martanda. May that Surya, the Sun, inspire us.",
+            "hi": "ॐ। हम आदित्य को जानें और मार्तण्ड का ध्यान करें। वे सूर्य हमें प्रेरित करें।"
           },
           "status": "pending_source",
           "sourceRefs": [],
@@ -16347,7 +17099,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Arghya to the rising Sun"
+          "en": "Arghya to the rising Sun",
+          "hi": "उगते सूर्य को अर्घ्य"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -16373,7 +17126,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On the morning after, the arghya is offered again and the fast is completed."
+          "en": "On the morning after, the arghya is offered again and the fast is completed.",
+          "hi": "अगली सुबह फिर अर्घ्य दिया जाता है और व्रत पूरा होता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -16403,6 +17157,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Worship again and offer arghya to the Sun",
             "Give dakshina and food to Brahmins",
             "Break the fast"
+          ],
+          "hi": [
+            "फिर पूजा करें और सूर्य को अर्घ्य दें",
+            "ब्राह्मणों को दक्षिणा और भोजन दें",
+            "पारण करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -16467,6 +17226,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Copper vessel and offerings as in the evening"
+          ],
+          "hi": [
+            "ताँबे का पात्र और संध्या जैसी पूजा-सामग्री"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -16496,8 +17258,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "oṃ ādityāya vidmahe mārtaṇḍāya dhīmahi, tannaḥ sūryaḥ pracodayāt",
         "translation": {
           "value": {
-            "en": "Om, let us meditate upon the divine Son of Aditi, the effulgent life-giver. May the Sun God inspire and illuminate our intellect.",
-            "hi": "हम अदिति-पुत्र भगवान सूर्य का ध्यान करते हैं जो संपूर्ण जगत के प्राण हैं। वे सूर्य देव हमारी बुद्धि को सत्कर्मों में प्रेरित करें।"
+            "en": "Om. May we know Aditya and meditate on Martanda. May that Surya, the Sun, inspire us.",
+            "hi": "ॐ। हम आदित्य को जानें और मार्तण्ड का ध्यान करें। वे सूर्य हमें प्रेरित करें।"
           },
           "status": "pending_source",
           "sourceRefs": [],
@@ -16550,7 +17312,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The full moon of lamps"
+          "en": "The full moon of lamps",
+          "hi": "दीपों की पूर्णिमा"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -16586,7 +17349,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On the Kartik full moon lamps are given in the Tripura festival. The Narada Purana says the sight of these lamps blesses every living thing."
+          "en": "On the Kartik full moon lamps are given in the Tripura festival. The Narada Purana says the sight of these lamps blesses every living thing.",
+          "hi": "कार्तिक पूर्णिमा को त्रिपुरोत्सव में दीप दिए जाते हैं। नारद पुराण कहता है कि इन दीपों के दर्शन से हर जीव का कल्याण होता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -16626,6 +17390,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "At nightfall give lamps",
             "At moonrise worship the six Krittikas, Kartikeya, Varuna and Agni",
             "Put a lamp outside the house"
+          ],
+          "hi": [
+            "रात होते ही दीप दें",
+            "चन्द्रोदय पर छह कृत्तिकाओं, कार्तिकेय, वरुण और अग्नि की पूजा करें",
+            "घर के बाहर दीप रखें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -16664,6 +17433,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "It is praised for great gifts such as a cow"
+          ],
+          "hi": [
+            "गोदान जैसे बड़े दानों के लिए इसकी प्रशंसा की गई है"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -16720,6 +17492,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Lamps",
             "Flowers, incense, food offering"
+          ],
+          "hi": [
+            "दीप",
+            "पुष्प, धूप, नैवेद्य"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -16803,7 +17579,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Worship of Vyasa and the line of teachers"
+          "en": "Worship of Vyasa and the line of teachers",
+          "hi": "व्यास और गुरु-परम्परा की पूजा"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -16829,7 +17606,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Dharmasindhu gives Vyasa puja as the rite with which renunciants begin their four-month stay, worshipping Krishna, Vyasa, Shankara and the teachers before them."
+          "en": "Dharmasindhu gives Vyasa puja as the rite with which renunciants begin their four-month stay, worshipping Krishna, Vyasa, Shankara and the teachers before them.",
+          "hi": "धर्मसिन्धु व्यास पूजा को वह अनुष्ठान बताता है जिससे संन्यासी अपना चातुर्मास आरम्भ करते हैं, जिसमें कृष्ण, व्यास, शंकर और उनसे पहले के आचार्यों की पूजा होती है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -16859,6 +17637,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Resolve to worship Krishna, Vyasa and the commentators with their company",
             "Worship Vyasa with his disciples Sumantu, Jaimini, Vaishampayana and Paila",
             "Worship the line of teachers"
+          ],
+          "hi": [
+            "कृष्ण, व्यास और भाष्यकारों की उनके परिकर सहित पूजा का संकल्प लें",
+            "शिष्य सुमन्तु, जैमिनि, वैशम्पायन और पैल सहित व्यास की पूजा करें",
+            "गुरु-परम्परा की पूजा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -16887,6 +17670,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Householders receive the renunciants and offer to serve them through the rainy months"
+          ],
+          "hi": [
+            "गृहस्थ संन्यासियों का स्वागत करते हैं और वर्षा के महीनों में उनकी सेवा करने की प्रार्थना करते हैं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -16996,7 +17782,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The wedding of Sita and Rama"
+          "en": "The wedding of Sita and Rama",
+          "hi": "सीता-राम का विवाह"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -17022,7 +17809,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On Margashirsha Shukla Panchami the Varsha Kritya directs the festival and worship of the marriage of Sri Janaki and Sri Rama, with bathing and giving at Janakpur."
+          "en": "On Margashirsha Shukla Panchami the Varsha Kritya directs the festival and worship of the marriage of Sri Janaki and Sri Rama, with bathing and giving at Janakpur.",
+          "hi": "मार्गशीर्ष शुक्ल पंचमी को वर्षकृत्य श्री जानकी और श्री राम के विवाह का उत्सव और पूजा, तथा जनकपुर में स्नान-दान बताता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -17050,6 +17838,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Worship Sita and Rama and celebrate their marriage"
+          ],
+          "hi": [
+            "सीता-राम की पूजा कर उनका विवाह-उत्सव मनाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -17078,6 +17869,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Bathe and give charity; at Janakpur, in the Koshalendra Sara"
+          ],
+          "hi": [
+            "स्नान और दान करें; जनकपुर में कोसलेन्द्र सर में"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -17388,7 +18182,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The spring Navaratri of the Goddess"
+          "en": "The spring Navaratri of the Goddess",
+          "hi": "देवी का वासन्ती नवरात्र"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -17484,7 +18279,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Devi Navaratri also begins on Chaitra Shukla Pratipada and ends on Rama Navami. Dharmasindhu says to follow the autumn Navaratri for how it is completed."
+          "en": "The Devi Navaratri also begins on Chaitra Shukla Pratipada and ends on Rama Navami. Dharmasindhu says to follow the autumn Navaratri for how it is completed.",
+          "hi": "देवी नवरात्र भी चैत्र शुक्ल प्रतिपदा से आरम्भ होकर रामनवमी को पूरा होता है। धर्मसिन्धु कहता है कि इसकी विधि शारदीय नवरात्र के अनुसार करें।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -17587,6 +18383,14 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Read the Devi Mahatmya (Saptashati) over the nine days",
             "Worship girls from two to ten years with food and cloth",
             "Offer homa on Navami"
+          ],
+          "hi": [
+            "पूर्वाह्न में या अभिजित् में आरम्भ करें: जौ और गेहूँ बोएँ और कलश स्थापित करें",
+            "प्रतिदिन देवी की पूजा करें",
+            "दिन-रात दीप जलता रखें",
+            "नौ दिनों में देवी माहात्म्य (सप्तशती) का पाठ करें",
+            "दो से दस वर्ष की कन्याओं का भोजन और वस्त्र से पूजन करें",
+            "नवमी को हवन करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -17686,6 +18490,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Keep the fast, one meal or unasked food as the family does",
             "Those unable to do the worship may have it done for them"
+          ],
+          "hi": [
+            "उपवास रखें: परिवार की रीति के अनुसार एक समय भोजन या अयाचित भोजन",
+            "जो स्वयं पूजा न कर सकें, वे करा सकते हैं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -17785,6 +18593,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Do not set up the pot at night",
             "A householder with sons does not fast fully on Ashtami; where family custom calls for a fast, take a little food"
+          ],
+          "hi": [
+            "रात में कलश स्थापना न करें",
+            "पुत्र वाला गृहस्थ अष्टमी को पूरा उपवास नहीं करता; जहाँ कुल-रीति उपवास की हो, वहाँ थोड़ा भोजन लें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -17886,6 +18698,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Water pot with five leaves, durva, fruit, gem and gold (or a coin)",
             "Lamp",
             "Flowers, incense, kumkum, sandal"
+          ],
+          "hi": [
+            "मिट्टी, जौ और गेहूँ",
+            "पाँच पत्तों, दूर्वा, फल, रत्न और स्वर्ण (या सिक्के) सहित कलश",
+            "दीप",
+            "पुष्प, धूप, कुमकुम, चन्दन"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -18079,7 +18897,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Nine days of worship of the Goddess"
+          "en": "Nine days of worship of the Goddess",
+          "hi": "देवी की पूजा के नौ दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -18155,7 +18974,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Devi Navaratri begins on Ashwin Shukla Pratipada and runs to Mahanavami. Dharmasindhu says worship is its heart; fasting and recitation are its limbs, kept as each family does."
+          "en": "The Devi Navaratri begins on Ashwin Shukla Pratipada and runs to Mahanavami. Dharmasindhu says worship is its heart; fasting and recitation are its limbs, kept as each family does.",
+          "hi": "देवी नवरात्र आश्विन शुक्ल प्रतिपदा से आरम्भ होकर महानवमी तक चलता है। धर्मसिन्धु के अनुसार पूजा इसका मुख्य अंग है; उपवास और पाठ इसके सहायक अंग हैं, जो हर परिवार अपनी रीति से करता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -18238,6 +19058,14 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Read the Devi Mahatmya (Saptashati) over the nine days",
             "Worship girls from two to ten years with food and cloth",
             "Offer homa on Navami"
+          ],
+          "hi": [
+            "पूर्वाह्न में या अभिजित् में आरम्भ करें: जौ और गेहूँ बोएँ और कलश स्थापित करें",
+            "प्रतिदिन देवी की पूजा करें",
+            "दिन-रात दीप जलता रखें",
+            "नौ दिनों में देवी माहात्म्य (सप्तशती) का पाठ करें",
+            "दो से दस वर्ष की कन्याओं का भोजन और वस्त्र से पूजन करें",
+            "नवमी को हवन करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -18317,6 +19145,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Keep the fast, one meal or unasked food as the family does",
             "Those unable to do the worship may have it done for them"
+          ],
+          "hi": [
+            "उपवास रखें: परिवार की रीति के अनुसार एक समय भोजन या अयाचित भोजन",
+            "जो स्वयं पूजा न कर सकें, वे करा सकते हैं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -18396,6 +19228,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Do not set up the pot at night",
             "A householder with sons does not fast fully on Ashtami; where family custom calls for a fast, take a little food"
+          ],
+          "hi": [
+            "रात में कलश स्थापना न करें",
+            "पुत्र वाला गृहस्थ अष्टमी को पूरा उपवास नहीं करता; जहाँ कुल-रीति उपवास की हो, वहाँ थोड़ा भोजन लें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -18477,6 +19313,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Water pot with five leaves, durva, fruit, gem and gold (or a coin)",
             "Lamp",
             "Flowers, incense, kumkum, sandal"
+          ],
+          "hi": [
+            "मिट्टी, जौ और गेहूँ",
+            "पाँच पत्तों, दूर्वा, फल, रत्न और स्वर्ण (या सिक्के) सहित कलश",
+            "दीप",
+            "पुष्प, धूप, कुमकुम, चन्दन"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -18600,7 +19442,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Navaratri of Ashadha and Magha"
+          "en": "Navaratri of Ashadha and Magha",
+          "hi": "आषाढ़ और माघ के नवरात्र"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -18626,7 +19469,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Devi Bhagavata names four months for Navaratri worship: Chaitra, Ashwin, Ashadha and Magha. The word Gupt is custom."
+          "en": "The Devi Bhagavata names four months for Navaratri worship: Chaitra, Ashwin, Ashadha and Magha. The word Gupt is custom.",
+          "hi": "देवी भागवत नवरात्र पूजा के लिए चार महीने बताता है: चैत्र, आश्विन, आषाढ़ और माघ। गुप्त नाम लोक-प्रचलन का है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -18654,6 +19498,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Worship the Goddess from Pratipada to Navami, as in the autumn Navaratri"
+          ],
+          "hi": [
+            "शारदीय नवरात्र की तरह प्रतिपदा से नवमी तक देवी की पूजा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -18765,7 +19612,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Navaratri of Ashadha and Magha"
+          "en": "Navaratri of Ashadha and Magha",
+          "hi": "आषाढ़ और माघ के नवरात्र"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -18791,7 +19639,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Devi Bhagavata names four months for Navaratri worship: Chaitra, Ashwin, Ashadha and Magha. The word Gupt is custom."
+          "en": "The Devi Bhagavata names four months for Navaratri worship: Chaitra, Ashwin, Ashadha and Magha. The word Gupt is custom.",
+          "hi": "देवी भागवत नवरात्र पूजा के लिए चार महीने बताता है: चैत्र, आश्विन, आषाढ़ और माघ। गुप्त नाम लोक-प्रचलन का है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -18819,6 +19668,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Worship the Goddess from Pratipada to Navami, as in the autumn Navaratri"
+          ],
+          "hi": [
+            "शारदीय नवरात्र की तरह प्रतिपदा से नवमी तक देवी की पूजा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -18965,7 +19817,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The closing day of the ancestors’ fortnight"
+          "en": "The closing day of the ancestors’ fortnight",
+          "hi": "पितृ पक्ष का अन्तिम दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -19011,7 +19864,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "In the dark fortnight of Bhadrapada (Ashwin where months end at the full moon) shraddha is offered to the ancestors. Its last day, the new moon, closes the fortnight."
+          "en": "In the dark fortnight of Bhadrapada (Ashwin where months end at the full moon) shraddha is offered to the ancestors. Its last day, the new moon, closes the fortnight.",
+          "hi": "भाद्रपद (पूर्णिमान्त गणना में आश्विन) के कृष्ण पक्ष में पितरों का श्राद्ध किया जाता है। उसका अन्तिम दिन, अमावस्या, पक्ष को पूरा करता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -19061,6 +19915,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Offer shraddha to the ancestors; if only one day is possible, the new moon is among those allowed",
             "Where Mahalaya is done only once, offer sesame water for all the ancestors the next morning",
             "If unable to give pindas, do the rite by sankalpa without them"
+          ],
+          "hi": [
+            "पितरों का श्राद्ध करें; यदि केवल एक ही दिन सम्भव हो तो अमावस्या अनुमत दिनों में है",
+            "जहाँ महालय केवल एक बार किया जाता है, वहाँ अगली सुबह सभी पितरों को तिल-जल दें",
+            "पिण्ड देने में असमर्थ हों तो बिना पिण्ड के संकल्प से कर्म करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -19109,6 +19968,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "If Brahmins cannot be had, use the darbha method the text allows"
+          ],
+          "hi": [
+            "ब्राह्मण न मिलें तो ग्रन्थ में बताई गई दर्भ-विधि अपनाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -19157,6 +20019,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Do not hold the Mahalaya in an extra (mala) month"
+          ],
+          "hi": [
+            "अधिक (मल) मास में महालय न करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -19208,6 +20073,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Water",
             "Darbha grass",
             "Food for the offering"
+          ],
+          "hi": [
+            "तिल",
+            "जल",
+            "दर्भ घास",
+            "अर्पण के लिए अन्न"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -19257,8 +20128,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "oṃ pitṛbhyaḥ svadhāyibhyaḥ svadhā namaḥ, pitāmahebhyaḥ svadhāyibhyaḥ svadhā namaḥ",
         "translation": {
           "value": {
-            "en": "Om, salutations and svadha offerings unto our departed parents. Svadha and salutations unto our grandparents and all ancestors.",
-            "hi": "हमारे समस्त पितरों को स्वधा रूपी नैवेद्य सहित नमस्कार। हमारे पितामहों और पूर्वजों को बारम्बार प्रणाम।"
+            "en": "Om. Svadha and salutation to the fathers, who receive svadha. Svadha and salutation to the grandfathers, who receive svadha.",
+            "hi": "ॐ। स्वधा ग्रहण करने वाले पितरों को स्वधा और नमस्कार। स्वधा ग्रहण करने वाले पितामहों को स्वधा और नमस्कार।"
           },
           "status": "pending_source",
           "sourceRefs": [],
@@ -19311,7 +20182,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Savitri's vrat at the banyan"
+          "en": "Savitri's vrat at the banyan",
+          "hi": "वट वृक्ष पर सावित्री का व्रत"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -19347,7 +20219,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On the full moon of Jyeshtha the Narada Purana teaches the Vata Savitri vrat: the banyan is watered and circled and Savitri is asked that a wife not be parted from her husband. Dharmasindhu gives it as a three-day fast ending on the full moon. The Narada Purana gives the same vrat on the new moon of Jyeshtha too."
+          "en": "On the full moon of Jyeshtha the Narada Purana teaches the Vata Savitri vrat: the banyan is watered and circled and Savitri is asked that a wife not be parted from her husband. Dharmasindhu gives it as a three-day fast ending on the full moon. The Narada Purana gives the same vrat on the new moon of Jyeshtha too.",
+          "hi": "ज्येष्ठ पूर्णिमा को नारद पुराण वट सावित्री व्रत बताता है: वट को जल देकर उसकी परिक्रमा की जाती है और सावित्री से प्रार्थना होती है कि पत्नी का पति से वियोग न हो। धर्मसिन्धु इसे पूर्णिमा को पूरा होने वाले तीन दिन के उपवास के रूप में देता है। नारद पुराण यही व्रत ज्येष्ठ अमावस्या को भी देता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -19389,6 +20262,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Wind thread around it, going round it 108 times",
             "Pray to Savitri",
             "Next day feed married women, then eat"
+          ],
+          "hi": [
+            "व्रत रखें",
+            "वट वृक्ष को जल दें",
+            "उसकी 108 बार परिक्रमा करते हुए धागा लपेटें",
+            "सावित्री से प्रार्थना करें",
+            "अगले दिन सुहागिन स्त्रियों को भोजन कराएँ, फिर स्वयं करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -19428,6 +20308,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "For the full moon, Dharmasindhu: fast from the thirteenth; if unable, eat at night on the thirteenth, take only unasked food on the fourteenth and fast on the full moon",
             "During a monthly period, have the worship done through a Brahmin and keep the fast yourself"
+          ],
+          "hi": [
+            "पूर्णिमा के लिए धर्मसिन्धु: त्रयोदशी से उपवास करें; न कर सकें तो त्रयोदशी को रात में भोजन करें, चतुर्दशी को केवल अयाचित भोजन लें और पूर्णिमा को उपवास करें",
+            "मासिक धर्म के समय पूजा किसी ब्राह्मण से कराएँ और व्रत स्वयं रखें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -19484,6 +20368,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Water for the banyan",
             "Thread"
+          ],
+          "hi": [
+            "वट वृक्ष के लिए जल",
+            "धागा"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -19577,7 +20465,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Savitri's vrat at the banyan"
+          "en": "Savitri's vrat at the banyan",
+          "hi": "वट वृक्ष पर सावित्री का व्रत"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -19613,7 +20502,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On the full moon of Jyeshtha the Narada Purana teaches the Vata Savitri vrat: the banyan is watered and circled and Savitri is asked that a wife not be parted from her husband. Dharmasindhu gives it as a three-day fast ending on the full moon. The Narada Purana gives the same vrat on the new moon of Jyeshtha too."
+          "en": "On the full moon of Jyeshtha the Narada Purana teaches the Vata Savitri vrat: the banyan is watered and circled and Savitri is asked that a wife not be parted from her husband. Dharmasindhu gives it as a three-day fast ending on the full moon. The Narada Purana gives the same vrat on the new moon of Jyeshtha too.",
+          "hi": "ज्येष्ठ पूर्णिमा को नारद पुराण वट सावित्री व्रत बताता है: वट को जल देकर उसकी परिक्रमा की जाती है और सावित्री से प्रार्थना होती है कि पत्नी का पति से वियोग न हो। धर्मसिन्धु इसे पूर्णिमा को पूरा होने वाले तीन दिन के उपवास के रूप में देता है। नारद पुराण यही व्रत ज्येष्ठ अमावस्या को भी देता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -19655,6 +20545,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Wind thread around it, going round it 108 times",
             "Pray to Savitri",
             "Next day feed married women, then eat"
+          ],
+          "hi": [
+            "व्रत रखें",
+            "वट वृक्ष को जल दें",
+            "उसकी 108 बार परिक्रमा करते हुए धागा लपेटें",
+            "सावित्री से प्रार्थना करें",
+            "अगले दिन सुहागिन स्त्रियों को भोजन कराएँ, फिर स्वयं करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -19694,6 +20591,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "For the full moon, Dharmasindhu: fast from the thirteenth; if unable, eat at night on the thirteenth, take only unasked food on the fourteenth and fast on the full moon",
             "During a monthly period, have the worship done through a Brahmin and keep the fast yourself"
+          ],
+          "hi": [
+            "पूर्णिमा के लिए धर्मसिन्धु: त्रयोदशी से उपवास करें; न कर सकें तो त्रयोदशी को रात में भोजन करें, चतुर्दशी को केवल अयाचित भोजन लें और पूर्णिमा को उपवास करें",
+            "मासिक धर्म के समय पूजा किसी ब्राह्मण से कराएँ और व्रत स्वयं रखें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -19750,6 +20651,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Water for the banyan",
             "Thread"
+          ],
+          "hi": [
+            "वट वृक्ष के लिए जल",
+            "धागा"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -19883,7 +20788,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Navaratri at Chintpurni"
+          "en": "Navaratri at Chintpurni",
+          "hi": "चिन्तपूर्णी के नवरात्र"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -19959,7 +20865,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "These are the Chaitra and Ashwin Navaratris as kept at the Chintpurni temple. The nine-day worship is the one the texts give; the fair and the temple customs are local."
+          "en": "These are the Chaitra and Ashwin Navaratris as kept at the Chintpurni temple. The nine-day worship is the one the texts give; the fair and the temple customs are local.",
+          "hi": "ये चिन्तपूर्णी मन्दिर में मनाए जाने वाले चैत्र और आश्विन नवरात्र हैं। नौ दिन की पूजा वही है जो ग्रन्थ बताते हैं; मेला और मन्दिर की रीतियाँ स्थानीय हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -20041,6 +20948,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Keep a lamp burning day and night",
             "Read the Devi Mahatmya (Saptashati) over the nine days",
             "Visit the temple as is the local custom"
+          ],
+          "hi": [
+            "पूर्वाह्न में या अभिजित् में आरम्भ करें: जौ और गेहूँ बोएँ और कलश स्थापित करें",
+            "प्रतिदिन देवी की पूजा करें",
+            "दिन-रात दीप जलता रखें",
+            "नौ दिनों में देवी माहात्म्य (सप्तशती) का पाठ करें",
+            "स्थानीय रीति के अनुसार मन्दिर के दर्शन करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -20120,6 +21034,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Keep the fast, one meal or unasked food as the family does",
             "Those unable to do the worship may have it done for them"
+          ],
+          "hi": [
+            "उपवास रखें: परिवार की रीति के अनुसार एक समय भोजन या अयाचित भोजन",
+            "जो स्वयं पूजा न कर सकें, वे करा सकते हैं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -20218,6 +21136,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Water pot with five leaves, durva, fruit, gem and gold (or a coin)",
             "Lamp",
             "Flowers, incense, kumkum, sandal"
+          ],
+          "hi": [
+            "मिट्टी, जौ और गेहूँ",
+            "पाँच पत्तों, दूर्वा, फल, रत्न और स्वर्ण (या सिक्के) सहित कलश",
+            "दीप",
+            "पुष्प, धूप, कुमकुम, चन्दन"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -20391,7 +21315,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Navaratri at Chintpurni"
+          "en": "Navaratri at Chintpurni",
+          "hi": "चिन्तपूर्णी के नवरात्र"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -20467,7 +21392,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "These are the Chaitra and Ashwin Navaratris as kept at the Chintpurni temple. The nine-day worship is the one the texts give; the fair and the temple customs are local."
+          "en": "These are the Chaitra and Ashwin Navaratris as kept at the Chintpurni temple. The nine-day worship is the one the texts give; the fair and the temple customs are local.",
+          "hi": "ये चिन्तपूर्णी मन्दिर में मनाए जाने वाले चैत्र और आश्विन नवरात्र हैं। नौ दिन की पूजा वही है जो ग्रन्थ बताते हैं; मेला और मन्दिर की रीतियाँ स्थानीय हैं।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -20549,6 +21475,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Keep a lamp burning day and night",
             "Read the Devi Mahatmya (Saptashati) over the nine days",
             "Visit the temple as is the local custom"
+          ],
+          "hi": [
+            "पूर्वाह्न में या अभिजित् में आरम्भ करें: जौ और गेहूँ बोएँ और कलश स्थापित करें",
+            "प्रतिदिन देवी की पूजा करें",
+            "दिन-रात दीप जलता रखें",
+            "नौ दिनों में देवी माहात्म्य (सप्तशती) का पाठ करें",
+            "स्थानीय रीति के अनुसार मन्दिर के दर्शन करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -20628,6 +21561,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Keep the fast, one meal or unasked food as the family does",
             "Those unable to do the worship may have it done for them"
+          ],
+          "hi": [
+            "उपवास रखें: परिवार की रीति के अनुसार एक समय भोजन या अयाचित भोजन",
+            "जो स्वयं पूजा न कर सकें, वे करा सकते हैं"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -20726,6 +21663,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Water pot with five leaves, durva, fruit, gem and gold (or a coin)",
             "Lamp",
             "Flowers, incense, kumkum, sandal"
+          ],
+          "hi": [
+            "मिट्टी, जौ और गेहूँ",
+            "पाँच पत्तों, दूर्वा, फल, रत्न और स्वर्ण (या सिक्के) सहित कलश",
+            "दीप",
+            "पुष्प, धूप, कुमकुम, चन्दन"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -20805,8 +21748,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "transliteration": "oṃ aiṃ hrīṃ klīṃ cāmuṇḍāyai vicce",
         "translation": {
           "value": {
-            "en": "Om, salutations unto Goddess Chamunda, sovereign of all worlds, who dispels all darkness and fear.",
-            "hi": "हे माँ चामुंडे, समस्त दुखों और भयों को हरने वाली परमेश्वरी, आपको बारम्बार नमन।"
+            "en": "Om aim hrim klim, to Chamunda, vicce: the nine-syllable mantra of the Goddess.",
+            "hi": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे: देवी का नवार्ण मंत्र।"
           },
           "status": "pending_source",
           "sourceRefs": [],
@@ -20830,7 +21773,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 53 (Bhimseni Nirjala Ekadashi Vrata Katha; Mahabharata Ashvamedhika Parva)",
+            "pageOrSection": "Adhyaya 51 (Bhimseni Nirjala Ekadashi Vrata Katha; Mahabharata Ashvamedhika Parva)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -20850,7 +21793,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 53 (Bhimseni Nirjala Ekadashi Vrata Katha; Mahabharata Ashvamedhika Parva)",
+            "pageOrSection": "Adhyaya 51 (Bhimseni Nirjala Ekadashi Vrata Katha; Mahabharata Ashvamedhika Parva)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -20870,7 +21813,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 53 (Bhimseni Nirjala Ekadashi Vrata Katha; Mahabharata Ashvamedhika Parva)",
+            "pageOrSection": "Adhyaya 51 (Bhimseni Nirjala Ekadashi Vrata Katha; Mahabharata Ashvamedhika Parva)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -20900,7 +21843,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 53 (Bhimseni Nirjala Ekadashi Vrata Katha; Mahabharata Ashvamedhika Parva)",
+            "pageOrSection": "Adhyaya 51 (Bhimseni Nirjala Ekadashi Vrata Katha; Mahabharata Ashvamedhika Parva)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -20924,15 +21867,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 53 (Bhimseni Nirjala Ekadashi Vrata Katha; Mahabharata Ashvamedhika Parva)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -20950,15 +21885,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 53 (Bhimseni Nirjala Ekadashi Vrata Katha; Mahabharata Ashvamedhika Parva)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -20978,15 +21905,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 53 (Bhimseni Nirjala Ekadashi Vrata Katha; Mahabharata Ashvamedhika Parva)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21019,15 +21938,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "hi": "वैकुंठ एकादशी (मुक्कोटी एकादशी / मोक्षदा एकादशी)"
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 41 (Mokshada & Vaikunta Dvara Mahatmya)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21041,11 +21952,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "status": "council_reviewed_editorial",
         "sourceRefs": [
           {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 41 (Mokshada & Vaikunta Dvara Mahatmya)",
-            "usagePermitted": "public_domain",
-            "tier": 2
+            "sourceName": "Incredible India (Ministry of Tourism), Vaikunta Ekadasi, crediting Andhra Pradesh Tourism",
+            "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/andhra-pradesh/vaikunta-ekadasi",
+            "pageOrSection": "Festival page, read 2026-12-22",
+            "tier": 3,
+            "usagePermitted": "paraphrase_only",
+            "scholarNotes": "Temple custom as reported by a present-day official page (Tirumala). Not a scripture."
           }
         ],
         "applicability": {
@@ -21055,17 +21967,18 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Observed on Margashirsha Shukla Ekadashi (corresponding to Dhanur Masa in solar calendars), Vaikunta Ekadashi is celebrated with sublime grandeur across South Indian temples, notably Sri Ranganathaswamy Temple in Srirangam and Tirumala Venkateswara Temple. According to the Padma Purana, on this day the Vaikuntha Dvaram (the Gateway to Lord Vishnu’s celestial abode) remains open. Walking through the sanctified northern gate (Swarga Vathil / Paramapada Vasal) in temple enclosures is believed to dissolve lifetimes of karma and bestow Moksha.",
-          "hi": "मार्गशीर्ष शुक्ल एकादशी (धनुर्मास) को दक्षिण भारत में वैकुंठ एकादशी के रूप में परम पावन माना जाता है। पद्म पुराण के अनुसार, इस दिन भगवान श्रीविष्णु के परम धाम \"वैकुंठ\" का द्वार (उत्तरा द्वारम / स्वर्ग द्वार) खुला रहता है। श्रीरंगम, तिरुपति और तिरुवनंतपुरम के महामंदिरों में भक्त इस विशेष द्वार से होकर भगवान के दर्शन करते हैं, जिससे जन्म-जन्मांतर के पापों का क्षय होकर मोक्ष पद प्राप्त होता है। इसी दिन उत्तर भारत में \"मोक्षदा एकादशी\" और गीता जयंती भी मनाई जाती है।"
+          "en": "Observed on Margashirsha Shukla Ekadashi (corresponding to Dhanur Masa in solar calendars), Vaikunta Ekadashi is celebrated with sublime grandeur across South Indian temples, notably Sri Ranganathaswamy Temple in Srirangam and Tirumala Venkateswara Temple. On this day these temples open a northern gate, the Vaikuntha Dvaram (Swarga Vathil / Paramapada Vasal), and walking through it is believed to wash away sins and give salvation.",
+          "hi": "मार्गशीर्ष शुक्ल एकादशी (धनुर्मास) को दक्षिण भारत में वैकुंठ एकादशी के रूप में परम पावन माना जाता है। इस दिन श्रीरंगम, तिरुपति और तिरुवनंतपुरम के महामंदिरों में उत्तर का द्वार, वैकुंठ द्वार (स्वर्ग द्वार), खोला जाता है। मान्यता है कि इस द्वार से होकर भगवान के दर्शन करने से पाप धुल जाते हैं और मोक्ष मिलता है। इसी दिन उत्तर भारत में \"मोक्षदा एकादशी\" और गीता जयंती भी मनाई जाती है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
           {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 41 (Mokshada & Vaikunta Dvara Mahatmya)",
-            "usagePermitted": "public_domain",
-            "tier": 2
+            "sourceName": "Incredible India (Ministry of Tourism), Vaikunta Ekadasi, crediting Andhra Pradesh Tourism",
+            "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/andhra-pradesh/vaikunta-ekadasi",
+            "pageOrSection": "Festival page, read 2026-12-22",
+            "tier": 3,
+            "usagePermitted": "paraphrase_only",
+            "scholarNotes": "Temple custom as reported by a present-day official page (Tirumala). Not a scripture."
           }
         ],
         "applicability": {
@@ -21089,15 +22002,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 41 (Mokshada & Vaikunta Dvara Mahatmya)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21117,15 +22022,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 41 (Mokshada & Vaikunta Dvara Mahatmya)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21143,15 +22040,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 41 (Mokshada & Vaikunta Dvara Mahatmya)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21171,15 +22060,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 41 (Mokshada & Vaikunta Dvara Mahatmya)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21216,7 +22097,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 55 (Shayani Ekadashi Vrata Katha & King Mandhata)",
+            "pageOrSection": "Adhyaya 53 (Shayani Ekadashi Vrata Katha & King Mandhata)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21236,7 +22117,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 55 (Shayani Ekadashi Vrata Katha & King Mandhata)",
+            "pageOrSection": "Adhyaya 53 (Shayani Ekadashi Vrata Katha & King Mandhata)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21256,7 +22137,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 55 (Shayani Ekadashi Vrata Katha & King Mandhata)",
+            "pageOrSection": "Adhyaya 53 (Shayani Ekadashi Vrata Katha & King Mandhata)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21286,7 +22167,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 55 (Shayani Ekadashi Vrata Katha & King Mandhata)",
+            "pageOrSection": "Adhyaya 53 (Shayani Ekadashi Vrata Katha & King Mandhata)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21308,15 +22189,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 55 (Shayani Ekadashi Vrata Katha & King Mandhata)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21334,15 +22207,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 55 (Shayani Ekadashi Vrata Katha & King Mandhata)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21362,15 +22227,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 55 (Shayani Ekadashi Vrata Katha & King Mandhata)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21415,7 +22272,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 63 (Prabodhini/Devutthana Ekadashi Vrata Katha & Tulsi Vivah)",
+            "pageOrSection": "Adhyaya 61 (Prabodhini/Devutthana Ekadashi Vrata Katha & Tulsi Vivah)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21435,7 +22292,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 63 (Prabodhini/Devutthana Ekadashi Vrata Katha & Tulsi Vivah)",
+            "pageOrSection": "Adhyaya 61 (Prabodhini/Devutthana Ekadashi Vrata Katha & Tulsi Vivah)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21455,7 +22312,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 63 (Prabodhini/Devutthana Ekadashi Vrata Katha & Tulsi Vivah)",
+            "pageOrSection": "Adhyaya 61 (Prabodhini/Devutthana Ekadashi Vrata Katha & Tulsi Vivah)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21485,7 +22342,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 63 (Prabodhini/Devutthana Ekadashi Vrata Katha & Tulsi Vivah)",
+            "pageOrSection": "Adhyaya 61 (Prabodhini/Devutthana Ekadashi Vrata Katha & Tulsi Vivah)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21507,15 +22364,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 63 (Prabodhini/Devutthana Ekadashi Vrata Katha & Tulsi Vivah)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21533,15 +22382,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 63 (Prabodhini/Devutthana Ekadashi Vrata Katha & Tulsi Vivah)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21561,15 +22402,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 63 (Prabodhini/Devutthana Ekadashi Vrata Katha & Tulsi Vivah)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21606,7 +22439,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 49 (Kamada Ekadashi Vrata Katha & Lalit-Lalita)",
+            "pageOrSection": "Adhyaya 47 (Kamada Ekadashi Vrata Katha & Lalit-Lalita)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21626,7 +22459,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 49 (Kamada Ekadashi Vrata Katha & Lalit-Lalita)",
+            "pageOrSection": "Adhyaya 47 (Kamada Ekadashi Vrata Katha & Lalit-Lalita)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21646,7 +22479,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 49 (Kamada Ekadashi Vrata Katha & Lalit-Lalita)",
+            "pageOrSection": "Adhyaya 47 (Kamada Ekadashi Vrata Katha & Lalit-Lalita)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21676,7 +22509,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 49 (Kamada Ekadashi Vrata Katha & Lalit-Lalita)",
+            "pageOrSection": "Adhyaya 47 (Kamada Ekadashi Vrata Katha & Lalit-Lalita)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21698,15 +22531,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 49 (Kamada Ekadashi Vrata Katha & Lalit-Lalita)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21724,15 +22549,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 49 (Kamada Ekadashi Vrata Katha & Lalit-Lalita)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21752,15 +22569,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 49 (Kamada Ekadashi Vrata Katha & Lalit-Lalita)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21797,7 +22606,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 47 (Amalaki Ekadashi Vrata Katha & Parashurama)",
+            "pageOrSection": "Adhyaya 45 (Amalaki Ekadashi Vrata Katha & Parashurama)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21817,7 +22626,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 47 (Amalaki Ekadashi Vrata Katha & Parashurama)",
+            "pageOrSection": "Adhyaya 45 (Amalaki Ekadashi Vrata Katha & Parashurama)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21837,7 +22646,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 47 (Amalaki Ekadashi Vrata Katha & Parashurama)",
+            "pageOrSection": "Adhyaya 45 (Amalaki Ekadashi Vrata Katha & Parashurama)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21867,7 +22676,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 47 (Amalaki Ekadashi Vrata Katha & Parashurama)",
+            "pageOrSection": "Adhyaya 45 (Amalaki Ekadashi Vrata Katha & Parashurama)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -21880,24 +22689,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "dos": {
         "value": {
           "en": [
-            "Consume Amla fruit or its juice during the fast for physical and spiritual rejuvenation",
+            "Worship the amla tree and keep the night vigil beside it",
             "Chant the names of Lord Vishnu and Mata Lakshmi with pure devotion"
           ],
           "hi": [
-            "आरोग्य और शुद्धि हेतु आंवले का सेवन अथवा प्रसाद ग्रहण करें",
+            "आंवले के वृक्ष की पूजा करें और उसके पास रात्रि जागरण करें",
             "भगवान विष्णु और माता लक्ष्मी के नामों का प्रेमपूर्वक संकीर्तन करें"
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 47 (Amalaki Ekadashi Vrata Katha & Parashurama)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21915,15 +22716,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 47 (Amalaki Ekadashi Vrata Katha & Parashurama)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21943,15 +22736,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 47 (Amalaki Ekadashi Vrata Katha & Parashurama)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -21988,7 +22773,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 48 (Papmochani Ekadashi Vrata Katha & Medhavi Rishi)",
+            "pageOrSection": "Adhyaya 46 (Papmochani Ekadashi Vrata Katha & Medhavi Rishi)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22008,7 +22793,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 48 (Papmochani Ekadashi Vrata Katha & Medhavi Rishi)",
+            "pageOrSection": "Adhyaya 46 (Papmochani Ekadashi Vrata Katha & Medhavi Rishi)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22028,7 +22813,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 48 (Papmochani Ekadashi Vrata Katha & Medhavi Rishi)",
+            "pageOrSection": "Adhyaya 46 (Papmochani Ekadashi Vrata Katha & Medhavi Rishi)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22058,7 +22843,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 48 (Papmochani Ekadashi Vrata Katha & Medhavi Rishi)",
+            "pageOrSection": "Adhyaya 46 (Papmochani Ekadashi Vrata Katha & Medhavi Rishi)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22080,15 +22865,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 48 (Papmochani Ekadashi Vrata Katha & Medhavi Rishi)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22106,15 +22883,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 48 (Papmochani Ekadashi Vrata Katha & Medhavi Rishi)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22134,15 +22903,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 48 (Papmochani Ekadashi Vrata Katha & Medhavi Rishi)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22179,7 +22940,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 52 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
+            "pageOrSection": "Adhyaya 50 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22199,7 +22960,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 52 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
+            "pageOrSection": "Adhyaya 50 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22219,7 +22980,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 52 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
+            "pageOrSection": "Adhyaya 50 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22249,7 +23010,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 52 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
+            "pageOrSection": "Adhyaya 50 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22271,15 +23032,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 52 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22297,15 +23050,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 52 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22325,15 +23070,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 52 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22370,7 +23107,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 56 (Kamika Ekadashi Vrata Katha & Tulsi Mahima)",
+            "pageOrSection": "Adhyaya 54 (Kamika Ekadashi Vrata Katha & Tulsi Mahima)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22390,7 +23127,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 56 (Kamika Ekadashi Vrata Katha & Tulsi Mahima)",
+            "pageOrSection": "Adhyaya 54 (Kamika Ekadashi Vrata Katha & Tulsi Mahima)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22410,7 +23147,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 56 (Kamika Ekadashi Vrata Katha & Tulsi Mahima)",
+            "pageOrSection": "Adhyaya 54 (Kamika Ekadashi Vrata Katha & Tulsi Mahima)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22440,7 +23177,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 56 (Kamika Ekadashi Vrata Katha & Tulsi Mahima)",
+            "pageOrSection": "Adhyaya 54 (Kamika Ekadashi Vrata Katha & Tulsi Mahima)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22454,7 +23191,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Offer fresh green Tulsi leaves and yellow flowers to Lord Vishnu with love",
-            "Donate food, clothing, and umbrellasto priests and pilgrims during monsoon"
+            "Donate food, clothing, and umbrellas to priests and pilgrims during monsoon"
           ],
           "hi": [
             "भगवान विष्णु को प्रेमपूर्वक तुलसी दल और पीले पुष्प अर्पित करें",
@@ -22462,15 +23199,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 56 (Kamika Ekadashi Vrata Katha & Tulsi Mahima)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22488,15 +23217,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 56 (Kamika Ekadashi Vrata Katha & Tulsi Mahima)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22516,15 +23237,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 56 (Kamika Ekadashi Vrata Katha & Tulsi Mahima)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22561,7 +23274,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 57 (Shravana Putrada Ekadashi Vrata Katha & King Mahijit)",
+            "pageOrSection": "Adhyaya 55 (Shravana Putrada Ekadashi Vrata Katha & King Mahijit)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22581,7 +23294,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 57 (Shravana Putrada Ekadashi Vrata Katha & King Mahijit)",
+            "pageOrSection": "Adhyaya 55 (Shravana Putrada Ekadashi Vrata Katha & King Mahijit)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22601,7 +23314,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 57 (Shravana Putrada Ekadashi Vrata Katha & King Mahijit)",
+            "pageOrSection": "Adhyaya 55 (Shravana Putrada Ekadashi Vrata Katha & King Mahijit)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22631,7 +23344,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 57 (Shravana Putrada Ekadashi Vrata Katha & King Mahijit)",
+            "pageOrSection": "Adhyaya 55 (Shravana Putrada Ekadashi Vrata Katha & King Mahijit)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22653,15 +23366,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 57 (Shravana Putrada Ekadashi Vrata Katha & King Mahijit)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22679,15 +23384,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 57 (Shravana Putrada Ekadashi Vrata Katha & King Mahijit)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22707,15 +23404,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 57 (Shravana Putrada Ekadashi Vrata Katha & King Mahijit)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22752,7 +23441,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 58 (Aja/Annada Ekadashi Vrata Katha & King Harishchandra)",
+            "pageOrSection": "Adhyaya 56 (Aja/Annada Ekadashi Vrata Katha & King Harishchandra)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22772,7 +23461,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 58 (Aja/Annada Ekadashi Vrata Katha & King Harishchandra)",
+            "pageOrSection": "Adhyaya 56 (Aja/Annada Ekadashi Vrata Katha & King Harishchandra)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22792,7 +23481,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 58 (Aja/Annada Ekadashi Vrata Katha & King Harishchandra)",
+            "pageOrSection": "Adhyaya 56 (Aja/Annada Ekadashi Vrata Katha & King Harishchandra)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22822,7 +23511,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 58 (Aja/Annada Ekadashi Vrata Katha & King Harishchandra)",
+            "pageOrSection": "Adhyaya 56 (Aja/Annada Ekadashi Vrata Katha & King Harishchandra)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22844,15 +23533,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 58 (Aja/Annada Ekadashi Vrata Katha & King Harishchandra)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22870,15 +23551,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 58 (Aja/Annada Ekadashi Vrata Katha & King Harishchandra)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22898,15 +23571,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 58 (Aja/Annada Ekadashi Vrata Katha & King Harishchandra)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -22943,7 +23608,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 59 (Parivartini/Parsva Ekadashi Vrata Katha & Vamana Avatar)",
+            "pageOrSection": "Adhyaya 57 (Parivartini/Parsva Ekadashi Vrata Katha & Vamana Avatar)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22963,7 +23628,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 59 (Parivartini/Parsva Ekadashi Vrata Katha & Vamana Avatar)",
+            "pageOrSection": "Adhyaya 57 (Parivartini/Parsva Ekadashi Vrata Katha & Vamana Avatar)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22983,7 +23648,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 59 (Parivartini/Parsva Ekadashi Vrata Katha & Vamana Avatar)",
+            "pageOrSection": "Adhyaya 57 (Parivartini/Parsva Ekadashi Vrata Katha & Vamana Avatar)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23013,7 +23678,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 59 (Parivartini/Parsva Ekadashi Vrata Katha & Vamana Avatar)",
+            "pageOrSection": "Adhyaya 57 (Parivartini/Parsva Ekadashi Vrata Katha & Vamana Avatar)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23035,15 +23700,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 59 (Parivartini/Parsva Ekadashi Vrata Katha & Vamana Avatar)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -23061,15 +23718,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 59 (Parivartini/Parsva Ekadashi Vrata Katha & Vamana Avatar)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -23089,15 +23738,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 59 (Parivartini/Parsva Ekadashi Vrata Katha & Vamana Avatar)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -23134,7 +23775,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 62 (Rama Ekadashi Vrata Katha & Chandrasena)",
+            "pageOrSection": "Adhyaya 60 (Rama Ekadashi Vrata Katha & Chandrasena)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23154,7 +23795,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 62 (Rama Ekadashi Vrata Katha & Chandrasena)",
+            "pageOrSection": "Adhyaya 60 (Rama Ekadashi Vrata Katha & Chandrasena)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23174,7 +23815,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 62 (Rama Ekadashi Vrata Katha & Chandrasena)",
+            "pageOrSection": "Adhyaya 60 (Rama Ekadashi Vrata Katha & Chandrasena)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23204,7 +23845,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 62 (Rama Ekadashi Vrata Katha & Chandrasena)",
+            "pageOrSection": "Adhyaya 60 (Rama Ekadashi Vrata Katha & Chandrasena)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23226,15 +23867,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 62 (Rama Ekadashi Vrata Katha & Chandrasena)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -23252,15 +23885,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 62 (Rama Ekadashi Vrata Katha & Chandrasena)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -23280,15 +23905,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 62 (Rama Ekadashi Vrata Katha & Chandrasena)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -23325,7 +23942,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 40 (Utpanna Ekadashi Vrata Katha & Origin)",
+            "pageOrSection": "Adhyaya 38 (Utpanna Ekadashi Vrata Katha & Origin)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23345,7 +23962,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 40 (Utpanna Ekadashi Vrata Katha & Origin)",
+            "pageOrSection": "Adhyaya 38 (Utpanna Ekadashi Vrata Katha & Origin)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23365,7 +23982,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 40 (Utpanna Ekadashi Vrata Katha & Origin)",
+            "pageOrSection": "Adhyaya 38 (Utpanna Ekadashi Vrata Katha & Origin)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23395,7 +24012,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 40 (Utpanna Ekadashi Vrata Katha & Origin)",
+            "pageOrSection": "Adhyaya 38 (Utpanna Ekadashi Vrata Katha & Origin)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23417,15 +24034,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 40 (Utpanna Ekadashi Vrata Katha & Origin)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -23443,15 +24052,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 40 (Utpanna Ekadashi Vrata Katha & Origin)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -23471,15 +24072,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 40 (Utpanna Ekadashi Vrata Katha & Origin)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -23508,7 +24101,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "tradition": "hindu",
       "name": {
         "value": {
-          "en": "Mokshada Ekadashi"
+          "en": "Mokshada Ekadashi",
+          "hi": "मोक्षदा एकादशी"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -23544,7 +24138,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The Ekadashi named for release"
+          "en": "The Ekadashi named for release",
+          "hi": "मोक्ष के नाम वाली एकादशी"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -23580,7 +24175,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Narada Purana names the bright Ekadashi of Margashirsha Moksha, and says that keeping it lifts ten generations before and after."
+          "en": "The Narada Purana names the bright Ekadashi of Margashirsha Moksha, and says that keeping it lifts ten generations before and after.",
+          "hi": "नारद पुराण मार्गशीर्ष शुक्ल एकादशी को मोक्ष नाम देता है, और कहता है कि इसका व्रत दस पीढ़ी पहले और दस पीढ़ी बाद तक का उद्धार करता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -23621,6 +24217,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Worship Vishnu with flowers, japa and homa",
             "Stay awake at night with hymns and song",
             "On Dvadashi worship Ananta Vishvarupa, feed Brahmins, give dakshina and eat with family"
+          ],
+          "hi": [
+            "एकादशी को निराहार उपवास करें",
+            "पुष्प, जप और हवन से विष्णु की पूजा करें",
+            "भजन-कीर्तन के साथ रात्रि जागरण करें",
+            "द्वादशी को अनन्त विश्वरूप की पूजा करें, ब्राह्मणों को भोजन कराएँ, दक्षिणा दें और परिवार के साथ भोजन करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -23679,6 +24281,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Flowers"
+          ],
+          "hi": [
+            "पुष्प"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -23728,7 +24333,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 42 (Saphala Ekadashi Vrata Katha)",
+            "pageOrSection": "Adhyaya 40 (Saphala Ekadashi Vrata Katha)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23748,7 +24353,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 42 (Saphala Ekadashi Vrata Katha)",
+            "pageOrSection": "Adhyaya 40 (Saphala Ekadashi Vrata Katha)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23768,7 +24373,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 42 (Saphala Ekadashi Vrata Katha)",
+            "pageOrSection": "Adhyaya 40 (Saphala Ekadashi Vrata Katha)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23798,7 +24403,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 42 (Saphala Ekadashi Vrata Katha)",
+            "pageOrSection": "Adhyaya 40 (Saphala Ekadashi Vrata Katha)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23820,15 +24425,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 42 (Saphala Ekadashi Vrata Katha)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -23846,15 +24443,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 42 (Saphala Ekadashi Vrata Katha)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -23874,15 +24463,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 42 (Saphala Ekadashi Vrata Katha)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -23919,7 +24500,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 46 (Vijaya Ekadashi Vrata Katha & Sri Rama Setu)",
+            "pageOrSection": "Adhyaya 44 (Vijaya Ekadashi Vrata Katha & Sri Rama Setu)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23939,7 +24520,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 46 (Vijaya Ekadashi Vrata Katha & Sri Rama Setu)",
+            "pageOrSection": "Adhyaya 44 (Vijaya Ekadashi Vrata Katha & Sri Rama Setu)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23959,7 +24540,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 46 (Vijaya Ekadashi Vrata Katha & Sri Rama Setu)",
+            "pageOrSection": "Adhyaya 44 (Vijaya Ekadashi Vrata Katha & Sri Rama Setu)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23989,7 +24570,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 46 (Vijaya Ekadashi Vrata Katha & Sri Rama Setu)",
+            "pageOrSection": "Adhyaya 44 (Vijaya Ekadashi Vrata Katha & Sri Rama Setu)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -24011,15 +24592,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 46 (Vijaya Ekadashi Vrata Katha & Sri Rama Setu)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -24037,15 +24610,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 46 (Vijaya Ekadashi Vrata Katha & Sri Rama Setu)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -24065,15 +24630,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 46 (Vijaya Ekadashi Vrata Katha & Sri Rama Setu)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -24110,7 +24667,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 54 (Yogini Ekadashi Vrata Katha & Hemamali Yaksha)",
+            "pageOrSection": "Adhyaya 52 (Yogini Ekadashi Vrata Katha & Hemamali Yaksha)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -24122,15 +24679,15 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The purifier that cures ailments, bodily afflictions, and frees the soul from severe curses",
-          "hi": "शारीरिक व्याधियों, कुष्ठ रोग और असाध्य कष्टों का निवारण करने वाली आषाढ़ कृष्ण योगिनी एकादशी"
+          "en": "The fast by which, in the Padma Purana, Hemamali was freed from Kubera's curse",
+          "hi": "पद्म पुराण की कथा में हेममाली को कुबेर के शाप से मुक्त करने वाली एकादशी"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 54 (Yogini Ekadashi Vrata Katha & Hemamali Yaksha)",
+            "pageOrSection": "Adhyaya 52 (Yogini Ekadashi Vrata Katha & Hemamali Yaksha)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -24142,15 +24699,15 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Yogini Ekadashi falls on Ashadha Krishna Ekadashi, just before Devshayani Ekadashi. In the Brahmavaivarta Purana, Hemamali, a Yaksha gardener in the service of Kubera (Lord of Wealth), neglected to bring flowers for Shiva puja due to infatuation with his wife. Enraged, Kubera cursed Hemamali with severe leprosy (Kustha) and separation from his beloved. Wandering in agony in the Himalayas, Hemamali met Sage Markandeya, who instructed him to observe Yogini Ekadashi with pure repentance. Through this observance, Hemamali was completely cured of disease and reunited with his wife.",
-          "hi": "आषाढ़ मास के कृष्ण पक्ष की एकादशी को योगिनी एकादशी कहा जाता है। ब्रह्मवैवर्त पुराण के अनुसार, अलकापुरी के राजा कुबेर का माली हेममाली अपनी पत्नी की आसक्ति के कारण शिव पूजा हेतु पुष्प लाना भूल गया। कुबेर के शाप से वह कोढ़ी होकर पृथ्वी पर भटकने लगा। महर्षि मार्कंडेय के परामर्श पर उसने योगिनी एकादशी का पावन व्रत किया। इस व्रत के पुण्य से उसका कुष्ठ रोग समूल नष्ट हो गया और वह पुनः दिव्य देह धारण कर अपनी पत्नी से मिला। यह व्रत असाध्य रोगों और कष्टों से मुक्ति दिलाता है।"
+          "en": "Yogini Ekadashi falls on Ashadha Krishna Ekadashi, just before Devshayani Ekadashi. In the Padma Purana, Hemamali, a Yaksha gardener in the service of Kubera (Lord of Wealth), neglected to bring flowers for Shiva puja due to infatuation with his wife. Enraged, Kubera cursed Hemamali with severe leprosy (Kustha) and separation from his beloved. Wandering in agony in the Himalayas, Hemamali met Sage Markandeya, who instructed him to observe Yogini Ekadashi with pure repentance. Through this observance, Hemamali was completely cured of disease and reunited with his wife.",
+          "hi": "आषाढ़ मास के कृष्ण पक्ष की एकादशी को योगिनी एकादशी कहा जाता है। पद्म पुराण के अनुसार, अलकापुरी के राजा कुबेर का माली हेममाली अपनी पत्नी की आसक्ति के कारण शिव पूजा हेतु पुष्प लाना भूल गया। कुबेर के शाप से वह कोढ़ी होकर पृथ्वी पर भटकने लगा। महर्षि मार्कंडेय के परामर्श पर उसने योगिनी एकादशी का पावन व्रत किया। इस व्रत के पुण्य से उसका कुष्ठ रोग समूल नष्ट हो गया और वह पुनः दिव्य देह धारण कर अपनी पत्नी से मिला।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 54 (Yogini Ekadashi Vrata Katha & Hemamali Yaksha)",
+            "pageOrSection": "Adhyaya 52 (Yogini Ekadashi Vrata Katha & Hemamali Yaksha)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -24180,7 +24737,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 54 (Yogini Ekadashi Vrata Katha & Hemamali Yaksha)",
+            "pageOrSection": "Adhyaya 52 (Yogini Ekadashi Vrata Katha & Hemamali Yaksha)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -24194,7 +24751,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Serve the ailing, sick, and suffering with medicine, nourishment, and kind words",
-            "Maintain clean, satvik thoughts focused on spiritual and physical wellness"
+            "Keep your thoughts clean and satvik"
           ],
           "hi": [
             "रोगियों और असहायों की सेवा में समय और साधन लगाएं",
@@ -24202,15 +24759,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 54 (Yogini Ekadashi Vrata Katha & Hemamali Yaksha)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -24228,15 +24777,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 54 (Yogini Ekadashi Vrata Katha & Hemamali Yaksha)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -24256,15 +24797,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 54 (Yogini Ekadashi Vrata Katha & Hemamali Yaksha)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -24301,7 +24834,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyayas 38–39 & 64–65 (Universal Ekadashi Vrata Vidhi & Parana Rules)",
+            "pageOrSection": "Adhyayas 37–38 (Ekadashi–Dwadashi vigil; origin of Ekadashi)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -24321,7 +24854,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyayas 38–39 & 64–65 (Universal Ekadashi Vrata Vidhi & Parana Rules)",
+            "pageOrSection": "Adhyayas 37–38 (Ekadashi–Dwadashi vigil; origin of Ekadashi)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -24341,7 +24874,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyayas 38–39 & 64–65 (Universal Ekadashi Vrata Vidhi & Parana Rules)",
+            "pageOrSection": "Adhyayas 37–38 (Ekadashi–Dwadashi vigil; origin of Ekadashi)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -24371,7 +24904,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyayas 38–39 & 64–65 (Universal Ekadashi Vrata Vidhi & Parana Rules)",
+            "pageOrSection": "Adhyayas 37–38 (Ekadashi–Dwadashi vigil; origin of Ekadashi)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -24393,15 +24926,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyayas 38–39 & 64–65 (Universal Ekadashi Vrata Vidhi & Parana Rules)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -24419,15 +24944,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyayas 38–39 & 64–65 (Universal Ekadashi Vrata Vidhi & Parana Rules)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -24447,15 +24964,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyayas 38–39 & 64–65 (Universal Ekadashi Vrata Vidhi & Parana Rules)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -24511,7 +25020,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Shiva worshipped at dusk on the thirteenth"
+          "en": "Shiva worshipped at dusk on the thirteenth",
+          "hi": "त्रयोदशी के प्रदोष में पूजे जाने वाले शिव"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -24537,7 +25047,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Pradosh is Shiva worship at dusk on Trayodashi with a meal at night. Dharmasindhu has it taken up on a bright Trayodashi, best a Saturday one, and kept for a year, or on the Saturday ones, or on twenty-four bright ones."
+          "en": "Pradosh is Shiva worship at dusk on Trayodashi with a meal at night. Dharmasindhu has it taken up on a bright Trayodashi, best a Saturday one, and kept for a year, or on the Saturday ones, or on twenty-four bright ones.",
+          "hi": "प्रदोष त्रयोदशी की संध्या को शिव पूजा है, जिसके बाद रात में भोजन होता है। धर्मसिन्धु के अनुसार इसे शुक्ल त्रयोदशी से, श्रेष्ठतः शनिवार वाली से, आरम्भ कर एक वर्ष तक, या शनिवार वाली त्रयोदशियों पर, या चौबीस शुक्ल त्रयोदशियों पर रखा जाता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -24567,6 +25078,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Fast by day",
             "Worship Shiva in the three muhurtas after sunset",
             "Eat at night"
+          ],
+          "hi": [
+            "दिन में उपवास करें",
+            "सूर्यास्त के बाद के तीन मुहूर्त में शिव की पूजा करें",
+            "रात में भोजन करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -24693,7 +25209,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The full-moon observance"
+          "en": "The full-moon observance",
+          "hi": "पूर्णिमा का व्रत-पर्व"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -24719,7 +25236,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Narada Purana gives a different vrat or gift for the full moon of each month, such as a pot of water and food in Chaitra and Vaishakha."
+          "en": "The Narada Purana gives a different vrat or gift for the full moon of each month, such as a pot of water and food in Chaitra and Vaishakha.",
+          "hi": "नारद पुराण हर महीने की पूर्णिमा के लिए अलग व्रत या दान बताता है, जैसे चैत्र और वैशाख में जल का घड़ा और भोजन।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -24747,6 +25265,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Bathe, worship and give as the month directs"
+          ],
+          "hi": [
+            "उस महीने के निर्देश के अनुसार स्नान, पूजा और दान करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -24775,6 +25296,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Give food and a pot of water (the Purana names a Brahmin as the recipient)"
+          ],
+          "hi": [
+            "भोजन और जल का घड़ा दान करें (पुराण ब्राह्मण को पाने वाला बताता है)"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -24821,6 +25345,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Water pot",
             "Food"
+          ],
+          "hi": [
+            "जल का घड़ा",
+            "भोजन"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -24894,7 +25422,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The day for the ancestors"
+          "en": "The day for the ancestors",
+          "hi": "पितरों का दिन"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -24920,7 +25449,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Narada Purana calls the new-moon observance very dear to the ancestors."
+          "en": "The Narada Purana calls the new-moon observance very dear to the ancestors.",
+          "hi": "नारद पुराण अमावस्या के व्रत को पितरों का अत्यन्त प्रिय बताता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -24950,6 +25480,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Offer parvana shraddha as means allow",
             "Feed Brahmins",
             "Make gifts, especially of cows where able"
+          ],
+          "hi": [
+            "सामर्थ्य के अनुसार पार्वण श्राद्ध करें",
+            "ब्राह्मणों को भोजन कराएँ",
+            "दान करें, सम्भव हो तो विशेषकर गोदान"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -25012,6 +25547,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Food for the offering"
+          ],
+          "hi": [
+            "अर्पण के लिए अन्न"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -25085,7 +25623,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Ganesha on the bright fourth"
+          "en": "Ganesha on the bright fourth",
+          "hi": "शुक्ल चतुर्थी को गणेश"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -25111,7 +25650,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The Narada Purana teaches that Vighnesha is to be worshipped on every Chaturthi, of the bright fortnight and the dark."
+          "en": "The Narada Purana teaches that Vighnesha is to be worshipped on every Chaturthi, of the bright fortnight and the dark.",
+          "hi": "नारद पुराण के अनुसार शुक्ल और कृष्ण दोनों पक्षों की हर चतुर्थी को विघ्नेश की पूजा करनी चाहिए।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -25139,6 +25679,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Worship Ganesha"
+          ],
+          "hi": [
+            "गणेश की पूजा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -25167,6 +25710,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "A Chaturthi falling on Sunday or Tuesday is held to give special fruit"
+          ],
+          "hi": [
+            "रविवार या मंगलवार को पड़ने वाली चतुर्थी विशेष फल देने वाली मानी गई है"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -25286,7 +25832,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "A fast until the Moon rises"
+          "en": "A fast until the Moon rises",
+          "hi": "चन्द्रोदय तक का उपवास"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -25322,7 +25869,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Sankashti is kept on the dark Chaturthi. Dharmasindhu takes the Chaturthi present at moonrise, and gives the vrat from Shravana, kept for life, for twenty-one years or for one year."
+          "en": "Sankashti is kept on the dark Chaturthi. Dharmasindhu takes the Chaturthi present at moonrise, and gives the vrat from Shravana, kept for life, for twenty-one years or for one year.",
+          "hi": "संकष्टी कृष्ण चतुर्थी को रखी जाती है। धर्मसिन्धु चन्द्रोदय के समय रहने वाली चतुर्थी लेता है, और इस व्रत को श्रावण से आरम्भ कर आजीवन, इक्कीस वर्ष या एक वर्ष तक रखने को कहता है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -25365,6 +25913,14 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Offer modaka and sesame with jaggery",
             "Offer arghya to the Moon from a copper vessel",
             "Feed Brahmins, then eat"
+          ],
+          "hi": [
+            "सुबह व्रत का संकल्प लें",
+            "चन्द्रोदय तक उपवास करें",
+            "चन्द्रोदय पर मिट्टी के गणेश स्थापित कर सोलह उपचारों से पूजा करें",
+            "मोदक और गुड़ के साथ तिल अर्पित करें",
+            "ताँबे के पात्र से चन्द्रमा को अर्घ्य दें",
+            "ब्राह्मणों को भोजन कराएँ, फिर स्वयं करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -25403,6 +25959,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "If the monthly fast is too much, keep it once a year in Shravana"
+          ],
+          "hi": [
+            "यदि हर महीने का व्रत कठिन हो तो वर्ष में एक बार श्रावण में रखें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -25461,6 +26020,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Modaka, sesame, jaggery",
             "Copper vessel",
             "Red sandal, kusha, durva, shami leaves, curd, flowers, rice"
+          ],
+          "hi": [
+            "मिट्टी के गणेश",
+            "मोदक, तिल, गुड़",
+            "ताँबे का पात्र",
+            "लाल चन्दन, कुश, दूर्वा, शमी के पत्ते, दही, पुष्प, चावल"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -25544,7 +26109,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "The Monday vrat of Shravana"
+          "en": "The Monday vrat of Shravana",
+          "hi": "श्रावण सोमवार का व्रत"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -25570,7 +26136,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Dharmasindhu directs that the Monday vrat be kept through Shravana. Abhisheka of Vishnu, Shiva and other deities is also taught for the month."
+          "en": "Dharmasindhu directs that the Monday vrat be kept through Shravana. Abhisheka of Vishnu, Shiva and other deities is also taught for the month.",
+          "hi": "धर्मसिन्धु श्रावण भर सोमवार का व्रत रखने को कहता है। इस महीने में विष्णु, शिव और अन्य देवताओं का अभिषेक भी बताया गया है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -25599,6 +26166,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Fast on each Monday of Shravana, or eat once at night if unable",
             "Perform abhisheka"
+          ],
+          "hi": [
+            "श्रावण के हर सोमवार को उपवास करें, या न कर सकें तो रात में एक बार भोजन करें",
+            "अभिषेक करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -25725,7 +26296,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Gauri's worship on Shravana Tuesdays"
+          "en": "Gauri's worship on Shravana Tuesdays",
+          "hi": "श्रावण के मंगलवार को गौरी पूजा"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -25751,7 +26323,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Dharmasindhu states that worship of Gauri is taught for Tuesdays in Shravana."
+          "en": "Dharmasindhu states that worship of Gauri is taught for Tuesdays in Shravana.",
+          "hi": "धर्मसिन्धु के अनुसार श्रावण के मंगलवारों को गौरी की पूजा बताई गई है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -25779,6 +26352,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Worship Gauri on each Tuesday of Shravana"
+          ],
+          "hi": [
+            "श्रावण के हर मंगलवार को गौरी की पूजा करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -27058,7 +27634,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Ananta's thread of fourteen knots"
+          "en": "Ananta's thread of fourteen knots",
+          "hi": "चौदह गाँठों वाला अनन्त सूत्र"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -27094,7 +27671,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Bhadrapada Shukla Chaturdashi is the Ananta vrat. Dharmasindhu takes the Chaturdashi that lasts three muhurtas after sunrise and does the worship in the forenoon. Immersing the Ganesha image this day is custom."
+          "en": "Bhadrapada Shukla Chaturdashi is the Ananta vrat. Dharmasindhu takes the Chaturdashi that lasts three muhurtas after sunrise and does the worship in the forenoon. Immersing the Ganesha image this day is custom.",
+          "hi": "भाद्रपद शुक्ल चतुर्दशी अनन्त व्रत है। धर्मसिन्धु सूर्योदय के बाद तीन मुहूर्त रहने वाली चतुर्दशी लेता है और पूजा पूर्वाह्न में करता है। इस दिन गणेश प्रतिमा का विसर्जन लोक-रीति है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -27136,6 +27714,13 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Offer sweet wheat-flour food with ghee",
             "Immerse the old thread and tie the new one: women on the left arm, men on the right",
             "Give some of the food with dakshina and eat the same measure"
+          ],
+          "hi": [
+            "एक बार भोजन करें",
+            "चौदह गाँठों वाले सूत्र से अनन्त की पूजा करें",
+            "घी से बना गेहूँ के आटे का मीठा भोग लगाएँ",
+            "पुराना सूत्र विसर्जित कर नया बाँधें: स्त्रियाँ बाईं भुजा पर, पुरुष दाईं पर",
+            "भोग का कुछ भाग दक्षिणा सहित दें और उतनी ही मात्रा स्वयं खाएँ"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -27174,6 +27759,9 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "value": {
           "en": [
             "Keep it for fourteen years, then conclude it"
+          ],
+          "hi": [
+            "चौदह वर्ष तक रखें, फिर उद्यापन करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -27231,6 +27819,11 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Cotton or silk thread with fourteen knots",
             "Image of Ananta",
             "Wheat flour, sugar, ghee"
+          ],
+          "hi": [
+            "चौदह गाँठों वाला सूती या रेशमी धागा",
+            "अनन्त की प्रतिमा",
+            "गेहूँ का आटा, शक्कर, घी"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -27314,7 +27907,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "tagline": {
         "value": {
-          "en": "Radhika worshipped at midday"
+          "en": "Radhika worshipped at midday",
+          "hi": "मध्याह्न में पूजी जाने वाली राधिका"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -27340,7 +27934,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "On the bright eighth of Bhadrapada the Narada Purana teaches the Radha vrat, with Radhika worshipped at midday."
+          "en": "On the bright eighth of Bhadrapada the Narada Purana teaches the Radha vrat, with Radhika worshipped at midday.",
+          "hi": "भाद्रपद के शुक्ल पक्ष की अष्टमी को नारद पुराण राधा व्रत बताता है, जिसमें मध्याह्न में राधिका की पूजा होती है।"
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -27371,6 +27966,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "Worship at midday",
             "Eat once; fast if able",
             "Next day feed married women, give the image to the teacher, and eat"
+          ],
+          "hi": [
+            "कलश पर राधिका की स्वर्ण प्रतिमा रखकर उसकी पूजा करें",
+            "मध्याह्न में पूजा करें",
+            "एक समय भोजन करें; सामर्थ्य हो तो उपवास करें",
+            "अगले दिन सुहागिन स्त्रियों को भोजन कराएँ, प्रतिमा आचार्य को दें और भोजन करें"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -27436,6 +28037,10 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           "en": [
             "Image of Radhika",
             "Water pot"
+          ],
+          "hi": [
+            "राधिका की प्रतिमा",
+            "जल का घड़ा"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -27490,7 +28095,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 43 (Putrada Ekadashi Vrata Katha)",
+            "pageOrSection": "Adhyaya 41 (Putrada Ekadashi Vrata Katha)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -27510,7 +28115,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 43 (Putrada Ekadashi Vrata Katha)",
+            "pageOrSection": "Adhyaya 41 (Putrada Ekadashi Vrata Katha)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -27530,7 +28135,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 43 (Putrada Ekadashi Vrata Katha)",
+            "pageOrSection": "Adhyaya 41 (Putrada Ekadashi Vrata Katha)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -27560,7 +28165,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 43 (Putrada Ekadashi Vrata Katha)",
+            "pageOrSection": "Adhyaya 41 (Putrada Ekadashi Vrata Katha)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -27582,15 +28187,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 43 (Putrada Ekadashi Vrata Katha)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -27608,15 +28205,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 43 (Putrada Ekadashi Vrata Katha)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -27636,15 +28225,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 43 (Putrada Ekadashi Vrata Katha)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -27681,7 +28262,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 44 (Shattila Ekadashi Vrata Katha & Tila Dana)",
+            "pageOrSection": "Adhyaya 42 (Shattila Ekadashi Vrata Katha & Tila Dana)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -27701,7 +28282,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 44 (Shattila Ekadashi Vrata Katha & Tila Dana)",
+            "pageOrSection": "Adhyaya 42 (Shattila Ekadashi Vrata Katha & Tila Dana)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -27721,7 +28302,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 44 (Shattila Ekadashi Vrata Katha & Tila Dana)",
+            "pageOrSection": "Adhyaya 42 (Shattila Ekadashi Vrata Katha & Tila Dana)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -27751,7 +28332,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 44 (Shattila Ekadashi Vrata Katha & Tila Dana)",
+            "pageOrSection": "Adhyaya 42 (Shattila Ekadashi Vrata Katha & Tila Dana)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -27773,15 +28354,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 44 (Shattila Ekadashi Vrata Katha & Tila Dana)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -27799,15 +28372,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 44 (Shattila Ekadashi Vrata Katha & Tila Dana)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -27827,15 +28392,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 44 (Shattila Ekadashi Vrata Katha & Tila Dana)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -27872,7 +28429,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 45 (Jaya Ekadashi Vrata Katha & Malyavan)",
+            "pageOrSection": "Adhyaya 43 (Jaya Ekadashi Vrata Katha & Malyavan)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -27892,7 +28449,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 45 (Jaya Ekadashi Vrata Katha & Malyavan)",
+            "pageOrSection": "Adhyaya 43 (Jaya Ekadashi Vrata Katha & Malyavan)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -27912,7 +28469,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 45 (Jaya Ekadashi Vrata Katha & Malyavan)",
+            "pageOrSection": "Adhyaya 43 (Jaya Ekadashi Vrata Katha & Malyavan)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -27942,7 +28499,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 45 (Jaya Ekadashi Vrata Katha & Malyavan)",
+            "pageOrSection": "Adhyaya 43 (Jaya Ekadashi Vrata Katha & Malyavan)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -27964,15 +28521,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 45 (Jaya Ekadashi Vrata Katha & Malyavan)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -27990,15 +28539,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 45 (Jaya Ekadashi Vrata Katha & Malyavan)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -28018,15 +28559,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 45 (Jaya Ekadashi Vrata Katha & Malyavan)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -28063,7 +28596,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 50 (Varuthini Ekadashi Vrata Katha & Mandhata)",
+            "pageOrSection": "Adhyaya 48 (Varuthini Ekadashi Vrata Katha & Mandhata)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28083,7 +28616,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 50 (Varuthini Ekadashi Vrata Katha & Mandhata)",
+            "pageOrSection": "Adhyaya 48 (Varuthini Ekadashi Vrata Katha & Mandhata)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28103,7 +28636,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 50 (Varuthini Ekadashi Vrata Katha & Mandhata)",
+            "pageOrSection": "Adhyaya 48 (Varuthini Ekadashi Vrata Katha & Mandhata)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28133,7 +28666,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 50 (Varuthini Ekadashi Vrata Katha & Mandhata)",
+            "pageOrSection": "Adhyaya 48 (Varuthini Ekadashi Vrata Katha & Mandhata)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28155,15 +28688,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 50 (Varuthini Ekadashi Vrata Katha & Mandhata)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -28181,15 +28706,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 50 (Varuthini Ekadashi Vrata Katha & Mandhata)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -28209,15 +28726,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 50 (Varuthini Ekadashi Vrata Katha & Mandhata)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -28254,7 +28763,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 51 (Mohini Ekadashi Vrata Katha & Dhrishtabuddhi)",
+            "pageOrSection": "Adhyaya 49 (Mohini Ekadashi Vrata Katha & Dhrishtabuddhi)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28274,7 +28783,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 51 (Mohini Ekadashi Vrata Katha & Dhrishtabuddhi)",
+            "pageOrSection": "Adhyaya 49 (Mohini Ekadashi Vrata Katha & Dhrishtabuddhi)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28294,7 +28803,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 51 (Mohini Ekadashi Vrata Katha & Dhrishtabuddhi)",
+            "pageOrSection": "Adhyaya 49 (Mohini Ekadashi Vrata Katha & Dhrishtabuddhi)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28324,7 +28833,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 51 (Mohini Ekadashi Vrata Katha & Dhrishtabuddhi)",
+            "pageOrSection": "Adhyaya 49 (Mohini Ekadashi Vrata Katha & Dhrishtabuddhi)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28346,15 +28855,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 51 (Mohini Ekadashi Vrata Katha & Dhrishtabuddhi)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -28372,15 +28873,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 51 (Mohini Ekadashi Vrata Katha & Dhrishtabuddhi)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -28400,15 +28893,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 51 (Mohini Ekadashi Vrata Katha & Dhrishtabuddhi)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -28445,7 +28930,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 60 (Indira Ekadashi Vrata Katha & Ancestral Mukti)",
+            "pageOrSection": "Adhyaya 58 (Indira Ekadashi Vrata Katha & Ancestral Mukti)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28465,7 +28950,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 60 (Indira Ekadashi Vrata Katha & Ancestral Mukti)",
+            "pageOrSection": "Adhyaya 58 (Indira Ekadashi Vrata Katha & Ancestral Mukti)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28485,7 +28970,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 60 (Indira Ekadashi Vrata Katha & Ancestral Mukti)",
+            "pageOrSection": "Adhyaya 58 (Indira Ekadashi Vrata Katha & Ancestral Mukti)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28515,7 +29000,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 60 (Indira Ekadashi Vrata Katha & Ancestral Mukti)",
+            "pageOrSection": "Adhyaya 58 (Indira Ekadashi Vrata Katha & Ancestral Mukti)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28537,15 +29022,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 60 (Indira Ekadashi Vrata Katha & Ancestral Mukti)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -28563,15 +29040,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 60 (Indira Ekadashi Vrata Katha & Ancestral Mukti)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -28591,15 +29060,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 60 (Indira Ekadashi Vrata Katha & Ancestral Mukti)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -28636,7 +29097,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 61 (Papankusha Ekadashi Vrata Katha & Krodhana)",
+            "pageOrSection": "Adhyaya 59 (Papankusha Ekadashi Vrata Katha & Krodhana)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28656,7 +29117,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 61 (Papankusha Ekadashi Vrata Katha & Krodhana)",
+            "pageOrSection": "Adhyaya 59 (Papankusha Ekadashi Vrata Katha & Krodhana)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28668,7 +29129,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Papankusha Ekadashi falls on the Shukla Paksha of Ashwin month, dedicated to Lord Padmanabha. The name symbolizes a divine goad (ankusha) that subdues and purifies the unrestrained karmic tendencies of the senses, much like a goad guides an elephant. Observing this fast washes away accumulated negative karma from past lifetimes, promotes inner discipline and health, and prepares the devotee spiritually for the approaching sacred observances of the Kartik month.",
+          "en": "Papankusha Ekadashi falls on the Shukla Paksha of Ashwin month, dedicated to Lord Padmanabha. The name symbolizes a divine goad (ankusha) that subdues and purifies the unrestrained karmic tendencies of the senses, much like a goad guides an elephant. The Padma Purana says that keeping this fast destroys sins, spares one the torments of Yama, and gives heaven, liberation and bodily health.",
           "hi": "अश्विन मास के शुक्ल पक्ष की एकादशी को पापांकुशा एकादशी कहा जाता है। यह पावन पर्व भगवान पद्मनाभ को समर्पित है। पापांकुशा का अर्थ है पापों को वश में करने वाला अंकुश; जिस प्रकार अंकुश मदमस्त हाथी को नियंत्रित करता है, उसी प्रकार यह व्रत मन की चंचल वृत्तियों और पूर्व संचित पापों का शमन करता है। पद्म पुराण के अनुसार, जो साधक इस दिन उपवास रखकर श्रीहरि का ध्यान करता है, उसे यमयातना से मुक्ति मिलती है और आत्मिक पवित्रता व सद्गति प्राप्त होती है।"
         },
         "status": "council_reviewed_editorial",
@@ -28676,7 +29137,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 61 (Papankusha Ekadashi Vrata Katha & Krodhana)",
+            "pageOrSection": "Adhyaya 59 (Papankusha Ekadashi Vrata Katha & Krodhana)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28706,7 +29167,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 61 (Papankusha Ekadashi Vrata Katha & Krodhana)",
+            "pageOrSection": "Adhyaya 59 (Papankusha Ekadashi Vrata Katha & Krodhana)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -28728,15 +29189,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 61 (Papankusha Ekadashi Vrata Katha & Krodhana)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -28754,15 +29207,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 61 (Papankusha Ekadashi Vrata Katha & Krodhana)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
@@ -28782,15 +29227,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           ]
         },
         "status": "council_reviewed_editorial",
-        "sourceRefs": [
-          {
-            "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
-            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 61 (Papankusha Ekadashi Vrata Katha & Krodhana)",
-            "usagePermitted": "public_domain",
-            "tier": 2
-          }
-        ],
+        "sourceRefs": [],
         "applicability": {
           "universal": true
         },
