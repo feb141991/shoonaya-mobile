@@ -1,42 +1,30 @@
 import { Modal, Pressable, ScrollView, Text, View } from 'react-native';
 import Feather from '@expo/vector-icons/Feather';
 
+import type { ClientObservanceResult } from '@/lib/calendar-contract';
+import { disclosureLines, factorLines, profileName, sourceLines } from '@/lib/calendarWords';
 import { FEATURE_COLORS, OVERLAYS, COLORS, FONTS } from '@/lib/constants';
-import { reasonLines } from '@/lib/ritualWindow';
 
 import { RitualWindowNote } from './RitualWindowNote';
 
 // Mobile port of web's WhyTodayExplanationModal
 // (Sanatan Sangam/Shoonaya/src/components/calendar/WhyTodayExplanationModal.tsx).
-// Renders the SAME fields the web modal does (reasons, diagnostics,
-// sourceRefs, alternatives, monthLabel) straight off the
-// /api/calendar/upcoming response already fetched by app/panchang.tsx --
-// no new endpoint, no client-side recomputation. Styled to match this
+// Reads reasons, diagnostics, sourceRefs, alternatives and monthLabel straight
+// off the /api/calendar/upcoming response already fetched by app/panchang.tsx --
+// no new endpoint, no client-side recomputation. The web modal drew a mapped
+// shape (backend why-today-mapper.ts), so its field names are not the API's:
+// take names from lib/calendar-contract.ts only, and words from
+// lib/calendarWords.ts (never a code or the engine's log line). Styled to match this
 // screen's dark sky-phase glass aesthetic (CREAM/GOLD) rather than web's
 // ivory card, since it's presented from panchang.tsx only.
 
 const CREAM = COLORS.creamBg;
 const GOLD = COLORS.brandGoldDark;
 
-export type WhyTodayObservance = {
-  date: string;
-  slug: string;
-  display_name: string;
-  emoji: string;
-  description?: string | null;
-  status?: 'resolved' | 'ambiguous' | 'unresolved' | 'under_review';
-  monthLabel?: { formattedLabel: string; isDivergentFromRuleDefault?: boolean } | null;
-  /** The API sends `{ code, text, details }`; older shapes used `{ label, description }`. */
-  reasons?: unknown[];
-  diagnostics?: string[];
-  location?: { tz?: string } | null;
-  sourceRefs?: Array<{ title: string; tier?: string; citation?: string | null }>;
-  alternatives?: Array<{
-    profile?: { tradition?: string; calendar?: string };
-    civilDate?: string | null;
-    note?: string | null;
-  }>;
-};
+/** The fields this sheet reads, typed from the API contract so that a field it does not send cannot be read. */
+export type WhyTodayObservance = Pick<ClientObservanceResult, 'date' | 'slug' | 'display_name' | 'emoji'>
+  & Partial<Pick<ClientObservanceResult, 'description' | 'status' | 'monthLabel' | 'reasons' | 'diagnostics' | 'sourceRefs' | 'alternatives'>>
+  & { location?: { tz?: string } | null };
 
 type WhyTodayModalProps = {
   visible: boolean;
@@ -80,9 +68,9 @@ export function WhyTodayModal({ visible, observance, onClose, timeZone = 'Asia/K
   if (!observance) return null;
 
   const isUnderReview = observance.status === 'unresolved' || observance.status === 'under_review' || observance.status === 'ambiguous';
-  const reasons = (observance.reasons ?? []).map(reasonLines).filter((r): r is { label: string; description: string } => r !== null);
-  const diagnostics = observance.diagnostics ?? [];
-  const sourceRefs = observance.sourceRefs ?? [];
+  const reasons = factorLines(observance.reasons);
+  const disclosures = disclosureLines(observance.diagnostics);
+  const sources = sourceLines(observance.sourceRefs);
   const alternatives = observance.alternatives ?? [];
 
   return (
@@ -201,10 +189,10 @@ export function WhyTodayModal({ visible, observance, onClose, timeZone = 'Asia/K
               </Section>
             )}
 
-            {diagnostics.length > 0 && (
+            {disclosures.length > 0 && (
               <Section title="Diagnostics & Disclosures" icon="alert-triangle">
                 <View style={{ gap: 8 }}>
-                  {diagnostics.map((d, i) => (
+                  {disclosures.map((d, i) => (
                     <InfoCard key={i}>
                       <Text style={{ color: FEATURE_COLORS.whyTodayModal.reviewText, fontFamily: FONTS.sans, fontSize: 11, lineHeight: 16 }}>{d}</Text>
                     </InfoCard>
@@ -214,13 +202,13 @@ export function WhyTodayModal({ visible, observance, onClose, timeZone = 'Asia/K
             )}
 
             {alternatives.length > 0 && (
-              <Section title="Recognized Sampradaya Variations" icon="calendar">
+              <Section title="Other traditions and customs" icon="calendar">
                 <View style={{ gap: 8 }}>
                   {alternatives.map((alt, i) => (
                     <InfoCard key={i}>
                       <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
                         <Text style={{ color: CREAM, fontFamily: FONTS.sansSemiBold, fontSize: 12 }}>
-                          {alt.profile?.tradition ?? alt.profile?.calendar ?? 'Alternative'}
+                          {profileName(alt.profile?.tradition ?? alt.profile?.calendar) || 'Alternative'}
                         </Text>
                         {alt.civilDate ? (
                           <Text style={{ color: GOLD, fontFamily: FONTS.sansSemiBold, fontSize: 11 }}>{alt.civilDate}</Text>
@@ -237,15 +225,13 @@ export function WhyTodayModal({ visible, observance, onClose, timeZone = 'Asia/K
               </Section>
             )}
 
-            {sourceRefs.length > 0 && (
+            {sources.length > 0 && (
               <Section title="Pramana & Sourced Authorities" icon="book-open">
                 <View style={{ gap: 8 }}>
-                  {sourceRefs.map((s, i) => (
+                  {sources.map((s, i) => (
                     <InfoCard key={i}>
                       <Text style={{ color: CREAM, fontFamily: FONTS.sansSemiBold, fontSize: 12 }}>{s.title}</Text>
-                      {s.tier ? (
-                        <Text style={{ color: GOLD, fontFamily: FONTS.sansSemiBold, fontSize: 10, marginTop: 2 }}>{s.tier}</Text>
-                      ) : null}
+                      <Text style={{ color: GOLD, fontFamily: FONTS.sansSemiBold, fontSize: 10, marginTop: 2 }}>{s.tier}</Text>
                       {s.citation ? (
                         <Text style={{ color: OVERLAYS.white[0.5], fontFamily: FONTS.sans, fontSize: 11, fontStyle: 'italic', marginTop: 2 }}>
                           Citation: {s.citation}

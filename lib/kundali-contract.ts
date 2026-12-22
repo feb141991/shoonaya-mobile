@@ -214,7 +214,7 @@ export const RASHI_NAMES_SA = [
 
 const MAX_LIMB_TRANSITION_WINDOW_MS = 48 * 60 * 60 * 1000; // 48 hours maximum physical transition window
 
-const CANONICAL_TITHI_NAMES = [
+export const CANONICAL_TITHI_NAMES = [
   'Pratipada', 'Dwitiya', 'Tritiya', 'Chaturthi', 'Panchami', 'Shashthi',
   'Saptami', 'Ashtami', 'Navami', 'Dashami', 'Ekadashi', 'Dwadashi',
   'Trayodashi', 'Chaturdashi', 'Purnima', 'Amavasya',

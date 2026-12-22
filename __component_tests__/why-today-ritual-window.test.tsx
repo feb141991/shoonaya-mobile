@@ -27,10 +27,10 @@ describe('Why today sheet', () => {
     expect(screen.getByText(/^Tie Rakhi after 7:01\s?pm IST, when Bhadra ends\.$/i)).toBeTruthy();
   });
 
-  it('shows the calculation reason text the API sends', async () => {
+  it('never shows the engine log line; the ritual time above is what it had to say', async () => {
     await render(<WhyTodayModal visible observance={rakhi2029} onClose={jest.fn()} />);
-    expect(screen.getByText('Raksha bandhan check')).toBeTruthy();
-    expect(screen.getByText(/resolves to 2029-08-23 via 'after_bhadra'/)).toBeTruthy();
+    expect(screen.queryByText(/resolves to 2029-08-23|after_bhadra|MATCHED/i)).toBeNull();
+    expect(screen.queryByText('Calculation Factors')).toBeNull();
   });
 
   it('shows no ritual line when the festival has no Bhadra window', async () => {

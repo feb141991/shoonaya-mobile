@@ -1,7 +1,7 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { reasonLines, ritualWindowNote } from '../lib/ritualWindow';
+import { ritualWindowNote } from '../lib/ritualWindow';
 
 // Origin: 2026-11-26. The backend Raksha Bandhan rule (founder-approved) can put the festival on Day 1 with
 // Rakhi tied only after Bhadra ends (2029: Bhadra ends 13:31 UTC, 19:01 IST). The engine flags it with a
@@ -49,14 +49,5 @@ describe('ritual window note', () => {
   it('uses the timezone it is given', () => {
     const note = ritualWindowNote({ diagnostics: ['raksha_bandhan_after_bhadra'], reasons: [check('after_bhadra', '2029-08-23T13:31:37.982Z')] }, 'Europe/London');
     assert.match(note!.text, /2:31\s?pm/i);
-  });
-});
-
-describe('calculation reasons', () => {
-  it('reads the API shape (code, text) and the older one (label, description)', () => {
-    assert.deepEqual(reasonLines({ code: 'raksha_bandhan_check', text: 'Resolves to 28 Aug.' }), { label: 'Raksha bandhan check', description: 'Resolves to 28 Aug.' });
-    assert.deepEqual(reasonLines({ label: 'Tithi', description: 'Purnima' }), { label: 'Tithi', description: 'Purnima' });
-    assert.equal(reasonLines({}), null);
-    assert.equal(reasonLines(null), null);
   });
 });
