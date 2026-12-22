@@ -1024,3 +1024,14 @@ Rules:
   got a correct month helper on 2026-11-26, the app never did, and the city pages added on 2026-12-11 read the old field again; the
   website's guard read only `.tsx` files, so the text version served to AI tools was missed too. Guard:
   `__component_tests__/paksha-banner.test.tsx` and the ESLint rule. Not verified on a device.
+
+### 52. The Vikram Samvat Turns on the Day of Its New Year, and Only the Engine Says Which
+- The year on Home and the Panchang screen is `calculatePanchang().samvatYear` from the packed engine; the website calls the
+  same function (`vikramSamvatYear`, engine 0.2.7). A screen never adds an offset to the Gregorian year or turns it on a fixed
+  date. The year begins on Chaitra Shukla Pratipada at the place's sunrise, the earlier day when neither or both sunrises
+  hold it; in a year with an added Chaitra it begins in the added month, while Gudi Padwa stays in the regular one
+  (Dharmasindhu; read by an AI assistant, not checked by a pandit).
+- Origin: 2026-12-21. The website turned the year on 1 April and engine 0.2.6 at the new moon, a day early in 15 of the 22
+  years 2024-2045 at Ujjain. Guard: `__tests__/vikram-new-year.test.ts` (2 of its 3 tests fail against 0.2.6). Not verified
+  on a device.
+- Open: a Gujarati profile is shown this Chaitra reckoning, though the Gujarati year begins after Diwali.
