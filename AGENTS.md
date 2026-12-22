@@ -719,6 +719,12 @@ Rules:
 - Origin: the 2026-11-19 audit of the Android bundle found about 80% of the download was `assets/panchatantra/` (83 MB, 593 images, two unconverted JPEGs),
   with nothing in the repository to notice it growing. The guard does not shrink anything; the Panchatantra downscale was in progress by another stream and
   will need its ceiling lowered when it lands. Not measured on a real `.aab` after any change.
+- **Fonts.** Import one weight from its own path (`@expo-google-fonts/<family>/<weight>`), in `lib/appFonts.ts`, the one
+  list of the fonts the app ships. A family's index requires every weight and Metro packs all of them, loaded or not.
+  ESLint refuses the index import (`no-restricted-imports`; guard `__tests__/font-weight-imports.test.ts`, red with the
+  rule off). Origin: 2026-12-22, an iOS export carried 38 font files (15.1 MB) for the 9 weights the app loads (3.9 MB),
+  and the asset budget did not see it because these files come from `node_modules`, not `assets/`. The smaller app
+  reaches people with the next store build: an over-the-air update cannot take files out of an installed one.
 - **Direct database reads.** A screen that calls `supabase.from(...)` decides for itself what a failed read means (section 18). `__tests__/direct-database-reads-guard.test.ts`
   lists the 32 files under `app/`, `components/` and `hooks/` that did so on 2026-11-19 (57 calls) with a ceiling each, and fails for any new file or any added call.
   New reads go in `lib/` as a function that returns data or throws, with a test (`lib/dharmVeerProfile.ts` is the pattern). This does not move the existing 57

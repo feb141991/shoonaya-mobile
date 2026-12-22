@@ -44,6 +44,15 @@ module.exports = defineConfig([
       'react-hooks/purity': 'warn',
       'no-empty': ['warn', { allowEmptyCatch: false }], // a swallowed error hides failures (AGENTS.md section 18)
       'no-console': ['warn', { allow: ['warn', 'error'] }],
+
+      // A font family's index requires every weight, and all of them are then packed into the build
+      // (AGENTS.md section 39). lib/appFonts.ts imports one weight per path.
+      'no-restricted-imports': ['error', {
+        patterns: [{
+          regex: '^@expo-google-fonts/[^/]+$',
+          message: "This packs every weight of the family into the build. Import '@expo-google-fonts/<family>/<weight>' in lib/appFonts.ts (AGENTS.md section 39).",
+        }],
+      }],
     },
   },
   {

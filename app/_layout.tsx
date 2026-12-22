@@ -31,13 +31,6 @@ import { StatusBar } from 'expo-status-bar';
 import * as SplashScreen from 'expo-splash-screen';
 import * as Linking from 'expo-linking';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import {
-  CormorantGaramond_600SemiBold,
-  CormorantGaramond_700Bold,
-} from '@expo-google-fonts/cormorant-garamond';
-import { Inter_400Regular, Inter_500Medium, Inter_600SemiBold } from '@expo-google-fonts/inter';
-import { Kalam_400Regular, Kalam_700Bold } from '@expo-google-fonts/kalam';
-import { Mukta_400Regular, Mukta_700Bold } from '@expo-google-fonts/mukta';
 import { useFonts } from 'expo-font';
 import { Observe, ObserveRoot, useObserve } from 'expo-observe';
 
@@ -48,6 +41,7 @@ import { Button } from '@/components/ui/Button';
 import { RouteTransition } from '@/components/ui/Motion';
 import { ContextualStartupScene } from '@/components/startup/ContextualStartupScene';
 import { FEATURE_COLORS } from '@/lib/constants';
+import { APP_FONTS } from '@/lib/appFonts';
 import { selectStartupScene } from '@/lib/startup-scenes/selector';
 import {
   getStartupPreferences,
@@ -173,17 +167,7 @@ function RootLayout() {
   const initialUpdateCheckCompleteRef = useRef(false);
   updatePromptSafeRef.current = updatePromptSafe;
 
-  const [fontsLoaded, fontError] = useFonts({
-    CormorantGaramond_600SemiBold,
-    CormorantGaramond_700Bold,
-    Inter_400Regular,
-    Inter_500Medium,
-    Inter_600SemiBold,
-    Kalam_400Regular,
-    Kalam_700Bold,
-    Mukta_400Regular,
-    Mukta_700Bold,
-  });
+  const [fontsLoaded, fontError] = useFonts(APP_FONTS);
 
   const [authReady, setAuthReady] = useState(false);
   const [appIsReady, setAppIsReady] = useState(false);
