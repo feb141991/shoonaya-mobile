@@ -23622,6 +23622,218 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       }
     },
     {
+      "definitionKey": "mokshada-ekadashi",
+      "emoji": "🌿",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Mokshada Ekadashi"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "textName": "Narada Purana",
+            "pageOrSection": "Adhyaya 120, verses 1-4 and 59-62",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१२०"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "textName": "Narada Purana",
+            "pageOrSection": "Adhyaya 120, verses 59-61",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१२०"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Ekadashi named for release"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "textName": "Narada Purana",
+            "pageOrSection": "Adhyaya 120, verses 1-4 and 59-62",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१२०"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "textName": "Narada Purana",
+            "pageOrSection": "Adhyaya 120, verses 59-61",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१२०"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The Narada Purana names the bright Ekadashi of Margashirsha Moksha, and says that keeping it lifts ten generations before and after."
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "textName": "Narada Purana",
+            "pageOrSection": "Adhyaya 120, verses 1-4 and 59-62",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१२०"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "textName": "Narada Purana",
+            "pageOrSection": "Adhyaya 120, verses 59-61",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१२०"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Fast without food on Ekadashi",
+            "Worship Vishnu with flowers, japa and homa",
+            "Stay awake at night with hymns and song",
+            "On Dvadashi worship Ananta Vishvarupa, feed Brahmins, give dakshina and eat with family"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "textName": "Narada Purana",
+            "pageOrSection": "Adhyaya 120, verses 1-4 and 59-62",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१२०"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "textName": "Narada Purana",
+            "pageOrSection": "Adhyaya 120, verses 59-61",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१२०"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Flowers"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "textName": "Narada Purana",
+            "pageOrSection": "Adhyaya 120, verses 1-4 and 59-62",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१२०"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "textName": "Narada Purana",
+            "pageOrSection": "Adhyaya 120, verses 59-61",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१२०"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      }
+    },
+    {
       "definitionKey": "saphala-ekadashi",
       "emoji": "🪷",
       "tradition": "hindu",
@@ -28805,6 +29017,16689 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "universal": true
           },
           "reviewRef": "docs/content-reviews/ekadashi-series-2026-v1.md"
+        }
+      }
+    },
+    {
+      "definitionKey": "matsya-jayanti",
+      "emoji": "🐟",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Matsya Jayanti",
+          "hi": "मत्स्य जयंती"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. The Narada Purana puts this day on Chaitra Shukla Panchami; Dharmasindhu is followed here. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 2",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. The Narada Purana puts this day on Chaitra Shukla Panchami; Dharmasindhu is followed here. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The day of the fish avatar",
+          "hi": "मत्स्य अवतार का दिन"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. The Narada Purana puts this day on Chaitra Shukla Panchami; Dharmasindhu is followed here. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 2",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. The Narada Purana puts this day on Chaitra Shukla Panchami; Dharmasindhu is followed here. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The Bhagavata Purana tells how Vishnu came as a fish. King Satyavrata was offering water in a river when a tiny fish came into his hands and begged not to be put back among creatures that would prey on it. It outgrew a pot, then a jar, then a lake, until he carried it to the sea and knew it was the Lord. The fish warned him of a coming flood. The king boarded a great boat with the seven sages and the seeds of every plant, and tied it to the fish's horn. After the flood Vishnu won back the Vedas, which a demon had stolen, and Satyavrata became the Manu of our age. Dharmasindhu places the day on Chaitra Shukla Tritiya, in the afternoon.",
+          "hi": "भागवत पुराण बताता है कि विष्णु मछली के रूप में कैसे आए। राजा सत्यव्रत एक नदी में जल अर्पित कर रहे थे, तभी उनके हाथों में एक नन्ही मछली आई और उसने विनती की कि उसे उन जीवों के बीच वापस न छोड़ा जाए जो उसका शिकार कर लें। वह पहले एक बर्तन से बड़ी हुई, फिर एक घड़े से, फिर एक झील से, यहाँ तक कि राजा उसे समुद्र तक ले गए और जान गए कि वह स्वयं प्रभु हैं। मछली ने उन्हें आने वाली बाढ़ की चेतावनी दी। राजा सात ऋषियों और हर पौधे के बीजों के साथ एक विशाल नाव पर सवार हुए, और उसे मछली के सींग से बाँध दिया। बाढ़ के बाद विष्णु ने वेदों को वापस जीत लिया, जिन्हें एक असुर ने चुरा लिया था, और सत्यव्रत हमारे मन्वंतर के मनु बने। धर्मसिंधु इस दिन को चैत्र शुक्ल तृतीया को, दोपहर बाद रखता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. The Narada Purana puts this day on Chaitra Shukla Panchami; Dharmasindhu is followed here. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 2",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. The Narada Purana puts this day on Chaitra Shukla Panchami; Dharmasindhu is followed here. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          },
+          {
+            "sourceName": "Bhagavata Purana",
+            "textName": "Bhagavata Purana",
+            "pageOrSection": "Skandha 8, Adhyaya 24, verses 8-58",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition. Summarised, not quoted. The passage does not say this happened on the date of this card.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%AE/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Worship the Matsya avatar, with celebration",
+            "Devotees of Matsya fast on the day"
+          ],
+          "hi": [
+            "मत्स्य अवतार की पूजा करें, उत्सव के साथ",
+            "मत्स्य के भक्त इस दिन उपवास रखते हैं"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. The Narada Purana puts this day on Chaitra Shukla Panchami; Dharmasindhu is followed here. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 2",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. The Narada Purana puts this day on Chaitra Shukla Panchami; Dharmasindhu is followed here. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "parashurama-jayanti",
+      "emoji": "🪓",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Parashurama Jayanti",
+          "hi": "परशुराम जयंती"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Parashurama Jayanti",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives an arghya mantra; it is not copied here. In its list of avatar days the same book says midday (and that many say evening). Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421210345/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives an arghya mantra; it is not copied here. In its list of avatar days the same book says midday (and that many say evening). Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The day of Lord Parashurama",
+          "hi": "भगवान परशुराम का दिन"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Parashurama Jayanti",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives an arghya mantra; it is not copied here. In its list of avatar days the same book says midday (and that many say evening). Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421210345/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives an arghya mantra; it is not copied here. In its list of avatar days the same book says midday (and that many say evening). Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The birth of Parashurama, an avatar of Vishnu, on Vaishakha Shukla Tritiya. Dharmasindhu takes the Tritiya that falls in the first watch of the night.",
+          "hi": "वैशाख शुक्ल तृतीया को विष्णु के अवतार परशुराम का जन्म। धर्मसिंधु उस तृतीया को लेता है जो रात के पहले पहर में पड़ती है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Parashurama Jayanti",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives an arghya mantra; it is not copied here. In its list of avatar days the same book says midday (and that many say evening). Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421210345/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives an arghya mantra; it is not copied here. In its list of avatar days the same book says midday (and that many say evening). Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Worship Parashurama in the evening (pradosha)",
+            "Offer arghya (water offering) to Parashurama"
+          ],
+          "hi": [
+            "शाम को (प्रदोष में) परशुराम की पूजा करें",
+            "परशुराम को अर्घ्य (जल अर्पण) अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Parashurama Jayanti",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives an arghya mantra; it is not copied here. In its list of avatar days the same book says midday (and that many say evening). Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421210345/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives an arghya mantra; it is not copied here. In its list of avatar days the same book says midday (and that many say evening). Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "kurma-jayanti",
+      "emoji": "🐢",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Kurma Jayanti",
+          "hi": "कूर्म जयंती"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The day of the tortoise avatar",
+          "hi": "कूर्म अवतार का दिन"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The Bhagavata Purana tells how the gods and the asuras churned the ocean of milk to win amrita, the nectar of immortality. Mount Mandara was their churning rod and the serpent Vasuki their rope. With nothing to rest on, the mountain sank. Vishnu took the form of a vast tortoise, went down into the water, raised the mountain and held it on his back while they churned. The first thing to rise was a deadly poison, and Shiva drank it to save all beings; it turned his throat blue. Dharmasindhu places the day on Vaishakha Purnima, towards evening.",
+          "hi": "भागवत पुराण बताता है कि देवताओं और असुरों ने अमरता के अमृत को पाने के लिए दूध के समुद्र का मंथन कैसे किया। मंदार पर्वत उनकी मथनी और नाग वासुकि उनकी रस्सी थे। किसी आधार के बिना, पर्वत डूब गया। विष्णु ने एक विशाल कछुए का रूप धारण किया, जल के भीतर नीचे गए, पर्वत को ऊपर उठाया और मंथन के दौरान उसे अपनी पीठ पर थामे रखा। सबसे पहले एक घातक विष निकला, और सभी प्राणियों की रक्षा के लिए शिव ने उसे पी लिया; इससे उनका कंठ नीला हो गया। धर्मसिंधु इस दिन को वैशाख पूर्णिमा को, शाम के समय रखता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          },
+          {
+            "sourceName": "Bhagavata Purana",
+            "textName": "Bhagavata Purana",
+            "pageOrSection": "Skandha 8, Adhyaya 7, verses 1-44",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition. Summarised, not quoted. The passage does not say this happened on the date of this card.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%AE/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%AD"
+          },
+          {
+            "sourceName": "Bhagavata Purana",
+            "textName": "Bhagavata Purana",
+            "pageOrSection": "Skandha 1, Adhyaya 3, verse 16",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition. Summarised, not quoted. The passage does not say this happened on the date of this card.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A7/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A9"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Devotees of Kurma fast on the day"
+          ],
+          "hi": [
+            "कूर्म के भक्त इस दिन उपवास रखते हैं"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "kalki-jayanti",
+      "emoji": "🐎",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Kalki Jayanti",
+          "hi": "कल्कि जयंती"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The day of the Kalki avatar",
+          "hi": "कल्कि अवतार का दिन"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Kalki is the avatar still to come. The Bhagavata Purana says that near the end of the Kali age, when truth, compassion and dharma have all but gone, Vishnu will be born as Kalki in the home of Vishnuyashas, a leading Brahmin of the village of Sambhala. Riding a swift horse named Devadatta, sword in hand, he will destroy the robbers who pose as kings. People's minds will grow clear again, and the Krita (Satya) age will begin once more. Dharmasindhu places the day on Shravana Shukla Shashthi, towards evening.",
+          "hi": "कल्कि वे अवतार हैं जिनका आना अभी शेष है। भागवत पुराण कहता है कि कलियुग के अंत के निकट, जब सत्य, करुणा और धर्म लगभग समाप्त हो चुके होंगे, तब विष्णु संभल गाँव के एक प्रमुख ब्राह्मण विष्णुयश के घर कल्कि के रूप में जन्म लेंगे। देवदत्त नामक तीव्रगामी घोड़े पर सवार होकर, हाथ में तलवार लिए, वे उन लुटेरों का नाश करेंगे जो राजा होने का ढोंग करते हैं। लोगों के मन फिर से निर्मल हो जाएँगे, और कृत (सत्य) युग एक बार फिर आरंभ होगा। धर्मसिंधु इस दिन को श्रावण शुक्ल षष्ठी को, शाम के समय रखता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          },
+          {
+            "sourceName": "Bhagavata Purana",
+            "textName": "Bhagavata Purana",
+            "pageOrSection": "Skandha 12, Adhyaya 2, verses 16-23",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition. Summarised, not quoted. The passage does not say this happened on the date of this card.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A7%E0%A5%A8/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Devotees of Kalki fast on the day"
+          ],
+          "hi": [
+            "कल्कि के भक्त इस दिन उपवास रखते हैं"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "varaha-jayanti",
+      "emoji": "🐗",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Varaha Jayanti",
+          "hi": "वराह जयंती"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The day of the boar avatar",
+          "hi": "वराह अवतार का दिन"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The Bhagavata Purana tells that the earth had sunk beneath the waters. While Brahma wondered how to raise it, a boar no bigger than a thumb came out of his nostril and in a moment grew as large as an elephant. It roared, plunged into the waters, found the earth in the depths and lifted it on its tusk. The demon Hiranyaksha challenged the boar, and Vishnu killed him. The sages praised the boar as the Vedas and the sacrifice in living form, and the earth was set back upon the waters. Dharmasindhu places the day on Bhadrapada Shukla Tritiya, in the afternoon.",
+          "hi": "भागवत पुराण बताता है कि पृथ्वी जल के नीचे डूब गई थी। जब ब्रह्मा सोच रहे थे कि उसे ऊपर कैसे उठाया जाए, तब उनकी नासिका से अंगूठे से बड़ा न होने वाला एक वराह निकला और क्षण भर में हाथी जितना विशाल हो गया। उसने गर्जना की, जल में डुबकी लगाई, गहराइयों में पृथ्वी को खोजा और उसे अपने दाँत पर उठा लिया। असुर हिरण्याक्ष ने वराह को ललकारा, और विष्णु ने उसका वध कर दिया। ऋषियों ने वराह की स्तुति सजीव रूप में वेद और यज्ञ के रूप में की, और पृथ्वी को पुनः जल पर स्थापित किया गया। धर्मसिंधु इस दिन को भाद्रपद शुक्ल तृतीया को, दोपहर बाद रखता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          },
+          {
+            "sourceName": "Bhagavata Purana",
+            "textName": "Bhagavata Purana",
+            "pageOrSection": "Skandha 3, Adhyaya 13, verses 15-47",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition. Summarised, not quoted. The passage does not say this happened on the date of this card.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A9/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A9"
+          },
+          {
+            "sourceName": "Bhagavata Purana",
+            "textName": "Bhagavata Purana",
+            "pageOrSection": "Skandha 3, Adhyaya 18, verses 1-2",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition. Summarised, not quoted. The passage does not say this happened on the date of this card.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A9/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AE"
+          },
+          {
+            "sourceName": "Bhagavata Purana",
+            "textName": "Bhagavata Purana",
+            "pageOrSection": "Skandha 3, Adhyaya 19, verses 25-31",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition. Summarised, not quoted. The passage does not say this happened on the date of this card.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A9/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AF"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Devotees of Varaha fast on the day"
+          ],
+          "hi": [
+            "वराह के भक्त इस दिन उपवास रखते हैं"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "vamana-jayanti",
+      "emoji": "☂️",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Vamana Jayanti",
+          "hi": "वामन जयंती"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vamana Jayanti",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223852/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 121, verses 23-24",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A7"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The midday appearance of Vamana",
+          "hi": "दोपहर में वामन का प्राकट्य"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vamana Jayanti",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223852/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 121, verses 23-24",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A7"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The appearance of Vishnu as Vamana, the dwarf, on Bhadrapada Shukla Dvadashi at midday, joined with the Shravana star.",
+          "hi": "भाद्रपद शुक्ल द्वादशी को दोपहर में, श्रवण नक्षत्र के संयोग के साथ, वामन, बौने, के रूप में विष्णु का प्राकट्य।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vamana Jayanti",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223852/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 121, verses 23-24",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A7"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe at midday, at a meeting of rivers where possible",
+            "Worship an image of Vamana (gold in the text)",
+            "Offer arghya",
+            "Next day give the image to a Brahmin",
+            "If you keep the month-by-month food vows: after worship that night, make a gift of curd to close the curd vow, then take up the milk vow"
+          ],
+          "hi": [
+            "दोपहर में स्नान करें, जहाँ संभव हो वहाँ नदियों के संगम पर",
+            "वामन की मूर्ति (मूल पाठ में सोने की) की पूजा करें",
+            "अर्घ्य अर्पित करें",
+            "अगले दिन मूर्ति किसी ब्राह्मण को दें",
+            "यदि आप महीने-दर-महीने के भोजन व्रत रखते हैं: उस रात पूजा के बाद दही का व्रत समाप्त करने के लिए दही का दान करें, फिर दूध का व्रत आरंभ करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vamana Jayanti",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223852/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 121, verses 23-24",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A7"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Image of Vamana",
+            "Vessel for arghya (gold in the text)",
+            "Curd"
+          ],
+          "hi": [
+            "वामन की मूर्ति",
+            "अर्घ्य के लिए पात्र (मूल पाठ में सोने का)",
+            "दही"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vamana Jayanti",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223852/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 121, verses 23-24",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives arghya mantras; they are not copied here. The Narada Purana adds feeding twelve Brahmins with milk rice (payasa). The book also says that if Dvadashi never has the star but Ekadashi does, the vow is kept on Ekadashi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A7"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "buddha-avatar-jayanti",
+      "emoji": "🪷",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Buddha Avatar Jayanti (Ashwin)",
+          "hi": "बुद्ध अवतार जयंती"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: This is the Hindu avatar day. It is not Buddha Purnima. No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The avatar day of the Buddha in the Hindu count",
+          "hi": "हिंदू गणना में बुद्ध का अवतार दिवस"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: This is the Hindu avatar day. It is not Buddha Purnima. No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The Bhagavata Purana counts the Buddha among the avatars of Vishnu, born in the Kali age among the Kikatas. The poet Jayadeva, in the Gita Govinda's hymn to the ten avatars, praises him for his compassion: moved by the killing of animals, he spoke against the sacrifices that called for it. This is the Hindu avatar day, separate from Buddha Purnima. Dharmasindhu places it on Ashwin Shukla Dashami, towards evening.",
+          "hi": "भागवत पुराण बुद्ध को विष्णु के अवतारों में गिनता है, जिनका जन्म कलियुग में कीकटों के बीच हुआ। कवि जयदेव, गीत गोविंद में दशावतार स्तुति में, उनकी करुणा के लिए उनकी प्रशंसा करते हैं: पशुओं की हत्या से द्रवित होकर, उन्होंने उन यज्ञों के विरुद्ध कहा जिनमें इसकी माँग की जाती थी। यह हिंदू अवतार दिवस है, जो बुद्ध पूर्णिमा से अलग है। धर्मसिंधु इसे आश्विन शुक्ल दशमी को, शाम के समय रखता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: This is the Hindu avatar day. It is not Buddha Purnima. No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          },
+          {
+            "sourceName": "Bhagavata Purana",
+            "textName": "Bhagavata Purana",
+            "pageOrSection": "Skandha 1, Adhyaya 3, verse 24",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition. Summarised, not quoted. The passage does not say this happened on the date of this card. The same verse also gives a second purpose for this avatar, to delude the enemies of the gods; the card does not include it. No Buddhist reader has seen the card.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A7/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A9"
+          },
+          {
+            "sourceName": "Gita Govinda (Jayadeva)",
+            "textName": "Gita Govinda",
+            "pageOrSection": "Sarga 1, the hymn to the ten avatars, verse 9",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition. Summarised, not quoted. The passage does not say this happened on the date of this card.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%97%E0%A5%8B%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A5%8B%E0%A4%A6%E0%A4%A6%E0%A4%BE%E0%A4%AE%E0%A5%8B%E0%A4%A6%E0%A4%B0%E0%A4%83"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Devotees of this form fast on the day"
+          ],
+          "hi": [
+            "इस रूप के भक्त इस दिन उपवास रखते हैं"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the ten avatar days",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: This is the Hindu avatar day. It is not Buddha Purnima. No method of worship was found. Dharmasindhu says only the Rama, Krishna and Narasimha days are fasts that everyone must keep; this one is kept by the devotees of this form, each by the view they follow. Dharmasindhu reports that other statements give other months, tithis or hours, and explains this as a difference between ages of the world (kalpa).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205021/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "damanotsava",
+      "emoji": "🌿",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Damanotsava",
+          "hi": "दमनोत्सव"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Damanotsava",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Someone without initiation offers it with the deity's name only. If the day is missed, the text allows it up to Shravana; it is not done in an extra month. The source also worships four names in the plant (Ashoka, Kala, Vasanta, Kama) and offers it to other deities on their own tithis.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205703/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Offering the damana plant to Vishnu",
+          "hi": "विष्णु को दमन का पौधा अर्पित करना"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Damanotsava",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Someone without initiation offers it with the deity's name only. If the day is missed, the text allows it up to Shravana; it is not done in an extra month. The source also worships four names in the plant (Ashoka, Kala, Vasanta, Kama) and offers it to other deities on their own tithis.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205703/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "An offering of fresh damana (a plant) to Vishnu. Dharmasindhu keeps it on the day the Ekadashi fast is broken in Chaitra's bright half.",
+          "hi": "विष्णु को ताज़ा दमन (एक पौधा) अर्पित करने का दिन। धर्मसिंधु इसे चैत्र के शुक्ल पक्ष में एकादशी का उपवास खोलने के दिन रखता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Damanotsava",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Someone without initiation offers it with the deity's name only. If the day is missed, the text allows it up to Shravana; it is not done in an extra month. The source also worships four names in the plant (Ashoka, Kala, Vasanta, Kama) and offers it to other deities on their own tithis.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205703/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "On the fast day get the damana, worship it with sandal paste and bring it home",
+            "Wash it with panchagavya and water and set it before the deity",
+            "Consecrate it at night and keep vigil",
+            "In the morning offer the damana shoots to the deity",
+            "Give some to Brahmins, wear the rest, and break the fast with friends"
+          ],
+          "hi": [
+            "उपवास के दिन दमन लाएँ, चंदन के लेप से उसकी पूजा करें और उसे घर ले आएँ",
+            "उसे पंचगव्य और जल से धोकर देवता के सामने रखें",
+            "रात में उसे पवित्र करें और जागरण करें",
+            "सुबह देवता को दमन की कोंपलें अर्पित करें",
+            "थोड़ा हिस्सा ब्राह्मणों को दें, शेष स्वयं धारण करें, और मित्रों के साथ उपवास खोलें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Damanotsava",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Someone without initiation offers it with the deity's name only. If the day is missed, the text allows it up to Shravana; it is not done in an extra month. The source also worships four names in the plant (Ashoka, Kala, Vasanta, Kama) and offers it to other deities on their own tithis.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205703/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Damana plant",
+            "Sandal paste",
+            "Panchagavya and water",
+            "Bamboo tray and cloth"
+          ],
+          "hi": [
+            "दमन का पौधा",
+            "चंदन का लेप",
+            "पंचगव्य और जल",
+            "बाँस की डलिया और वस्त्र"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Damanotsava",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Someone without initiation offers it with the deity's name only. If the day is missed, the text allows it up to Shravana; it is not done in an extra month. The source also worships four names in the plant (Ashoka, Kala, Vasanta, Kama) and offers it to other deities on their own tithis.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205703/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "ananga-trayodashi",
+      "emoji": "🌸",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Ananga Trayodashi",
+          "hi": "अनंग त्रयोदशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Ananga worship",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only the day; the method is from the Narada Purana. Its mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205838/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 122, verses 2-12",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only the day; the method is from the Narada Purana. Its mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A8"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Worship of Ananga, the god of love",
+          "hi": "प्रेम के देवता अनंग की पूजा"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Ananga worship",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only the day; the method is from the Narada Purana. Its mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205838/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 122, verses 2-12",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only the day; the method is from the Narada Purana. Its mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A8"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "A vrat for Ananga (Kamadeva) on Chaitra Shukla Trayodashi. Dharmasindhu takes the Trayodashi joined to the day before.",
+          "hi": "चैत्र शुक्ल त्रयोदशी को अनंग (कामदेव) के लिए एक व्रत। धर्मसिंधु पिछले दिन से जुड़ी त्रयोदशी को लेता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Ananga worship",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only the day; the method is from the Narada Purana. Its mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205838/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 122, verses 2-12",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only the day; the method is from the Narada Purana. Its mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A8"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Draw or make Ananga with Rati and Priti, holding a flower bow and arrows",
+            "Worship at midday with fragrance, garlands, ornaments, cloth and food",
+            "Honour a Brahmin couple with fragrance, cloth and ornaments"
+          ],
+          "hi": [
+            "रति और प्रीति के साथ, फूलों का धनुष और बाण लिए हुए अनंग का चित्र या आकृति बनाएँ",
+            "दोपहर में सुगंध, माला, आभूषण, वस्त्र और भोजन से पूजा करें",
+            "एक ब्राह्मण दंपति का सुगंध, वस्त्र और आभूषणों से सम्मान करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Ananga worship",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only the day; the method is from the Narada Purana. Its mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205838/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 122, verses 2-12",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only the day; the method is from the Narada Purana. Its mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A8"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Sandal paste",
+            "Sindoor or turmeric",
+            "Flowers and garlands"
+          ],
+          "hi": [
+            "चंदन का लेप",
+            "सिंदूर या हल्दी",
+            "फूल और मालाएँ"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Ananga worship",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only the day; the method is from the Narada Purana. Its mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421205838/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 122, verses 2-12",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only the day; the method is from the Narada Purana. Its mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A8"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "ganga-dashahara",
+      "emoji": "🌊",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Ganga Dashahara",
+          "hi": "गंगा दशहरा"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Ganga's descent",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211729/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Dashahara method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211941/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 119, verses 7-10",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AF"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The day the Ganga came down to earth",
+          "hi": "वह दिन जब गंगा पृथ्वी पर आईं"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Ganga's descent",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211729/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Dashahara method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211941/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 119, verses 7-10",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AF"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Jyeshtha Shukla Dashami, the day the Ganga came to earth. Dharmasindhu lists ten signs that make the day holy and says it takes away ten kinds of wrong done by body, speech and mind.",
+          "hi": "ज्येष्ठ शुक्ल दशमी, वह दिन जब गंगा पृथ्वी पर आईं। धर्मसिंधु इस दिन को पवित्र बनाने वाले दस लक्षणों की सूची देता है और कहता है कि यह शरीर, वाणी और मन से किए गए दस प्रकार के अनुचित कर्मों को दूर करता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Ganga's descent",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211729/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Dashahara method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211941/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 119, verses 7-10",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AF"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe in the Ganga, or in a river nearby",
+            "Worship the Ganga",
+            "Take ten dips and recite the Ganga hymn",
+            "Offer ten handfuls of black sesame with ghee into the water, and ten balls of roasted flour and jaggery",
+            "Offer ten lamps, ten kinds of flowers and foods, a ten-ingredient incense and ten fruits",
+            "Give sesame and barley to ten Brahmins"
+          ],
+          "hi": [
+            "गंगा में, या पास की किसी नदी में स्नान करें",
+            "गंगा की पूजा करें",
+            "दस डुबकियाँ लगाएँ और गंगा स्तुति का पाठ करें",
+            "जल में घी मिले काले तिल की दस अंजलियाँ, और भुने आटे तथा गुड़ के दस पिंड अर्पित करें",
+            "दस दीपक, दस प्रकार के फूल और भोजन, दशांग धूप और दस फल अर्पित करें",
+            "दस ब्राह्मणों को तिल और जौ दें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Ganga's descent",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211729/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Dashahara method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211941/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 119, verses 7-10",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AF"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Black sesame and ghee",
+            "Roasted flour (sattu) and jaggery",
+            "Ten lamps",
+            "Flowers, incense, fruit"
+          ],
+          "hi": [
+            "काला तिल और घी",
+            "भुना आटा (सत्तू) और गुड़",
+            "दस दीपक",
+            "फूल, धूप, फल"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Ganga's descent",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211729/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Dashahara method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211941/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 119, verses 7-10",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also speaks of giving cows and of a fish, tortoise and frog of gold, silver or flour put into the water. The ten wrongs it names: taking what is not given, unlawful harm, others' spouses; harsh words, lies, slander, idle talk; coveting, ill will, clinging to what is false. When Jyeshtha has an extra (adhika) month, Dharmasindhu keeps Dashahara in the extra month.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AF"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "rambha-tritiya",
+      "emoji": "🌺",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Rambha Tritiya",
+          "hi": "रंभा तृतीया"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Jyeshtha month (Rambha vrata)",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu also names a hard penance of sitting among five fires, and the gift of a furnished house. The five-fire penance is left out on purpose because it can harm health. It refers to vrat books for the full method.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211526/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 112, verses 16-18",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu also names a hard penance of sitting among five fires, and the gift of a furnished house. The five-fire penance is left out on purpose because it can harm health. It refers to vrat books for the full method.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%A8"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "A vrat for good fortune",
+          "hi": "सौभाग्य के लिए एक व्रत"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Jyeshtha month (Rambha vrata)",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu also names a hard penance of sitting among five fires, and the gift of a furnished house. The five-fire penance is left out on purpose because it can harm health. It refers to vrat books for the full method.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211526/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 112, verses 16-18",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu also names a hard penance of sitting among five fires, and the gift of a furnished house. The five-fire penance is left out on purpose because it can harm health. It refers to vrat books for the full method.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%A8"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "A vrat on Jyeshtha Shukla Tritiya. The Narada Purana says it gives a woman good fortune, wealth, children and a mind set on dharma.",
+          "hi": "ज्येष्ठ शुक्ल तृतीया को एक व्रत। नारद पुराण कहता है कि यह स्त्री को सौभाग्य, धन, संतान और धर्म में लगा मन देता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Jyeshtha month (Rambha vrata)",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu also names a hard penance of sitting among five fires, and the gift of a furnished house. The five-fire penance is left out on purpose because it can harm health. It refers to vrat books for the full method.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211526/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 112, verses 16-18",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu also names a hard penance of sitting among five fires, and the gift of a furnished house. The five-fire penance is left out on purpose because it can harm health. It refers to vrat books for the full method.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%A8"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Worship Goddess Bhavani",
+            "Offer homa",
+            "Honour a Brahmin couple with fragrance, flowers and cloth, and feed them"
+          ],
+          "hi": [
+            "देवी भवानी की पूजा करें",
+            "होम अर्पित करें",
+            "एक ब्राह्मण दंपति का सुगंध, फूल और वस्त्र से सम्मान करें, और उन्हें भोजन कराएँ"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Jyeshtha month (Rambha vrata)",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu also names a hard penance of sitting among five fires, and the gift of a furnished house. The five-fire penance is left out on purpose because it can harm health. It refers to vrat books for the full method.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421211526/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 112, verses 16-18",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu also names a hard penance of sitting among five fires, and the gift of a furnished house. The five-fire penance is left out on purpose because it can harm health. It refers to vrat books for the full method.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%A8"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "vishnu-pavitraropana",
+      "emoji": "🧵",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Vishnu Pavitraropana",
+          "hi": "विष्णु पवित्रारोपण"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana month",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214342/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana steps",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214536/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214714/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Offering sacred threads to Vishnu",
+          "hi": "विष्णु को पवित्र सूत्र अर्पित करना"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana month",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214342/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana steps",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214536/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214714/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Garlands of sacred thread (pavitra) are offered to Vishnu on the day the Ekadashi fast is broken in Shravana's bright half. Dharmasindhu calls it a standing duty that completes the year's worship.",
+          "hi": "श्रावण के शुक्ल पक्ष में एकादशी का उपवास खोलने के दिन विष्णु को पवित्र सूत्र (पवित्रा) की मालाएँ अर्पित की जाती हैं। धर्मसिंधु इसे एक नित्य कर्तव्य कहता है जो पूरे वर्ष की पूजा को पूर्ण करता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana month",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214342/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana steps",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214536/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214714/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Make pavitras of cotton thread, nine strands, with knots",
+            "Sprinkle with panchagavya, wash, and recite the deity's mantra 108 times over them",
+            "Keep them covered overnight and keep vigil",
+            "Offer them in the morning",
+            "Honour the guru, and give pavitras to Brahmins and married women",
+            "Wear one with your family; after three nights worship the deity and take the pavitras down"
+          ],
+          "hi": [
+            "सूती धागे से, नौ लड़ियों और गाँठों के साथ, पवित्रा बनाएँ",
+            "उन पर पंचगव्य छिड़कें, धोएँ, और उन पर देवता के मंत्र का 108 बार जाप करें",
+            "उन्हें रात भर ढककर रखें और जागरण करें",
+            "उन्हें सुबह अर्पित करें",
+            "गुरु का सम्मान करें, और ब्राह्मणों तथा सुहागिन स्त्रियों को पवित्रा दें",
+            "अपने परिवार के साथ एक धारण करें; तीन रातों के बाद देवता की पूजा करें और पवित्रा उतार लें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana month",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214342/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana steps",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214536/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214714/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Cotton thread",
+            "Kumkum",
+            "Bamboo tray and cloth",
+            "Panchagavya"
+          ],
+          "hi": [
+            "सूती धागा",
+            "कुमकुम",
+            "बाँस की डलिया और वस्त्र",
+            "पंचगव्य"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana month",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214342/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana steps",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214536/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If it cannot be done on the day, the text allows other tithis, up to Kartik. If it is left out, it prescribes ten thousand repetitions of the deity's mantra in its place.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214714/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "shiva-pavitraropana",
+      "emoji": "🧵",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Shiva Pavitraropana",
+          "hi": "शिव पवित्रारोपण"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana month",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214342/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana steps",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214536/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214714/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 123, verses 20",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A9"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Offering sacred threads to Shiva",
+          "hi": "शिव को पवित्र सूत्र अर्पित करना"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana month",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214342/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana steps",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214536/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214714/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 123, verses 20",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A9"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Garlands of sacred thread (pavitra) are offered to Shiva on Shravana Shukla Chaturdashi. Dharmasindhu calls it a standing duty that completes the year's worship.",
+          "hi": "श्रावण शुक्ल चतुर्दशी को शिव को पवित्र सूत्र (पवित्रा) की मालाएँ अर्पित की जाती हैं। धर्मसिंधु इसे एक नित्य कर्तव्य कहता है जो पूरे वर्ष की पूजा को पूर्ण करता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana month",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214342/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana steps",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214536/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214714/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 123, verses 20",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A9"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Make pavitras of cotton thread, nine strands, with knots",
+            "Sprinkle with panchagavya, wash, and recite the deity's mantra 108 times over them",
+            "Keep them covered overnight and keep vigil",
+            "Offer them in the morning",
+            "Honour the guru and share pavitras"
+          ],
+          "hi": [
+            "सूती धागे से, नौ लड़ियों और गाँठों के साथ, पवित्रा बनाएँ",
+            "उन पर पंचगव्य छिड़कें, धोएँ, और उन पर देवता के मंत्र का 108 बार जाप करें",
+            "उन्हें रात भर ढककर रखें और जागरण करें",
+            "उन्हें सुबह अर्पित करें",
+            "गुरु का सम्मान करें और पवित्रा बाँटें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana month",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214342/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana steps",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214536/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214714/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 123, verses 20",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A9"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Cotton thread",
+            "Kumkum",
+            "Panchagavya"
+          ],
+          "hi": [
+            "सूती धागा",
+            "कुमकुम",
+            "पंचगव्य"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana month",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214342/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana steps",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214536/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pavitraropana method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214714/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 123, verses 20",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also allows Ashtami or Purnima, and other tithis up to Kartik; if left out, ten thousand repetitions of the deity's mantra.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A9"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "upakarma-rigveda",
+      "emoji": "📿",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Rigveda Upakarma",
+          "hi": "ऋग्वेद उपाकर्म"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "time of Upakarma",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: An eclipse or Sankranti rules the day out; the text then moves the rite to another time, which differs by branch and region. Dharmasindhu also speaks of the same three choices in Bhadrapada's bright half. A first Upakarma is not done in an extra month, while Jupiter or Venus is set, or while Jupiter is in Leo. The Narada Purana gives Chaturdashi for Rigvedis; Dharmasindhu is followed here. The full ritual is in each branch's own manual.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214904/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "rules for all branches",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: An eclipse or Sankranti rules the day out; the text then moves the rite to another time, which differs by branch and region. Dharmasindhu also speaks of the same three choices in Bhadrapada's bright half. A first Upakarma is not done in an extra month, while Jupiter or Venus is set, or while Jupiter is in Leo. The Narada Purana gives Chaturdashi for Rigvedis; Dharmasindhu is followed here. The full ritual is in each branch's own manual.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215344/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 26-32",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: An eclipse or Sankranti rules the day out; the text then moves the rite to another time, which differs by branch and region. Dharmasindhu also speaks of the same three choices in Bhadrapada's bright half. A first Upakarma is not done in an extra month, while Jupiter or Venus is set, or while Jupiter is in Leo. The Narada Purana gives Chaturdashi for Rigvedis; Dharmasindhu is followed here. The full ritual is in each branch's own manual.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The yearly renewal of Veda study for Rigvedis",
+          "hi": "ऋग्वेदियों के लिए वेद अध्ययन का वार्षिक पुनरारंभ"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "time of Upakarma",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: An eclipse or Sankranti rules the day out; the text then moves the rite to another time, which differs by branch and region. Dharmasindhu also speaks of the same three choices in Bhadrapada's bright half. A first Upakarma is not done in an extra month, while Jupiter or Venus is set, or while Jupiter is in Leo. The Narada Purana gives Chaturdashi for Rigvedis; Dharmasindhu is followed here. The full ritual is in each branch's own manual.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214904/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "rules for all branches",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: An eclipse or Sankranti rules the day out; the text then moves the rite to another time, which differs by branch and region. Dharmasindhu also speaks of the same three choices in Bhadrapada's bright half. A first Upakarma is not done in an extra month, while Jupiter or Venus is set, or while Jupiter is in Leo. The Narada Purana gives Chaturdashi for Rigvedis; Dharmasindhu is followed here. The full ritual is in each branch's own manual.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215344/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 26-32",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: An eclipse or Sankranti rules the day out; the text then moves the rite to another time, which differs by branch and region. Dharmasindhu also speaks of the same three choices in Bhadrapada's bright half. A first Upakarma is not done in an extra month, while Jupiter or Venus is set, or while Jupiter is in Leo. The Narada Purana gives Chaturdashi for Rigvedis; Dharmasindhu is followed here. The full ritual is in each branch's own manual.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The yearly rite of beginning Veda study again. For those of the Rigveda, Dharmasindhu takes the day of the Shravana star in Shravana's bright half, else Panchami or the Hasta star, in the forenoon.",
+          "hi": "वेद अध्ययन को पुनः आरंभ करने का वार्षिक अनुष्ठान। ऋग्वेद से जुड़े लोगों के लिए, धर्मसिंधु श्रावण के शुक्ल पक्ष में श्रवण नक्षत्र का दिन लेता है, अन्यथा पंचमी या हस्त नक्षत्र, पूर्वाह्न में।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "time of Upakarma",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: An eclipse or Sankranti rules the day out; the text then moves the rite to another time, which differs by branch and region. Dharmasindhu also speaks of the same three choices in Bhadrapada's bright half. A first Upakarma is not done in an extra month, while Jupiter or Venus is set, or while Jupiter is in Leo. The Narada Purana gives Chaturdashi for Rigvedis; Dharmasindhu is followed here. The full ritual is in each branch's own manual.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214904/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "rules for all branches",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: An eclipse or Sankranti rules the day out; the text then moves the rite to another time, which differs by branch and region. Dharmasindhu also speaks of the same three choices in Bhadrapada's bright half. A first Upakarma is not done in an extra month, while Jupiter or Venus is set, or while Jupiter is in Leo. The Narada Purana gives Chaturdashi for Rigvedis; Dharmasindhu is followed here. The full ritual is in each branch's own manual.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215344/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 26-32",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: An eclipse or Sankranti rules the day out; the text then moves the rite to another time, which differs by branch and region. Dharmasindhu also speaks of the same three choices in Bhadrapada's bright half. A first Upakarma is not done in an extra month, while Jupiter or Venus is set, or while Jupiter is in Leo. The Narada Purana gives Chaturdashi for Rigvedis; Dharmasindhu is followed here. The full ritual is in each branch's own manual.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the rite in the forenoon",
+            "Worship the rishis",
+            "Bathe (the text says bathing that day removes faults)"
+          ],
+          "hi": [
+            "अनुष्ठान पूर्वाह्न में करें",
+            "ऋषियों की पूजा करें",
+            "स्नान करें (मूल पाठ कहता है कि उस दिन स्नान करने से दोष दूर होते हैं)"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "time of Upakarma",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: An eclipse or Sankranti rules the day out; the text then moves the rite to another time, which differs by branch and region. Dharmasindhu also speaks of the same three choices in Bhadrapada's bright half. A first Upakarma is not done in an extra month, while Jupiter or Venus is set, or while Jupiter is in Leo. The Narada Purana gives Chaturdashi for Rigvedis; Dharmasindhu is followed here. The full ritual is in each branch's own manual.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214904/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "rules for all branches",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: An eclipse or Sankranti rules the day out; the text then moves the rite to another time, which differs by branch and region. Dharmasindhu also speaks of the same three choices in Bhadrapada's bright half. A first Upakarma is not done in an extra month, while Jupiter or Venus is set, or while Jupiter is in Leo. The Narada Purana gives Chaturdashi for Rigvedis; Dharmasindhu is followed here. The full ritual is in each branch's own manual.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215344/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 26-32",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: An eclipse or Sankranti rules the day out; the text then moves the rite to another time, which differs by branch and region. Dharmasindhu also speaks of the same three choices in Bhadrapada's bright half. A first Upakarma is not done in an extra month, while Jupiter or Venus is set, or while Jupiter is in Leo. The Narada Purana gives Chaturdashi for Rigvedis; Dharmasindhu is followed here. The full ritual is in each branch's own manual.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "upakarma-yajurveda",
+      "emoji": "📿",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Yajurveda Upakarma",
+          "hi": "यजुर्वेद उपाकर्म"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "time of Upakarma",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214904/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Yajurveda rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215029/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Kanva and Madhyandina rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215215/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "rules for all branches",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215344/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 26-32",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The yearly renewal of Veda study for Yajurvedis",
+          "hi": "यजुर्वेदियों के लिए वेद अध्ययन का वार्षिक पुनरारंभ"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "time of Upakarma",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214904/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Yajurveda rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215029/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Kanva and Madhyandina rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215215/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "rules for all branches",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215344/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 26-32",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The yearly rite of beginning Veda study again. For most Yajurvedis Dharmasindhu takes Shravana Purnima; the branches differ in some years.",
+          "hi": "वेद अध्ययन को पुनः आरंभ करने का वार्षिक अनुष्ठान। अधिकांश यजुर्वेदियों के लिए धर्मसिंधु श्रावण पूर्णिमा लेता है; कुछ वर्षों में शाखाओं के अनुसार अंतर होता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "time of Upakarma",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214904/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Yajurveda rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215029/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Kanva and Madhyandina rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215215/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "rules for all branches",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215344/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 26-32",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Make offerings to the gods, rishis and ancestors",
+            "Worship the rishis",
+            "Put on a new sacred thread",
+            "Eat one meal"
+          ],
+          "hi": [
+            "देवताओं, ऋषियों और पितरों को अर्पण करें",
+            "ऋषियों की पूजा करें",
+            "नया यज्ञोपवीत धारण करें",
+            "एक समय भोजन करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "time of Upakarma",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214904/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Yajurveda rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215029/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Kanva and Madhyandina rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215215/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "rules for all branches",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215344/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 26-32",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "New sacred thread"
+          ],
+          "hi": [
+            "नया यज्ञोपवीत"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "time of Upakarma",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421214904/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Yajurveda rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215029/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Kanva and Madhyandina rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215215/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "rules for all branches",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421215344/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 26-32",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The list of acts is from the Narada Purana. An eclipse or Sankranti on the day rules it out. Branch rules (Apastamba, Baudhayana, Hiranyakeshi, Kanva, Madhyandina, Taittiriya) differ: people should follow their own branch.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "rishi-panchami",
+      "emoji": "🙏",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Rishi Panchami",
+          "hi": "ऋषि पंचमी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Rishi Panchami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana keeps the vrat for seven years and then closes it with seven images, a homa and gifts of cows.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223211/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 34-48",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana keeps the vrat for seven years and then closes it with seven images, a homa and gifts of cows.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "A vrat honouring the seven rishis",
+          "hi": "सात ऋषियों के सम्मान में एक व्रत"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Rishi Panchami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana keeps the vrat for seven years and then closes it with seven images, a homa and gifts of cows.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223211/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 34-48",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana keeps the vrat for seven years and then closes it with seven images, a homa and gifts of cows.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "On Bhadrapada Shukla Panchami, at midday, the seven rishis are worshipped.",
+          "hi": "भाद्रपद शुक्ल पंचमी को, दोपहर में, सात ऋषियों की पूजा की जाती है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Rishi Panchami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana keeps the vrat for seven years and then closes it with seven images, a homa and gifts of cows.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223211/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 34-48",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana keeps the vrat for seven years and then closes it with seven images, a homa and gifts of cows.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe in a river or clean water",
+            "Make a smeared altar and spread kusha grass on it",
+            "Worship the seven rishis (Kashyapa, Atri, Bharadvaja, Vishvamitra, Gautama, Jamadagni, Vasishtha) with fragrance, flowers, incense and lamps",
+            "Offer arghya",
+            "Eat food grown on unploughed land"
+          ],
+          "hi": [
+            "किसी नदी या स्वच्छ जल में स्नान करें",
+            "लीपी हुई वेदी बनाएँ और उस पर कुश घास बिछाएँ",
+            "सात ऋषियों (कश्यप, अत्रि, भारद्वाज, विश्वामित्र, गौतम, जमदग्नि, वसिष्ठ) की सुगंध, फूल, धूप और दीपक से पूजा करें",
+            "अर्घ्य अर्पित करें",
+            "बिना जोती गई भूमि पर उगा अन्न खाएँ"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Rishi Panchami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana keeps the vrat for seven years and then closes it with seven images, a homa and gifts of cows.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223211/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 34-48",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana keeps the vrat for seven years and then closes it with seven images, a homa and gifts of cows.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Kusha grass",
+            "Fragrance, flowers, incense, lamps",
+            "Grain grown without ploughing (for example shyamaka)"
+          ],
+          "hi": [
+            "कुश घास",
+            "सुगंध, फूल, धूप, दीपक",
+            "बिना जोते उगाया गया अन्न (उदाहरण के लिए श्यामाक)"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Rishi Panchami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana keeps the vrat for seven years and then closes it with seven images, a homa and gifts of cows.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223211/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 34-48",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana keeps the vrat for seven years and then closes it with seven images, a homa and gifts of cows.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "surya-shashthi",
+      "emoji": "☀️",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Surya Shashthi",
+          "hi": "सूर्य षष्ठी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Rishi Panchami and Surya Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also says that seeing Kartikeya on this day removes great sins. In some years there is no such day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223211/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "A day of Sun worship in Bhadrapada",
+          "hi": "भाद्रपद में सूर्य पूजा का एक दिन"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Rishi Panchami and Surya Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also says that seeing Kartikeya on this day removes great sins. In some years there is no such day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223211/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "On Bhadrapada Shukla Shashthi joined with Saptami, the Sun is worshipped. This is not the Chhath festival of Kartik.",
+          "hi": "सप्तमी से जुड़ी भाद्रपद शुक्ल षष्ठी को सूर्य की पूजा की जाती है। यह कार्तिक का छठ पर्व नहीं है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Rishi Panchami and Surya Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also says that seeing Kartikeya on this day removes great sins. In some years there is no such day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223211/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe",
+            "Worship the Sun",
+            "Take panchagavya"
+          ],
+          "hi": [
+            "स्नान करें",
+            "सूर्य की पूजा करें",
+            "पंचगव्य ग्रहण करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Rishi Panchami and Surya Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also says that seeing Kartikeya on this day removes great sins. In some years there is no such day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223211/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Panchagavya"
+          ],
+          "hi": [
+            "पंचगव्य"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Rishi Panchami and Surya Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text also says that seeing Kartikeya on this day removes great sins. In some years there is no such day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223211/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "shravana-dvadashi",
+      "emoji": "🌙",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Shravana Dvadashi",
+          "hi": "श्रवण द्वादशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana Dvadashi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives a mantra for the gift; it is not copied here. It also has special rules for breaking the fast.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223509/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "breaking the fast",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives a mantra for the gift; it is not copied here. It also has special rules for breaking the fast.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223700/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "A fast when Dvadashi meets the Shravana star",
+          "hi": "जब द्वादशी का मिलन श्रवण नक्षत्र से होता है तब का उपवास"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana Dvadashi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives a mantra for the gift; it is not copied here. It also has special rules for breaking the fast.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223509/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "breaking the fast",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives a mantra for the gift; it is not copied here. It also has special rules for breaking the fast.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223700/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "A fast on the Bhadrapada Shukla Dvadashi that has the Shravana star, even for a short while. If Dvadashi never has the star but Ekadashi does, the fast is kept on Ekadashi; with neither, there is no such day.",
+          "hi": "भाद्रपद शुक्ल द्वादशी को उपवास, जिसमें श्रवण नक्षत्र हो, चाहे थोड़े ही समय के लिए हो। यदि द्वादशी में यह नक्षत्र कभी न हो परंतु एकादशी में हो, तो उपवास एकादशी को रखा जाता है; दोनों में न होने पर, ऐसा कोई दिन नहीं होता।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana Dvadashi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives a mantra for the gift; it is not copied here. It also has special rules for breaking the fast.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223509/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "breaking the fast",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives a mantra for the gift; it is not copied here. It also has special rules for breaking the fast.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223700/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe at a meeting of rivers where possible",
+            "Worship Vishnu as Janardana on a water pot (a gold image in the text)",
+            "Offer cloth, sacred thread, sandals and an umbrella",
+            "Fast",
+            "Next day give a pot of water with curd and rice wrapped in cloth, with the umbrella and the image"
+          ],
+          "hi": [
+            "जहाँ संभव हो वहाँ नदियों के संगम पर स्नान करें",
+            "जल कलश पर जनार्दन के रूप में विष्णु की पूजा करें (मूल पाठ में सोने की मूर्ति)",
+            "वस्त्र, यज्ञोपवीत, जूते और छाता अर्पित करें",
+            "उपवास रखें",
+            "अगले दिन वस्त्र में लिपटे दही और चावल के साथ जल का कलश, छाता और मूर्ति दें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana Dvadashi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives a mantra for the gift; it is not copied here. It also has special rules for breaking the fast.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223509/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "breaking the fast",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives a mantra for the gift; it is not copied here. It also has special rules for breaking the fast.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223700/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Water pot",
+            "Image of Vishnu",
+            "Cloth, sacred thread, sandals, umbrella",
+            "Curd and rice"
+          ],
+          "hi": [
+            "जल कलश",
+            "विष्णु की मूर्ति",
+            "वस्त्र, यज्ञोपवीत, जूते, छाता",
+            "दही और चावल"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Shravana Dvadashi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives a mantra for the gift; it is not copied here. It also has special rules for breaking the fast.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223509/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "breaking the fast",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The source gives a mantra for the gift; it is not copied here. It also has special rules for breaking the fast.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430223700/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "kapila-shashthi",
+      "emoji": "🐄",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Kapila Shashthi",
+          "hi": "कपिला षष्ठी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kapila Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230459/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kapila Shashthi method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230557/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 115, verses 30-33",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AB"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "A rare meeting of tithi, weekday, star and yoga",
+          "hi": "तिथि, वार, नक्षत्र और योग का एक दुर्लभ संयोग"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kapila Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230459/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kapila Shashthi method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230557/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 115, verses 30-33",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AB"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "A rare day: Bhadrapada Krishna Shashthi falling on Tuesday with the Rohini star and Vyatipata yoga (stronger still when the Sun is in Hasta). Gifts and offerings made that day are said to multiply greatly.",
+          "hi": "एक दुर्लभ दिन: मंगलवार को रोहिणी नक्षत्र और व्यतीपात योग के साथ पड़ने वाली भाद्रपद कृष्ण षष्ठी (जब सूर्य हस्त में हों तब और भी प्रबल)। कहा जाता है कि उस दिन दिए गए दान और अर्पण कई गुना बढ़ते हैं।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kapila Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230459/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kapila Shashthi method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230557/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 115, verses 30-33",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AB"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Keep it by day",
+            "Resolve a fast for the Sun",
+            "Bathe with a fragrant paste and with panchagavya",
+            "Worship the Sun, with karavira and arka flowers, and offer twelve arghyas",
+            "Keep vigil and offer homa",
+            "Give food and a brown (kapila) cow; shraddha may also be done"
+          ],
+          "hi": [
+            "इसे दिन में करें",
+            "सूर्य के लिए उपवास का संकल्प लें",
+            "सुगंधित लेप और पंचगव्य से स्नान करें",
+            "करवीर और अर्क के फूलों के साथ सूर्य की पूजा करें, और बारह अर्घ्य अर्पित करें",
+            "जागरण करें और होम अर्पित करें",
+            "भोजन और एक भूरी (कपिला) गाय दें; श्राद्ध भी किया जा सकता है"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kapila Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230459/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kapila Shashthi method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230557/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 115, verses 30-33",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AB"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Karavira and arka flowers",
+            "Water pot"
+          ],
+          "hi": [
+            "करवीर और अर्क के फूल",
+            "जल कलश"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kapila Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230459/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kapila Shashthi method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230557/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 115, verses 30-33",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The fortnight is the dark half in the book's month count (north Indian count: Ashwin Krishna). The source gives a mantra for the cow gift; it is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AB"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "pratipada-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Pratipada Shraddha (Pitru Paksha begins)",
+          "hi": "प्रतिपदा श्राद्ध (पितृ पक्ष आरंभ)"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha for those who passed on Pratipada",
+          "hi": "जिनका निधन प्रतिपदा को हुआ उनके लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Pitru Paksha, the fortnight of the ancestors, begins here. The shraddha of the Pitru Paksha day for family members who died on a Pratipada tithi. It is kept on the day whose afternoon has the tithi.",
+          "hi": "पितृ पक्ष, पितरों का पखवाड़ा, यहीं से आरंभ होता है। परिवार के उन सदस्यों के लिए पितृ पक्ष के दिन का श्राद्ध जिनका निधन प्रतिपदा तिथि को हुआ। यह उस दिन रखा जाता है जिसके दोपहर बाद के भाग में वह तिथि हो।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Offer cooked food, not raw grain",
+            "Invite Brahmins and offer pindas",
+            "If the full rite is not possible, do the simpler rite with a declared intention (sankalpa), without pindas",
+            "After a single yearly Mahalaya, offer sesame water to all ancestors the next morning"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "पका हुआ भोजन अर्पित करें, कच्चा अन्न नहीं",
+            "ब्राह्मणों को आमंत्रित करें और पिंड अर्पित करें",
+            "यदि पूरा अनुष्ठान संभव न हो, तो बिना पिंडों के, संकल्प के साथ सरल अनुष्ठान करें",
+            "एक वार्षिक महालया के बाद, अगली सुबह सभी पितरों को तिल मिला जल अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do Mahalaya in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में महालया न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "dvitiya-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Dvitiya Shraddha",
+          "hi": "द्वितीया श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha for those who passed on Dvitiya",
+          "hi": "जिनका निधन द्वितीया को हुआ उनके लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The shraddha of the Pitru Paksha day for family members who died on a Dvitiya tithi. It is kept on the day whose afternoon has the tithi.",
+          "hi": "परिवार के उन सदस्यों के लिए पितृ पक्ष के दिन का श्राद्ध जिनका निधन द्वितीया तिथि को हुआ। यह उस दिन रखा जाता है जिसके दोपहर बाद के भाग में वह तिथि हो।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Offer cooked food, not raw grain",
+            "Invite Brahmins and offer pindas",
+            "If the full rite is not possible, do the simpler rite with a declared intention (sankalpa), without pindas",
+            "After a single yearly Mahalaya, offer sesame water to all ancestors the next morning"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "पका हुआ भोजन अर्पित करें, कच्चा अन्न नहीं",
+            "ब्राह्मणों को आमंत्रित करें और पिंड अर्पित करें",
+            "यदि पूरा अनुष्ठान संभव न हो, तो बिना पिंडों के, संकल्प के साथ सरल अनुष्ठान करें",
+            "एक वार्षिक महालया के बाद, अगली सुबह सभी पितरों को तिल मिला जल अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do Mahalaya in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में महालया न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "tritiya-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Tritiya Shraddha",
+          "hi": "तृतीया श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha for those who passed on Tritiya",
+          "hi": "जिनका निधन तृतीया को हुआ उनके लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The shraddha of the Pitru Paksha day for family members who died on a Tritiya tithi. It is kept on the day whose afternoon has the tithi.",
+          "hi": "परिवार के उन सदस्यों के लिए पितृ पक्ष के दिन का श्राद्ध जिनका निधन तृतीया तिथि को हुआ। यह उस दिन रखा जाता है जिसके दोपहर बाद के भाग में वह तिथि हो।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Offer cooked food, not raw grain",
+            "Invite Brahmins and offer pindas",
+            "If the full rite is not possible, do the simpler rite with a declared intention (sankalpa), without pindas",
+            "After a single yearly Mahalaya, offer sesame water to all ancestors the next morning"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "पका हुआ भोजन अर्पित करें, कच्चा अन्न नहीं",
+            "ब्राह्मणों को आमंत्रित करें और पिंड अर्पित करें",
+            "यदि पूरा अनुष्ठान संभव न हो, तो बिना पिंडों के, संकल्प के साथ सरल अनुष्ठान करें",
+            "एक वार्षिक महालया के बाद, अगली सुबह सभी पितरों को तिल मिला जल अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do Mahalaya in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में महालया न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "chaturthi-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Chaturthi Shraddha",
+          "hi": "चतुर्थी श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha for those who passed on Chaturthi",
+          "hi": "जिनका निधन चतुर्थी को हुआ उनके लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The shraddha of the Pitru Paksha day for family members who died on a Chaturthi tithi. It is kept on the day whose afternoon has the tithi.",
+          "hi": "परिवार के उन सदस्यों के लिए पितृ पक्ष के दिन का श्राद्ध जिनका निधन चतुर्थी तिथि को हुआ। यह उस दिन रखा जाता है जिसके दोपहर बाद के भाग में वह तिथि हो।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Offer cooked food, not raw grain",
+            "Invite Brahmins and offer pindas",
+            "If the full rite is not possible, do the simpler rite with a declared intention (sankalpa), without pindas",
+            "After a single yearly Mahalaya, offer sesame water to all ancestors the next morning"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "पका हुआ भोजन अर्पित करें, कच्चा अन्न नहीं",
+            "ब्राह्मणों को आमंत्रित करें और पिंड अर्पित करें",
+            "यदि पूरा अनुष्ठान संभव न हो, तो बिना पिंडों के, संकल्प के साथ सरल अनुष्ठान करें",
+            "एक वार्षिक महालया के बाद, अगली सुबह सभी पितरों को तिल मिला जल अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do Mahalaya in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में महालया न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "panchami-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Panchami Shraddha",
+          "hi": "पंचमी श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha for those who passed on Panchami",
+          "hi": "जिनका निधन पंचमी को हुआ उनके लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The shraddha of the Pitru Paksha day for family members who died on a Panchami tithi. It is kept on the day whose afternoon has the tithi.",
+          "hi": "परिवार के उन सदस्यों के लिए पितृ पक्ष के दिन का श्राद्ध जिनका निधन पंचमी तिथि को हुआ। यह उस दिन रखा जाता है जिसके दोपहर बाद के भाग में वह तिथि हो।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Offer cooked food, not raw grain",
+            "Invite Brahmins and offer pindas",
+            "If the full rite is not possible, do the simpler rite with a declared intention (sankalpa), without pindas",
+            "After a single yearly Mahalaya, offer sesame water to all ancestors the next morning"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "पका हुआ भोजन अर्पित करें, कच्चा अन्न नहीं",
+            "ब्राह्मणों को आमंत्रित करें और पिंड अर्पित करें",
+            "यदि पूरा अनुष्ठान संभव न हो, तो बिना पिंडों के, संकल्प के साथ सरल अनुष्ठान करें",
+            "एक वार्षिक महालया के बाद, अगली सुबह सभी पितरों को तिल मिला जल अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do Mahalaya in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में महालया न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). Those who cannot keep every day may begin a shorter set of shraddhas from Panchami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "shashthi-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Shashthi Shraddha",
+          "hi": "षष्ठी श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha for those who passed on Shashthi",
+          "hi": "जिनका निधन षष्ठी को हुआ उनके लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The shraddha of the Pitru Paksha day for family members who died on a Shashthi tithi. It is kept on the day whose afternoon has the tithi.",
+          "hi": "परिवार के उन सदस्यों के लिए पितृ पक्ष के दिन का श्राद्ध जिनका निधन षष्ठी तिथि को हुआ। यह उस दिन रखा जाता है जिसके दोपहर बाद के भाग में वह तिथि हो।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Offer cooked food, not raw grain",
+            "Invite Brahmins and offer pindas",
+            "If the full rite is not possible, do the simpler rite with a declared intention (sankalpa), without pindas",
+            "After a single yearly Mahalaya, offer sesame water to all ancestors the next morning"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "पका हुआ भोजन अर्पित करें, कच्चा अन्न नहीं",
+            "ब्राह्मणों को आमंत्रित करें और पिंड अर्पित करें",
+            "यदि पूरा अनुष्ठान संभव न हो, तो बिना पिंडों के, संकल्प के साथ सरल अनुष्ठान करें",
+            "एक वार्षिक महालया के बाद, अगली सुबह सभी पितरों को तिल मिला जल अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do Mahalaya in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में महालया न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Shashthi.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "saptami-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Saptami Shraddha",
+          "hi": "सप्तमी श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha for those who passed on Saptami",
+          "hi": "जिनका निधन सप्तमी को हुआ उनके लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The shraddha of the Pitru Paksha day for family members who died on a Saptami tithi. It is kept on the day whose afternoon has the tithi.",
+          "hi": "परिवार के उन सदस्यों के लिए पितृ पक्ष के दिन का श्राद्ध जिनका निधन सप्तमी तिथि को हुआ। यह उस दिन रखा जाता है जिसके दोपहर बाद के भाग में वह तिथि हो।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Offer cooked food, not raw grain",
+            "Invite Brahmins and offer pindas",
+            "If the full rite is not possible, do the simpler rite with a declared intention (sankalpa), without pindas",
+            "After a single yearly Mahalaya, offer sesame water to all ancestors the next morning"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "पका हुआ भोजन अर्पित करें, कच्चा अन्न नहीं",
+            "ब्राह्मणों को आमंत्रित करें और पिंड अर्पित करें",
+            "यदि पूरा अनुष्ठान संभव न हो, तो बिना पिंडों के, संकल्प के साथ सरल अनुष्ठान करें",
+            "एक वार्षिक महालया के बाद, अगली सुबह सभी पितरों को तिल मिला जल अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do Mahalaya in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में महालया न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). For followers of the Ashvalayana branch, Saptami, Ashtami and Navami carry a further set of rites (Madhyavarsha shraddha).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "ashtami-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Ashtami Shraddha",
+          "hi": "अष्टमी श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha for those who passed on Ashtami",
+          "hi": "जिनका निधन अष्टमी को हुआ उनके लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The shraddha of the Pitru Paksha day for family members who died on an Ashtami tithi. It is kept on the day whose afternoon has the tithi.",
+          "hi": "परिवार के उन सदस्यों के लिए पितृ पक्ष के दिन का श्राद्ध जिनका निधन अष्टमी तिथि को हुआ। यह उस दिन रखा जाता है जिसके दोपहर बाद के भाग में वह तिथि हो।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Offer cooked food, not raw grain",
+            "Invite Brahmins and offer pindas",
+            "If the full rite is not possible, do the simpler rite with a declared intention (sankalpa), without pindas",
+            "After a single yearly Mahalaya, offer sesame water to all ancestors the next morning"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "पका हुआ भोजन अर्पित करें, कच्चा अन्न नहीं",
+            "ब्राह्मणों को आमंत्रित करें और पिंड अर्पित करें",
+            "यदि पूरा अनुष्ठान संभव न हो, तो बिना पिंडों के, संकल्प के साथ सरल अनुष्ठान करें",
+            "एक वार्षिक महालया के बाद, अगली सुबह सभी पितरों को तिल मिला जल अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do Mahalaya in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में महालया न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ashtami. Ashvalayana families keep the Madhyavarsha rite on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "navami-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Navami Shraddha",
+          "hi": "नवमी श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha for Navami, and for mothers and married women who passed",
+          "hi": "नवमी का श्राद्ध, तथा दिवंगत माताओं और सुहागिन स्त्रियों के लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The shraddha for family members who died on a Navami tithi. It is also the day for women who died while their husbands were living (Avidhava Navami). The book also gives a rite on this day chiefly for the mother (anvashtakya).",
+          "hi": "परिवार के उन सदस्यों के लिए श्राद्ध जिनका निधन नवमी तिथि को हुआ। यह उन स्त्रियों के लिए भी दिन है जिनका निधन उनके पति के जीवित रहते हुआ (अविधवा नवमी)। ग्रंथ इस दिन मुख्य रूप से माता के लिए एक अनुष्ठान (अन्वष्टक्य) भी देता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Offer cooked food, not raw grain",
+            "Invite Brahmins and offer pindas",
+            "If the full rite is not possible, do the simpler rite with a declared intention (sankalpa), without pindas",
+            "After a single yearly Mahalaya, offer sesame water to all ancestors the next morning",
+            "For a woman who died before her husband, a married woman (suvasini) is also fed"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "पका हुआ भोजन अर्पित करें, कच्चा अन्न नहीं",
+            "ब्राह्मणों को आमंत्रित करें और पिंड अर्पित करें",
+            "यदि पूरा अनुष्ठान संभव न हो, तो बिना पिंडों के, संकल्प के साथ सरल अनुष्ठान करें",
+            "एक वार्षिक महालया के बाद, अगली सुबह सभी पितरों को तिल मिला जल अर्पित करें",
+            "अपने पति से पहले दिवंगत हुई स्त्री के लिए, एक सुहागिन स्त्री (सुवासिनी) को भी भोजन कराया जाता है"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do Mahalaya in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में महालया न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Pitru Paksha Saptami to Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The text says the rite for such women is no longer done on this day once the husband has also passed. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430225845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "dashami-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Dashami Shraddha",
+          "hi": "दशमी श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha for those who passed on Dashami",
+          "hi": "जिनका निधन दशमी को हुआ उनके लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The shraddha of the Pitru Paksha day for family members who died on a Dashami tithi. It is kept on the day whose afternoon has the tithi.",
+          "hi": "परिवार के उन सदस्यों के लिए पितृ पक्ष के दिन का श्राद्ध जिनका निधन दशमी तिथि को हुआ। यह उस दिन रखा जाता है जिसके दोपहर बाद के भाग में वह तिथि हो।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Offer cooked food, not raw grain",
+            "Invite Brahmins and offer pindas",
+            "If the full rite is not possible, do the simpler rite with a declared intention (sankalpa), without pindas",
+            "After a single yearly Mahalaya, offer sesame water to all ancestors the next morning"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "पका हुआ भोजन अर्पित करें, कच्चा अन्न नहीं",
+            "ब्राह्मणों को आमंत्रित करें और पिंड अर्पित करें",
+            "यदि पूरा अनुष्ठान संभव न हो, तो बिना पिंडों के, संकल्प के साथ सरल अनुष्ठान करें",
+            "एक वार्षिक महालया के बाद, अगली सुबह सभी पितरों को तिल मिला जल अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do Mahalaya in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में महालया न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Dashami.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "ekadashi-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Ekadashi Shraddha",
+          "hi": "एकादशी श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha for those who passed on Ekadashi",
+          "hi": "जिनका निधन एकादशी को हुआ उनके लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The shraddha of the Pitru Paksha day for family members who died on an Ekadashi tithi. It is kept on the day whose afternoon has the tithi.",
+          "hi": "परिवार के उन सदस्यों के लिए पितृ पक्ष के दिन का श्राद्ध जिनका निधन एकादशी तिथि को हुआ। यह उस दिन रखा जाता है जिसके दोपहर बाद के भाग में वह तिथि हो।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Offer cooked food, not raw grain",
+            "Invite Brahmins and offer pindas",
+            "If the full rite is not possible, do the simpler rite with a declared intention (sankalpa), without pindas",
+            "After a single yearly Mahalaya, offer sesame water to all ancestors the next morning"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "पका हुआ भोजन अर्पित करें, कच्चा अन्न नहीं",
+            "ब्राह्मणों को आमंत्रित करें और पिंड अर्पित करें",
+            "यदि पूरा अनुष्ठान संभव न हो, तो बिना पिंडों के, संकल्प के साथ सरल अनुष्ठान करें",
+            "एक वार्षिक महालया के बाद, अगली सुबह सभी पितरों को तिल मिला जल अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do Mahalaya in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में महालया न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna). A shorter set of shraddhas may also begin from Ekadashi. Families who fast on Ekadashi follow their own custom for the offering; the passages read do not settle it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "dvadashi-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Dvadashi Shraddha",
+          "hi": "द्वादशी श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya for sannyasis",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha for Dvadashi, sannyasis and some others",
+          "hi": "द्वादशी, संन्यासियों और कुछ अन्य लोगों के लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya for sannyasis",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The shraddha for family members who died on a Dvadashi tithi. Dharmasindhu also gives this day for sannyasis, and as one of the days for those who died (not violently) on Chaturdashi or on Purnima.",
+          "hi": "परिवार के उन सदस्यों के लिए श्राद्ध जिनका निधन द्वादशी तिथि को हुआ। धर्मसिंधु यह दिन संन्यासियों के लिए भी देता है, और उन लोगों के लिए भी एक दिन के रूप में बताता है जिनका निधन (हिंसक रूप से नहीं) चतुर्दशी या पूर्णिमा को हुआ।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya for sannyasis",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Offer cooked food, not raw grain",
+            "Invite Brahmins and offer pindas",
+            "If the full rite is not possible, do the simpler rite with a declared intention (sankalpa), without pindas",
+            "After a single yearly Mahalaya, offer sesame water to all ancestors the next morning"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "पका हुआ भोजन अर्पित करें, कच्चा अन्न नहीं",
+            "ब्राह्मणों को आमंत्रित करें और पिंड अर्पित करें",
+            "यदि पूरा अनुष्ठान संभव न हो, तो बिना पिंडों के, संकल्प के साथ सरल अनुष्ठान करें",
+            "एक वार्षिक महालया के बाद, अगली सुबह सभी पितरों को तिल मिला जल अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya for sannyasis",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do Mahalaya in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में महालया न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224542/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya, further rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224929/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya for sannyasis",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "trayodashi-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Trayodashi Shraddha",
+          "hi": "त्रयोदशी श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Trayodashi shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book records several views on the exact form. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230115/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book records several views on the exact form. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "A standing shraddha day, with the Magha star",
+          "hi": "मघा नक्षत्र के साथ एक नित्य श्राद्ध का दिन"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Trayodashi shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book records several views on the exact form. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230115/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book records several views on the exact form. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Dharmasindhu calls the shraddha of this Trayodashi a standing duty, with the Magha star or without it. When the Sun is in Hasta and Magha joins, it is called Gajacchaya and is more fruitful. It is also the Pitru Paksha day for family members who died on a Trayodashi tithi.",
+          "hi": "धर्मसिंधु इस त्रयोदशी के श्राद्ध को, मघा नक्षत्र के साथ या उसके बिना, एक नित्य कर्तव्य कहता है। जब सूर्य हस्त में हों और मघा का संयोग हो, तो इसे गजच्छाया कहा जाता है और यह अधिक फलदायी होता है। यह परिवार के उन सदस्यों के लिए पितृ पक्ष का दिन भी है जिनका निधन त्रयोदशी तिथि को हुआ।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Trayodashi shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book records several views on the exact form. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230115/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book records several views on the exact form. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon, without pindas (one view allows pindas to those without a son)",
+            "A householder with sons who seeks no special reward only feeds Brahmins, with a declared intention",
+            "Feed Brahmins milk rice (payasa) or other sweet food",
+            "Eat the meal yourself afterwards",
+            "If your family's Mahalaya falls on this day, do the two together (shared preparation, separate offerings)"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद, बिना पिंडों के करें (एक मत बिना पुत्र वालों को पिंड देने की अनुमति देता है)",
+            "पुत्रों वाला गृहस्थ जो किसी विशेष फल की कामना नहीं करता, वह केवल संकल्प के साथ ब्राह्मणों को भोजन कराता है",
+            "ब्राह्मणों को दूध की खीर (पायस) या अन्य मीठा भोजन कराएँ",
+            "बाद में स्वयं भोजन करें",
+            "यदि आपके परिवार का महालया इसी दिन पड़ता है, तो दोनों साथ करें (साझा तैयारी, अलग-अलग अर्पण)"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Trayodashi shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book records several views on the exact form. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230115/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book records several views on the exact form. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do Mahalaya in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में महालया न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Trayodashi shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book records several views on the exact form. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230115/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book records several views on the exact form. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "chaturdashi-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Chaturdashi Shraddha",
+          "hi": "चतुर्दशी श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Chaturdashi shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If two such ancestors, do a rite for each; if all three of father, grandfather and great-grandfather, the usual three-generation rite. Battle deaths are included. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230227/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If two such ancestors, do a rite for each; if all three of father, grandfather and great-grandfather, the usual three-generation rite. Battle deaths are included. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha only for violent or unnatural death",
+          "hi": "केवल हिंसक या अस्वाभाविक मृत्यु के लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Chaturdashi shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If two such ancestors, do a rite for each; if all three of father, grandfather and great-grandfather, the usual three-generation rite. Battle deaths are included. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230227/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If two such ancestors, do a rite for each; if all three of father, grandfather and great-grandfather, the usual three-generation rite. Battle deaths are included. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "This day's shraddha is for ancestors who died violently or by accident: by weapon, poison, fire, water, a horned or wild animal, or a snake. Others who died on Chaturdashi do theirs on Dvadashi or Amavasya.",
+          "hi": "इस दिन का श्राद्ध उन पितरों के लिए है जिनकी मृत्यु हिंसक रूप से या दुर्घटना से हुई हो: शस्त्र, विष, अग्नि, जल, सींग वाले या जंगली पशु, या साँप से। चतुर्दशी को दिवंगत हुए अन्य लोगों का श्राद्ध द्वादशी या अमावस्या को किया जाता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Chaturdashi shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If two such ancestors, do a rite for each; if all three of father, grandfather and great-grandfather, the usual three-generation rite. Battle deaths are included. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230227/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If two such ancestors, do a rite for each; if all three of father, grandfather and great-grandfather, the usual three-generation rite. Battle deaths are included. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the one-person (ekoddishta) shraddha for that ancestor, in the afternoon",
+            "Also do a single Mahalaya shraddha for all ancestors on another day"
+          ],
+          "hi": [
+            "उस पितर के लिए एक-व्यक्ति (एकोद्दिष्ट) श्राद्ध दोपहर बाद करें",
+            "किसी अन्य दिन सभी पितरों के लिए एक महालया श्राद्ध भी करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Chaturdashi shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If two such ancestors, do a rite for each; if all three of father, grandfather and great-grandfather, the usual three-generation rite. Battle deaths are included. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230227/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If two such ancestors, do a rite for each; if all three of father, grandfather and great-grandfather, the usual three-generation rite. Battle deaths are included. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not do this day's shraddha for a natural death"
+          ],
+          "hi": [
+            "स्वाभाविक मृत्यु के लिए इस दिन का श्राद्ध न करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Chaturdashi shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If two such ancestors, do a rite for each; if all three of father, grandfather and great-grandfather, the usual three-generation rite. Battle deaths are included. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230227/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Mahalaya rules",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If two such ancestors, do a rite for each; if all three of father, grandfather and great-grandfather, the usual three-generation rite. Battle deaths are included. In the first year after a parent's death the Mahalaya is optional. If the yearly death-day rite falls on the same day, do it then and the Mahalaya on another day. Families and branches differ in the detail of the rite. Month names follow the book's count: Bhadrapada dark half (north Indian count: Ashwin Krishna).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430224341/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "dauhitra-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Dauhitra Shraddha",
+          "hi": "दौहित्र श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Dauhitra shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says only a grandson whose own father is living does it. Some take the morning (sangava) instead of the afternoon. If missed, it may be done while the Sun is not yet in Scorpio.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230357/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "A grandson's shraddha for his mother's father",
+          "hi": "नाती का अपनी माता के पिता के लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Dauhitra shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says only a grandson whose own father is living does it. Some take the morning (sangava) instead of the afternoon. If missed, it may be done while the Sun is not yet in Scorpio.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230357/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "On Ashwin Shukla Pratipada a daughter's son offers shraddha for his maternal grandfather, even if he has not had the sacred thread and even if a maternal uncle is living.",
+          "hi": "आश्विन शुक्ल प्रतिपदा को पुत्री का पुत्र अपने नाना के लिए श्राद्ध अर्पित करता है, भले ही उसका यज्ञोपवीत न हुआ हो और भले ही मामा जीवित हों।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Dauhitra shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says only a grandson whose own father is living does it. Some take the morning (sangava) instead of the afternoon. If missed, it may be done while the Sun is not yet in Scorpio.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230357/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Offer it for the maternal grandfather and grandmother (only the grandfather if the grandmother is living)",
+            "Offer pindas, or do it without them"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "इसे नाना और नानी के लिए अर्पित करें (यदि नानी जीवित हों तो केवल नाना के लिए)",
+            "पिंड अर्पित करें, या उनके बिना करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Dauhitra shraddha",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says only a grandson whose own father is living does it. Some take the morning (sangava) instead of the afternoon. If missed, it may be done while the Sun is not yet in Scorpio.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430230357/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "lalita-panchami",
+      "emoji": "🌸",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Lalita Panchami",
+          "hi": "ललिता पंचमी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Upanga Lalita vrata",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives the day and says the method is in other books; the method here is from the Narada Purana. The farewell mantra is not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501060922/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 49-52",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives the day and says the method is in other books; the method here is from the Narada Purana. The farewell mantra is not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Upanga Lalita vrata",
+          "hi": "उपांग ललिता व्रत"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Upanga Lalita vrata",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives the day and says the method is in other books; the method here is from the Narada Purana. The farewell mantra is not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501060922/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 49-52",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives the day and says the method is in other books; the method here is from the Narada Purana. The farewell mantra is not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "A vrat for Goddess Lalita on Ashwin Shukla Panchami. Dharmasindhu takes the Panchami that covers the afternoon.",
+          "hi": "आश्विन शुक्ल पंचमी को देवी ललिता के लिए एक व्रत। धर्मसिंधु उस पंचमी को लेता है जो दोपहर बाद के भाग में व्याप्त हो।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Upanga Lalita vrata",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives the day and says the method is in other books; the method here is from the Narada Purana. The farewell mantra is not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501060922/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 49-52",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives the day and says the method is in other books; the method here is from the Narada Purana. The farewell mantra is not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Make an image of the Goddess according to your means (gold in the text)",
+            "Worship her with sixteen offerings",
+            "Give cooked food with fruit and ghee, and a gift of money, to a worthy Brahmin",
+            "Bid the Goddess farewell"
+          ],
+          "hi": [
+            "अपनी सामर्थ्य के अनुसार देवी की मूर्ति बनाएँ (मूल पाठ में सोने की)",
+            "सोलह अर्पणों से उनकी पूजा करें",
+            "किसी योग्य ब्राह्मण को फल और घी सहित पका हुआ भोजन, तथा धन का दान दें",
+            "देवी को विदाई दें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Upanga Lalita vrata",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives the day and says the method is in other books; the method here is from the Narada Purana. The farewell mantra is not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501060922/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 49-52",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives the day and says the method is in other books; the method here is from the Narada Purana. The farewell mantra is not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Image of the Goddess",
+            "Sixteen offerings",
+            "Cooked food, fruit, ghee"
+          ],
+          "hi": [
+            "देवी की मूर्ति",
+            "सोलह अर्पण",
+            "पका हुआ भोजन, फल, घी"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Upanga Lalita vrata",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives the day and says the method is in other books; the method here is from the Narada Purana. The farewell mantra is not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501060922/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 114, verses 49-52",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives the day and says the method is in other books; the method here is from the Narada Purana. The farewell mantra is not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "saraswati-avahan",
+      "emoji": "📖",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Saraswati Avahan",
+          "hi": "सरस्वती आवाहन"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The worship then continues on the following stars (Purvashadha, Uttarashadha, Shravana).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Welcoming Saraswati into your books",
+          "hi": "अपनी पुस्तकों में सरस्वती का स्वागत"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The worship then continues on the following stars (Purvashadha, Uttarashadha, Shravana).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "In the Navaratri, on the day of the Mula star, Goddess Saraswati is invoked into books and worshipped.",
+          "hi": "नवरात्रि में, मूल नक्षत्र के दिन, देवी सरस्वती का पुस्तकों में आवाहन कर उनकी पूजा की जाती है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The worship then continues on the following stars (Purvashadha, Uttarashadha, Shravana).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Resolve the rite",
+            "Invoke Saraswati in your books and worship her"
+          ],
+          "hi": [
+            "अनुष्ठान का संकल्प लें",
+            "अपनी पुस्तकों में सरस्वती का आवाहन करें और उनकी पूजा करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The worship then continues on the following stars (Purvashadha, Uttarashadha, Shravana).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Books"
+          ],
+          "hi": [
+            "पुस्तकें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The worship then continues on the following stars (Purvashadha, Uttarashadha, Shravana).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "saraswati-puja",
+      "emoji": "📖",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Saraswati Puja",
+          "hi": "सरस्वती पूजन"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Books stay where the Goddess was invoked, as in the text's sequence.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Worship of Saraswati",
+          "hi": "सरस्वती की पूजा"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Books stay where the Goddess was invoked, as in the text's sequence.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "On the day of the Purvashadha star in Navaratri, Saraswati, invoked earlier in the books, is worshipped.",
+          "hi": "नवरात्रि में पूर्वाषाढ़ा नक्षत्र के दिन, पुस्तकों में पहले से आवाहित सरस्वती की पूजा की जाती है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Books stay where the Goddess was invoked, as in the text's sequence.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Resolve the worship and worship Saraswati (no new invocation)"
+          ],
+          "hi": [
+            "पूजा का संकल्प लें और सरस्वती की पूजा करें (कोई नया आवाहन नहीं)"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Books stay where the Goddess was invoked, as in the text's sequence.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Books"
+          ],
+          "hi": [
+            "पुस्तकें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Books stay where the Goddess was invoked, as in the text's sequence.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "saraswati-balidan",
+      "emoji": "📖",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Saraswati Balidan",
+          "hi": "सरस्वती बलिदान"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The food offering is what the Navaratri section gives for a Brahmin. The same section allows animal offerings by some groups; animal offerings are not included here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "offerings in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The food offering is what the Navaratri section gives for a Brahmin. The same section allows animal offerings by some groups; animal offerings are not included here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061807/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "An offering to Saraswati",
+          "hi": "सरस्वती को एक अर्पण"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The food offering is what the Navaratri section gives for a Brahmin. The same section allows animal offerings by some groups; animal offerings are not included here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "offerings in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The food offering is what the Navaratri section gives for a Brahmin. The same section allows animal offerings by some groups; animal offerings are not included here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061807/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "On the day of the Uttarashadha star, an offering (bali) is made to Saraswati with worship.",
+          "hi": "उत्तराषाढ़ा नक्षत्र के दिन, पूजा के साथ सरस्वती को एक अर्पण (नैवेद्य) दिया जाता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The food offering is what the Navaratri section gives for a Brahmin. The same section allows animal offerings by some groups; animal offerings are not included here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "offerings in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The food offering is what the Navaratri section gives for a Brahmin. The same section allows animal offerings by some groups; animal offerings are not included here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061807/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Worship Saraswati",
+            "Make an offering of food with black gram (urad) or an ash gourd"
+          ],
+          "hi": [
+            "सरस्वती की पूजा करें",
+            "उड़द या पेठे के साथ भोजन का अर्पण करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The food offering is what the Navaratri section gives for a Brahmin. The same section allows animal offerings by some groups; animal offerings are not included here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "offerings in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The food offering is what the Navaratri section gives for a Brahmin. The same section allows animal offerings by some groups; animal offerings are not included here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061807/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "saraswati-visarjan",
+      "emoji": "📖",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Saraswati Visarjan",
+          "hi": "सरस्वती विसर्जन"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If that quarter of Shravana falls at night, the text allows the farewell then, in the first watch of the night. Some years have no such day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Farewell to Saraswati",
+          "hi": "सरस्वती को विदाई"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If that quarter of Shravana falls at night, the text allows the farewell then, in the first watch of the night. Some years have no such day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "On the first quarter of the Shravana star the worship of Saraswati is brought to a close.",
+          "hi": "श्रवण नक्षत्र के पहले चरण में सरस्वती की पूजा का समापन किया जाता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If that quarter of Shravana falls at night, the text allows the farewell then, in the first watch of the night. Some years have no such day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Worship Saraswati once more",
+            "Bid her farewell"
+          ],
+          "hi": [
+            "एक बार फिर सरस्वती की पूजा करें",
+            "उन्हें विदाई दें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Saraswati worship in Navaratri",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: If that quarter of Shravana falls at night, the text allows the farewell then, in the first watch of the night. Some years have no such day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061101/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "patrika-puja",
+      "emoji": "🌿",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Patrika Puja",
+          "hi": "पत्रिका पूजा"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Patrika worship",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The passage names the worship and its consecration and sends readers to another book (Kaustubha) for the method. It does not say what the leaves are or how many.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061246/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Worship of the patrika (leaves) in Navaratri",
+          "hi": "नवरात्रि में पत्रिका (पत्तों) की पूजा"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Patrika worship",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The passage names the worship and its consecration and sends readers to another book (Kaustubha) for the method. It does not say what the leaves are or how many.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061246/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "A rite of the Navaratri that begins on Ashwin Shukla Saptami and runs with Saptami, Ashtami and Navami.",
+          "hi": "नवरात्रि का एक अनुष्ठान जो आश्विन शुक्ल सप्तमी से आरंभ होकर सप्तमी, अष्टमी और नवमी के साथ चलता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Patrika worship",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The passage names the worship and its consecration and sends readers to another book (Kaustubha) for the method. It does not say what the leaves are or how many.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061246/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Consecrate the patrika (adhivasana), then worship it"
+          ],
+          "hi": [
+            "पत्रिका को पवित्र करें (अधिवासन), फिर उसकी पूजा करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Patrika worship",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The passage names the worship and its consecration and sends readers to another book (Kaustubha) for the method. It does not say what the leaves are or how many.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501061246/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "sharad-purnima",
+      "emoji": "🌕",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Sharad Purnima (Kojagara)",
+          "hi": "शरद पूर्णिमा (कोजागरी)"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kojagara vrata",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dice are in Dharmasindhu only, not the Narada Purana. The day fast and the kheer in moonlight are from the Narada Purana. Mantras are not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501083842/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 47-55",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dice are in Dharmasindhu only, not the Narada Purana. The day fast and the kheer in moonlight are from the Narada Purana. Mantras are not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Stay awake for Lakshmi",
+          "hi": "लक्ष्मी के लिए जागते रहें"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kojagara vrata",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dice are in Dharmasindhu only, not the Narada Purana. The day fast and the kheer in moonlight are from the Narada Purana. Mantras are not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501083842/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 47-55",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dice are in Dharmasindhu only, not the Narada Purana. The day fast and the kheer in moonlight are from the Narada Purana. Mantras are not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "On the night of Ashwin Purnima, Lakshmi is said to walk at midnight asking who is awake, and to give wealth to those who are.",
+          "hi": "आश्विन पूर्णिमा की रात को, कहा जाता है कि लक्ष्मी मध्यरात्रि में यह पूछती हुई विचरण करती हैं कि कौन जाग रहा है, और जो जाग रहे होते हैं उन्हें धन देती हैं।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kojagara vrata",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dice are in Dharmasindhu only, not the Narada Purana. The day fast and the kheer in moonlight are from the Narada Purana. Mantras are not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501083842/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 47-55",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dice are in Dharmasindhu only, not the Narada Purana. The day fast and the kheer in moonlight are from the Narada Purana. Mantras are not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Fast during the day",
+            "Worship Lakshmi, seated on a lotus, on a heap of rice",
+            "Worship Indra too",
+            "Light ghee lamps at moonrise",
+            "Keep milk pudding (kheer) with ghee and sugar in the moonlight and offer it to Lakshmi after one watch of the night",
+            "Stay awake",
+            "Offer coconut and flattened rice to the gods and ancestors, then eat them with family",
+            "Play dice"
+          ],
+          "hi": [
+            "दिन में उपवास रखें",
+            "चावल के ढेर पर कमल पर विराजमान लक्ष्मी की पूजा करें",
+            "इंद्र की भी पूजा करें",
+            "चंद्रोदय के समय घी के दीपक जलाएँ",
+            "घी और शक्कर के साथ दूध की खीर चाँदनी में रखें और रात के एक पहर के बाद लक्ष्मी को अर्पित करें",
+            "जागते रहें",
+            "देवताओं और पितरों को नारियल तथा चिवड़ा अर्पित करें, फिर परिवार के साथ उन्हें खाएँ",
+            "पासा खेलें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kojagara vrata",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dice are in Dharmasindhu only, not the Narada Purana. The day fast and the kheer in moonlight are from the Narada Purana. Mantras are not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501083842/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 47-55",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dice are in Dharmasindhu only, not the Narada Purana. The day fast and the kheer in moonlight are from the Narada Purana. Mantras are not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Image or picture of Lakshmi",
+            "Unbroken rice",
+            "Ghee lamps",
+            "Milk, sugar, ghee",
+            "Coconut and flattened rice"
+          ],
+          "hi": [
+            "लक्ष्मी की मूर्ति या चित्र",
+            "अखंड चावल",
+            "घी के दीपक",
+            "दूध, शक्कर, घी",
+            "नारियल और चिवड़ा"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kojagara vrata",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dice are in Dharmasindhu only, not the Narada Purana. The day fast and the kheer in moonlight are from the Narada Purana. Mantras are not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501083842/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 124, verses 47-55",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dice are in Dharmasindhu only, not the Narada Purana. The day fast and the kheer in moonlight are from the Narada Purana. Mantras are not copied.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%AA"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "govatsa-dvadashi",
+      "emoji": "🐄",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Vasu Baras (Govatsa Dvadashi)",
+          "hi": "गोवत्स द्वादशी (वसु बारस)"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vasu Baras",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The arghya mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502021733/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 121, verses 27-31",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The arghya mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A7"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Worship of the cow and her calf",
+          "hi": "गाय और उसके बछड़े की पूजा"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vasu Baras",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The arghya mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502021733/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 121, verses 27-31",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The arghya mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A7"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "On Ashwin Krishna Dvadashi (north Indian count: Kartik Krishna) the milk cow with her calf is worshipped in the evening.",
+          "hi": "आश्विन कृष्ण द्वादशी (उत्तर भारतीय गणना: कार्तिक कृष्ण) को शाम को बछड़े के साथ दुधारू गाय की पूजा की जाती है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vasu Baras",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The arghya mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502021733/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 121, verses 27-31",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The arghya mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A7"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Worship a milk cow with a calf of the same colour",
+            "Offer arghya at her feet from a copper vessel",
+            "Feed her urad-gram cakes and pray for your wishes",
+            "At night eat food made with urad, sleep on the floor and keep celibacy",
+            "From this day, wave lamps for five evenings before the gods, Brahmins, cows, horses and elders, mothers first"
+          ],
+          "hi": [
+            "समान रंग के बछड़े वाली दुधारू गाय की पूजा करें",
+            "ताँबे के पात्र से उसके चरणों में अर्घ्य अर्पित करें",
+            "उसे उड़द के बड़े खिलाएँ और अपनी कामनाओं के लिए प्रार्थना करें",
+            "रात में उड़द से बना भोजन करें, भूमि पर सोएँ और ब्रह्मचर्य का पालन करें",
+            "इस दिन से पाँच शामों तक देवताओं, ब्राह्मणों, गायों, घोड़ों और बड़ों के सामने, सबसे पहले माताओं के सामने, दीपक घुमाएँ"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vasu Baras",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The arghya mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502021733/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 121, verses 27-31",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The arghya mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A7"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "On this day avoid oil-fried and pot-cooked food, and cow's milk, ghee, curd and buttermilk"
+          ],
+          "hi": [
+            "इस दिन तेल में तले हुए और बर्तन में पके भोजन, तथा गाय के दूध, घी, दही और छाछ से परहेज करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vasu Baras",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The arghya mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502021733/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 121, verses 27-31",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The arghya mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A7"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Copper vessel",
+            "Urad-gram cakes",
+            "Lamps"
+          ],
+          "hi": [
+            "ताँबे का पात्र",
+            "उड़द के बड़े",
+            "दीपक"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vasu Baras",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The arghya mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502021733/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 121, verses 27-31",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The arghya mantra is not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A7"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "amla-navami",
+      "emoji": "🌳",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Amla Navami (Akshaya Navami)",
+          "hi": "आंवला नवमी (अक्षय नवमी)"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kartik Shukla Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502024303/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the yugadi rites",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421210038/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "worship under the amla tree",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502025434/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kartik rites",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501062257/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 118, verses 23-26",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AE"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "A day whose gifts do not run out",
+          "hi": "ऐसा दिन जिसके दान कभी क्षीण नहीं होते"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kartik Shukla Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502024303/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the yugadi rites",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421210038/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "worship under the amla tree",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502025434/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kartik rites",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501062257/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 118, verses 23-26",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AE"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Kartik Shukla Navami is counted a start of an age (yugadi), when gifts and rites are said not to run out. Separately, in the month of Kartik, Dharmasindhu has Vishnu (Damodara) worshipped at the foot of the amla tree; that tree worship is a Kartik custom, not tied to this day in the text.",
+          "hi": "कार्तिक शुक्ल नवमी को एक युग का आरंभ (युगादि) माना जाता है, जब कहा जाता है कि दान और अनुष्ठान क्षीण नहीं होते। अलग से, कार्तिक मास में, धर्मसिंधु आंवले के वृक्ष के नीचे विष्णु (दामोदर) की पूजा करवाता है; वह वृक्ष पूजा कार्तिक की एक परंपरा है, मूल पाठ में केवल इसी दिन से जुड़ी नहीं है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kartik Shukla Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502024303/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the yugadi rites",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421210038/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "worship under the amla tree",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502025434/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kartik rites",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501062257/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 118, verses 23-26",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AE"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "On this Navami: offer shraddha without pindas in the forenoon (sesame water if that is not possible), do japa and give gifts",
+            "Kartik custom: worship Damodara under the amla tree with sixteen offerings",
+            "Pour water at the root for the ancestors",
+            "Tie a thread round the trunk",
+            "Set eight lamps and walk round the tree eight times",
+            "Feed Brahmins under the tree and eat with your family",
+            "Give a bronze vessel filled with ghee and gold"
+          ],
+          "hi": [
+            "इस नवमी को: पूर्वाह्न में बिना पिंडों के श्राद्ध अर्पित करें (यदि वह संभव न हो तो तिल मिला जल), जप करें और दान दें",
+            "कार्तिक परंपरा: आंवले के वृक्ष के नीचे सोलह अर्पणों से दामोदर की पूजा करें",
+            "पितरों के लिए जड़ में जल डालें",
+            "तने के चारों ओर सूत लपेटें",
+            "आठ दीपक रखें और वृक्ष की आठ परिक्रमा करें",
+            "वृक्ष के नीचे ब्राह्मणों को भोजन कराएँ और अपने परिवार के साथ खाएँ",
+            "घी और सोने से भरा काँसे का पात्र दें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kartik Shukla Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502024303/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the yugadi rites",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421210038/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "worship under the amla tree",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502025434/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kartik rites",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501062257/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 118, verses 23-26",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AE"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Thread",
+            "Eight lamps",
+            "Flowers, fragrance, fruit"
+          ],
+          "hi": [
+            "सूत",
+            "आठ दीपक",
+            "फूल, सुगंध, फल"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kartik Shukla Navami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502024303/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the yugadi rites",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421210038/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "worship under the amla tree",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502025434/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kartik rites",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80501062257/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 118, verses 23-26",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The tree worship is a Kartik custom. The Narada Purana's rite for this Navami is water offerings under a pipal tree, not an amla. The name 'Amla Navami' is common use.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AE"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "vaikuntha-chaturdashi",
+      "emoji": "🪷",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Vaikuntha Chaturdashi",
+          "hi": "वैकुंठ चतुर्दशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vaikuntha Chaturdashi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana adds bathing at Manikarnika in Kashi and the Pashupata vow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502032439/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 123, verses 47-51",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana adds bathing at Manikarnika in Kashi and the Pashupata vow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A9"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shiva worshipped at the break of dawn",
+          "hi": "पौ फटने के समय शिव की पूजा"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vaikuntha Chaturdashi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana adds bathing at Manikarnika in Kashi and the Pashupata vow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502032439/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 123, verses 47-51",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana adds bathing at Manikarnika in Kashi and the Pashupata vow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A9"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Kartik Shukla Chaturdashi. Shiva is worshipped at the break of dawn; some books hold that Vishnu is worshipped at midnight.",
+          "hi": "कार्तिक शुक्ल चतुर्दशी। पौ फटने के समय शिव की पूजा की जाती है; कुछ ग्रंथ मानते हैं कि मध्यरात्रि में विष्णु की पूजा की जाती है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vaikuntha Chaturdashi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana adds bathing at Manikarnika in Kashi and the Pashupata vow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502032439/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 123, verses 47-51",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana adds bathing at Manikarnika in Kashi and the Pashupata vow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A9"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Fast the day before (Dharmasindhu), or eat only one meal (Narada Purana)",
+            "Worship Shiva at dawn",
+            "Offer bel leaves and flowers to the linga",
+            "Break the fast in the morning"
+          ],
+          "hi": [
+            "एक दिन पहले उपवास रखें (धर्मसिंधु), या केवल एक समय भोजन करें (नारद पुराण)",
+            "भोर में शिव की पूजा करें",
+            "लिंग पर बेल के पत्ते और फूल अर्पित करें",
+            "सुबह उपवास खोलें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vaikuntha Chaturdashi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana adds bathing at Manikarnika in Kashi and the Pashupata vow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502032439/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 123, verses 47-51",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana adds bathing at Manikarnika in Kashi and the Pashupata vow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A9"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Bel (bilva) leaves",
+            "Drona, arka and ketaki flowers"
+          ],
+          "hi": [
+            "बेल (बिल्व) के पत्ते",
+            "द्रोण, अर्क और केतकी के फूल"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Vaikuntha Chaturdashi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana adds bathing at Manikarnika in Kashi and the Pashupata vow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502032439/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 123, verses 47-51",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The Narada Purana adds bathing at Manikarnika in Kashi and the Pashupata vow.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A8%E0%A5%A9"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "bhishma-panchaka",
+      "emoji": "🏹",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Bhishma Panchaka begins",
+          "hi": "भीष्म पंचक आरंभ"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Bhishma Panchaka",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only when the vow starts and ends and refers to another book for the method. Nothing about Bhishma's story was found.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502024422/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The first day of a five-day vow",
+          "hi": "पाँच दिन के व्रत का पहला दिन"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Bhishma Panchaka",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only when the vow starts and ends and refers to another book for the method. Nothing about Bhishma's story was found.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502024422/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "A five-day vow that begins on Ekadashi in Kartik's bright half and ends on Purnima.",
+          "hi": "पाँच दिन का एक व्रत जो कार्तिक के शुक्ल पक्ष की एकादशी को आरंभ होता है और पूर्णिमा को समाप्त होता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Bhishma Panchaka",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only when the vow starts and ends and refers to another book for the method. Nothing about Bhishma's story was found.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502024422/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Take up the five-day vow"
+          ],
+          "hi": [
+            "पाँच दिन का व्रत ग्रहण करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Bhishma Panchaka",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu gives only when the vow starts and ends and refers to another book for the method. Nothing about Bhishma's story was found.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502024422/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "chaturmasya-ends",
+      "emoji": "🛕",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Chaturmasya ends",
+          "hi": "चातुर्मास्य समापन"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "end of the Chaturmasya vows",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Vows that last only the month of Kartik close on Dvadashi, or else on Purnima.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502032548/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The end of the four-month vows",
+          "hi": "चार महीनों के व्रतों की समाप्ति"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "end of the Chaturmasya vows",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Vows that last only the month of Kartik close on Dvadashi, or else on Purnima.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502032548/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The vows kept through the four months of the rains are brought to a close. Kartik Purnima with the Krittika star is called very holy.",
+          "hi": "वर्षा के चार महीनों में रखे गए व्रतों का समापन किया जाता है। कृत्तिका नक्षत्र के साथ कार्तिक पूर्णिमा को अत्यंत पवित्र कहा गया है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "end of the Chaturmasya vows",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Vows that last only the month of Kartik close on Dvadashi, or else on Purnima.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502032548/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Close the vow you kept",
+            "Give the gift that matches it (for example a bed for sleeping on the floor, a pot of salt for giving up salt, gold and a cow where nothing else is named)"
+          ],
+          "hi": [
+            "आपने जो व्रत रखा है उसका समापन करें",
+            "उसके अनुरूप दान दें (उदाहरण के लिए भूमि पर सोने के लिए बिस्तर, नमक त्यागने के लिए नमक का पात्र, जहाँ कुछ और न कहा गया हो वहाँ सोना और गाय)"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "end of the Chaturmasya vows",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Vows that last only the month of Kartik close on Dvadashi, or else on Purnima.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502032548/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "kalashtami",
+      "emoji": "🔱",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Kalabhairava Jayanti (Kalashtami)",
+          "hi": "कालभैरव जयंती (कालाष्टमी)"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kalashtami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book notes midday and evening as two views and leans to the evening. In the Narada Purana line, the printed text does not make clear whether it means the bright or the dark fortnight. Neither passage calls this his birth day; 'Jayanti' is the common name.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502032813/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 117, verses 86-87",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book notes midday and evening as two views and leans to the evening. In the Narada Purana line, the printed text does not make clear whether it means the bright or the dark fortnight. Neither passage calls this his birth day; 'Jayanti' is the common name.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AD"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "A day for Kalabhairava",
+          "hi": "कालभैरव का दिन"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kalashtami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book notes midday and evening as two views and leans to the evening. In the Narada Purana line, the printed text does not make clear whether it means the bright or the dark fortnight. Neither passage calls this his birth day; 'Jayanti' is the common name.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502032813/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 117, verses 86-87",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book notes midday and evening as two views and leans to the evening. In the Narada Purana line, the printed text does not make clear whether it means the bright or the dark fortnight. Neither passage calls this his birth day; 'Jayanti' is the common name.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AD"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The Kashi Khanda of the Skanda Purana tells how Bhairava came forth from Shiva's anger when Brahma spoke with pride. Shiva named him Kalabhairava, for even Time would fear him, and gave him charge of Kashi. Bhairava cut off Brahma's fifth head and, to atone, wandered the worlds carrying the skull as a begging bowl. Only when he entered Kashi did the sin leave him and the skull fall, at the place called Kapalamochana. He stays there as the guardian of Kashi, taking away his devotees' sins. The same chapter says that fasting and keeping vigil near him on Kartik Krishna Ashtami (north Indian count: Margashirsha Krishna) frees one from grave sins.",
+          "hi": "स्कंद पुराण का काशी खंड बताता है कि जब ब्रह्मा ने अभिमान से बात की तब शिव के क्रोध से भैरव कैसे प्रकट हुए। शिव ने उनका नाम कालभैरव रखा, क्योंकि काल भी उनसे डरेगा, और उन्हें काशी का भार सौंपा। भैरव ने ब्रह्मा का पाँचवाँ सिर काट दिया और प्रायश्चित के लिए कपाल को भिक्षापात्र बनाकर लोकों में घूमते रहे। जब उन्होंने काशी में प्रवेश किया तभी वह पाप उनसे छूटा और कपालमोचन नामक स्थान पर कपाल गिर पड़ा। वे वहाँ काशी के रक्षक के रूप में रहते हैं और अपने भक्तों के पाप हरते हैं। वही अध्याय कहता है कि कार्तिक कृष्ण अष्टमी (उत्तर भारतीय गणना: मार्गशीर्ष कृष्ण) को उनके निकट उपवास और जागरण करने से मनुष्य गंभीर पापों से मुक्त हो जाता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kalashtami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book notes midday and evening as two views and leans to the evening. In the Narada Purana line, the printed text does not make clear whether it means the bright or the dark fortnight. Neither passage calls this his birth day; 'Jayanti' is the common name.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502032813/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 117, verses 86-87",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book notes midday and evening as two views and leans to the evening. In the Narada Purana line, the printed text does not make clear whether it means the bright or the dark fortnight. Neither passage calls this his birth day; 'Jayanti' is the common name.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AD"
+          },
+          {
+            "sourceName": "Skanda Purana, Kashi Khanda",
+            "textName": "Skanda Purana",
+            "pageOrSection": "Adhyaya 31, verses 41-61 and 121-143",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition. Summarised, not quoted. The chapter does not say that Kalabhairava was born on this day.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%96%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%83_%E0%A5%AA_(%E0%A4%95%E0%A4%BE%E0%A4%B6%E0%A5%80%E0%A4%96%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%83)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A6%E0%A5%A9%E0%A5%A7"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Worship Kalabhairava",
+            "Offer three arghyas",
+            "Fast and keep vigil"
+          ],
+          "hi": [
+            "कालभैरव की पूजा करें",
+            "तीन अर्घ्य अर्पित करें",
+            "उपवास रखें और जागरण करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Kalashtami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book notes midday and evening as two views and leans to the evening. In the Narada Purana line, the printed text does not make clear whether it means the bright or the dark fortnight. Neither passage calls this his birth day; 'Jayanti' is the common name.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502032813/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 117, verses 86-87",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The book notes midday and evening as two views and leans to the evening. In the Narada Purana line, the printed text does not make clear whether it means the bright or the dark fortnight. Neither passage calls this his birth day; 'Jayanti' is the common name.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AD"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "champa-shashthi",
+      "emoji": "🌼",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Champa Shashthi",
+          "hi": "चम्पा षष्ठी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Champa Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says it is well known in Maharashtra. Nothing about Khandoba or other regional custom is in the books read.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033017/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 115, verses 41-44",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says it is well known in Maharashtra. Nothing about Khandoba or other regional custom is in the books read.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AB"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Skanda's victory day",
+          "hi": "स्कंद का विजय दिवस"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Champa Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says it is well known in Maharashtra. Nothing about Khandoba or other regional custom is in the books read.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033017/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 115, verses 41-44",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says it is well known in Maharashtra. Nothing about Khandoba or other regional custom is in the books read.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AB"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Margashirsha Shukla Shashthi. The Narada Purana says Skanda killed the demon Taraka on this day. With Sunday and the Shatabhisha star it is called Champa.",
+          "hi": "मार्गशीर्ष शुक्ल षष्ठी। नारद पुराण कहता है कि स्कंद ने इस दिन तारक असुर का वध किया था। रविवार और शतभिषा नक्षत्र के साथ इसे चम्पा कहा जाता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Champa Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says it is well known in Maharashtra. Nothing about Khandoba or other regional custom is in the books read.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033017/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 115, verses 41-44",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says it is well known in Maharashtra. Nothing about Khandoba or other regional custom is in the books read.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AB"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Worship Skanda with fragrance, flowers, rice, fruit, cloth and food",
+            "When it falls with Sunday and Shatabhisha, see and worship Vishveshvara (Shiva)",
+            "Bathe and give; the merit is said not to run out"
+          ],
+          "hi": [
+            "सुगंध, फूल, चावल, फल, वस्त्र और भोजन के साथ स्कंद की पूजा करें",
+            "जब यह रविवार और शतभिषा के साथ पड़े, तो विश्वेश्वर (शिव) के दर्शन और पूजा करें",
+            "स्नान करें और दान दें; कहा जाता है कि इसका पुण्य क्षीण नहीं होता"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Champa Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says it is well known in Maharashtra. Nothing about Khandoba or other regional custom is in the books read.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033017/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 115, verses 41-44",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says it is well known in Maharashtra. Nothing about Khandoba or other regional custom is in the books read.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AB"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Fragrance, flowers, rice, fruit, cloth"
+          ],
+          "hi": [
+            "सुगंध, फूल, चावल, फल, वस्त्र"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Champa Shashthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says it is well known in Maharashtra. Nothing about Khandoba or other regional custom is in the books read.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033017/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 115, verses 41-44",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Dharmasindhu says it is well known in Maharashtra. Nothing about Khandoba or other regional custom is in the books read.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AB"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "datta-jayanti",
+      "emoji": "🙏",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Datta Jayanti",
+          "hi": "दत्त जयंती"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Dattatreya's birth",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Recitation of the Gurucharitra and Dattatreya temple customs are not in these passages.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033118/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The birth of Dattatreya",
+          "hi": "दत्तात्रेय का जन्म"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Dattatreya's birth",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Recitation of the Gurucharitra and Dattatreya temple customs are not in these passages.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033118/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The Bhagavata Purana tells that the sage Atri and his wife Anasuya did austerity, longing for a child. Brahma, Vishnu and Shiva blessed them with three sons: Soma, born of a portion of Brahma; Datta, of Vishnu; and Durvasa, of Shiva. The name Datta means 'given', for the Lord said, 'I have given myself.' Datta was a master of yoga and taught the knowledge of the Self to Alarka, Prahlada and others. Dharmasindhu places his birth on Margashirsha Purnima, in the evening.",
+          "hi": "भागवत पुराण बताता है कि ऋषि अत्रि और उनकी पत्नी अनसूया ने संतान की कामना से तपस्या की। ब्रह्मा, विष्णु और शिव ने उन्हें तीन पुत्रों का आशीर्वाद दिया: ब्रह्मा के अंश से उत्पन्न सोम; विष्णु के अंश से दत्त; और शिव के अंश से दुर्वासा। दत्त नाम का अर्थ है 'दिया हुआ', क्योंकि प्रभु ने कहा था, 'मैंने स्वयं को दे दिया है।' दत्त योग के आचार्य थे और उन्होंने अलर्क, प्रह्लाद तथा अन्य लोगों को आत्मज्ञान का उपदेश दिया। धर्मसिंधु उनका जन्म मार्गशीर्ष पूर्णिमा को, शाम के समय रखता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Dattatreya's birth",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Recitation of the Gurucharitra and Dattatreya temple customs are not in these passages.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033118/view"
+          },
+          {
+            "sourceName": "Bhagavata Purana",
+            "textName": "Bhagavata Purana",
+            "pageOrSection": "Skandha 4, Adhyaya 1, verses 17-33",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition. Summarised, not quoted. The passage does not say this happened on the date of this card. These passages give three separate sons (Soma, Datta, Durvasa). No source for the one-body, three-headed form was read, so the card does not state it.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%AA/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7"
+          },
+          {
+            "sourceName": "Bhagavata Purana",
+            "textName": "Bhagavata Purana",
+            "pageOrSection": "Skandha 2, Adhyaya 7, verse 4",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition. Summarised, not quoted. The passage does not say this happened on the date of this card.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A8/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%AD"
+          },
+          {
+            "sourceName": "Bhagavata Purana",
+            "textName": "Bhagavata Purana",
+            "pageOrSection": "Skandha 1, Adhyaya 3, verse 11",
+            "tier": 2,
+            "scholarNotes": "Read in the Sanskrit Wikisource transcription; not checked against a printed edition. Summarised, not quoted. The passage does not say this happened on the date of this card.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%83_%E0%A5%A7/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A9"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Remember the birth of Dattatreya in the evening"
+          ],
+          "hi": [
+            "शाम को दत्तात्रेय के जन्म का स्मरण करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Dattatreya's birth",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: No method of worship was found. Recitation of the Gurucharitra and Dattatreya temple customs are not in these passages.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033118/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "ashtaka-shraddha",
+      "emoji": "🪔",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Ashtaka Shraddha",
+          "hi": "अष्टका श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Ashtaka shraddhas",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033118/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "doing only one Ashtaka",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513005114/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 117, verses 88",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AD"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Shraddha for the ancestors in winter",
+          "hi": "शीत ऋतु में पितरों के लिए श्राद्ध"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Ashtaka shraddhas",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033118/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "doing only one Ashtaka",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513005114/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 117, verses 88",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AD"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Shraddha on the dark Ashtami that follows the Pausha, Magha and Phalguna full moons (north Indian count: Magha, Phalguna and Chaitra Krishna). Ashvalayanas keep one more, after the Margashirsha full moon.",
+          "hi": "पौष, माघ और फाल्गुन की पूर्णिमाओं के बाद आने वाली कृष्ण अष्टमी को श्राद्ध (उत्तर भारतीय गणना: माघ, फाल्गुन और चैत्र कृष्ण)। आश्वलायन मार्गशीर्ष पूर्णिमा के बाद एक और रखते हैं।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Ashtaka shraddhas",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033118/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "doing only one Ashtaka",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513005114/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 117, verses 88",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AD"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Do the shraddha in the afternoon",
+            "Where possible, also do the offering the day before and the Anvashtakya rite the day after",
+            "If all cannot be done, do the one after the Magha full moon (north Indian count: Phalguna Krishna)",
+            "If it cannot be done at all, give fodder to an ox, bring a pot of water to a learned person, or recite the shraddha mantras"
+          ],
+          "hi": [
+            "श्राद्ध दोपहर बाद करें",
+            "जहाँ संभव हो, एक दिन पहले का अर्पण और अगले दिन अन्वष्टक्य अनुष्ठान भी करें",
+            "यदि सभी न किए जा सकें, तो माघ पूर्णिमा के बाद वाला करें (उत्तर भारतीय गणना: फाल्गुन कृष्ण)",
+            "यदि यह बिल्कुल न हो सके, तो बैल को चारा दें, किसी विद्वान व्यक्ति के पास जल का घड़ा ले जाएँ, या श्राद्ध मंत्रों का पाठ करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Ashtaka shraddhas",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033118/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "doing only one Ashtaka",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513005114/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 117, verses 88",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AD"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Not done in an extra (adhika) month"
+          ],
+          "hi": [
+            "अधिक मास में नहीं किया जाता"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Ashtaka shraddhas",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502033118/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "doing only one Ashtaka",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513005114/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 117, verses 88",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Some branches also count one in Bhadrapada. The Narada Purana names Pausha only (its typed line is unclear on bright or dark).",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AD"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "ganesh-jayanti",
+      "emoji": "🐘",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Ganesh Jayanti (Magha)",
+          "hi": "गणेश जयंती (माघ)"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Magha Chaturthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502034510/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the midday rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430222733/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Vinayaka vow method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430222845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Midday worship of Ganesha",
+          "hi": "दोपहर में गणेश की पूजा"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Magha Chaturthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502034510/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the midday rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430222733/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Vinayaka vow method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430222845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "On Magha Shukla Chaturthi Dharmasindhu gives the Vinayaka vow and says its day is decided as for Bhadrapada's Ganesh Chaturthi, that is by midday.",
+          "hi": "माघ शुक्ल चतुर्थी को धर्मसिंधु विनायक व्रत देता है और कहता है कि इसका दिन भाद्रपद की गणेश चतुर्थी की तरह, अर्थात दोपहर के अनुसार तय होता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Magha Chaturthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502034510/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the midday rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430222733/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Vinayaka vow method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430222845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Keep the Vinayaka vow and worship Ganesha at midday",
+            "Worship an image of Vinayaka with sixteen offerings and offer a modaka",
+            "Offer twenty-one blades of durva grass, naming ten names of Ganesha",
+            "Give ten modakas to a Brahmin and eat ten"
+          ],
+          "hi": [
+            "विनायक व्रत रखें और दोपहर में गणेश की पूजा करें",
+            "विनायक की मूर्ति की सोलह अर्पणों से पूजा करें और मोदक अर्पित करें",
+            "गणेश के दस नाम लेते हुए इक्कीस दूर्वा घास के तिनके अर्पित करें",
+            "ब्राह्मण को दस मोदक दें और दस स्वयं खाएँ"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Magha Chaturthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502034510/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the midday rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430222733/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Vinayaka vow method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430222845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Image of Vinayaka",
+            "Modakas",
+            "Durva grass"
+          ],
+          "hi": [
+            "विनायक की मूर्ति",
+            "मोदक",
+            "दूर्वा घास"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Magha Chaturthi",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80502034510/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the midday rule",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430222733/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the Vinayaka vow method",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The method (image, modakas, durva) is what the book gives on its Bhadrapada page for this vow; the Magha line says only that the day is decided the same way. No passage read calls this his birth day. The same Magha page also gives an evening vow to Ganesha as Dhundhiraja (sesame laddus, a night meal, and kunda flowers for Shiva). The Narada Purana makes this Chaturthi mainly a vow for Gauri, notes that others call it the Dhundhi vow, and places the Dhundhiraja vow in Phalguna.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80430222845/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "ratha-saptami",
+      "emoji": "☀️",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Ratha Saptami",
+          "hi": "रथ सप्तमी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Ratha Saptami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The bath and arghya mantras are not copied here. The leaves and the chariot gift are from the Narada Purana.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513004113/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 116, verses 60-68",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The bath and arghya mantras are not copied here. The leaves and the chariot gift are from the Narada Purana.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AC"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "A dawn bath for the Sun",
+          "hi": "सूर्य के लिए भोर का स्नान"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Ratha Saptami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The bath and arghya mantras are not copied here. The leaves and the chariot gift are from the Narada Purana.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513004113/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 116, verses 60-68",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The bath and arghya mantras are not copied here. The leaves and the chariot gift are from the Narada Purana.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AC"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Magha Shukla Saptami is a day for the Sun. The prayer said while bathing before sunrise asks that the wrongs of this and earlier births be cleared.",
+          "hi": "माघ शुक्ल सप्तमी सूर्य का दिन है। सूर्योदय से पहले स्नान करते समय की जाने वाली प्रार्थना में इस जन्म और पहले के जन्मों के अनुचित कर्मों के दूर होने की याचना की जाती है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Ratha Saptami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The bath and arghya mantras are not copied here. The leaves and the chariot gift are from the Narada Purana.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513004113/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 116, verses 60-68",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The bath and arghya mantras are not copied here. The leaves and the chariot gift are from the Narada Purana.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AC"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Eat one meal on the Shashthi",
+            "Bathe at dawn, with seven arka and seven ber (badari) leaves on the head",
+            "Offer arghya to the Sun",
+            "Gift a golden image of the Sun on a chariot"
+          ],
+          "hi": [
+            "षष्ठी को एक समय भोजन करें",
+            "सिर पर सात अर्क के और सात बेर (बदरी) के पत्ते रखकर भोर में स्नान करें",
+            "सूर्य को अर्घ्य अर्पित करें",
+            "रथ पर विराजमान सूर्य की सोने की मूर्ति का दान करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Ratha Saptami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The bath and arghya mantras are not copied here. The leaves and the chariot gift are from the Narada Purana.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513004113/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 116, verses 60-68",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The bath and arghya mantras are not copied here. The leaves and the chariot gift are from the Narada Purana.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AC"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Arka and ber leaves",
+            "Water vessel for arghya"
+          ],
+          "hi": [
+            "अर्क और बेर के पत्ते",
+            "अर्घ्य के लिए जल का पात्र"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Ratha Saptami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The bath and arghya mantras are not copied here. The leaves and the chariot gift are from the Narada Purana.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513004113/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 116, verses 60-68",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: The bath and arghya mantras are not copied here. The leaves and the chariot gift are from the Narada Purana.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AC"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "bhishmashtami",
+      "emoji": "🏹",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Bhishmashtami",
+          "hi": "भीष्माष्टमी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Bhishmashtami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Whether someone whose father is living may offer it is disputed: one book says no, many say yes. The mantras are not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513004232/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 117, verses 91",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Whether someone whose father is living may offer it is disputed: one book says no, many say yes. The mantras are not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AD"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Water offerings for Bhishma",
+          "hi": "भीष्म के लिए जल अर्पण"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Bhishmashtami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Whether someone whose father is living may offer it is disputed: one book says no, many say yes. The mantras are not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513004232/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 117, verses 91",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Whether someone whose father is living may offer it is disputed: one book says no, many say yes. The mantras are not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AD"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "On Magha Shukla Ashtami water is offered for Bhishma, who kept the vow of celibacy. Dharmasindhu says the offering clears the year's wrongs and should not be skipped.",
+          "hi": "माघ शुक्ल अष्टमी को ब्रह्मचर्य का व्रत रखने वाले भीष्म के लिए जल अर्पित किया जाता है। धर्मसिंधु कहता है कि यह अर्पण वर्ष भर के अनुचित कर्मों को दूर करता है और इसे छोड़ा नहीं जाना चाहिए।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Bhishmashtami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Whether someone whose father is living may offer it is disputed: one book says no, many say yes. The mantras are not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513004232/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 117, verses 91",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Whether someone whose father is living may offer it is disputed: one book says no, many say yes. The mantras are not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AD"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Offer water (tarpana) to Bhishma at midday",
+            "Then offer arghya",
+            "Those who wish for children may also do shraddha"
+          ],
+          "hi": [
+            "दोपहर में भीष्म को जल (तर्पण) अर्पित करें",
+            "फिर अर्घ्य अर्पित करें",
+            "जो संतान की कामना रखते हैं वे श्राद्ध भी कर सकते हैं"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Bhishmashtami",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: Whether someone whose father is living may offer it is disputed: one book says no, many say yes. The mantras are not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80513004232/view"
+          },
+          {
+            "sourceName": "Narada Purana, Purva Bhaga",
+            "pageOrSection": "Adhyaya 117, verses 91",
+            "tier": 2,
+            "scholarNotes": "Read in one online transcription (Sanskrit Wikisource), not checked against a printed edition. The text is paraphrased, not quoted. Limits: Whether someone whose father is living may offer it is disputed: one book says no, many say yes. The mantras are not copied here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D-_%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%A7%E0%A5%AD"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "mesha-sankranti",
+      "emoji": "🌞",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Mesha Sankranti",
+          "hi": "मेष संक्रांति"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Regional new-year festivals on this day are not covered here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Regional new-year festivals on this day are not covered here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Sun enters Aries (Mesha)",
+          "hi": "सूर्य मेष में प्रवेश करते हैं"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Regional new-year festivals on this day are not covered here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Regional new-year festivals on this day are not covered here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The day of bathing and giving when the Sun enters Aries (Mesha).",
+          "hi": "जब सूर्य मेष में प्रवेश करते हैं तब स्नान और दान का दिन।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Regional new-year festivals on this day are not covered here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Regional new-year festivals on this day are not covered here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe during the holy time. For a daytime entry this is about six hours before and after the moment the Sun enters the sign",
+            "If the Sun enters at night, the holy time is in daylight: before midnight, the second half of the day just ended; after midnight, the first half of the day that follows",
+            "Give a ram, or give as you are able",
+            "Offer shraddha without pindas to the ancestors",
+            "Those who wish may fast one day or three before this Sankranti (not for a householder with sons)"
+          ],
+          "hi": [
+            "पवित्र समय के दौरान स्नान करें। दिन के समय प्रवेश होने पर यह सूर्य के राशि में प्रवेश करने के क्षण से लगभग छह घंटे पहले और बाद तक होता है",
+            "यदि सूर्य रात में प्रवेश करे, तो पवित्र समय दिन के प्रकाश में होता है: मध्यरात्रि से पहले होने पर, अभी समाप्त हुए दिन का दूसरा भाग; मध्यरात्रि के बाद होने पर, आगे आने वाले दिन का पहला भाग",
+            "मेढ़ा दें, या अपनी सामर्थ्य के अनुसार दें",
+            "पितरों को बिना पिंडों के श्राद्ध अर्पित करें",
+            "जो चाहें वे इस संक्रांति से पहले एक दिन या तीन दिन का उपवास रख सकते हैं (पुत्रों वाले गृहस्थ के लिए नहीं)"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Regional new-year festivals on this day are not covered here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Regional new-year festivals on this day are not covered here.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "vrishabha-sankranti",
+      "emoji": "🌞",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Vrishabha Sankranti",
+          "hi": "वृषभ संक्रांति"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Sun enters Taurus (Vrishabha)",
+          "hi": "सूर्य वृषभ में प्रवेश करते हैं"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The day of bathing and giving when the Sun enters Taurus (Vrishabha).",
+          "hi": "जब सूर्य वृषभ में प्रवेश करते हैं तब स्नान और दान का दिन।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe during the holy time. For a daytime entry this is about six and a half hours before the moment the Sun enters the sign",
+            "If the Sun enters at night, the holy time is in daylight: before midnight, the second half of the day just ended; after midnight, the first half of the day that follows",
+            "Give a cow, or give as you are able",
+            "Offer shraddha without pindas to the ancestors"
+          ],
+          "hi": [
+            "पवित्र समय के दौरान स्नान करें। दिन के समय प्रवेश होने पर यह सूर्य के राशि में प्रवेश करने के क्षण से लगभग साढ़े छह घंटे पहले का समय होता है",
+            "यदि सूर्य रात में प्रवेश करे, तो पवित्र समय दिन के प्रकाश में होता है: मध्यरात्रि से पहले होने पर, अभी समाप्त हुए दिन का दूसरा भाग; मध्यरात्रि के बाद होने पर, आगे आने वाले दिन का पहला भाग",
+            "गाय दें, या अपनी सामर्थ्य के अनुसार दें",
+            "पितरों को बिना पिंडों के श्राद्ध अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "mithuna-sankranti",
+      "emoji": "🌞",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Mithuna Sankranti",
+          "hi": "मिथुन संक्रांति"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Sun enters Gemini (Mithuna)",
+          "hi": "सूर्य मिथुन में प्रवेश करते हैं"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The day of bathing and giving when the Sun enters Gemini (Mithuna).",
+          "hi": "जब सूर्य मिथुन में प्रवेश करते हैं तब स्नान और दान का दिन।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe during the holy time. For a daytime entry this is about six and a half hours after the moment the Sun enters the sign",
+            "If the Sun enters at night, the holy time is in daylight: before midnight, the second half of the day just ended; after midnight, the first half of the day that follows",
+            "Give cloth and food, or give as you are able",
+            "Offer shraddha without pindas to the ancestors"
+          ],
+          "hi": [
+            "पवित्र समय के दौरान स्नान करें। दिन के समय प्रवेश होने पर यह सूर्य के राशि में प्रवेश करने के क्षण से लगभग साढ़े छह घंटे बाद का समय होता है",
+            "यदि सूर्य रात में प्रवेश करे, तो पवित्र समय दिन के प्रकाश में होता है: मध्यरात्रि से पहले होने पर, अभी समाप्त हुए दिन का दूसरा भाग; मध्यरात्रि के बाद होने पर, आगे आने वाले दिन का पहला भाग",
+            "वस्त्र और भोजन दें, या अपनी सामर्थ्य के अनुसार दें",
+            "पितरों को बिना पिंडों के श्राद्ध अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "karka-sankranti",
+      "emoji": "🌞",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Karka Sankranti",
+          "hi": "कर्क संक्रांति"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Karka begins the Sun's southward course (dakshinayana); the text calls the ancestor rite on the two solstice Sankrantis a standing duty. If the entry is just before sunrise, one line of the book moves the holy time to the day that follows, and another view keeps the day just ended.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Karka begins the Sun's southward course (dakshinayana); the text calls the ancestor rite on the two solstice Sankrantis a standing duty. If the entry is just before sunrise, one line of the book moves the holy time to the day that follows, and another view keeps the day just ended.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Sun enters Cancer (Karka)",
+          "hi": "सूर्य कर्क में प्रवेश करते हैं"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Karka begins the Sun's southward course (dakshinayana); the text calls the ancestor rite on the two solstice Sankrantis a standing duty. If the entry is just before sunrise, one line of the book moves the holy time to the day that follows, and another view keeps the day just ended.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Karka begins the Sun's southward course (dakshinayana); the text calls the ancestor rite on the two solstice Sankrantis a standing duty. If the entry is just before sunrise, one line of the book moves the holy time to the day that follows, and another view keeps the day just ended.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The day of bathing and giving when the Sun enters Cancer (Karka).",
+          "hi": "जब सूर्य कर्क में प्रवेश करते हैं तब स्नान और दान का दिन।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Karka begins the Sun's southward course (dakshinayana); the text calls the ancestor rite on the two solstice Sankrantis a standing duty. If the entry is just before sunrise, one line of the book moves the holy time to the day that follows, and another view keeps the day just ended.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Karka begins the Sun's southward course (dakshinayana); the text calls the ancestor rite on the two solstice Sankrantis a standing duty. If the entry is just before sunrise, one line of the book moves the holy time to the day that follows, and another view keeps the day just ended.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe during the holy time. For a daytime entry this is about twelve hours before the moment the Sun enters the sign",
+            "If the Sun enters at night, the holy time is the day just ended",
+            "Give a cow of ghee (a symbolic gift), or give as you are able",
+            "Offer shraddha without pindas to the ancestors",
+            "Those who wish may fast one day or three before this Sankranti (not for a householder with sons)"
+          ],
+          "hi": [
+            "पवित्र समय के दौरान स्नान करें। दिन के समय प्रवेश होने पर यह सूर्य के राशि में प्रवेश करने के क्षण से लगभग बारह घंटे पहले का समय होता है",
+            "यदि सूर्य रात में प्रवेश करे, तो पवित्र समय अभी समाप्त हुआ दिन होता है",
+            "घी की गाय (एक प्रतीकात्मक दान) दें, या अपनी सामर्थ्य के अनुसार दें",
+            "पितरों को बिना पिंडों के श्राद्ध अर्पित करें",
+            "जो चाहें वे इस संक्रांति से पहले एक दिन या तीन दिन का उपवास रख सकते हैं (पुत्रों वाले गृहस्थ के लिए नहीं)"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Karka begins the Sun's southward course (dakshinayana); the text calls the ancestor rite on the two solstice Sankrantis a standing duty. If the entry is just before sunrise, one line of the book moves the holy time to the day that follows, and another view keeps the day just ended.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths. Karka begins the Sun's southward course (dakshinayana); the text calls the ancestor rite on the two solstice Sankrantis a standing duty. If the entry is just before sunrise, one line of the book moves the holy time to the day that follows, and another view keeps the day just ended.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "simha-sankranti",
+      "emoji": "🌞",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Simha Sankranti",
+          "hi": "सिंह संक्रांति"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Sun enters Leo (Simha)",
+          "hi": "सूर्य सिंह में प्रवेश करते हैं"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The day of bathing and giving when the Sun enters Leo (Simha).",
+          "hi": "जब सूर्य सिंह में प्रवेश करते हैं तब स्नान और दान का दिन।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe during the holy time. For a daytime entry this is about six and a half hours before the moment the Sun enters the sign",
+            "If the Sun enters at night, the holy time is in daylight: before midnight, the second half of the day just ended; after midnight, the first half of the day that follows",
+            "Give an umbrella and gold, or give as you are able",
+            "Offer shraddha without pindas to the ancestors"
+          ],
+          "hi": [
+            "पवित्र समय के दौरान स्नान करें। दिन के समय प्रवेश होने पर यह सूर्य के राशि में प्रवेश करने के क्षण से लगभग साढ़े छह घंटे पहले का समय होता है",
+            "यदि सूर्य रात में प्रवेश करे, तो पवित्र समय दिन के प्रकाश में होता है: मध्यरात्रि से पहले होने पर, अभी समाप्त हुए दिन का दूसरा भाग; मध्यरात्रि के बाद होने पर, आगे आने वाले दिन का पहला भाग",
+            "छत्र और सोना दें, या अपनी सामर्थ्य के अनुसार दें",
+            "पितरों को बिना पिंडों के श्राद्ध अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "kanya-sankranti",
+      "emoji": "🌞",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Kanya Sankranti",
+          "hi": "कन्या संक्रांति"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Sun enters Virgo (Kanya)",
+          "hi": "सूर्य कन्या में प्रवेश करते हैं"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The day of bathing and giving when the Sun enters Virgo (Kanya).",
+          "hi": "जब सूर्य कन्या में प्रवेश करते हैं तब स्नान और दान का दिन।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe during the holy time. For a daytime entry this is about six and a half hours after the moment the Sun enters the sign",
+            "If the Sun enters at night, the holy time is in daylight: before midnight, the second half of the day just ended; after midnight, the first half of the day that follows",
+            "Give a house and cloth, or give as you are able",
+            "Offer shraddha without pindas to the ancestors"
+          ],
+          "hi": [
+            "पवित्र समय के दौरान स्नान करें। दिन के समय प्रवेश होने पर यह सूर्य के राशि में प्रवेश करने के क्षण से लगभग साढ़े छह घंटे बाद का समय होता है",
+            "यदि सूर्य रात में प्रवेश करे, तो पवित्र समय दिन के प्रकाश में होता है: मध्यरात्रि से पहले होने पर, अभी समाप्त हुए दिन का दूसरा भाग; मध्यरात्रि के बाद होने पर, आगे आने वाले दिन का पहला भाग",
+            "घर और वस्त्र दें, या अपनी सामर्थ्य के अनुसार दें",
+            "पितरों को बिना पिंडों के श्राद्ध अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "tula-sankranti",
+      "emoji": "🌞",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Tula Sankranti",
+          "hi": "तुला संक्रांति"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Sun enters Libra (Tula)",
+          "hi": "सूर्य तुला में प्रवेश करते हैं"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The day of bathing and giving when the Sun enters Libra (Tula).",
+          "hi": "जब सूर्य तुला में प्रवेश करते हैं तब स्नान और दान का दिन।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe during the holy time. For a daytime entry this is about six hours before and after the moment the Sun enters the sign",
+            "If the Sun enters at night, the holy time is in daylight: before midnight, the second half of the day just ended; after midnight, the first half of the day that follows",
+            "Give sesame and milk products, or give as you are able",
+            "Offer shraddha without pindas to the ancestors",
+            "Those who wish may fast one day or three before this Sankranti (not for a householder with sons)"
+          ],
+          "hi": [
+            "पवित्र समय के दौरान स्नान करें। दिन के समय प्रवेश होने पर यह सूर्य के राशि में प्रवेश करने के क्षण से लगभग छह घंटे पहले और बाद तक होता है",
+            "यदि सूर्य रात में प्रवेश करे, तो पवित्र समय दिन के प्रकाश में होता है: मध्यरात्रि से पहले होने पर, अभी समाप्त हुए दिन का दूसरा भाग; मध्यरात्रि के बाद होने पर, आगे आने वाले दिन का पहला भाग",
+            "तिल और दूध से बने पदार्थ दें, या अपनी सामर्थ्य के अनुसार दें",
+            "पितरों को बिना पिंडों के श्राद्ध अर्पित करें",
+            "जो चाहें वे इस संक्रांति से पहले एक दिन या तीन दिन का उपवास रख सकते हैं (पुत्रों वाले गृहस्थ के लिए नहीं)"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "vrishchika-sankranti",
+      "emoji": "🌞",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Vrishchika Sankranti",
+          "hi": "वृश्चिक संक्रांति"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Sun enters Scorpio (Vrishchika)",
+          "hi": "सूर्य वृश्चिक में प्रवेश करते हैं"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The day of bathing and giving when the Sun enters Scorpio (Vrishchika).",
+          "hi": "जब सूर्य वृश्चिक में प्रवेश करते हैं तब स्नान और दान का दिन।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe during the holy time. For a daytime entry this is about six and a half hours before the moment the Sun enters the sign",
+            "If the Sun enters at night, the holy time is in daylight: before midnight, the second half of the day just ended; after midnight, the first half of the day that follows",
+            "Give a lamp, or give as you are able",
+            "Offer shraddha without pindas to the ancestors"
+          ],
+          "hi": [
+            "पवित्र समय के दौरान स्नान करें। दिन के समय प्रवेश होने पर यह सूर्य के राशि में प्रवेश करने के क्षण से लगभग साढ़े छह घंटे पहले का समय होता है",
+            "यदि सूर्य रात में प्रवेश करे, तो पवित्र समय दिन के प्रकाश में होता है: मध्यरात्रि से पहले होने पर, अभी समाप्त हुए दिन का दूसरा भाग; मध्यरात्रि के बाद होने पर, आगे आने वाले दिन का पहला भाग",
+            "दीपक दें, या अपनी सामर्थ्य के अनुसार दें",
+            "पितरों को बिना पिंडों के श्राद्ध अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "dhanu-sankranti",
+      "emoji": "🌞",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Dhanu Sankranti",
+          "hi": "धनु संक्रांति"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Sun enters Sagittarius (Dhanu)",
+          "hi": "सूर्य धनु में प्रवेश करते हैं"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The day of bathing and giving when the Sun enters Sagittarius (Dhanu).",
+          "hi": "जब सूर्य धनु में प्रवेश करते हैं तब स्नान और दान का दिन।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe during the holy time. For a daytime entry this is about six and a half hours after the moment the Sun enters the sign",
+            "If the Sun enters at night, the holy time is in daylight: before midnight, the second half of the day just ended; after midnight, the first half of the day that follows",
+            "Give cloth and a vehicle, or give as you are able",
+            "Offer shraddha without pindas to the ancestors"
+          ],
+          "hi": [
+            "पवित्र समय के दौरान स्नान करें। दिन के समय प्रवेश होने पर यह सूर्य के राशि में प्रवेश करने के क्षण से लगभग साढ़े छह घंटे बाद का समय होता है",
+            "यदि सूर्य रात में प्रवेश करे, तो पवित्र समय दिन के प्रकाश में होता है: मध्यरात्रि से पहले होने पर, अभी समाप्त हुए दिन का दूसरा भाग; मध्यरात्रि के बाद होने पर, आगे आने वाले दिन का पहला भाग",
+            "वस्त्र और वाहन दें, या अपनी सामर्थ्य के अनुसार दें",
+            "पितरों को बिना पिंडों के श्राद्ध अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "kumbha-sankranti",
+      "emoji": "🌞",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Kumbha Sankranti",
+          "hi": "कुम्भ संक्रांति"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Sun enters Aquarius (Kumbha)",
+          "hi": "सूर्य कुम्भ में प्रवेश करते हैं"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The day of bathing and giving when the Sun enters Aquarius (Kumbha).",
+          "hi": "जब सूर्य कुम्भ में प्रवेश करते हैं तब स्नान और दान का दिन।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe during the holy time. For a daytime entry this is about six and a half hours before the moment the Sun enters the sign",
+            "If the Sun enters at night, the holy time is in daylight: before midnight, the second half of the day just ended; after midnight, the first half of the day that follows",
+            "Give a cow, water and grass, or give as you are able",
+            "Offer shraddha without pindas to the ancestors"
+          ],
+          "hi": [
+            "पवित्र समय के दौरान स्नान करें। दिन के समय प्रवेश होने पर यह सूर्य के राशि में प्रवेश करने के क्षण से लगभग साढ़े छह घंटे पहले का समय होता है",
+            "यदि सूर्य रात में प्रवेश करे, तो पवित्र समय दिन के प्रकाश में होता है: मध्यरात्रि से पहले होने पर, अभी समाप्त हुए दिन का दूसरा भाग; मध्यरात्रि के बाद होने पर, आगे आने वाले दिन का पहला भाग",
+            "गाय, जल और घास दें, या अपनी सामर्थ्य के अनुसार दें",
+            "पितरों को बिना पिंडों के श्राद्ध अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "meena-sankranti",
+      "emoji": "🌞",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Meena Sankranti",
+          "hi": "मीन संक्रांति"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Sun enters Pisces (Meena)",
+          "hi": "सूर्य मीन में प्रवेश करते हैं"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The day of bathing and giving when the Sun enters Pisces (Meena).",
+          "hi": "जब सूर्य मीन में प्रवेश करते हैं तब स्नान और दान का दिन।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Bathe during the holy time. For a daytime entry this is about six and a half hours after the moment the Sun enters the sign",
+            "If the Sun enters at night, the holy time is in daylight: before midnight, the second half of the day just ended; after midnight, the first half of the day that follows",
+            "Give land and garlands, or give as you are able",
+            "Offer shraddha without pindas to the ancestors"
+          ],
+          "hi": [
+            "पवित्र समय के दौरान स्नान करें। दिन के समय प्रवेश होने पर यह सूर्य के राशि में प्रवेश करने के क्षण से लगभग साढ़े छह घंटे बाद का समय होता है",
+            "यदि सूर्य रात में प्रवेश करे, तो पवित्र समय दिन के प्रकाश में होता है: मध्यरात्रि से पहले होने पर, अभी समाप्त हुए दिन का दूसरा भाग; मध्यरात्रि के बाद होने पर, आगे आने वाले दिन का पहला भाग",
+            "भूमि और मालाएँ दें, या अपनी सामर्थ्य के अनुसार दें",
+            "पितरों को बिना पिंडों के श्राद्ध अर्पित करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti timing",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419055859/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "Sankranti gifts",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The hours are converted from the book's ghatikas (24 minutes each). When the entry is very close to sunset or sunrise, the book moves the holy time to the daylight side. Some books give slightly different lengths.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80419060013/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      }
+    },
+    {
+      "definitionKey": "chandra-grahan",
+      "emoji": "🌑",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Chandra Grahan (lunar eclipse)",
+          "hi": "चंद्र ग्रहण"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Moon in shadow",
+          "hi": "छाया में चंद्रमा"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "A lunar eclipse seen from your place. A lunar eclipse on a Monday is called Chudamani and is said to carry great merit.",
+          "hi": "आपके स्थान से दिखाई देने वाला चंद्र ग्रहण। सोमवार को पड़ने वाला चंद्र ग्रहण चूड़ामणि कहलाता है और कहा जाता है कि यह महान पुण्य देता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Stop eating at least nine hours before it starts (children, the old and the sick: about four and a half hours, or by another count about two and a half)",
+            "If the Moon rises already eclipsed, do not eat during that whole day",
+            "If the Moon sets while still eclipsed, eat only after it has next risen clear and you have bathed",
+            "Bathe when the eclipse starts",
+            "Chant your guru's mantra and the Gayatri during it",
+            "In the middle: worship, offer homa and do shraddha for the ancestors (raw grain or gold will do)",
+            "Give gifts as it ends",
+            "Bathe again when it is over"
+          ],
+          "hi": [
+            "ग्रहण आरंभ होने से कम से कम नौ घंटे पहले भोजन करना बंद कर दें (बच्चे, वृद्ध और रोगी: लगभग साढ़े चार घंटे पहले, या एक अन्य गणना के अनुसार लगभग ढाई घंटे पहले)",
+            "यदि चंद्रमा पहले से ही ग्रहण लगा हुआ उदित हो, तो उस पूरे दिन भोजन न करें",
+            "यदि चंद्रमा ग्रहण लगे रहते ही अस्त हो जाए, तो उसके अगली बार स्पष्ट उदित होने और आपके स्नान करने के बाद ही भोजन करें",
+            "ग्रहण आरंभ होने पर स्नान करें",
+            "इसके दौरान अपने गुरु का मंत्र और गायत्री मंत्र जपें",
+            "मध्य में: पूजा करें, होम अर्पित करें और पितरों के लिए श्राद्ध करें (कच्चा अन्न या सोना पर्याप्त होगा)",
+            "जैसे ही यह समाप्त होने लगे, दान दें",
+            "यह समाप्त होने पर फिर से स्नान करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": [
+            "Put kusha grass into stored ghee, pickles and milk products",
+            "Shoonaya's own advice, not from the book: if you are pregnant or unwell, follow your doctor before keeping the fast"
+          ],
+          "hi": [
+            "रखे हुए घी, अचार और दूध से बने पदार्थों में कुश घास डाल दें",
+            "शून्या का अपना सुझाव, पुस्तक से नहीं: यदि आप गर्भवती हैं या अस्वस्थ हैं, तो उपवास रखने से पहले अपने चिकित्सक की सलाह मानें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not sleep, eat, have an oil massage or have sexual relations during the eclipse",
+            "Do not eat food or drink water that was cooked or stored before it (milk and food cooked in ghee or oil, buttermilk and sour gruel may be taken after)"
+          ],
+          "hi": [
+            "ग्रहण के दौरान न सोएँ, न खाएँ, न तेल की मालिश कराएँ और न ही सहवास करें",
+            "इससे पहले पकाया हुआ भोजन न खाएँ या पहले से रखा पानी न पिएँ (बाद में दूध और घी या तेल में पका भोजन, छाछ और कांजी लिए जा सकते हैं)"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Kusha grass"
+          ],
+          "hi": [
+            "कुश घास"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "surya-grahan",
+      "emoji": "🌑",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Surya Grahan (solar eclipse)",
+          "hi": "सूर्य ग्रहण"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The Sun in shadow",
+          "hi": "छाया में सूर्य"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "A solar eclipse seen from your place. A solar eclipse on a Sunday is called Chudamani and is said to carry great merit.",
+          "hi": "आपके स्थान से दिखाई देने वाला सूर्य ग्रहण। रविवार को पड़ने वाला सूर्य ग्रहण चूड़ामणि कहलाता है और कहा जाता है कि यह महान पुण्य देता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Stop eating at least twelve hours before it starts (children, the old and the sick: about four and a half hours, or by another count about two and a half)",
+            "If the Sun sets while still eclipsed, eat only after it has next risen clear and you have bathed",
+            "Bathe when the eclipse starts",
+            "Chant your guru's mantra and the Gayatri during it",
+            "In the middle: worship, offer homa and do shraddha for the ancestors (raw grain or gold will do)",
+            "Give gifts as it ends",
+            "Bathe again when it is over"
+          ],
+          "hi": [
+            "ग्रहण आरंभ होने से कम से कम बारह घंटे पहले भोजन करना बंद कर दें (बच्चे, वृद्ध और रोगी: लगभग साढ़े चार घंटे पहले, या एक अन्य गणना के अनुसार लगभग ढाई घंटे पहले)",
+            "यदि सूर्य ग्रहण लगे रहते ही अस्त हो जाए, तो उसके अगली बार स्पष्ट उदित होने और आपके स्नान करने के बाद ही भोजन करें",
+            "ग्रहण आरंभ होने पर स्नान करें",
+            "इसके दौरान अपने गुरु का मंत्र और गायत्री मंत्र जपें",
+            "मध्य में: पूजा करें, होम अर्पित करें और पितरों के लिए श्राद्ध करें (कच्चा अन्न या सोना पर्याप्त होगा)",
+            "जैसे ही यह समाप्त होने लगे, दान दें",
+            "यह समाप्त होने पर फिर से स्नान करें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": [
+            "Put kusha grass into stored ghee, pickles and milk products",
+            "Shoonaya's own advice, not from the book: if you are pregnant or unwell, follow your doctor before keeping the fast"
+          ],
+          "hi": [
+            "रखे हुए घी, अचार और दूध से बने पदार्थों में कुश घास डाल दें",
+            "शून्या का अपना सुझाव, पुस्तक से नहीं: यदि आप गर्भवती हैं या अस्वस्थ हैं, तो उपवास रखने से पहले अपने चिकित्सक की सलाह मानें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Do not sleep, eat, have an oil massage or have sexual relations during the eclipse",
+            "Do not eat food or drink water that was cooked or stored before it (milk and food cooked in ghee or oil, buttermilk and sour gruel may be taken after)"
+          ],
+          "hi": [
+            "ग्रहण के दौरान न सोएँ, न खाएँ, न तेल की मालिश कराएँ और न ही सहवास करें",
+            "इससे पहले पकाया हुआ भोजन न खाएँ या पहले से रखा पानी न पिएँ (बाद में दूध और घी या तेल में पका भोजन, छाछ और कांजी लिए जा सकते हैं)"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Kusha grass"
+          ],
+          "hi": [
+            "कुश घास"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "eclipses",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421062920/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "what to do during an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063159/view"
+          },
+          {
+            "sourceName": "Dharmasindhu",
+            "textName": "Dharmasindhu",
+            "pageOrSection": "the fast before an eclipse",
+            "tier": 2,
+            "scholarNotes": "Read in the TransLiteral online transcription of the Sanskrit text; not checked against a printed edition. The text is paraphrased, not quoted. Limits: The merit applies only where the eclipse can be seen with the eye; if only cloud hides it, the book still has the rites done. The line of advice for the pregnant or unwell is Shoonaya's own, not from the book. The book has more rules (bathing with clothes, mourning families) not listed here. The book counts the fast in watches of about three hours, before the watch in which the eclipse starts, so the true length is 9 to 12 hours for the Moon and 12 to 15 for the Sun.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "academic_citation",
+            "url": "https://www.transliteral.org/pages/z80421063509/view"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "unmilani-mahadvadashi",
+      "emoji": "🌙",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Unmilani Mahadvadashi (Vaishnava)",
+          "hi": "उन्मीलनी महाद्वादशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "When Ekadashi stretches over two sunrises and Dvadashi does not",
+          "hi": "जब एकादशी दो सूर्योदयों तक रहे और द्वादशी न रहे"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Ekadashi is still running at the next sunrise while Dvadashi does not stretch. The fast moves to the second day.",
+          "hi": "अगले सूर्योदय पर एकादशी अभी चल रही होती है जबकि द्वादशी आगे नहीं बढ़ती। उपवास दूसरे दिन चला जाता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Fast on this Dvadashi",
+            "Set a water pot, place on it a golden image of Govinda, and worship it by the name of that month",
+            "Offer arghya and keep vigil",
+            "Next day break the fast and give the image to your guru"
+          ],
+          "hi": [
+            "इस द्वादशी को उपवास रखें",
+            "जल कलश स्थापित करें, उस पर गोविंद की सोने की मूर्ति रखें, और उस महीने के नाम से उसकी पूजा करें",
+            "अर्घ्य अर्पित करें और जागरण करें",
+            "अगले दिन उपवास खोलें और अपने गुरु को मूर्ति दें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Water pot",
+            "Image for worship",
+            "Flowers, tulsi, sandal paste"
+          ],
+          "hi": [
+            "जल कलश",
+            "पूजा के लिए मूर्ति",
+            "फूल, तुलसी, चंदन का लेप"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "vanjuli-mahadvadashi",
+      "emoji": "🌙",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Vanjuli Mahadvadashi (Vaishnava)",
+          "hi": "वंजुली महाद्वादशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "When Dvadashi stretches over two sunrises",
+          "hi": "जब द्वादशी दो सूर्योदयों तक रहे"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Dvadashi is at two sunrises and Ekadashi is not. The fast is kept on the first of the two Dvadashi days.",
+          "hi": "द्वादशी दो सूर्योदयों पर होती है और एकादशी नहीं होती। दोनों द्वादशी के दिनों में से पहले दिन उपवास रखा जाता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Fast on this Dvadashi",
+            "Set a water pot, place on it a golden image of Narayana, and worship it",
+            "Offer arghya and keep vigil",
+            "Next day, while Dvadashi is still running, give the image to your guru and break the fast"
+          ],
+          "hi": [
+            "इस द्वादशी को उपवास रखें",
+            "जल कलश स्थापित करें, उस पर नारायण की सोने की मूर्ति रखें, और उसकी पूजा करें",
+            "अर्घ्य अर्पित करें और जागरण करें",
+            "अगले दिन, जब द्वादशी अभी चल रही हो, अपने गुरु को मूर्ति दें और उपवास खोलें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Water pot",
+            "Image for worship",
+            "Flowers, tulsi, sandal paste"
+          ],
+          "hi": [
+            "जल कलश",
+            "पूजा के लिए मूर्ति",
+            "फूल, तुलसी, चंदन का लेप"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "trisprisha-mahadvadashi",
+      "emoji": "🌙",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Trisprisha Mahadvadashi (Vaishnava)",
+          "hi": "त्रिस्पृशा महाद्वादशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Three tithis touch one day",
+          "hi": "एक दिन को तीन तिथियाँ स्पर्श करें"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "Ekadashi at first light, Dvadashi through the day and Trayodashi before the next dawn. It does not count if Dashami touches that Ekadashi.",
+          "hi": "प्रथम प्रकाश पर एकादशी, दिन भर द्वादशी और अगले भोर से पहले त्रयोदशी। यदि दशमी उस एकादशी को स्पर्श करे तो यह नहीं गिना जाता।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Fast on this Dvadashi",
+            "Set a water pot, place on it a golden image of Damodara, and worship it",
+            "Offer arghya and keep vigil",
+            "Next day break the fast and give the image to your guru"
+          ],
+          "hi": [
+            "इस द्वादशी को उपवास रखें",
+            "जल कलश स्थापित करें, उस पर दामोदर की सोने की मूर्ति रखें, और उसकी पूजा करें",
+            "अर्घ्य अर्पित करें और जागरण करें",
+            "अगले दिन उपवास खोलें और अपने गुरु को मूर्ति दें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Water pot",
+            "Image for worship",
+            "Flowers, tulsi, sandal paste"
+          ],
+          "hi": [
+            "जल कलश",
+            "पूजा के लिए मूर्ति",
+            "फूल, तुलसी, चंदन का लेप"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "pakshavardhini-mahadvadashi",
+      "emoji": "🌙",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Pakshavardhini Mahadvadashi (Vaishnava)",
+          "hi": "पक्षवर्धिनी महाद्वादशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "When the fortnight grows",
+          "hi": "जब पक्ष बढ़ता है"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "When Purnima or Amavasya is at two sunrises, the fast of that fortnight moves from Ekadashi to Dvadashi.",
+          "hi": "जब पूर्णिमा या अमावस्या दो सूर्योदयों पर हो, तो उस पक्ष का उपवास एकादशी से द्वादशी पर चला जाता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Fast on this Dvadashi",
+            "Set a water pot, place on it a golden image of Vishnu made in the name of that month, and worship it",
+            "Offer arghya and keep vigil",
+            "Next day break the fast and give the image to your guru"
+          ],
+          "hi": [
+            "इस द्वादशी को उपवास रखें",
+            "जल कलश स्थापित करें, उस पर उस महीने के नाम से बनी विष्णु की सोने की मूर्ति रखें, और उसकी पूजा करें",
+            "अर्घ्य अर्पित करें और जागरण करें",
+            "अगले दिन उपवास खोलें और अपने गुरु को मूर्ति दें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Water pot",
+            "Image for worship",
+            "Flowers, tulsi, sandal paste"
+          ],
+          "hi": [
+            "जल कलश",
+            "पूजा के लिए मूर्ति",
+            "फूल, तुलसी, चंदन का लेप"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "jaya-mahadvadashi",
+      "emoji": "🌙",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Jaya Mahadvadashi (Vaishnava)",
+          "hi": "जया महाद्वादशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Dvadashi with the Punarvasu star",
+          "hi": "पुनर्वसु नक्षत्र के साथ द्वादशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "A bright Dvadashi with the Punarvasu star.",
+          "hi": "पुनर्वसु नक्षत्र के साथ शुक्ल द्वादशी।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Fast on this Dvadashi",
+            "Set a water pot, place on it a golden image of Govinda, and worship it",
+            "Offer arghya and keep vigil",
+            "Next day break the fast and give the image to your guru"
+          ],
+          "hi": [
+            "इस द्वादशी को उपवास रखें",
+            "जल कलश स्थापित करें, उस पर गोविंद की सोने की मूर्ति रखें, और उसकी पूजा करें",
+            "अर्घ्य अर्पित करें और जागरण करें",
+            "अगले दिन उपवास खोलें और अपने गुरु को मूर्ति दें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Water pot",
+            "Image for worship",
+            "Flowers, tulsi, sandal paste"
+          ],
+          "hi": [
+            "जल कलश",
+            "पूजा के लिए मूर्ति",
+            "फूल, तुलसी, चंदन का लेप"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "vijaya-mahadvadashi",
+      "emoji": "🌙",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Vijaya Mahadvadashi (Vaishnava)",
+          "hi": "विजया महाद्वादशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: If it falls on a Wednesday in Bhadrapada its merit is said to be the highest. A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Dvadashi with the Shravana star",
+          "hi": "श्रवण नक्षत्र के साथ द्वादशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: If it falls on a Wednesday in Bhadrapada its merit is said to be the highest. A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "A bright Dvadashi with the Shravana star. With Wednesday in Bhadrapada it is held especially great.",
+          "hi": "श्रवण नक्षत्र के साथ शुक्ल द्वादशी। भाद्रपद में बुधवार के साथ इसे विशेष रूप से महान माना जाता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: If it falls on a Wednesday in Bhadrapada its merit is said to be the highest. A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Fast on this Dvadashi",
+            "Set a water pot, place on it a golden image of Vishnu holding the Sharnga bow, and worship it",
+            "Offer arghya and keep vigil",
+            "Next day break the fast and give the image to your guru"
+          ],
+          "hi": [
+            "इस द्वादशी को उपवास रखें",
+            "जल कलश स्थापित करें, उस पर शार्ङ्ग धनुष धारण किए हुए विष्णु की सोने की मूर्ति रखें, और उसकी पूजा करें",
+            "अर्घ्य अर्पित करें और जागरण करें",
+            "अगले दिन उपवास खोलें और अपने गुरु को मूर्ति दें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: If it falls on a Wednesday in Bhadrapada its merit is said to be the highest. A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Water pot",
+            "Image for worship",
+            "Flowers, tulsi, sandal paste"
+          ],
+          "hi": [
+            "जल कलश",
+            "पूजा के लिए मूर्ति",
+            "फूल, तुलसी, चंदन का लेप"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: If it falls on a Wednesday in Bhadrapada its merit is said to be the highest. A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "jayanti-mahadvadashi",
+      "emoji": "🌙",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Jayanti Mahadvadashi (Vaishnava)",
+          "hi": "जयंती महाद्वादशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Dvadashi with the Rohini star",
+          "hi": "रोहिणी नक्षत्र के साथ द्वादशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "A bright Dvadashi with the Rohini star.",
+          "hi": "रोहिणी नक्षत्र के साथ शुक्ल द्वादशी।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Fast on this Dvadashi",
+            "Bathe at midday, with black sesame and amla",
+            "Set a water pot, place on it a golden image of the infant Krishna with Devaki, and worship it",
+            "Offer arghya and keep vigil",
+            "Next day break the fast and give the image to your guru"
+          ],
+          "hi": [
+            "इस द्वादशी को उपवास रखें",
+            "दोपहर में काले तिल और आंवले के साथ स्नान करें",
+            "जल कलश स्थापित करें, उस पर देवकी के साथ बाल कृष्ण की सोने की मूर्ति रखें, और उसकी पूजा करें",
+            "अर्घ्य अर्पित करें और जागरण करें",
+            "अगले दिन उपवास खोलें और अपने गुरु को मूर्ति दें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Water pot",
+            "Image for worship",
+            "Flowers, tulsi, sandal paste"
+          ],
+          "hi": [
+            "जल कलश",
+            "पूजा के लिए मूर्ति",
+            "फूल, तुलसी, चंदन का लेप"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "papanashini-mahadvadashi",
+      "emoji": "🌙",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Papanashini Mahadvadashi (Vaishnava)",
+          "hi": "पापनाशिनी महाद्वादशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "Dvadashi with the Pushya star",
+          "hi": "पुष्य नक्षत्र के साथ द्वादशी"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "A bright Dvadashi with the Pushya star, said to clear wrongs of body, speech and mind. It is held greater still in Phalguna.",
+          "hi": "पुष्य नक्षत्र के साथ शुक्ल द्वादशी, जिसे शरीर, वाणी और मन के अनुचित कर्मों को दूर करने वाला कहा जाता है। फाल्गुन में इसे और भी महान माना जाता है।"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Fast on this Dvadashi",
+            "Set a water pot at the foot of an amla tree, place on it a golden image of Parashurama, and worship it",
+            "Offer arghya and keep vigil",
+            "Next day break the fast and give the image to your guru"
+          ],
+          "hi": [
+            "इस द्वादशी को उपवास रखें",
+            "आंवले के वृक्ष के नीचे जल कलश स्थापित करें, उस पर परशुराम की सोने की मूर्ति रखें, और उसकी पूजा करें",
+            "अर्घ्य अर्पित करें और जागरण करें",
+            "अगले दिन उपवास खोलें और अपने गुरु को मूर्ति दें"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Water pot",
+            "Image for worship",
+            "Flowers, tulsi, sandal paste"
+          ],
+          "hi": [
+            "जल कलश",
+            "पूजा के लिए मूर्ति",
+            "फूल, तुलसी, चंदन का लेप"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Hari Bhakti Vilasa",
+            "textName": "Hari Bhakti Vilasa",
+            "pageOrSection": "Vilasa 13, verses 265-283 and the rite that follows (about pages 859-890)",
+            "tier": 2,
+            "scholarNotes": "Read as a machine-read scan of a printed edition with Hindi commentary (archive.org), not checked against the print. The rights status of that edition has not been checked. The text is paraphrased, not quoted. Limits: A fast of Vaishnavas; the book calls all eight a standing duty. The Narada Purana (1.121.91-112) also names eight such fasts, with some other names, stars and forms of Vishnu.",
+            "copyrightStatus": "unverified",
+            "usagePermitted": "academic_citation",
+            "url": "https://archive.org/details/hbv_vol2"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-21.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "reviewed_translation"
         }
       }
     }
