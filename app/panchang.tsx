@@ -22,6 +22,7 @@ import { useFallbackBackHandler } from '@/components/ui/BackButton';
 import { RitualWindowNote } from '@/components/calendar/RitualWindowNote';
 import { PakshaBanner } from '@/components/panchang/PakshaBanner';
 import { WhyTodayModal, type WhyTodayObservance } from '@/components/calendar/WhyTodayModal';
+import { DayGuidance } from '@/components/panchang/DayGuidance';
 import { CalendarDatePicker } from '@/components/ui/CalendarDatePicker';
 import { formatLocalDateOnly, parseDateOnly } from '@/lib/dateOnly';
 import { notificationDate } from '@/lib/notificationDestination';
@@ -707,7 +708,7 @@ export default function PanchangScreen() {
               {PHASE_LABELS[skyPhase]}{profileState.city ? ` · 📍 ${profileState.city}` : ''}
             </Text>
           </View>
-          <Pressable accessibilityLabel="Share today's Panchang" onPress={share} hitSlop={8} style={iconBtnStyle}>
+          <Pressable accessibilityLabel="Share this Panchang" onPress={share} hitSlop={8} style={iconBtnStyle}>
             <Feather name="share-2" size={16} color={CREAM} />
           </Pressable>
         </View>
@@ -859,15 +860,7 @@ export default function PanchangScreen() {
           </PressableSurface>
         </GlassCard>
 
-        {/* Guidance footer */}
-        <View style={{ borderRadius: 14, paddingHorizontal: 16, paddingVertical: 12, backgroundColor: FEATURE_COLORS.panchang.guidanceSurface, borderWidth: 1, borderColor: FEATURE_COLORS.panchang.guidanceBorder }}>
-          <Text style={{ fontFamily: FONTS.sans, fontSize: 12, lineHeight: 18, color: FEATURE_COLORS.panchang.guidanceText }}>
-            <Text style={{ fontFamily: FONTS.sansSemiBold, color: FEATURE_COLORS.panchang.guidanceHeading }}>Today&apos;s guidance: </Text>
-            {panchang.paksha === 'Shukla'
-              ? 'Shukla Paksha — auspicious for new beginnings, prayers, and blessings. Act and grow.'
-              : 'Krishna Paksha — quiet reflection. Focus on purification, ancestral gratitude, and inward practices.'}
-          </Text>
-        </View>
+        <DayGuidance isToday={isRealToday(selectedDate)} paksha={panchang.paksha} />
 
         {/* Your Rashiphala */}
         <GlassCard style={{ padding: 0, overflow: 'hidden', gap: 0 }}>
