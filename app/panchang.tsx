@@ -17,10 +17,11 @@ import Feather from '@expo/vector-icons/Feather';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 
+import { LunarDay } from '@/components/panchang/LunarDay';
+import { GlassCard, PanchangRow } from '@/components/panchang/PanchangRow';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { useFallbackBackHandler } from '@/components/ui/BackButton';
 import { RitualWindowNote } from '@/components/calendar/RitualWindowNote';
-import { PakshaBanner } from '@/components/panchang/PakshaBanner';
 import { WhyTodayModal, type WhyTodayObservance } from '@/components/calendar/WhyTodayModal';
 import { DayGuidance } from '@/components/panchang/DayGuidance';
 import { CalendarDatePicker } from '@/components/ui/CalendarDatePicker';
@@ -50,7 +51,6 @@ import {
 } from '@/lib/progressiveProfiling';
 import { trackProgressivePromptEvent } from '@/lib/progressiveProfilingAnalytics';
 import { shouldBlockPanchangScreen } from '@/lib/panchang-screen-policy';
-import { PANCHANG_INFO_TEXT as INFO_TEXT } from '@/lib/panchangInfoText';
 
 // ── Panchang — rebuilt to match PWA's src/app/(main)/panchang/today/
 // PanchangDetail.tsx living-sky design (sky-phase gradient, glow orb,
@@ -267,86 +267,6 @@ function Stars({ count = 20 }: { count?: number }) {
   );
 }
 
-function GlassCard({ children, style }: { children: React.ReactNode; style?: object }) {
-  return (
-    <View
-      style={[
-        {
-          borderRadius: 20,
-          borderWidth: 1,
-          borderColor: OVERLAYS.white[0.1],
-          backgroundColor: FEATURE_COLORS.panchang.summarySurface,
-          padding: 16,
-          gap: 10,
-        },
-        style,
-      ]}
-    >
-      {children}
-    </View>
-  );
-}
-
-function PanchangRow({
-  emoji, label, value, upto, warn, infoKey, isOpen, onToggleInfo,
-}: {
-  emoji: string; label: string; value: string; upto?: string; warn?: boolean;
-  infoKey?: string; isOpen?: boolean; onToggleInfo?: () => void;
-}) {
-  return (
-    <View>
-      <Pressable
-        onPress={onToggleInfo}
-        disabled={!infoKey}
-        style={{
-          flexDirection: 'row',
-          alignItems: 'center',
-          gap: 12,
-          paddingVertical: 12,
-          paddingHorizontal: 14,
-          borderRadius: 14,
-          backgroundColor: warn ? FEATURE_COLORS.panchang.cautionSurface : OVERLAYS.white[0.06],
-          borderWidth: 1,
-          borderColor: warn ? FEATURE_COLORS.panchang.cautionBorder : OVERLAYS.white[0.08],
-        }}
-      >
-        <Text style={{ fontSize: 17, width: 22, textAlign: 'center' }}>{emoji}</Text>
-        <View style={{ flex: 1, minWidth: 0 }}>
-          <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 10, letterSpacing: 1, textTransform: 'uppercase', color: OVERLAYS.white[0.4] }}>
-            {label}
-          </Text>
-          <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8, flexWrap: 'wrap', marginTop: 2 }}>
-            <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 14, color: warn ? FEATURE_COLORS.panchang.cautionText : CREAM }}>
-              {value}
-            </Text>
-            {upto ? <Text style={{ fontFamily: FONTS.sans, fontSize: 10, color: OVERLAYS.white[0.4] }}>upto {upto}</Text> : null}
-          </View>
-        </View>
-        {infoKey ? (
-          <View
-            style={{
-              width: 20, height: 20, borderRadius: 10, alignItems: 'center', justifyContent: 'center',
-              backgroundColor: OVERLAYS.white[0.1], borderWidth: 1, borderColor: OVERLAYS.white[0.2],
-            }}
-          >
-            <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 10, color: OVERLAYS.white[0.55] }}>i</Text>
-          </View>
-        ) : null}
-      </Pressable>
-      {infoKey && isOpen ? (
-        <View
-          style={{
-            marginTop: 6, paddingHorizontal: 14, paddingVertical: 10, borderRadius: 12,
-            backgroundColor: FEATURE_COLORS.panchang.periodSurface, borderWidth: 1, borderColor: OVERLAYS.white[0.12],
-          }}
-        >
-          <Text style={{ fontFamily: FONTS.sans, fontSize: 11, lineHeight: 16, color: OVERLAYS.white[0.75] }}>{INFO_TEXT[infoKey]}</Text>
-        </View>
-      ) : null}
-    </View>
-  );
-}
-
 const iconBtnStyle = {
   width: 40, height: 40, borderRadius: 20, alignItems: 'center' as const, justifyContent: 'center' as const,
   backgroundColor: OVERLAYS.white[0.1], borderWidth: 1, borderColor: OVERLAYS.white[0.15],
@@ -382,6 +302,7 @@ export default function PanchangScreen() {
   const [rashiPromptDismissed, setRashiPromptDismissed] = useState(false);
   const [savingRashi, setSavingRashi] = useState(false);
   const [openInfo, setOpenInfo] = useState<string | null>(null);
+  const [detailsOpen, setDetailsOpen] = useState(false);
   const [displayTz, setDisplayTz] = useState<'local' | 'ist'>('local');
   const [showCalendarModal, setShowCalendarModal] = useState(false);
 
@@ -704,8 +625,8 @@ export default function PanchangScreen() {
                 <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 10, color: COLORS.onMediaWhite }}>{tradMeta.badge}</Text>
               </View>
             </View>
-            <Text style={{ fontFamily: FONTS.sans, fontSize: 12, color: OVERLAYS.white[0.5], marginTop: 2 }}>
-              {PHASE_LABELS[skyPhase]}{profileState.city ? ` · 📍 ${profileState.city}` : ''}
+            <Text style={{ fontFamily: FONTS.sans, fontSize: 13, lineHeight: 19, color: CREAM, marginTop: 2 }}>
+              {profileState.city || PHASE_LABELS[skyPhase]} · {effectiveTimezone}
             </Text>
           </View>
           <Pressable accessibilityLabel="Share this Panchang" onPress={share} hitSlop={8} style={iconBtnStyle}>
@@ -784,7 +705,7 @@ export default function PanchangScreen() {
           </ScrollView>
         </View>
 
-        <PakshaBanner date={selectedDate} tradition={profileState.tradition} panchang={panchang} accent={tradMeta.accent} />
+        <LunarDay day={panchang} date={selectedDate} tradition={profileState.tradition} />
 
         {isRealToday(selectedDate) ? (
           viewedToday ? (
@@ -834,14 +755,21 @@ export default function PanchangScreen() {
           )
         ) : null}
 
-        {/* Tithi / Nakshatra / Yoga / Karana / Vara */}
         <GlassCard>
+          <Pressable accessibilityRole="button" accessibilityState={{ expanded: detailsOpen }}
+            onPress={() => setDetailsOpen(value => !value)}
+            style={{ minHeight: 48, flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+            <Text style={{ flex: 1, color: CREAM, fontFamily: FONTS.serifBold, fontSize: 21, lineHeight: 28 }}>Panchang details</Text>
+            <Feather name={detailsOpen ? 'chevron-up' : 'chevron-down'} size={20} color={GOLD} />
+          </Pressable>
+          {detailsOpen ? <>
           <PanchangRow emoji="⏳" label="Tithi (Lunar Day)" value={panchang.tithi} upto={panchang.tithiUpto} infoKey="Tithi" isOpen={openInfo === 'Tithi'} onToggleInfo={() => setOpenInfo((k) => (k === 'Tithi' ? null : 'Tithi'))} />
           <PanchangRow emoji="🌙" label="Paksha (Moon Phase)" value={`${panchang.paksha} Paksha`} />
           <PanchangRow emoji="⭐" label="Nakshatra (Star Mansion)" value={panchang.nakshatra} upto={panchang.nakshatraUpto} infoKey="Nakshatra" isOpen={openInfo === 'Nakshatra'} onToggleInfo={() => setOpenInfo((k) => (k === 'Nakshatra' ? null : 'Nakshatra'))} />
           <PanchangRow emoji="🕉️" label="Yoga (Alignment)" value={panchang.yoga} upto={panchang.yogaUpto} infoKey="Yoga" isOpen={openInfo === 'Yoga'} onToggleInfo={() => setOpenInfo((k) => (k === 'Yoga' ? null : 'Yoga'))} />
           <PanchangRow emoji="⚙️" label="Karana (Half-Tithi)" value={panchang.karana} upto={panchang.karanaUpto} infoKey="Karana" isOpen={openInfo === 'Karana'} onToggleInfo={() => setOpenInfo((k) => (k === 'Karana' ? null : 'Karana'))} />
           <PanchangRow emoji="📅" label="Vara (Weekday)" value={panchang.vara} infoKey="Vara" isOpen={openInfo === 'Vara'} onToggleInfo={() => setOpenInfo((k) => (k === 'Vara' ? null : 'Vara'))} />
+          </> : null}
         </GlassCard>
 
         {/* Daily timings */}

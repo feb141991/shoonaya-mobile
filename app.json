@@ -8,7 +8,8 @@
     "userInterfaceStyle": "automatic",
     "scheme": "shoonaya",
     "ios": {
-      "supportsTablet": false,
+      "supportsTablet": true,
+      "requireFullScreen": true,
       "bundleIdentifier": "com.shoonaya.app",
       "associatedDomains": [
         "applinks:www.shoonaya.com",

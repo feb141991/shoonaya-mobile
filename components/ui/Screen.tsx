@@ -11,7 +11,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSchemeOrReaderAppearance } from '@/lib/readerAppearanceContext';
 import Feather from '@expo/vector-icons/Feather';
 
-import { SPACING, FONTS } from '@/lib/constants';
+import { SPACING, FONTS, LAYOUT, MIN_TOUCH_TARGET } from '@/lib/constants';
 
 type ScreenProps = PropsWithChildren<ViewProps> & {
   header?: {
@@ -84,6 +84,9 @@ export function Screen({ children, style, header, entrance = 'fade-up', fullscre
       {header && (
         <View
           style={{
+            width: '100%',
+            maxWidth: fullscreen ? undefined : LAYOUT.contentMaxWidth,
+            alignSelf: 'center',
             paddingTop: 12,
             paddingBottom: 16,
             paddingHorizontal: 20,
@@ -98,10 +101,12 @@ export function Screen({ children, style, header, entrance = 'fade-up', fullscre
           <View style={{ flexDirection: 'row', alignItems: 'center', flex: 1 }}>
             {header.onBack && (
               <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="Go back"
                 onPress={header.onBack}
                 style={{
-                  width: 40,
-                  height: 40,
+                  width: MIN_TOUCH_TARGET,
+                  height: MIN_TOUCH_TARGET,
                   borderRadius: 20,
                   backgroundColor: theme.brandSoft,
                   alignItems: 'center',
@@ -112,7 +117,7 @@ export function Screen({ children, style, header, entrance = 'fade-up', fullscre
                 <Feather name="chevron-left" size={20} color={theme.text} />
               </Pressable>
             )}
-            <Text style={{ fontFamily: FONTS.serifBold, fontSize: header.onBack ? 20 : 30, color: theme.text }} numberOfLines={1}>
+            <Text style={{ fontFamily: FONTS.serifBold, fontSize: header.onBack ? 20 : 30, lineHeight: header.onBack ? 26 : 36, flex: 1, color: theme.text }} numberOfLines={1}>
               {header.title}
             </Text>
           </View>
@@ -132,6 +137,7 @@ export function Screen({ children, style, header, entrance = 'fade-up', fullscre
             transform: [{ translateY: contentTranslate }],
           },
           style,
+          !fullscreen && { width: '100%', maxWidth: LAYOUT.contentMaxWidth, alignSelf: 'center' },
         ]}
         {...props}
       >

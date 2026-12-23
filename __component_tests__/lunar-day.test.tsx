@@ -2,7 +2,7 @@ import { describe, expect, it } from '@jest/globals';
 import { render, screen } from '@testing-library/react-native';
 import { calculatePanchang } from '@sangam/panchang-engine';
 
-import { PakshaBanner } from '@/components/panchang/PakshaBanner';
+import { LunarDay } from '@/components/panchang/LunarDay';
 import { lunarMonthLabel } from '@/lib/lunarMonthLabel';
 
 // Origin 2026-12-21: the Panchang screen said "Shukla Paksha · Kartika" and "2083 Saumya" on a Margashirsha day.
@@ -29,18 +29,19 @@ describe('lunarMonthLabel', () => {
   });
 });
 
-describe('Panchang screen banner', () => {
+describe('Panchang screen lunar day view', () => {
   it('names the lunar month and the era, not the solar month or a year name', async () => {
     const { date, panchang } = delhi('2026-12-21T06:30:00Z');
-    await render(<PakshaBanner date={date} tradition="hindu" panchang={panchang} accent="#B8541B" />);
+    await render(<LunarDay date={date} tradition="hindu" day={panchang} />);
     expect(screen.getByText('Shukla Paksha · Margashirsha')).toBeTruthy();
     expect(screen.getByText('Somavara · Vikram Samvat 2083')).toBeTruthy();
+    expect(screen.getByText(`Lunar day ${panchang.tithiIndex} of the waxing Moon`)).toBeTruthy();
     expect(screen.queryByText(/Kartika|Saumya/)).toBeNull();
   });
 
   it('shows a Sikh profile no month', async () => {
     const { date, panchang } = delhi('2026-12-21T06:30:00Z');
-    await render(<PakshaBanner date={date} tradition="sikh" panchang={panchang} accent="#B8541B" />);
+    await render(<LunarDay date={date} tradition="sikh" day={panchang} />);
     expect(screen.getByText('Shukla Paksha')).toBeTruthy();
     expect(screen.queryByText(/Margashirsha|Kartika/)).toBeNull();
   });

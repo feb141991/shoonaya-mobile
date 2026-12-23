@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import {
   AccessibilityInfo,
   Animated,
-  Dimensions,
+  useWindowDimensions,
   Image,
   StyleSheet,
   Text,
@@ -24,8 +24,6 @@ interface ContextualStartupSceneProps {
   onArtworkReady?: () => void;
 }
 
-const { width: SCREEN_WIDTH, height: SCREEN_HEIGHT } = Dimensions.get('window');
-
 /**
  * Tonal sacred-time overlay washes.
  * Enhances contrast, depth, and sacred mood without requiring heavy bitmap duplicates.
@@ -46,6 +44,7 @@ export const ContextualStartupScene: React.FC<ContextualStartupSceneProps> = ({
   onArtworkReady,
 }) => {
   const insets = useSafeAreaInsets();
+  const { width: SCREEN_WIDTH, height: SCREEN_HEIGHT } = useWindowDimensions();
   const [reduceMotion, setReduceMotion] = useState(false);
 
   const sacredPeriod = resolveSacredTimePeriod(timezone, now);

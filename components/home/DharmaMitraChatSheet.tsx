@@ -16,6 +16,7 @@ import {
   TextInput,
   View,
   useColorScheme,
+  useWindowDimensions,
 } from 'react-native';
 import Feather from '@expo/vector-icons/Feather';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -25,11 +26,12 @@ import * as Haptics from 'expo-haptics';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { PressableSurface } from '@/components/ui/PressableSurface';
+import { ChatLanguageToggle } from '@/components/home/ChatLanguageToggle';
 import { ScrollUnrollPanel } from '@/components/home/ScrollUnrollPanel';
 import { useAiChat, DAILY_AI_MESSAGE_LIMIT, type ChatMessage } from '@/hooks/useAiChat';
 import { reportAiChatResponse, type AiReportReason } from '@/lib/ai-safety';
 import { parseAiMessageCitations } from '@/lib/ai-citations';
-import { OVERLAYS, COLORS, FONTS, SHADOWS, themeColor } from '@/lib/constants';
+import { OVERLAYS, COLORS, FONTS, SHADOWS, MIN_TOUCH_TARGET, themeColor } from '@/lib/constants';
 import { getTraditionGreeting, getTraditionPrompts, getTraditionSymbol } from '@/lib/dharma-mitra-content';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 import { getKeyboardOverlap, getVisibleKeyboardHeight } from '@/lib/panelKeyboard';
@@ -384,6 +386,8 @@ type DharmaMitraChatSheetProps = {
 export function DharmaMitraChatSheet({ visible, origin, onClose, tradition }: DharmaMitraChatSheetProps) {
   const isDark = useColorScheme() === 'dark';
   const theme = themeColor(isDark);
+  const { fontScale, width } = useWindowDimensions();
+  const stackPrompts = fontScale >= 1.2 || width < 360;
   const flatListRef = useRef<FlatList<ChatMessage>>(null);
   const isNearBottomRef = useRef(true);
   const [showScrollBottom, setShowScrollBottom] = useState(false);
@@ -616,7 +620,7 @@ export function DharmaMitraChatSheet({ visible, origin, onClose, tradition }: Dh
           >
             <View style={{ flex: 1 }}>
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
-                <Text style={{ color: theme.text, fontFamily: FONTS.serifBold, fontSize: 24 }}>
+                <Text style={{ color: theme.text, fontFamily: FONTS.serifBold, fontSize: 24, lineHeight: 30, flex: 1 }}>
                   Dharma Mitra
                 </Text>
                 <View
@@ -641,8 +645,8 @@ export function DharmaMitraChatSheet({ visible, origin, onClose, tradition }: Dh
                   accessibilityRole="button"
                   hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
                   style={{
-                    width: 34,
-                    height: 34,
+                    width: MIN_TOUCH_TARGET,
+                    height: MIN_TOUCH_TARGET,
                     borderRadius: 17,
                     backgroundColor: theme.cardSoft,
                     borderWidth: 1,
@@ -661,8 +665,8 @@ export function DharmaMitraChatSheet({ visible, origin, onClose, tradition }: Dh
                 haptic="selection"
                 onPress={onClose}
                 style={{
-                  width: 36,
-                  height: 36,
+                  width: MIN_TOUCH_TARGET,
+                  height: MIN_TOUCH_TARGET,
                   borderRadius: 18,
                   backgroundColor: theme.glass,
                   borderWidth: 1,
@@ -690,48 +694,10 @@ export function DharmaMitraChatSheet({ visible, origin, onClose, tradition }: Dh
               borderBottomColor: theme.borderSoft,
             }}
           >
-            <Text style={{ color: theme.dim, fontFamily: FONTS.sans, fontSize: 12, flex: 1 }}>
+            <Text style={{ color: theme.dim, fontFamily: FONTS.sans, fontSize: 12, lineHeight: 18, flex: 1 }}>
               {usageLabel ?? `${DAILY_AI_MESSAGE_LIMIT} messages/day`}
             </Text>
-            <View
-              style={{
-                flexDirection: 'row',
-                backgroundColor: theme.cardSoft,
-                borderRadius: 999,
-                padding: 2,
-                borderWidth: 1,
-                borderColor: theme.borderSoft,
-              }}
-            >
-              {(['en', 'hi', 'pa'] as const).map((option) => {
-                const active = activeLanguage === option;
-                return (
-                  <Pressable
-                    key={option}
-                    onPress={() => {
-                      setLanguage(option);
-                      void Haptics.selectionAsync().catch(() => {});
-                    }}
-                    style={{
-                      borderRadius: 999,
-                      paddingHorizontal: 8,
-                      paddingVertical: 3,
-                      backgroundColor: active ? theme.brand : 'transparent',
-                    }}
-                  >
-                    <Text
-                      style={{
-                        fontFamily: FONTS.sansSemiBold,
-                        fontSize: 10,
-                        color: active ? COLORS.ink : theme.dim,
-                      }}
-                    >
-                      {option.toUpperCase()}
-                    </Text>
-                  </Pressable>
-                );
-              })}
-            </View>
+            <ChatLanguageToggle theme={theme} active={activeLanguage} onSelect={setLanguage} />
           </View>
 
           {/* Messages or Prompts */}
@@ -756,7 +722,7 @@ export function DharmaMitraChatSheet({ visible, origin, onClose, tradition }: Dh
                     key={prompt}
                     haptic="selection"
                     onPress={() => handleSend(prompt)}
-                    style={{ width: '48%', minHeight: 78 }}
+                    style={{ width: stackPrompts ? '100%' : '48%', minHeight: 78 }}
                   >
                     <LinearGradient
                       colors={[theme.card, isDark ? COLORS.homeRaisedDark : COLORS.homeRaisedLight]}
@@ -774,7 +740,6 @@ export function DharmaMitraChatSheet({ visible, origin, onClose, tradition }: Dh
                       }}
                     >
                       <Text
-                        numberOfLines={3}
                         style={{ color: theme.text, fontFamily: FONTS.sansMedium, fontSize: 13, lineHeight: 18 }}
                       >
                         {prompt}
@@ -810,12 +775,14 @@ export function DharmaMitraChatSheet({ visible, origin, onClose, tradition }: Dh
               {showScrollBottom && (
                 <Pressable
                   onPress={scrollToBottom}
+                  accessibilityRole="button"
+                  accessibilityLabel="Scroll to latest message"
                   style={{
                     position: 'absolute',
                     bottom: 8,
                     right: 8,
-                    width: 32,
-                    height: 32,
+                    width: MIN_TOUCH_TARGET,
+                    height: MIN_TOUCH_TARGET,
                     borderRadius: 16,
                     backgroundColor: theme.card,
                     borderWidth: 1,
@@ -867,10 +834,12 @@ export function DharmaMitraChatSheet({ visible, origin, onClose, tradition }: Dh
             />
             <Pressable
               onPress={() => handleSend()}
+              accessibilityRole="button"
+              accessibilityLabel="Send message"
               disabled={streaming || !input.trim()}
               style={({ pressed }) => ({
-                width: 36,
-                height: 36,
+                width: MIN_TOUCH_TARGET,
+                height: MIN_TOUCH_TARGET,
                 borderRadius: 18,
                 backgroundColor: input.trim() ? theme.brand : theme.cardSoft,
                 borderWidth: input.trim() ? 0 : 1,

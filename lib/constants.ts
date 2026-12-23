@@ -551,3 +551,6 @@ export const STORE_LINKS = {
   android: 'https://play.google.com/store/apps/details?id=com.shoonaya.app',
   androidMarket: 'market://details?id=com.shoonaya.app',
 } as const;
+
+// Two existing 380-point picker columns: keep forms and prose readable on iPad.
+export const LAYOUT = { contentMaxWidth: 760 } as const;

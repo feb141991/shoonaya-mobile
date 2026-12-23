@@ -1,3 +1,4 @@
+import { LAYOUT } from '@/lib/constants';
 import { NAV_BAR_CLEARANCE } from '@/lib/nav-bar';
 
 /** Gap ScrollUnrollPanel keeps from the screen edges. */
@@ -34,4 +35,10 @@ export function getVisibleKeyboardHeight(
 ): number {
   if (!frame) return 0;
   return frame.screenY >= windowHeight ? 0 : Math.max(0, frame.height);
+}
+
+/** Centre the sheet on wide windows; narrow Split View keeps the phone margins. */
+export function getPanelHorizontalLayout(windowWidth: number): { width: number; left: number } {
+  const width = Math.max(0, Math.min(windowWidth - PANEL_MARGIN * 2, LAYOUT.contentMaxWidth));
+  return { width, left: (windowWidth - width) / 2 };
 }

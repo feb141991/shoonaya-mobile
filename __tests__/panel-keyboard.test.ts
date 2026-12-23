@@ -6,6 +6,7 @@ import {
   PANEL_MARGIN,
   getKeyboardOverlap,
   getPanelBottomOffset,
+  getPanelHorizontalLayout,
   getVisibleKeyboardHeight,
 } from '../lib/panelKeyboard';
 
@@ -68,5 +69,19 @@ describe('visible keyboard height from an iOS frame', () => {
 
   it('treats a missing frame as hidden', () => {
     assert.equal(getVisibleKeyboardHeight(windowHeight, undefined), 0);
+  });
+});
+
+describe('tablet panel width', () => {
+  it('preserves phone and narrow Split View margins', () => {
+    assert.deepEqual(getPanelHorizontalLayout(390), { width: 358, left: 16 });
+    assert.deepEqual(getPanelHorizontalLayout(320), { width: 288, left: 16 });
+  });
+  it('centres a readable sheet in iPad portrait and landscape windows', () => {
+    assert.deepEqual(getPanelHorizontalLayout(820), { width: 760, left: 30 });
+    assert.deepEqual(getPanelHorizontalLayout(1180), { width: 760, left: 210 });
+  });
+  it('never gives the content a negative width in a degenerate window', () => {
+    assert.deepEqual(getPanelHorizontalLayout(20), { width: 0, left: 10 });
   });
 });

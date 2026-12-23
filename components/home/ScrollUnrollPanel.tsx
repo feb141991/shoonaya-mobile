@@ -4,7 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { OVERLAYS, COLORS, SHADOWS, themeColor } from '@/lib/constants';
-import { PANEL_MARGIN, getPanelBottomOffset } from '@/lib/panelKeyboard';
+import { PANEL_MARGIN, getPanelBottomOffset, getPanelHorizontalLayout } from '@/lib/panelKeyboard';
 import { useReducedMotion } from '@/components/ui/Motion';
 
 // A near-fullscreen overlay that unrolls from a point on screen (the
@@ -95,7 +95,7 @@ export function ScrollUnrollPanel({ visible, origin, onClose, children }: Scroll
   // (origin doesn't change while the sheet is visible in practice, since the
   // icon can't be dragged while it's open).
   const geometry = useMemo(() => {
-    const panelWidth = width - PANEL_MARGIN * 2;
+    const { width: panelWidth, left: panelLeft } = getPanelHorizontalLayout(width);
     // Reserves NAV_BAR_CLEARANCE so the composer at the bottom of the sheet
     // never lands under CollapsibleBottomNav's floating band (that bar is
     // mounted above this screen's own stacking context, so no zIndex here
@@ -110,7 +110,7 @@ export function ScrollUnrollPanel({ visible, origin, onClose, children }: Scroll
     const direction: 'down' | 'up' = spaceBelow >= spaceAbove ? 'down' : 'up';
 
     const iconCenterX = origin.x + ANCHOR_SIZE / 2;
-    const panelCenterX = PANEL_MARGIN + panelWidth / 2;
+    const panelCenterX = panelLeft + panelWidth / 2;
     const startTranslateX = iconCenterX - panelCenterX;
 
     if (direction === 'down') {
@@ -123,8 +123,9 @@ export function ScrollUnrollPanel({ visible, origin, onClose, children }: Scroll
       return {
         direction,
         panelWidth,
+        panelLeft,
         panelHeight,
-        boxStyle: { top: anchoredTop, left: PANEL_MARGIN },
+        boxStyle: { top: anchoredTop, left: panelLeft },
         innerStyle: { top: 0 as const },
         contentTop: anchoredTop,
         contentBottom: anchoredTop + panelHeight,
@@ -145,8 +146,9 @@ export function ScrollUnrollPanel({ visible, origin, onClose, children }: Scroll
     return {
       direction,
       panelWidth,
+      panelLeft,
       panelHeight,
-      boxStyle: { bottom: height - clampedBottomEdge, left: PANEL_MARGIN },
+      boxStyle: { bottom: height - clampedBottomEdge, left: panelLeft },
       innerStyle: { bottom: 0 as const },
       contentTop: clampedBottomEdge - panelHeight,
       contentBottom: clampedBottomEdge,
@@ -268,7 +270,7 @@ export function ScrollUnrollPanel({ visible, origin, onClose, children }: Scroll
         pointerEvents="none"
         style={[
           styles.capRow,
-          { top: geometry.contentTop - CAP_HEIGHT / 2, left: PANEL_MARGIN - CAP_OVERHANG, opacity: capOpacity },
+          { top: geometry.contentTop - CAP_HEIGHT / 2, left: geometry.panelLeft - CAP_OVERHANG, opacity: capOpacity },
         ]}
       >
         <View style={[styles.capKnob, { backgroundColor: COLORS.ink }]} />
@@ -285,7 +287,7 @@ export function ScrollUnrollPanel({ visible, origin, onClose, children }: Scroll
         pointerEvents="none"
         style={[
           styles.capRow,
-          { top: geometry.contentBottom - CAP_HEIGHT / 2, left: PANEL_MARGIN - CAP_OVERHANG, opacity: capOpacity },
+          { top: geometry.contentBottom - CAP_HEIGHT / 2, left: geometry.panelLeft - CAP_OVERHANG, opacity: capOpacity },
         ]}
       >
         <View style={[styles.capKnob, { backgroundColor: COLORS.ink }]} />
@@ -305,7 +307,7 @@ export function ScrollUnrollPanel({ visible, origin, onClose, children }: Scroll
           styles.seam,
           {
             top: geometry.cylinderBaseTop + geometry.seamOffset,
-            left: PANEL_MARGIN,
+            left: geometry.panelLeft,
             width: geometry.panelWidth,
             opacity: cylinderOpacity,
             transform: [{ translateX: cylinderTranslateX }, { translateY: cylinderTranslateY }, { scaleX: cylinderScaleX }],
@@ -321,7 +323,7 @@ export function ScrollUnrollPanel({ visible, origin, onClose, children }: Scroll
           styles.cylinder,
           {
             top: geometry.cylinderBaseTop,
-            left: PANEL_MARGIN,
+            left: geometry.panelLeft,
             width: geometry.panelWidth,
             opacity: cylinderOpacity,
             transform: [

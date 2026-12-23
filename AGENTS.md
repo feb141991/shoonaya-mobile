@@ -1062,7 +1062,7 @@ Rules:
 - Origin: 2026-12-21. The Panchang screen and the website's city pages printed "Kartika" and "Saumya" through Margashirsha. The website
   got a correct month helper on 2026-11-26, the app never did, and the city pages added on 2026-12-11 read the old field again; the
   website's guard read only `.tsx` files, so the text version served to AI tools was missed too. Guard:
-  `__component_tests__/paksha-banner.test.tsx` and the ESLint rule. Not verified on a device.
+  `__component_tests__/lunar-day.test.tsx` and the ESLint rule. Not verified on a device.
 
 ### 52. The Vikram Samvat Turns on the Day of Its New Year, and Only the Engine Says Which
 - The year on Home and the Panchang screen is `calculatePanchang().samvatYear` from the packed engine; the website calls the
