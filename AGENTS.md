@@ -1019,6 +1019,14 @@ Rules:
   Chaturthi both appeared as "Sankashti Chaturthi". Guard: `__tests__/vrat-card-first.test.ts` (5 tests; the first four were red on the
   old lookup). Observances with no card (Navratri days 1 to 7) still use typed text. Not verified on a device.
 
+- Card text approved over an older story is marked `replacesStory` in the card data (significance, and a mantra's
+  translation), and then no story text or verse takes its place (`repeatsWithheldText`, `repeatsWithheldVerse`). The mark is
+  set by an approval, never by a screen. Origin: 2026-12-23, switching on approved text: published stories approved in
+  batches in September and October would have been shown instead of the new Ganeshotsav and Paryushana descriptions and
+  instead of newly approved verses (found by rendering every page with the 31 published stories, before release). Story
+  tagline, rituals and practice lines that the card has not replaced still show as before. Guard: the two "approved over it"
+  tests in `__component_tests__/festival-unapproved-content.test.tsx` (both red without the fix). Not verified on a device.
+
 ### 50. An Over-the-Air Update Is Built With Its Channel's Profile, and Checked Before Upload
 - Publish with `npm run eas:update -- --channel <channel> --message "<msg>"`, never bare `eas update` and never a hand-run
   export. `eas update` takes `EXPO_PUBLIC_*` values from the shell and the local `.env` files, or with `--environment` from

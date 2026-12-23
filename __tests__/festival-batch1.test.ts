@@ -9,6 +9,13 @@ import {
   resolveFestivalShareHeadline,
 } from '../lib/festival-content-helpers';
 import { LOCAL_HERO_ASSETS, BUNDLED_HERO_THEMES } from '../lib/heroPreference';
+import approval23 from './approval-2026-12-23.json';
+
+// Approved 2026-12-23 (backend docs/content-reviews/card-approval-2026-12-23.md): Hindi, 33 verses and 19 pages, field by
+// field. The founder's approval, not a native Hindi, Sikh or Jain scholar review. The JSON is a copy of the backend's list.
+const PAGES_23: Record<string, string[]> = approval23.pages;
+const HINDI_23: Record<string, string[]> = approval23.hindi;
+const VERSES_23 = new Set<string>([...approval23.verses, ...approval23.pageVerses]);
 
 const ALL_HINDU_SLUGS = [
   // Batch 1 + established
@@ -400,8 +407,8 @@ const reviewRefFor = (slug: string): string =>
           : NON_HINDU_BATCH2_REVIEW_REF;
 
 describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () => {
-  it('contains all 201 authored festival entries in snapshot', () => {
-    assert.equal(FESTIVAL_CONTENT_SNAPSHOT.festivals.length, 201);
+  it('contains all 203 authored festival entries in snapshot', () => {
+    assert.equal(FESTIVAL_CONTENT_SNAPSHOT.festivals.length, 203);
     for (const slug of ALL_HINDU_SLUGS) {
       const festival = lookupFestivalContent(slug);
       assert.ok(festival, `Expected festival content for "${slug}"`);
@@ -449,17 +456,18 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
         SIKH_GURPURAB_REVIEWED_FIELDS[slug] ??
         NON_HINDU_BATCH2_REVIEWED_FIELDS[slug] ??
         CARD_APPROVAL_REVIEWED_FIELDS[slug];
-      if (!jainReviewed) {
+      const rewritten = PAGES_23[slug] ?? [];
+      if (!jainReviewed && !rewritten.includes('name')) {
         assert.ok(festival.name.value.hi && festival.name.value.hi.length > 0, `Missing HI draft name for ${slug}`);
       }
       assert.ok(festival.significance.value.en.length > 20, `Significance EN draft too short for ${slug}`);
       // A reviewed ritual list is the approved text, however many lines it has; a withheld draft is checked as before.
       assert.ok(
-        festival.rituals.value.en.length >= (jainReviewed?.includes('rituals') ? 1 : 3),
+        festival.rituals.value.en.length >= (jainReviewed?.includes('rituals') || rewritten.includes('rituals') ? 1 : 3),
         `Expected EN rituals for ${slug}`,
       );
 
-      const isEkadashi = slug.includes('ekadashi');
+      const isEkadashi = slug.includes('ekadashi') && !PAGES_23[slug];
 
       for (const [fieldName, field] of Object.entries({
         name: festival.name,
@@ -471,6 +479,7 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
         pujaItems: festival.pujaItems,
       })) {
         assert.ok(field, `Missing ${fieldName} draft for ${slug}`);
+        if (rewritten.includes(fieldName)) continue; // approved 23 December: its own test below
         if (isEkadashi) {
           assert.equal(field.status, 'council_reviewed_editorial', `${slug}.${fieldName} should be council reviewed`);
           // The do's, don'ts and puja items are household custom: the Padma Purana chapter once credited on them does
@@ -488,7 +497,8 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
           assert.equal(field.status, 'council_reviewed_editorial', `${slug}.${fieldName} should be council reviewed`);
           assert.ok(field.sourceRefs.length > 0, `${slug}.${fieldName} missing source metadata`);
           assert.equal(field.reviewRef, reviewRefFor(slug), `${slug}.${fieldName} missing reviewRef`);
-          assert.equal(field.translationStatus?.hi, 'pending', `${slug}.${fieldName} must not show an unreviewed Hindi translation`);
+          const hindi = HINDI_23[slug]?.includes(fieldName) ? 'reviewed_translation' : 'pending';
+          assert.equal(field.translationStatus?.hi, hindi, `${slug}.${fieldName} must not show an unreviewed Hindi translation`);
           if ((field.value as { pa?: unknown }).pa) {
             assert.equal(field.translationStatus?.pa, 'pending', `${slug}.${fieldName} must not show an unchecked Gurmukhi name`);
           }
@@ -501,8 +511,9 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
 
       // A card is shown only when its significance and its rituals are both reviewed. A card approved without a
       // ritual line (three of the 15 December cards) keeps its reviewed name, tagline and significance but is not shown.
-      const published = isEkadashi || Boolean(jainReviewed?.includes('significance') && jainReviewed.includes('rituals'));
-      const reviewedField = (fieldName: string) => isEkadashi || Boolean(jainReviewed?.includes(fieldName));
+      const reviewedField = (fieldName: string) =>
+        isEkadashi || Boolean(jainReviewed?.includes(fieldName)) || rewritten.includes(fieldName);
+      const published = reviewedField('significance') && reviewedField('rituals');
 
       assert.equal(resolveFestivalText(festival.name, 'en').length > 0, reviewedField('name'), `${slug} name visibility`);
       assert.equal(resolveFestivalText(festival.significance, 'hi').length > 0, reviewedField('significance'), `${slug} significance visibility`);
@@ -533,7 +544,14 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
       const transHi = resolveFestivalText(festival.mantra.translation, 'hi');
       const isEkadashi = slug.includes('ekadashi');
 
-      if (isEkadashi) {
+      if (VERSES_23.has(slug)) {
+        const translation = festival.mantra.translation as typeof festival.mantra.translation & { replacesStory?: boolean };
+        assert.equal(translation.status, 'council_reviewed_editorial', `${slug} mantra`);
+        assert.equal(translation.reviewRef, approval23.record, `${slug} mantra reviewRef`);
+        assert.equal(translation.replacesStory, true, `${slug}: a story's verse must not take this one's place`);
+        assert.ok(transEn.length > 0, `${slug} missing EN mantra translation`);
+        assert.ok(transHi.length > 0, `${slug} missing HI mantra translation`);
+      } else if (isEkadashi) {
         assert.equal(festival.mantra.translation.status, 'council_reviewed_editorial', `${slug} mantra should be council reviewed`);
         // A verse carries a book credit only when it was read there (card-verse check, 2026-12-22):
         // none of the 25 shown verses was in the chapter it had been credited to.
@@ -575,6 +593,7 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
       const card = lookupFestivalContent(key);
       if (!card) continue;
       for (const fieldName of ['name', 'tagline', 'significance', 'rituals', 'dos', 'donts', 'pujaItems'] as const) {
+        if (PAGES_23[key]?.includes(fieldName)) continue; // written again from sources and approved 23 December
         assert.equal(card[fieldName]?.status, 'pending_source', `${key}.${fieldName} is held`);
       }
     }
@@ -588,6 +607,8 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
       }
       for (const fieldName of fields as ('name' | 'tagline' | 'significance' | 'rituals' | 'dos' | 'donts' | 'pujaItems')[]) {
         const field = card[fieldName]!;
+        if (PAGES_23[key]?.includes(fieldName)) continue; // replaced on 23 December
+        const hindi23 = HINDI_23[key]?.includes(fieldName) ?? false;
         assert.equal(field.status, 'council_reviewed_editorial', `${key}.${fieldName}`);
         assert.equal(field.reviewRef, CARD_APPROVAL_REVIEW_REF, `${key}.${fieldName} reviewRef`);
         assert.deepEqual(field.applicability, { universal: true }, `${key}.${fieldName} applicability`);
@@ -604,7 +625,7 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
             assert.equal((value.hi as string[]).length, value.en.length, `${key}.${fieldName} Hindi list length`);
           }
         }
-        assert.equal(field.translationStatus?.hi, 'pending', `${key}.${fieldName} Hindi`);
+        assert.equal(field.translationStatus?.hi, hindi23 ? 'reviewed_translation' : 'pending', `${key}.${fieldName} Hindi`);
         assert.ok(field.sourceRefs.length > 0, `${key}.${fieldName} sources`);
         for (const source of field.sourceRefs as { sourceName?: string; tier?: number; url?: string; copyrightStatus?: string; usagePermitted?: string }[]) {
           assert.ok(source.sourceName, `${key}.${fieldName} source name`);
@@ -622,7 +643,7 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
         }
       }
       // Mantras are not part of this approval: the verse and its translation stay withheld.
-      if (card.mantra) assert.equal(card.mantra.translation.status, 'pending_source', `${key} mantra`);
+      if (card.mantra && !VERSES_23.has(key)) assert.equal(card.mantra.translation.status, 'pending_source', `${key} mantra`);
     }
 
     // Exactly these three approved cards have no ritual line, so they are not shown (the screen needs both).
@@ -672,12 +693,59 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
       assert.equal(card[fieldName].status, 'council_reviewed_editorial', `ahoi-ashtami.${fieldName}`);
       assert.equal(card[fieldName].reviewRef, AHOI_REVIEW_REF, `ahoi-ashtami.${fieldName} reviewRef`);
       assert.ok(card[fieldName].sourceRefs.length > 0, `ahoi-ashtami.${fieldName} sources`);
-      assert.equal(card[fieldName].translationStatus?.hi, 'pending', `ahoi-ashtami.${fieldName} Hindi`);
+      const hindi = HINDI_23['ahoi-ashtami']?.includes(fieldName) ? 'reviewed_translation' : 'pending';
+      assert.equal(card[fieldName].translationStatus?.hi, hindi, `ahoi-ashtami.${fieldName} Hindi`);
     }
     for (const fieldName of ['dos', 'donts', 'pujaItems'] as const) {
       assert.equal(card[fieldName]?.status, 'pending_source', `ahoi-ashtami.${fieldName} must stay withheld`);
     }
     assert.equal(isFestivalPublishable(card), true);
+  });
+
+  it('the 23 December approval covers exactly its pages, verses and Hindi', () => {
+    assert.equal(Object.keys(PAGES_23).length, 19);
+    assert.equal(Object.keys(HINDI_23).length, 90);
+    assert.equal(approval23.verses.length, 51);
+    type Field = {
+      status: string; reviewRef?: string; replacesStory?: boolean; sourceRefs: unknown[];
+      value: { en: string | string[]; hi?: string | string[] }; translationStatus?: { en?: string; hi?: string };
+    };
+    const fieldOf = (key: string, name: string) => (lookupFestivalContent(key) as unknown as Record<string, Field>)[name];
+
+    for (const [key, fields] of Object.entries(PAGES_23)) {
+      assert.ok(fields.includes('significance'), `${key} has no description`);
+      for (const name of fields) {
+        const field = fieldOf(key, name);
+        assert.equal(field.status, 'council_reviewed_editorial', `${key}.${name}`);
+        assert.equal(field.reviewRef, approval23.record, `${key}.${name}`);
+        assert.equal(field.translationStatus?.hi, 'pending', `${key}.${name} Hindi`);
+        assert.deepEqual(Object.keys(field.value), ['en'], `${key}.${name}: old Hindi must not stay under new English`);
+        assert.ok(field.sourceRefs.length > 0, `${key}.${name} sources`);
+      }
+      assert.equal(fieldOf(key, 'significance').replacesStory, true, `${key}: a story must not take this text's place`);
+    }
+    for (const [key, fields] of Object.entries(HINDI_23)) {
+      for (const name of fields) {
+        const field = fieldOf(key, name);
+        assert.equal(field.translationStatus?.hi, 'reviewed_translation', `${key}.${name}`);
+        const lines = ([] as string[]).concat(field.value.hi ?? []);
+        assert.equal(lines.length, ([] as string[]).concat(field.value.en).length, `${key}.${name} line count`);
+        for (const line of lines) assert.match(line, /[\u0900-\u097F]/, `${key}.${name} is not in Devanagari`);
+      }
+    }
+    for (const item of approval23.hindiHeld) {
+      const [key, name] = item.split('.');
+      assert.equal(fieldOf(key, name).translationStatus?.hi, 'pending', item);
+    }
+    // Nothing outside the list claims this approval.
+    for (const card of FESTIVAL_CONTENT_SNAPSHOT.festivals) {
+      for (const [name, value] of Object.entries(card)) {
+        if ((value as { reviewRef?: string } | null)?.reviewRef !== approval23.record) continue;
+        assert.ok(PAGES_23[card.definitionKey]?.includes(name), `${card.definitionKey}.${name} claims the 23 December approval`);
+      }
+      const verse = card.mantra?.translation as { reviewRef?: string } | undefined;
+      if (verse?.reviewRef === approval23.record) assert.ok(VERSES_23.has(card.definitionKey), `${card.definitionKey} verse`);
+    }
   });
 
   it('verifies all registered hero assets exist in LOCAL_HERO_ASSETS and BUNDLED_HERO_THEMES', () => {

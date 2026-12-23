@@ -55,12 +55,14 @@ export function repeatsWithheldList(
 
 /**
  * The same check for a single text (significance, tagline, a translation): true when any `texts` entry, from any
- * language of the story, repeats the card's text word for word while the card has not cleared it.
+ * language of the story, repeats the card's text word for word while the card has not cleared it. Also true for a
+ * cleared field marked `replacesStory`: the approved text is the page's text, so no story text takes its place.
  */
 export function repeatsWithheldText(
-  field: LocalizedEditorialField<{ en: string; hi?: string; pa?: string }> | undefined,
+  field: (LocalizedEditorialField<{ en: string; hi?: string; pa?: string }> & { replacesStory?: boolean }) | undefined,
   texts: (string | undefined)[],
 ): boolean {
+  if (field?.replacesStory && isEditorialFieldDisplayable(field)) return true;
   const withheld = withheldLines(field);
   return texts.some((text) => Boolean(text) && withheld.has(tidy(text as string)));
 }
@@ -74,7 +76,7 @@ export function repeatsWithheldVerse(
     | {
         sanskrit: string;
         transliteration: string;
-        translation: LocalizedEditorialField<{ en: string; hi?: string; pa?: string }>;
+        translation: LocalizedEditorialField<{ en: string; hi?: string; pa?: string }> & { replacesStory?: boolean };
       }
     | null
     | undefined,
@@ -83,6 +85,8 @@ export function repeatsWithheldVerse(
   if (!mantra) return false;
   const withheld = withheldLines(mantra.translation);
   if (isEditorialFieldDisplayable(mantra.translation)) {
+    // Approved as this page's verse: no story verse takes its place, in any language.
+    if (mantra.translation.replacesStory) return true;
     // A cleared translation clears the verse too (resolveFestivalMantraVerse); only a pending language can still be copied.
     return verses.some((v) => v?.translation && withheld.has(tidy(v.translation)));
   }

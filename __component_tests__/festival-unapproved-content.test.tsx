@@ -268,6 +268,8 @@ describe('a published story cannot bring back a list the card withholds', () => 
   });
 
   const MARKER = 'Story significance marker';
+  /** The story's tagline, shown unless a test sets its own: proof the story loaded where its description is not used. */
+  const LOADED = 'Story tagline marker';
   const PUNJABI_SLOT = 'Story line in the Punjabi slot';
 
   type PerLanguage = string | Partial<Record<'en' | 'hi' | 'pa', string>>;
@@ -282,7 +284,7 @@ describe('a published story cannot bring back a list the card withholds', () => 
       observance_story_translations: LANGUAGES.map((language) => ({
         language,
         significance: forLanguage(extras.significance, language) ?? MARKER,
-        teaser: forLanguage(extras.teaser, language),
+        teaser: forLanguage(extras.teaser, language) ?? LOADED,
         rituals: rituals[language],
         verse: extras.verse,
       })),
@@ -294,7 +296,7 @@ describe('a published story cannot bring back a list the card withholds', () => 
       const withheld = card(WITHHELD_SERIES_SLUG).rituals.value;
       publishStory(WITHHELD_SERIES_SLUG, { en: withheld.en, hi: withheld.hi!, pa: [PUNJABI_SLOT] });
       const page = await open(WITHHELD_SERIES_SLUG, language);
-      expect(page.text).toContain(MARKER); // the story did load
+      expect(page.text).toContain(LOADED); // the story did load
       for (const line of [...withheld.en, ...withheld.hi!, PUNJABI_SLOT]) expect(page.text).not.toContain(line);
       const approved = OBSERVANCE_SERIES_CHILD_CONTENT_BY_SLUG[WITHHELD_SERIES_SLUG].rituals!.value;
       for (const ritual of (language === 'en' ? approved.en : approved[language] ?? approved.en)!) expect(page.text).toContain(ritual);
@@ -306,7 +308,7 @@ describe('a published story cannot bring back a list the card withholds', () => 
     // Every language has lines of its own, so only the one copied line can be what refuses the list.
     publishStory(WITHHELD_SERIES_SLUG, { en: ['A line only the story has', `  ${copied}  `], hi: ['Another line of its own'], pa: [PUNJABI_SLOT] });
     const page = await open(WITHHELD_SERIES_SLUG);
-    expect(page.text).toContain(MARKER);
+    expect(page.text).toContain(LOADED);
     expect(page.text).not.toContain('A line only the story has');
     expect(page.text).not.toContain(`  ${copied}  `);
   });
@@ -316,7 +318,7 @@ describe('a published story cannot bring back a list the card withholds', () => 
     const copiedHindi = card(WITHHELD_SERIES_SLUG).rituals.value.hi![0];
     publishStory(WITHHELD_SERIES_SLUG, { en: ['A line only the story has'], hi: [copiedHindi], pa: [PUNJABI_SLOT] });
     const page = await open(WITHHELD_SERIES_SLUG, 'en');
-    expect(page.text).toContain(MARKER);
+    expect(page.text).toContain(LOADED);
     expect(page.text).not.toContain('A line only the story has');
   });
 
@@ -375,6 +377,32 @@ describe('a published story cannot bring back a list the card withholds', () => 
       expect(page.text).toContain('A line only the story has');
       await page.unmount();
     }
+  });
+
+  // Card text approved on 2026-12-23 is marked `replacesStory`: an older story, approved on its own, must not take its
+  // place. Found from the data, like the other slugs here.
+  it('a story\'s own description does not take the place of card text approved over it', async () => {
+    const festival = FESTIVAL_CONTENT_SNAPSHOT.festivals.find(
+      (f) => (f.significance as { replacesStory?: boolean }).replacesStory && !isWithheld(f.significance as unknown as Field),
+    )!;
+    publishStory(festival.definitionKey, { en: [], hi: [], pa: [] }, { significance: 'A significance only the story has' });
+    const page = await open(festival.definitionKey);
+    expect(page.text).toContain(LOADED); // the story did load
+    expect(page.text).toContain(festival.significance.value.en);
+    expect(page.text).not.toContain('A significance only the story has');
+  });
+
+  it('a story\'s own verse does not take the place of a card verse approved over it', async () => {
+    const festival = FESTIVAL_CONTENT_SNAPSHOT.festivals.find(
+      (f) => (f.mantra?.translation as { replacesStory?: boolean } | undefined)?.replacesStory,
+    )!;
+    const mantra = festival.mantra as unknown as { sanskrit: string };
+    publishStory(festival.definitionKey, { en: [], hi: [], pa: [] }, { verse: { original: 'Verse only the story has', translation: 'Translation only the story has' } });
+    const page = await open(festival.definitionKey);
+    expect(page.text).toContain(LOADED);
+    expect(page.text).toContain(mantra.sanskrit);
+    expect(page.text).not.toContain('Verse only the story has');
+    expect(page.text).not.toContain('Translation only the story has');
   });
 
   it('a story that repeats an approved card list is shown', async () => {

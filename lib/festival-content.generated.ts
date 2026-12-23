@@ -15,7 +15,7 @@ import type { LocalizedEditorialField } from './observance-series-contract.gener
 export interface FestivalMantraContent {
   sanskrit: string;
   transliteration: string;
-  translation: LocalizedEditorialField<{ en: string; hi?: string; pa?: string }>;
+  translation: LocalizedEditorialField<{ en: string; hi?: string; pa?: string }> & { replacesStory?: boolean };
 }
 
 export interface FestivalContent {
@@ -24,7 +24,8 @@ export interface FestivalContent {
   tradition: string;
   name: LocalizedEditorialField<{ en: string; hi?: string; pa?: string }>;
   tagline: LocalizedEditorialField<{ en: string; hi?: string; pa?: string }>;
-  significance: LocalizedEditorialField<{ en: string; hi?: string; pa?: string }>;
+  /** replacesStory: this approved text is the page's text, so a published story's copy is not used. */
+  significance: LocalizedEditorialField<{ en: string; hi?: string; pa?: string }> & { replacesStory?: boolean };
   rituals: LocalizedEditorialField<{ en: string[]; hi?: string[]; pa?: string[] }>;
   dos?: LocalizedEditorialField<{ en: string[]; hi?: string[]; pa?: string[] }>;
   donts?: LocalizedEditorialField<{ en: string[]; hi?: string[]; pa?: string[] }>;
@@ -115,7 +116,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -152,7 +153,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -197,7 +198,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -238,7 +239,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -279,7 +280,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -328,7 +329,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -442,7 +443,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -489,7 +490,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -548,7 +549,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -601,7 +602,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -652,7 +653,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -711,7 +712,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -845,7 +846,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -902,7 +903,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -973,7 +974,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -1034,7 +1035,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -1122,7 +1123,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -1133,10 +1134,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to Lord Krishna, the son of Vasudeva, the destroyer of Kamsa and Chanura, the supreme joy of Devaki, and the spiritual preceptor of the universe.",
             "hi": "वसुदेव के पुत्र, कंस और चाणूर का मर्दन करने वाले, माता देवकी को परमानंद देने वाले, जगद्गुरु भगवान श्री कृष्ण को मैं प्रणाम करता हूँ।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -1196,7 +1203,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -1223,7 +1230,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -1264,7 +1271,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -1295,7 +1302,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -1351,7 +1358,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -1362,10 +1369,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Om. May we know Aditya and meditate on Martanda. May that Surya, the Sun, inspire us.",
             "hi": "ॐ। हम आदित्य को जानें और मार्तण्ड का ध्यान करें। वे सूर्य हमें प्रेरित करें।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -1485,7 +1498,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -1542,7 +1555,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -1613,7 +1626,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -1676,7 +1689,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -1762,7 +1775,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -1773,10 +1786,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "We worship the three-eyed Lord, fragrant, who nourishes all. As a ripe cucumber is freed from its stalk, may we be freed from death, not from immortality.",
             "hi": "हम त्रिनेत्रधारी भगवान शिव की आराधना करते हैं, जो सुगंधित हैं और सबका पोषण करते हैं। जैसे पका हुआ फल बेल से छूट जाता है, वैसे ही हम मृत्यु के बंधन से छूटें, अमरता से नहीं।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -1856,7 +1875,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -1893,7 +1912,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -1938,7 +1957,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -2015,7 +2034,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -2089,7 +2108,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -2116,7 +2135,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -2153,7 +2172,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -2184,7 +2203,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -2240,7 +2259,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -2251,10 +2270,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "On this fourteenth day I have offered a lamp of four wicks to Naraka, for the removal of all sins.",
             "hi": "चतुर्दशी के इस दिन मैंने नरक की प्रसन्नता और सब पापों के निवारण के लिए चार बत्तियों वाला दीप अर्पित किया है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -2314,7 +2339,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -2341,7 +2366,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -2380,7 +2405,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -2411,7 +2436,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -2465,7 +2490,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -2476,10 +2501,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Om shrim hrim shrim. O Kamala, who dwells in the lotus, be pleased, be pleased. Shrim hrim shrim om. Salutations to Mahalakshmi.",
             "hi": "ॐ श्रीं ह्रीं श्रीं। हे कमला, कमल में निवास करने वाली, प्रसन्न हों, प्रसन्न हों। श्रीं ह्रीं श्रीं ॐ। महालक्ष्मी को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -2559,7 +2590,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -2596,7 +2627,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -2645,7 +2676,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -2686,7 +2717,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -2748,7 +2779,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -2842,7 +2873,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -2879,7 +2910,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -2924,7 +2955,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -2967,7 +2998,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -3008,7 +3039,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -3051,7 +3082,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -3165,7 +3196,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -3212,7 +3243,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -3271,7 +3302,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -3322,7 +3353,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -3373,7 +3404,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -3430,7 +3461,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -3441,10 +3472,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "O sacred ash, you are honoured by Indra, Brahma and Shankara; therefore protect us, O goddess, and be the giver of prosperity.",
             "hi": "हे विभूति देवी! आप इन्द्र, ब्रह्मा और शंकर द्वारा वन्दित हैं; इसलिए हमारी रक्षा करें और ऐश्वर्य प्रदान करें।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -3504,7 +3541,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -3531,7 +3568,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -3566,7 +3603,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -3639,7 +3676,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -3650,10 +3687,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "O sacred ash, you are honoured by Indra, Brahma and Shankara; therefore protect us, O goddess, and be the giver of prosperity.",
             "hi": "हे विभूति देवी! आप इन्द्र, ब्रह्मा और शंकर द्वारा वन्दित हैं; इसलिए हमारी रक्षा करें और ऐश्वर्य प्रदान करें।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -3753,7 +3796,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -3800,7 +3843,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -3863,7 +3906,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -3914,7 +3957,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -3965,7 +4008,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -4024,7 +4067,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -4035,10 +4078,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Salutations to Rama, to Ramabhadra, to Ramachandra the Creator, to the lord of the Raghus, the protector, the husband of Sita.",
             "hi": "राम, रामभद्र, रामचन्द्र, विधाता, रघुकुल के स्वामी, नाथ और सीता के पति को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -4098,7 +4147,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -4125,7 +4174,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -4156,7 +4205,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -4228,10 +4277,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I surrender to Sri Rama's messenger, Sri Hanuman, who is swift as the mind, fast as the wind, master of the senses, foremost among the wise, the son of the Wind God, and the leader of the Vanaras.",
             "hi": "जो मन के समान शीघ्रगामी, वायु के समान वेगवान, इंद्रियों को जीतने वाले, बुद्धिमानों में श्रेष्ठ, पवनपुत्र और वानर सेना के प्रमुख हैं, उन श्री रामदूत हनुमान जी की मैं शरण लेता हूँ।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -4291,7 +4346,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -4318,7 +4373,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -4357,7 +4412,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -4390,7 +4445,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -4423,7 +4478,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -4460,7 +4515,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -4534,7 +4589,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -4561,7 +4616,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -4594,7 +4649,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -4729,7 +4784,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -4756,7 +4811,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -4793,7 +4848,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -4824,7 +4879,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -4878,7 +4933,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -4952,7 +5007,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -4979,7 +5034,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -5016,7 +5071,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -5047,7 +5102,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -5101,7 +5156,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -5195,7 +5250,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -5232,7 +5287,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -5283,7 +5338,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -5324,7 +5379,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -5390,7 +5445,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -5504,7 +5559,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -5551,7 +5606,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -5610,7 +5665,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -5701,7 +5756,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -5712,10 +5767,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to the ferocious and valorous Lord Narasimha, the great manifestation of Vishnu, radiant on all sides, terrifying to evil yet supremely benevolent to devotees, the vanquisher of death itself.",
             "hi": "जो अत्यंत तेजस्वी, वीर, महाविष्णु स्वरूप, प्रज्वलित, सर्वव्यापी, दुष्टों के लिए भीषण परंतु भक्तों के लिए परम कल्याणकारी और मृत्यु के भी मृत्यु हैं, उन भगवान नृसिंह को मैं प्रणाम करता हूँ।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -5849,10 +5910,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to Shanaishchara, the slow-moving one, dark as blue collyrium, son of the Sun, elder brother of Yama, born of Chhaya and Martanda.",
             "hi": "नीले अंजन के समान कांति वाले, सूर्य के पुत्र, यमराज के अग्रज, माता छाया और मार्तण्ड से उत्पन्न, मंद गति से चलने वाले भगवान शनैश्चर को मैं प्रणाम करता हूँ।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -5914,7 +5981,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -5942,7 +6009,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -5978,7 +6045,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -6046,7 +6113,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -6120,7 +6187,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -6147,7 +6214,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -6178,7 +6245,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -6245,7 +6312,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -6339,7 +6406,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -6376,7 +6443,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -6423,7 +6490,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -6464,7 +6531,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -6526,7 +6593,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -6620,7 +6687,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -6657,7 +6724,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -6708,7 +6775,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -6751,7 +6818,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -6815,7 +6882,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -6861,7 +6928,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/ahoi-ashtami-2026-12.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "tagline": {
@@ -6887,7 +6954,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/ahoi-ashtami-2026-12.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -6913,7 +6980,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/ahoi-ashtami-2026-12.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -6947,7 +7014,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/ahoi-ashtami-2026-12.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -6987,92 +7054,184 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "tradition": "hindu",
       "name": {
         "value": {
-          "en": "Gita Jayanti",
-          "hi": "गीता जयंती (मोक्षदा एकादशी)"
+          "en": "Gita Jayanti"
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Utsav portal, Ministry of Tourism",
+            "pageOrSection": "International Geeta Mahotsav page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://utsav.gov.in/view-event/international-geeta-mahotsav"
+          },
+          {
+            "sourceName": "Bhagavad Gita",
+            "textName": "Gita",
+            "pageOrSection": "18.70",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain"
+          }
+        ],
         "applicability": {
           "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
         }
       },
       "tagline": {
         "value": {
-          "en": "Celebrating the divine dialogue of the Bhagavad Gita spoken by Lord Krishna",
-          "hi": "कुरुक्षेत्र में भगवान श्री कृष्ण द्वारा श्रीमद्भगवद्गीता के दिव्य उपदेश का दिवस"
+          "en": "The day kept for the gift of the Bhagavad Gita"
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Utsav portal, Ministry of Tourism",
+            "pageOrSection": "International Geeta Mahotsav page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://utsav.gov.in/view-event/international-geeta-mahotsav"
+          }
+        ],
         "applicability": {
           "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
         }
       },
       "significance": {
         "value": {
-          "en": "Gita Jayanti, celebrated on Margashirsha Shukla Ekadashi (Mokshada Ekadashi), marks the historical day when Bhagavan Sri Krishna imparted the timeless spiritual dialogue of the Srimad Bhagavad Gita to Arjuna on the battlefield of Kurukshetra over 5,000 years ago. Comprising 700 verses across 18 chapters, the Gita synthesizes Karma Yoga (selfless action), Bhakti Yoga (unconditional love), and Jnana Yoga (spiritual wisdom), guiding human consciousness through moral crisis to liberation.",
-          "hi": "मार्गशीर्ष मास के शुक्ल पक्ष की एकादशी (मोक्षदा एकादशी) को भगवान श्री कृष्ण ने कुरुक्षेत्र की रणभूमि में धनुर्धर अर्जुन को श्रीमद्भगवद्गीता का अमर उपदेश दिया था। 18 अध्यायों और 700 श्लोकों का यह महाग्रंथ कर्म, भक्ति, ज्ञान और निष्काम कर्मयोग का सार्वकालिक मार्गदर्शक है। यह एकमात्र ऐसा धर्मग्रंथ है जिसकी स्वयं जयंती मनाई जाती है।"
+          "en": "Gita Jayanti falls on the bright Ekadashi of Margashirsha and is regarded as the birthday of the Bhagavad Gita. A Gita Jayanti Mahotsav is held at Kurukshetra. In the Gita itself Krishna says that whoever learns this dialogue worships him through knowledge."
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Utsav portal, Ministry of Tourism",
+            "pageOrSection": "International Geeta Mahotsav page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://utsav.gov.in/view-event/international-geeta-mahotsav"
+          },
+          {
+            "sourceName": "Bhagavad Gita",
+            "textName": "Gita",
+            "pageOrSection": "18.70",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain"
+          }
+        ],
         "applicability": {
           "universal": true
-        }
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
           "en": [
-            "Observing Mokshada Ekadashi fast and reading all 18 chapters or select chapters (Gita Mahatmya)",
-            "Worship of the sacred text (Srimad Bhagavad Gita) with flowers, chandan, and incense",
-            "Recitation and reflection upon Chapter 12 (Bhakti Yoga) and Chapter 15 (Purushottama Yoga)",
-            "Gifting copies of the Bhagavad Gita to students, seekers, and libraries"
-          ],
-          "hi": [
-            "मोक्षदा एकादशी का उपवास और श्रीमद्भगवद्गीता के अध्यायों का सामूहिक अथवा व्यक्तिगत पाठ",
-            "पवित्र ग्रंथ भगवद्गीता को वेदी पर रखकर पुष्प, चंदन, धूप और दीप से पूजन",
-            "12वें अध्याय (भक्तियोग) और 15वें अध्याय (पुरुषोत्तम योग) का विशेष मनन",
-            "विद्यार्थियों और जिज्ञासुओं को श्रीमद्भगवद्गीता की प्रतियां उपहार में देना"
+            "Read and learn from the Gita",
+            "Listen to it with faith"
           ]
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Bhagavad Gita",
+            "textName": "Gita",
+            "pageOrSection": "18.70",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain"
+          },
+          {
+            "sourceName": "Bhagavad Gita",
+            "textName": "Gita",
+            "pageOrSection": "18.71",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain"
+          }
+        ],
         "applicability": {
           "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
         }
       },
       "dos": {
         "value": {
           "en": [
-            "Read or listen to at least one chapter of the Gita with thoughtful introspection",
-            "Distribute Bhagavad Gita books and spiritual wisdom freely",
-            "Practice equanimity, mindfulness, and dedicated selfless service (Nishkama Karma)"
-          ],
-          "hi": [
-            "कम से कम एक अध्याय का अर्थ सहित पाठ और स्वाध्याय करें",
-            "गीता जी की प्रतियों का वितरण करें",
-            "अपने दैनिक जीवन में निष्काम कर्म और समत्व भाव का आचरण करें"
+            "Share its teaching with devotees who wish to learn"
           ]
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Bhagavad Gita",
+            "textName": "Gita",
+            "pageOrSection": "18.68",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain"
+          }
+        ],
         "applicability": {
           "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
         }
       },
       "donts": {
         "value": {
           "en": [
-            "Do not treat the sacred scripture as a mere decorative book",
-            "Avoid consuming grains on this Mokshada Ekadashi day"
-          ],
-          "hi": [
-            "पवित्र ग्रंथ को बिना समझे या केवल प्रदर्शन हेतु न रखें, स्वाध्याय अवश्य करें",
-            "एकादशी तिथि पर अन्न ग्रहण से बचें"
+            "Do not press it on one who does not wish to listen"
           ]
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Bhagavad Gita",
+            "textName": "Gita",
+            "pageOrSection": "18.67",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain"
+          }
+        ],
         "applicability": {
           "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
         }
       },
       "pujaItems": {
@@ -7108,10 +7267,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "All the Upanishads are the cows, the milker is Sri Krishna the son of Nanda, Arjuna is the calf, wise seekers of purified intellect are the drinkers, and the supreme nectar of the Gita is the milk.",
             "hi": "समस्त उपनिषद गौएं हैं, भगवान श्री कृष्ण उन्हें दुहने वाले ग्वाले हैं, अर्जुन बछड़ा है, शुद्ध बुद्धि वाले मनुष्य उस दूध का पान करने वाले हैं और श्रीमद्भगवद्गीता ही वह अमृतमय महान दुग्ध है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -7148,7 +7313,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending",
+          "hi": "reviewed_translation",
           "pa": "pending"
         }
       },
@@ -7180,7 +7345,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending",
+          "hi": "reviewed_translation",
           "pa": "pending"
         }
       },
@@ -7211,7 +7376,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -7263,7 +7428,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -7333,10 +7498,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "The Khalsa belongs to the Wondrous Lord (Waheguru). The Victory belongs to the Wondrous Lord.",
             "hi": "खालसा अकाल पुरख (परमेश्वर) का है और विजय भी अकाल पुरख की ही है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -7373,7 +7544,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending",
+          "hi": "reviewed_translation",
           "pa": "pending"
         }
       },
@@ -7405,7 +7576,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending",
+          "hi": "reviewed_translation",
           "pa": "pending"
         }
       },
@@ -7436,7 +7607,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -7488,7 +7659,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -7558,10 +7729,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "One Universal Creator God, Truth is the Name, Creative Being Personified, No Fear, No Hatred, Eternal Form, Unborn, Self-Existent, By Guru's Grace.",
             "hi": "ईश्वर एक है, उसका नाम सत्य है, वह सृष्टि का कर्ता है, भय-रहित है, वैर-रहित है, अकाल मूरत (काल से परे) है, जन्म-मरण से मुक्त है, स्वयंभू है और गुरु की कृपा से प्राप्त होता है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -7598,7 +7775,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/sikh-gurpurabs-2026-12.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending",
+          "hi": "reviewed_translation",
           "pa": "pending"
         }
       },
@@ -7642,7 +7819,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/sikh-gurpurabs-2026-12.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -7698,7 +7875,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/sikh-gurpurabs-2026-12.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -7737,7 +7914,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/sikh-gurpurabs-2026-12.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -7900,7 +8077,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -7941,7 +8118,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -7990,7 +8167,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -8129,7 +8306,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -8158,7 +8335,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -8195,7 +8372,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -8265,10 +8442,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "He alone is recognized as a true warrior who fights for the sake of the defenseless and oppressed. Though cut piece by piece, he never abandons the battlefield of righteousness.",
             "hi": "सच्चा शूरवीर वही है जो दीन-दुखियों और धर्म की रक्षा हेतु युद्ध करता है। भले ही उसके टुकड़े-टुकड़े हो जाएं, परंतु वह धर्म के रणक्षेत्र को कभी नहीं छोड़ता।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -8334,7 +8517,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -8363,7 +8546,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -8398,7 +8581,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -8546,7 +8729,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -8587,7 +8770,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -8638,7 +8821,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -8708,10 +8891,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Your actions seem so sweet to me, O Lord. Nanak begs for the supreme treasure of the Lord's Holy Name.",
             "hi": "हे प्रभु! आपका किया हुआ सब कुछ मुझे अत्यंत मीठा (प्रिय) लगता है। आपका यह दास नानक केवल आपके पावन नाम का अनमोल धन मांगता है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -8801,7 +8990,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -8842,7 +9031,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -8893,7 +9082,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -8963,10 +9152,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "He performed this monumental sacrifice for the sake of Dharma; He gave up His head, but never His spiritual conviction.",
             "hi": "उन्होंने धर्म की रक्षा हेतु यह महान बलिदान दिया; उन्होंने अपना शीश दे दिया, परंतु अपने सिद्धांतों और धर्म का कभी त्याग नहीं किया।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -9080,7 +9275,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -9133,7 +9328,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -9190,7 +9385,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -9377,7 +9572,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -9430,7 +9625,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -9489,7 +9684,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -9549,10 +9744,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "A widely established opening Sikh affirmation of the One, truth, and the timeless Creator.",
             "hi": "एक व्यापक रूप से प्रचलित सिख उद्घोष, जो एकत्व, सत्य और कालातीत सृष्टिकर्ता का स्मरण कराता है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -9666,7 +9867,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -9719,7 +9920,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -9776,7 +9977,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -9836,10 +10037,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "A widely established opening Sikh affirmation of the One, truth, and the timeless Creator.",
             "hi": "एक व्यापक रूप से प्रचलित सिख उद्घोष, जो एकत्व, सत्य और कालातीत सृष्टिकर्ता का स्मरण कराता है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -9905,7 +10112,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -9934,7 +10141,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -10025,10 +10232,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Begampura, 'the city without sorrow', is the name of that place. There is no suffering or anxiety there. There are no taxes on goods or property; no fear, no blemishes, no downfall.",
             "hi": "उस पावन स्थान का नाम \"बेगमपुरा\" (दुःख-रहित नगर) है। वहाँ किसी प्रकार का कष्ट या चिंता नहीं है। वहाँ न कोई कर (टैक्स) है, न संपत्ति का भय, न कोई अपराध और न ही कोई पतन।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -10063,7 +10276,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "tagline": {
@@ -10092,7 +10305,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -10121,7 +10334,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -10160,7 +10373,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -10268,7 +10481,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "tagline": {
@@ -10297,7 +10510,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -10326,7 +10539,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -10365,7 +10578,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -10433,10 +10646,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "There are two extremes that should not be followed by one who has gone forth: devotion to sensual pleasures and devotion to self-mortification. The Middle Path (Majjhima Patipada) avoids both extremes, giving vision and knowledge, leading to peace, direct knowledge, Awakening, and Nibbana.",
             "hi": "हे भिक्षुओं! प्रव्रजित को दो अतियों से बचना चाहिए: एक भोग-विलास की आसक्ति और दूसरी अत्यधिक काया-क्लेश। इन दोनों अतियों को छोड़कर तथागत द्वारा खोजा गया \"मध्यम मार्ग\" ही चक्षु देने वाला, ज्ञान देने वाला, शांति, संबोधि और निर्वाण की ओर ले जाने वाला है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -10516,7 +10735,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -10553,7 +10772,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -10594,7 +10813,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -10662,10 +10881,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Not to commit any sin, to do good, and to purify one's mind, that is the teaching of (all) the Awakened.",
             "hi": "सभी पापों से बचना, समस्त पुण्य/कुशल कर्मों का संचय करना, और अपने मन को पूर्णतया शुद्ध रखना — यही सभी बुद्धों का शाश्वत उपदेश है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -10725,7 +10950,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -10752,7 +10977,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -10785,7 +11010,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -10916,7 +11141,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -10943,7 +11168,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -10976,7 +11201,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -11107,7 +11332,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -11134,7 +11359,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -11167,7 +11392,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -11300,7 +11525,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -11328,7 +11553,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -11362,7 +11587,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -11394,7 +11619,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -11449,7 +11674,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -11545,7 +11770,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -11583,7 +11808,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -11629,7 +11854,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -11782,7 +12007,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -11820,7 +12045,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -11866,7 +12091,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -11934,10 +12159,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Behold, O monastics, I advise you: all conditioned things are subject to decay. Strive on with diligence! Impermanent indeed are all compounded things; their nature is to arise and cease. Having arisen, they pass away; their complete cessation is supreme bliss.",
             "hi": "हे भिक्षुओं! सुनो, मैं तुमसे कहता हूँ: सभी संस्कार (रचित वस्तुएं) क्षय होने वाली हैं। अप्रमाद (पूर्ण जागरूकता) के साथ अपना उद्धार करो! निश्चय ही सभी संस्कार अनित्य हैं; उनका स्वभाव उत्पन्न होना और नष्ट होना है। उत्पन्न होकर वे विलीन हो जाते हैं; उनका शांत हो जाना ही परम सुख (निर्वाण) है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -11999,7 +12230,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -12027,7 +12258,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -12063,7 +12294,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -12135,7 +12366,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -12255,7 +12486,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -12305,7 +12536,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -12359,7 +12590,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -12427,10 +12658,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "The Sangha of the Blessed One’s disciples has practiced well; has practiced directly; has practiced correctly. Worthy of gifts, worthy of hospitality, worthy of offerings, worthy of reverential salutation with joined hands, the supreme field of merit for the world.",
             "hi": "भगवान तथागत के श्रावकों का संघ सुमार्ग पर चलने वाला है, ऋजु (सीधे) मार्ग पर चलने वाला है, न्याय मार्ग पर चलने वाला है... यह संघ सत्कार के योग्य है, आतिथ्य के योग्य है, दक्षिणा के योग्य है, दोनों हाथ जोड़कर प्रणाम करने योग्य है, और संसार के लिए पुण्य का सर्वश्रेष्ठ क्षेत्र है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -12465,7 +12702,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "tagline": {
@@ -12494,7 +12731,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -12523,7 +12760,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -12575,7 +12812,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/non-hindu-festivals-2026-12-batch2.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -12645,10 +12882,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to the Arihantas (Enlightened Conquerors), the Siddhas (Liberated Souls), the Acharyas (Spiritual Leaders), the Upadhyayas (Spiritual Teachers), and all Sadhus (Ascetics) in the universe.",
             "hi": "अरिहंतों को नमस्कार, सिद्धों को नमस्कार, आचार्यों को नमस्कार, उपाध्यायों को नमस्कार, और संपूर्ण लोक के समस्त साधुओं को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -12710,7 +12953,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -12738,7 +12981,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -12770,7 +13013,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -12836,10 +13079,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to the Arihantas (Enlightened Conquerors), the Siddhas (Liberated Souls), the Acharyas (Spiritual Leaders), the Upadhyayas (Spiritual Teachers), and all Sadhus (Ascetics) in the universe.",
             "hi": "अरिहंतों को नमस्कार, सिद्धों को नमस्कार, आचार्यों को नमस्कार, उपाध्यायों को नमस्कार, और संपूर्ण लोक के समस्त साधुओं को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -12875,7 +13124,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "tagline": {
@@ -12905,7 +13154,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -12947,7 +13196,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -12987,7 +13236,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -13055,10 +13304,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to the Arihantas (Enlightened Conquerors), the Siddhas (Liberated Souls), the Acharyas (Spiritual Leaders), the Upadhyayas (Spiritual Teachers), and all Sadhus (Ascetics) in the universe.",
             "hi": "अरिहंतों को नमस्कार, सिद्धों को नमस्कार, आचार्यों को नमस्कार, उपाध्यायों को नमस्कार, और संपूर्ण लोक के समस्त साधुओं को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -13094,7 +13349,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "tagline": {
@@ -13124,7 +13379,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -13166,7 +13421,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -13219,7 +13474,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -13267,7 +13522,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -13315,7 +13570,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -13345,10 +13600,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I ask forgiveness from all living beings; may all living beings forgive me. I cherish friendship with all beings; I harbor enmity towards none.",
             "hi": "मैं सभी जीवों से क्षमा मांगता हूँ, सब जीव मुझे क्षमा करें। मेरी समस्त जीवों से मित्रता है, किसी से भी वैर-भाव नहीं है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -13410,7 +13671,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -13438,7 +13699,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -13523,10 +13784,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to the Arihantas (Enlightened Conquerors), the Siddhas (Liberated Souls), the Acharyas (Spiritual Leaders), the Upadhyayas (Spiritual Teachers), and all Sadhus (Ascetics) in the universe.",
             "hi": "अरिहंतों को नमस्कार, सिद्धों को नमस्कार, आचार्यों को नमस्कार, उपाध्यायों को नमस्कार, और संपूर्ण लोक के समस्त साधुओं को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -13590,7 +13857,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -13619,7 +13886,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -13704,10 +13971,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to the Arihantas (Enlightened Conquerors), the Siddhas (Liberated Souls), the Acharyas (Spiritual Leaders), the Upadhyayas (Spiritual Teachers), and all Sadhus (Ascetics) in the universe.",
             "hi": "अरिहंतों को नमस्कार, सिद्धों को नमस्कार, आचार्यों को नमस्कार, उपाध्यायों को नमस्कार, और संपूर्ण लोक के समस्त साधुओं को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -13795,7 +14068,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -13836,7 +14109,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -13883,7 +14156,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -13947,10 +14220,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to the Arihantas (Enlightened Conquerors), the Siddhas (Liberated Souls), the Acharyas (Spiritual Leaders), the Upadhyayas (Spiritual Teachers), and all Sadhus (Ascetics) in the universe.",
             "hi": "अरिहंतों को नमस्कार, सिद्धों को नमस्कार, आचार्यों को नमस्कार, उपाध्यायों को नमस्कार, और संपूर्ण लोक के समस्त साधुओं को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -13986,7 +14265,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "tagline": {
@@ -14028,7 +14307,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -14083,7 +14362,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -14146,7 +14425,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/jain-festivals-2026-12-pilot.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -14210,10 +14489,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to the Arihantas (Enlightened Conquerors), the Siddhas (Liberated Souls), the Acharyas (Spiritual Leaders), the Upadhyayas (Spiritual Teachers), and all Sadhus (Ascetics) in the universe.",
             "hi": "अरिहंतों को नमस्कार, सिद्धों को नमस्कार, आचार्यों को नमस्कार, उपाध्यायों को नमस्कार, और संपूर्ण लोक के समस्त साधुओं को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -14301,49 +14586,33 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
         "value": {
-          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness.",
-          "hi": "पर्युषण जैन उपवास का गम्भीर पर्व है। कल्पसूत्र कहता है कि महावीर ने इसे वर्षा ऋतु के एक महीना और बीस रातें बीतने पर आरम्भ किया। यह इस काल में साधु-साध्वियों को कठोर वचन से रोकता है, और कलह होने पर छोटे-बड़े एक-दूसरे से क्षमा माँगते हैं।"
+          "en": "In the first three days of Paryushana, monks and nuns preach on the five duties of the season. The first of them is non-violence, followed by care for fellow Jains and a three-day fast."
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
           {
-            "sourceName": "Kalpa Sutra (tr. Hermann Jacobi)",
-            "textName": "Kalpa Sutra",
-            "publisher": "Clarendon Press, Oxford — Sacred Books of the East, vol. 22 (Jaina Sutras, part 1)",
-            "edition": "1884",
-            "tier": 2,
-            "tradition": "jain",
-            "scholarNotes": "No Jain reader has reviewed the card. Limits: No source gives a separate theme for each day. These days already show the series text you approved; this card would replace it on the festival screen.",
-            "copyrightStatus": "public_domain",
-            "usagePermitted": "public_domain",
-            "url": "https://archive.org/details/in.ernet.dli.2015.37732"
-          },
-          {
-            "sourceName": "Margaret Stevenson, The Heart of Jainism",
-            "textName": "The Heart of Jainism",
-            "publisher": "Oxford University Press",
-            "edition": "1915",
-            "tier": 5,
-            "tradition": "jain",
-            "scholarNotes": "Eye-witness account of lay Jain practice by a missionary scholar. Cited only for what Jains did, never for doctrine. No tier in the scale fits a scholarly reference work; recorded as 5 (corroboration) pending the reviewer's decision.",
-            "copyrightStatus": "public_domain",
-            "usagePermitted": "public_domain",
-            "url": "https://archive.org/details/heartofjainism00stev_0"
+            "sourceName": "Compendium of Jainism, JAINA Education Committee",
+            "pageOrSection": "page 245-246, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://jainqq.org/pagetext/$JES_904_Compendium_of_Jainism_(Jain_Academic_Bowl_Manual_3rd_Edition)/000021/245"
           }
         ],
         "applicability": {
           "universal": true
         },
-        "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
         "translationStatus": {
           "en": "source",
           "hi": "pending"
-        }
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -14391,7 +14660,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -14436,7 +14705,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -14481,7 +14750,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -14511,10 +14780,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to the Arihantas (Enlightened Conquerors), the Siddhas (Liberated Souls), the Acharyas (Spiritual Leaders), the Upadhyayas (Spiritual Teachers), and all Sadhus (Ascetics) in the universe.",
             "hi": "अरिहंतों को नमस्कार, सिद्धों को नमस्कार, आचार्यों को नमस्कार, उपाध्यायों को नमस्कार, और संपूर्ण लोक के समस्त साधुओं को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -14602,49 +14877,33 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
         "value": {
-          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness.",
-          "hi": "पर्युषण जैन उपवास का गम्भीर पर्व है। कल्पसूत्र कहता है कि महावीर ने इसे वर्षा ऋतु के एक महीना और बीस रातें बीतने पर आरम्भ किया। यह इस काल में साधु-साध्वियों को कठोर वचन से रोकता है, और कलह होने पर छोटे-बड़े एक-दूसरे से क्षमा माँगते हैं।"
+          "en": "This is the last of the three days of sermons on the five duties. From the fourth day the Kalpa Sutra is read to the congregation."
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
           {
-            "sourceName": "Kalpa Sutra (tr. Hermann Jacobi)",
-            "textName": "Kalpa Sutra",
-            "publisher": "Clarendon Press, Oxford — Sacred Books of the East, vol. 22 (Jaina Sutras, part 1)",
-            "edition": "1884",
-            "tier": 2,
-            "tradition": "jain",
-            "scholarNotes": "No Jain reader has reviewed the card. Limits: No source gives a separate theme for each day. These days already show the series text you approved; this card would replace it on the festival screen.",
-            "copyrightStatus": "public_domain",
-            "usagePermitted": "public_domain",
-            "url": "https://archive.org/details/in.ernet.dli.2015.37732"
-          },
-          {
-            "sourceName": "Margaret Stevenson, The Heart of Jainism",
-            "textName": "The Heart of Jainism",
-            "publisher": "Oxford University Press",
-            "edition": "1915",
-            "tier": 5,
-            "tradition": "jain",
-            "scholarNotes": "Eye-witness account of lay Jain practice by a missionary scholar. Cited only for what Jains did, never for doctrine. No tier in the scale fits a scholarly reference work; recorded as 5 (corroboration) pending the reviewer's decision.",
-            "copyrightStatus": "public_domain",
-            "usagePermitted": "public_domain",
-            "url": "https://archive.org/details/heartofjainism00stev_0"
+            "sourceName": "Compendium of Jainism, JAINA Education Committee",
+            "pageOrSection": "page 245-246, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://jainqq.org/pagetext/$JES_904_Compendium_of_Jainism_(Jain_Academic_Bowl_Manual_3rd_Edition)/000021/245"
           }
         ],
         "applicability": {
           "universal": true
         },
-        "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
         "translationStatus": {
           "en": "source",
           "hi": "pending"
-        }
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -14692,7 +14951,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -14737,7 +14996,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -14782,7 +15041,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -14812,10 +15071,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to the Arihantas (Enlightened Conquerors), the Siddhas (Liberated Souls), the Acharyas (Spiritual Leaders), the Upadhyayas (Spiritual Teachers), and all Sadhus (Ascetics) in the universe.",
             "hi": "अरिहंतों को नमस्कार, सिद्धों को नमस्कार, आचार्यों को नमस्कार, उपाध्यायों को नमस्कार, और संपूर्ण लोक के समस्त साधुओं को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -14879,7 +15144,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -14908,7 +15173,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -14943,7 +15208,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -15007,10 +15272,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to the Arihantas (Enlightened Conquerors), the Siddhas (Liberated Souls), the Acharyas (Spiritual Leaders), the Upadhyayas (Spiritual Teachers), and all Sadhus (Ascetics) in the universe.",
             "hi": "अरिहंतों को नमस्कार, सिद्धों को नमस्कार, आचार्यों को नमस्कार, उपाध्यायों को नमस्कार, और संपूर्ण लोक के समस्त साधुओं को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -15098,49 +15369,33 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
         "value": {
-          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness.",
-          "hi": "पर्युषण जैन उपवास का गम्भीर पर्व है। कल्पसूत्र कहता है कि महावीर ने इसे वर्षा ऋतु के एक महीना और बीस रातें बीतने पर आरम्भ किया। यह इस काल में साधु-साध्वियों को कठोर वचन से रोकता है, और कलह होने पर छोटे-बड़े एक-दूसरे से क्षमा माँगते हैं।"
+          "en": "On the fifth day the dreams of Trishala, Mahavira's mother, are celebrated with a special ceremony. The reading of the Kalpa Sutra goes on."
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
           {
-            "sourceName": "Kalpa Sutra (tr. Hermann Jacobi)",
-            "textName": "Kalpa Sutra",
-            "publisher": "Clarendon Press, Oxford — Sacred Books of the East, vol. 22 (Jaina Sutras, part 1)",
-            "edition": "1884",
-            "tier": 2,
-            "tradition": "jain",
-            "scholarNotes": "No Jain reader has reviewed the card. Limits: No source gives a separate theme for each day. These days already show the series text you approved; this card would replace it on the festival screen.",
-            "copyrightStatus": "public_domain",
-            "usagePermitted": "public_domain",
-            "url": "https://archive.org/details/in.ernet.dli.2015.37732"
-          },
-          {
-            "sourceName": "Margaret Stevenson, The Heart of Jainism",
-            "textName": "The Heart of Jainism",
-            "publisher": "Oxford University Press",
-            "edition": "1915",
-            "tier": 5,
-            "tradition": "jain",
-            "scholarNotes": "Eye-witness account of lay Jain practice by a missionary scholar. Cited only for what Jains did, never for doctrine. No tier in the scale fits a scholarly reference work; recorded as 5 (corroboration) pending the reviewer's decision.",
-            "copyrightStatus": "public_domain",
-            "usagePermitted": "public_domain",
-            "url": "https://archive.org/details/heartofjainism00stev_0"
+            "sourceName": "Compendium of Jainism, JAINA Education Committee",
+            "pageOrSection": "page 245-246, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://jainqq.org/pagetext/$JES_904_Compendium_of_Jainism_(Jain_Academic_Bowl_Manual_3rd_Edition)/000021/245"
           }
         ],
         "applicability": {
           "universal": true
         },
-        "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
         "translationStatus": {
           "en": "source",
           "hi": "pending"
-        }
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -15188,7 +15443,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -15233,7 +15488,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -15278,7 +15533,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -15308,10 +15563,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to the Arihantas (Enlightened Conquerors), the Siddhas (Liberated Souls), the Acharyas (Spiritual Leaders), the Upadhyayas (Spiritual Teachers), and all Sadhus (Ascetics) in the universe.",
             "hi": "अरिहंतों को नमस्कार, सिद्धों को नमस्कार, आचार्यों को नमस्कार, उपाध्यायों को नमस्कार, और संपूर्ण लोक के समस्त साधुओं को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -15399,49 +15660,33 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
         "value": {
-          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness.",
-          "hi": "पर्युषण जैन उपवास का गम्भीर पर्व है। कल्पसूत्र कहता है कि महावीर ने इसे वर्षा ऋतु के एक महीना और बीस रातें बीतने पर आरम्भ किया। यह इस काल में साधु-साध्वियों को कठोर वचन से रोकता है, और कलह होने पर छोटे-बड़े एक-दूसरे से क्षमा माँगते हैं।"
+          "en": "The reading of the Kalpa Sutra goes on. It tells the lives of the Tirthankaras, with Rishabhdev, Neminath and Parshvanath told in detail."
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
           {
-            "sourceName": "Kalpa Sutra (tr. Hermann Jacobi)",
-            "textName": "Kalpa Sutra",
-            "publisher": "Clarendon Press, Oxford — Sacred Books of the East, vol. 22 (Jaina Sutras, part 1)",
-            "edition": "1884",
-            "tier": 2,
-            "tradition": "jain",
-            "scholarNotes": "No Jain reader has reviewed the card. Limits: No source gives a separate theme for each day. These days already show the series text you approved; this card would replace it on the festival screen.",
-            "copyrightStatus": "public_domain",
-            "usagePermitted": "public_domain",
-            "url": "https://archive.org/details/in.ernet.dli.2015.37732"
-          },
-          {
-            "sourceName": "Margaret Stevenson, The Heart of Jainism",
-            "textName": "The Heart of Jainism",
-            "publisher": "Oxford University Press",
-            "edition": "1915",
-            "tier": 5,
-            "tradition": "jain",
-            "scholarNotes": "Eye-witness account of lay Jain practice by a missionary scholar. Cited only for what Jains did, never for doctrine. No tier in the scale fits a scholarly reference work; recorded as 5 (corroboration) pending the reviewer's decision.",
-            "copyrightStatus": "public_domain",
-            "usagePermitted": "public_domain",
-            "url": "https://archive.org/details/heartofjainism00stev_0"
+            "sourceName": "Compendium of Jainism, JAINA Education Committee",
+            "pageOrSection": "page 245-246, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://jainqq.org/pagetext/$JES_904_Compendium_of_Jainism_(Jain_Academic_Bowl_Manual_3rd_Edition)/000021/245"
           }
         ],
         "applicability": {
           "universal": true
         },
-        "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
         "translationStatus": {
           "en": "source",
           "hi": "pending"
-        }
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -15489,7 +15734,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -15534,7 +15779,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -15579,7 +15824,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -15609,10 +15854,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I bow to the Arihantas (Enlightened Conquerors), the Siddhas (Liberated Souls), the Acharyas (Spiritual Leaders), the Upadhyayas (Spiritual Teachers), and all Sadhus (Ascetics) in the universe.",
             "hi": "अरिहंतों को नमस्कार, सिद्धों को नमस्कार, आचार्यों को नमस्कार, उपाध्यायों को नमस्कार, और संपूर्ण लोक के समस्त साधुओं को नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -15700,49 +15951,33 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
         "value": {
-          "en": "Paryushana is a solemn season of Jain fasting. The Kalpa Sutra says Mahavira began it when a month and twenty nights of the rains had passed. It forbids monks and nuns harsh words during it, and if a quarrel arises, junior and senior ask each other’s forgiveness.",
-          "hi": "पर्युषण जैन उपवास का गम्भीर पर्व है। कल्पसूत्र कहता है कि महावीर ने इसे वर्षा ऋतु के एक महीना और बीस रातें बीतने पर आरम्भ किया। यह इस काल में साधु-साध्वियों को कठोर वचन से रोकता है, और कलह होने पर छोटे-बड़े एक-दूसरे से क्षमा माँगते हैं।"
+          "en": "The Kalpa Sutra, read from the fourth day to the last, also sets out how monks and nuns live through the rains. Samvatsari, the day of forgiveness, is the last day of Paryushana."
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
           {
-            "sourceName": "Kalpa Sutra (tr. Hermann Jacobi)",
-            "textName": "Kalpa Sutra",
-            "publisher": "Clarendon Press, Oxford — Sacred Books of the East, vol. 22 (Jaina Sutras, part 1)",
-            "edition": "1884",
-            "tier": 2,
-            "tradition": "jain",
-            "scholarNotes": "No Jain reader has reviewed the card. Limits: No source gives a separate theme for each day. These days already show the series text you approved; this card would replace it on the festival screen.",
-            "copyrightStatus": "public_domain",
-            "usagePermitted": "public_domain",
-            "url": "https://archive.org/details/in.ernet.dli.2015.37732"
-          },
-          {
-            "sourceName": "Margaret Stevenson, The Heart of Jainism",
-            "textName": "The Heart of Jainism",
-            "publisher": "Oxford University Press",
-            "edition": "1915",
-            "tier": 5,
-            "tradition": "jain",
-            "scholarNotes": "Eye-witness account of lay Jain practice by a missionary scholar. Cited only for what Jains did, never for doctrine. No tier in the scale fits a scholarly reference work; recorded as 5 (corroboration) pending the reviewer's decision.",
-            "copyrightStatus": "public_domain",
-            "usagePermitted": "public_domain",
-            "url": "https://archive.org/details/heartofjainism00stev_0"
+            "sourceName": "Compendium of Jainism, JAINA Education Committee",
+            "pageOrSection": "page 245-246, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://jainqq.org/pagetext/$JES_904_Compendium_of_Jainism_(Jain_Academic_Bowl_Manual_3rd_Edition)/000021/245"
           }
         ],
         "applicability": {
           "universal": true
         },
-        "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
         "translationStatus": {
           "en": "source",
           "hi": "pending"
-        }
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -15790,7 +16025,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -15835,7 +16070,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -15880,7 +16115,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -15910,10 +16145,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I ask forgiveness from all living beings; may all living beings forgive me. I cherish friendship with all beings; I harbor enmity towards none.",
             "hi": "मैं सभी जीवों से क्षमा मांगता हूँ, सब जीव मुझे क्षमा करें। मेरी समस्त जीवों से मित्रता है, किसी से भी वैर-भाव नहीं है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -16003,7 +16244,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -16044,7 +16285,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -16097,7 +16338,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -16164,10 +16405,17 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "हे मेरी माँ! मैं परम आनंद में हूँ क्योंकि मुझे सच्चे गुरु मिल गए हैं। सहज स्वभाव से मुझे सतगुरु प्राप्त हुए हैं और मेरे मन में आनंद के वाद्य बज रहे हैं।",
             "pa": "ਹੇ ਮੇਰੀ ਮਾਂ! ਮੈਨੂੰ ਸਤਿਗੁਰੂ ਮਿਲ ਪਏ ਹਨ, ਮੇਰੇ ਅੰਦਰ ਪੂਰਨ ਅਨੰਦ ਪੈਦਾ ਹੋ ਗਿਆ ਹੈ। ਸਹਿਜ ਸੁਭਾਵਕ ਹੀ ਸਤਿਗੁਰੂ ਜੀ ਦੀ ਪ੍ਰਾਪਤੀ ਹੋਈ ਹੈ ਅਤੇ ਮਨ ਵਿੱਚ ਵਧਾਈਆਂ ਦੇ ਵਾਜੇ ਵੱਜ ਰਹੇ ਹਨ।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation",
+            "pa": "pending"
           }
         }
       }
@@ -16257,7 +16505,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -16298,7 +16546,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -16351,7 +16599,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -16456,7 +16704,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/sikh-gurpurabs-2026-12.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending",
+          "hi": "reviewed_translation",
           "pa": "pending"
         }
       },
@@ -16487,7 +16735,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/sikh-gurpurabs-2026-12.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -16530,7 +16778,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/sikh-gurpurabs-2026-12.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -16569,7 +16817,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/sikh-gurpurabs-2026-12.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -16636,10 +16884,17 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "hi": "धन्य-धन्य हैं गुरु रामदास जी! जिस सृजनहार ने आपको रचा, उसी ने आपको संवारा है। आपकी करामात पूर्ण है, स्वयं करतार ने आपको गुरु रूप में स्थापित किया है।",
             "pa": "ਧੰਨ ਧੰਨ ਹਨ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ! ਜਿਸ ਕਰਤਾਰ ਨੇ ਆਪ ਨੂੰ ਸਾਜਿਆ, ਉਸੇ ਨੇ ਆਪ ਨੂੰ ਸਵਾਰਿਆ ਹੈ। ਆਪ ਜੀ ਦੀ ਵਡਿਆਈ ਪੂਰਨ ਹੈ, ਸਿਰਜਣਹਾਰ ਨੇ ਆਪ ਨੂੰ ਆਪ ਪਰਗਟ ਕੀਤਾ ਹੈ।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation",
+            "pa": "pending"
           }
         }
       }
@@ -16699,7 +16954,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -16726,7 +16981,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -16757,7 +17012,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -16807,7 +17062,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -16837,10 +17092,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Om. May we know Aditya and meditate on Martanda. May that Surya, the Sun, inspire us.",
             "hi": "ॐ। हम आदित्य को जानें और मार्तण्ड का ध्यान करें। वे सूर्य हमें प्रेरित करें।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -16900,7 +17161,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -16927,7 +17188,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -16960,7 +17221,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -16991,7 +17252,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -17026,7 +17287,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -17056,10 +17317,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Om. May we know Aditya and meditate on Martanda. May that Surya, the Sun, inspire us.",
             "hi": "ॐ। हम आदित्य को जानें और मार्तण्ड का ध्यान करें। वे सूर्य हमें प्रेरित करें।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -17119,7 +17386,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -17146,7 +17413,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -17181,7 +17448,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -17248,7 +17515,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -17259,10 +17526,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Om. May we know Aditya and meditate on Martanda. May that Surya, the Sun, inspire us.",
             "hi": "ॐ। हम आदित्य को जानें और मार्तण्ड का ध्यान करें। वे सूर्य हमें प्रेरित करें।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -17342,7 +17615,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -17379,7 +17652,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -17424,7 +17697,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -17465,7 +17738,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -17525,7 +17798,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -17599,7 +17872,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -17626,7 +17899,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -17661,7 +17934,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -17692,7 +17965,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -17739,10 +18012,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "The Guru is Brahma (the Creator), the Guru is Vishnu (the Preserver), the Guru is Maheswara (the Dissolver). The Guru is verily the Supreme Absolute Reality manifest. Salutations to that revered Guru.",
             "hi": "गुरु ही ब्रह्मा हैं, गुरु ही विष्णु हैं और गुरु ही महेश्वर शिव हैं। गुरु ही साक्षात् परब्रह्म हैं; ऐसे श्री गुरुदेव को मेरा बारम्बार नमस्कार है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -17802,7 +18081,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -17829,7 +18108,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -17860,7 +18139,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -17891,7 +18170,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -17952,56 +18231,103 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "tradition": "hindu",
       "name": {
         "value": {
-          "en": "Onam (Thiruvonam)",
-          "hi": "ओणम (तिरुवोणम)"
+          "en": "Onam"
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Kerala Tourism",
+            "pageOrSection": "Thiruvonam page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://www.keralatourism.org/event/thiruvonam-onam-festival/41/"
+          }
+        ],
         "applicability": {
           "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
         }
       },
       "tagline": {
         "value": {
-          "en": "The harvest festival of Kerala celebrating the annual homecoming of the benevolent King Mahabali and Vamana Avatar",
-          "hi": "केरल का पावन फसल उत्सव — महादानी राजा बलि का स्वागत और भगवान वामन का प्राकट्य"
+          "en": "Kerala's ten days of welcome for King Mahabali"
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Kerala Tourism",
+            "pageOrSection": "Thiruvonam page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://www.keralatourism.org/event/thiruvonam-onam-festival/41/"
+          }
+        ],
         "applicability": {
           "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
         }
       },
       "significance": {
         "value": {
-          "en": "Onam falls in the Malayalam month of Chingam when the moon aligns with the asterism Thiruvonam (Shravana). The ten-day harvest festival commemorates the golden, utopian reign of the righteous Asura King Mahabali (Maveli), who promised Lord Vishnu’s Vamana Avatar all the land he could measure in three strides. When Vamana covered the earth and heavens in two strides, Mahabali offered his own head for the third stride. In return, Lord Vishnu blessed him with the boon to revisit his beloved people once every year. Homes are adorned with elaborate flower mandalas (Pookkalam) and celebrated with the grand feast Onasadya.",
-          "hi": "ओणम केरल का सबसे भव्य पर्व है जो मलयालम मास चिंगम के तिरुवोणम नक्षत्र में मनाया जाता है। यह पर्व न्यायप्रिय और दानी राजा महाबलि के वार्षिक आगमन और भगवान विष्णु के वामन अवतार की लीला का उत्सव है। राजा बलि के शासनकाल में कोई भी दुखी, भूखा या दीन नहीं था। इस दिन घरों के आंगन में रंग-बिरंगे फूलों की मनमोहक रंगोली (पूकलम) बनाई जाती है और केले के पत्ते पर २६ से अधिक व्यंजनों वाला पारंपरिक \"ओणम सद्या\" परोसा जाता है।"
+          "en": "Onam is kept over ten days in Kerala, beginning with Atham and reaching its height on Thiruvonam. It remembers King Mahabali, from whom Vamana asked three feet of land and then covered earth and heaven in two steps. Mahabali offered his own head and was granted a visit to his people once a year, which Onam celebrates."
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Kerala Tourism",
+            "pageOrSection": "Thiruvonam page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://www.keralatourism.org/event/thiruvonam-onam-festival/41/"
+          }
+        ],
         "applicability": {
           "universal": true
-        }
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
           "en": [
-            "Athachamayam and laying intricate fresh floral floor art (Pookkalam) at doorsteps",
-            "Vamana and Thrikkakara Appan clay pyramid worship with rice flour and flower paste",
-            "Preparing and serving the lavish vegetarian feast Onasadya on fresh banana leaves",
-            "Vallam Kali (traditional snake boat races), Pulikali tiger dance, and Onathallu games"
-          ],
-          "hi": [
-            "घर के मुख्य द्वार पर ताजे सुगंधित फूलों से पूकलम (पुष्प रंगोली) सजाना",
-            "मिट्टी के पिरामिड स्वरूप \"तृक्काकर अप्पन\" (वामन देव) की पूजा-अर्चना",
-            "केले के पत्तों पर २६ व्यंजनों वाला सात्विक और स्वादिष्ट \"ओणम सद्या\" परोसना",
-            "वल्लम कली (नौका दौड़), पुलिकली (बाघ नृत्य) और पारंपरिक लोक उत्सव"
+            "Lay a pookkalam of flowers from Atham, adding to it through the days",
+            "Share the Onasadya feast, ending with payasam",
+            "Give new clothes to loved ones"
           ]
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Kerala Tourism",
+            "pageOrSection": "Thiruvonam page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://www.keralatourism.org/event/thiruvonam-onam-festival/41/"
+          }
+        ],
         "applicability": {
           "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
         }
       },
       "dos": {
@@ -18272,7 +18598,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -18369,7 +18695,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -18480,7 +18806,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -18583,7 +18909,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -18686,7 +19012,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -18793,7 +19119,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -18967,7 +19293,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -19044,7 +19370,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -19135,7 +19461,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -19218,7 +19544,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -19301,7 +19627,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -19388,7 +19714,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -19462,7 +19788,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -19489,7 +19815,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -19520,7 +19846,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -19632,7 +19958,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -19659,7 +19985,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -19690,7 +20016,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -19754,10 +20080,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "O Auspicious One, the most auspicious of all that is auspicious, the consort of Shiva, who accomplishes every goal. O Refuge of all, three-eyed Gauri, O Narayani, salutations unto You!",
             "hi": "हे समस्त मंगलों को मंगल करने वाली, हे कल्याणमयी शिवे, सब मनोरथों को सिद्ध करने वाली, शरणागतवत्सला, तीन नेत्रों वाली हे गौरी नारायणी! आपको कोटि-कोटि नमस्कार है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -19857,7 +20189,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -19904,7 +20236,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -19959,7 +20291,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -20010,7 +20342,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -20061,7 +20393,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "pujaItems": {
@@ -20118,7 +20450,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -20129,10 +20461,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Om. Svadha and salutation to the fathers, who receive svadha. Svadha and salutation to the grandfathers, who receive svadha.",
             "hi": "ॐ। स्वधा ग्रहण करने वाले पितरों को स्वधा और नमस्कार। स्वधा ग्रहण करने वाले पितामहों को स्वधा और नमस्कार।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -20212,7 +20550,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -20249,7 +20587,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -20298,7 +20636,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -20341,7 +20679,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -20401,7 +20739,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -20495,7 +20833,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -20532,7 +20870,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -20581,7 +20919,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -20624,7 +20962,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -20684,7 +21022,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -20858,7 +21196,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -20935,7 +21273,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -21024,7 +21362,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -21107,7 +21445,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -21211,7 +21549,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -21385,7 +21723,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -21462,7 +21800,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -21551,7 +21889,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -21634,7 +21972,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -21738,7 +22076,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -21749,10 +22087,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Om aim hrim klim, to Chamunda, vicce: the nine-syllable mantra of the Goddess.",
             "hi": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे: देवी का नवार्ण मंत्र।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -24131,7 +24475,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "tagline": {
@@ -24168,13 +24512,12 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
         "value": {
-          "en": "The Narada Purana names the bright Ekadashi of Margashirsha Moksha, and says that keeping it lifts ten generations before and after.",
-          "hi": "नारद पुराण मार्गशीर्ष शुक्ल एकादशी को मोक्ष नाम देता है, और कहता है कि इसका व्रत दस पीढ़ी पहले और दस पीढ़ी बाद तक का उद्धार करता है।"
+          "en": "The Narada Purana names the bright Ekadashi of Margashirsha Moksha, and says that keeping it lifts ten generations before and after. The Padma Purana names this Ekadashi Moksha, the remover of sins. It tells of King Vaikhanasa of Champaka, who saw his forefathers suffering in a dream. The sage Parvata told him to keep this fast and give its merit to his father. The king did so, and his father and forefathers were set free."
         },
         "status": "council_reviewed_editorial",
         "sourceRefs": [
@@ -24197,16 +24540,57 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "copyrightStatus": "public_domain",
             "usagePermitted": "public_domain",
             "url": "https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१२०"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 39, verse 9",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 39, verse 14-16",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 39, verse 39",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 39, verse 43",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
           }
         ],
         "applicability": {
           "universal": true
         },
-        "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
         "translationStatus": {
           "en": "source",
           "hi": "pending"
-        }
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -24252,36 +24636,93 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
         "value": {
-          "en": []
+          "en": [
+            "Worship Damodara with tulsi blossoms, incense and lamps",
+            "Offer the merit of your fast for your ancestors"
+          ]
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 39, verse 9",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 39, verse 10",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 39, verse 13",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
         "applicability": {
           "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
         }
       },
       "donts": {
         "value": {
-          "en": []
+          "en": [
+            "Avoid anger and untrue words on the Ekadashi day"
+          ]
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 48, verse 21",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
         "applicability": {
           "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
         }
       },
       "pujaItems": {
         "value": {
           "en": [
+            "Tulsi blossoms",
+            "Incense",
+            "Lamps",
             "Flowers"
-          ],
-          "hi": [
-            "पुष्प"
           ]
         },
         "status": "council_reviewed_editorial",
@@ -24305,15 +24746,56 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "copyrightStatus": "public_domain",
             "usagePermitted": "public_domain",
             "url": "https://sa.wikisource.org/wiki/नारदपुराणम्-_पूर्वार्धः/अध्यायः_१२०"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 39, verse 10",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
           }
         ],
         "applicability": {
           "universal": true
         },
-        "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
         "translationStatus": {
           "en": "source",
           "hi": "pending"
+        }
+      },
+      "mantra": {
+        "sanskrit": "एकादश्यां निराहारः स्थित्वाहमपरेऽहनि। भोक्ष्यामि पुण्डरीकाक्ष शरणं मे भवाच्युत॥",
+        "transliteration": "ekādaśyāṃ nirāhāraḥ sthitvāham apare 'hani, bhokṣyāmi puṇḍarīkākṣa śaraṇaṃ me bhavācyuta",
+        "translation": {
+          "value": {
+            "en": "Fasting on Ekadashi, I shall eat on the next day. O lotus-eyed one, O Achyuta, be my refuge."
+          },
+          "status": "council_reviewed_editorial",
+          "sourceRefs": [
+            {
+              "sourceName": "Padma Purana, Uttara Khanda",
+              "textName": "Padma Purana",
+              "pageOrSection": "chapter 62, verse 33",
+              "tier": 2,
+              "scholarNotes": "Not checked against a printed edition.",
+              "copyrightStatus": "public_domain",
+              "usagePermitted": "public_domain",
+              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+            }
+          ],
+          "applicability": {
+            "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "translationStatus": {
+            "en": "source",
+            "hi": "pending"
+          },
+          "replacesStory": true
         }
       }
     },
@@ -25040,7 +25522,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -25067,7 +25549,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -25102,7 +25584,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -25166,10 +25648,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Om, salutations to Shiva. Let us meditate on the Supreme Being Mahadeva. May Lord Rudra inspire and guide our consciousness.",
             "hi": "भगवान शिव को नमस्कार। हम परम पुरुष महादेव का ध्यान करते हैं। वे रुद्र देव हमारी चेतना को सन्मार्ग पर प्रेरित करें।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -25229,7 +25717,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -25256,7 +25744,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -25287,7 +25775,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -25318,7 +25806,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -25368,7 +25856,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -25442,7 +25930,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -25469,7 +25957,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -25504,7 +25992,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -25569,7 +26057,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -25643,7 +26131,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -25670,7 +26158,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -25701,7 +26189,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -25732,7 +26220,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -25862,7 +26350,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -25899,7 +26387,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -25950,7 +26438,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -25991,7 +26479,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -26055,7 +26543,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -26129,7 +26617,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -26156,7 +26644,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -26189,7 +26677,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -26253,10 +26741,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "Om, salutations to Shiva. Let us meditate on the Supreme Being Mahadeva. May Lord Rudra inspire and guide our consciousness.",
             "hi": "भगवान शिव को नमस्कार। हम परम पुरुष महादेव का ध्यान करते हैं। वे रुद्र देव हमारी चेतना को सन्मार्ग पर प्रेरित करें।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -26316,7 +26810,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -26343,7 +26837,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -26374,7 +26868,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -26438,10 +26932,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "O Auspicious One, the most auspicious of all that is auspicious, the accomplish-er of every goal. O Refuge, three-eyed Gauri, Narayani, salutations unto You!",
             "hi": "हे समस्त मंगलों को मंगल करने वाली, हे कल्याणकारी शिवे, सब मनोरथ सिद्ध करने वाली माँ मंगला गौरी! आपको बारम्बार नमस्कार है।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -26474,14 +26974,28 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "The second day of Ganeshotsav deepens the domestic and community worship of Lord Ganesha following His Pran-Pratishtha. Families and pandals commence daily recitations of the Ganapati Atharvashirsha. Worshipping the Lord with fresh blades of green Durva grass cools the Lord’s internal effulgence, while offering steamed Ukadiche Modaks symbolizes the sweetness of supreme spiritual wisdom (Jnana).",
-          "hi": "गणेशोत्सव के दूसरे दिन प्राण-प्रतिष्ठा के उपरांत भगवान गणेश की दैनिक आराधना का क्रम आगे बढ़ता है। घरों और सार्वजनिक पंडालों में गणपति अथर्वशीर्ष का सस्वर पाठ होता है। भगवान को २१ दूर्वा दल अर्पित करने से मन के संताप शांत होते हैं और उकडीचे मोदक का भोग आत्मिक ज्ञान की मिठास का अनुभव कराता है।"
+          "en": "This is the second day of Ganeshotsav. Families who keep Ganpati for a day and a half take the idol for immersion today. Homes and pandals carry on the worship with aarti and offerings of flowers, coconut and sweets."
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Incredible India, Ministry of Tourism",
+            "pageOrSection": "Ganesh Chaturthi page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/ganesh-chaturthi"
+          }
+        ],
         "applicability": {
           "universal": true
-        }
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -26601,14 +27115,28 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Day three focuses on community cultural programs, devotional singing, and scriptural discourses on the Ganesha Purana. In western India, households clean and adorn their courtyards with colorful rangolis in eager anticipation of Mata Gauri (Goddess Parvati), who arrives on day four to visit Her divine son Ganesha.",
-          "hi": "तीसरे दिन पंडालों और घरों में भक्ति संगीत, भजन संध्या और बाल संस्कार कार्यक्रमों का आयोजन होता है। महाराष्ट्र और गोवा में घरों के प्रवेश द्वार पर सुंदर रंगोली सजाई जाती है और माता गौरी (पार्वती) के अगले दिन होने वाले आगमन की मंगल तैयारियां की जाती हैं।"
+          "en": "This is the third day of Ganeshotsav. Homes and pandals carry on the worship with aarti and offerings of flowers, coconut and sweets."
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Incredible India, Ministry of Tourism",
+            "pageOrSection": "Ganesh Chaturthi page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/ganesh-chaturthi"
+          }
+        ],
         "applicability": {
           "universal": true
-        }
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -26728,14 +27256,28 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Day four is especially celebrated in Maharashtra, Goa, and parts of Karnataka with Gauri Avahan (the welcoming of Goddess Gauri). Goddess Parvati descends to earth to meet Her son Ganesha. She is welcomed as Jyeshtha and Kanishtha Gauri (two sisters representing wealth and agricultural abundance). Women bring pairs of decorated idols or brass masks of the Mother into the home with footprints drawn from the doorstep to the shrine, showering Her with wild flowers and festive sweets.",
-          "hi": "गणेशोत्सव के चौथे दिन माता गौरी (महालक्ष्मी) का पावन आवाहन होता है। ऐसी मान्यता है कि माता पार्वती अपने लाडले पुत्र गणेश को देखने धरती पर आती हैं। ज्येष्ठा और कनिष्ठ गौरी के स्वरूप में माँ का घर के मुख्य द्वार से मंदिर तक पदचिह्न बनाकर गाजे-बाजे के साथ गृह-प्रवेश कराया जाता है। यह दिन स्त्रियों के अखंड सौभाग्य और गृह-समृद्धि का महापर्व है।"
+          "en": "This is the fourth day of Ganeshotsav. Homes and pandals carry on the worship with aarti and offerings of flowers, coconut and sweets."
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Incredible India, Ministry of Tourism",
+            "pageOrSection": "Ganesh Chaturthi page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/ganesh-chaturthi"
+          }
+        ],
         "applicability": {
           "universal": true
-        }
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -26855,14 +27397,28 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Day five represents both the culmination of the three-day Gauri festival and the designated immersion day for five-day household Ganesha idols. Families prepare an elaborate feast of Mahaprasad featuring Puran Poli, Gavhache Kheer, and sixteen varieties of vegetables offered to Gauri-Ganesha. In the afternoon or evening, households observing five-day Ganpati perform the Uttarpuja and carry the clay idol to water bodies amidst chants of \"Ganpati Bappa Morya\".",
-          "hi": "पांचवां दिन गौरी महापूजन और पांच दिवसीय गणेश जी के विसर्जन का पावन दिन है। इस दिन घर में पूरनपोली और खीर का महाप्रसाद बनाया जाता है और माता गौरी व भगवान गणेश को छप्पन भोग अर्पित किए जाते हैं। जो परिवार पांच दिन के लिए गणपति बैठाते हैं, वे सायं काल उत्तरपूजा कर ढोल-ताशों के साथ नदी अथवा विसर्जन कुंड में बाप्पा को विदा करते हैं।"
+          "en": "This is the fifth day of Ganeshotsav. Families who keep a five-day Ganpati take the idol for immersion today. Homes and pandals carry on the worship with aarti and offerings of flowers, coconut and sweets."
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Incredible India, Ministry of Tourism",
+            "pageOrSection": "Ganesh Chaturthi page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/ganesh-chaturthi"
+          }
+        ],
         "applicability": {
           "universal": true
-        }
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -26982,14 +27538,28 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Day six marks the vibrant middle chapter of the ten-day festival. In the tradition instituted by Lokmanya Tilak during the freedom struggle, public Ganesh mandals utilize this day for civic dialogue, youth educational awards, free health clinics, and inter-faith social harmony initiatives, uniting society in the divine shelter of Lord Ganesha.",
-          "hi": "छठे दिन गणेशोत्सव का सामाजिक और सांस्कृतिक स्वरूप पूर्ण रूप से निखरता है। लोकमान्य बाल गंगाधर तिलक द्वारा आरंभ की गई सार्वजनिक गणेशोत्सव की परंपरा के अनुसार, इस दिन मंडलों में सामाजिक संवाद, रक्तदान शिविर, निर्धन छात्र सहायता और सांस्कृतिक कार्यक्रमों का आयोजन होता है जो समाज को एकता के सूत्र में पिरोता है।"
+          "en": "This is the sixth day of Ganeshotsav. Homes and pandals carry on the worship with aarti and offerings of flowers, coconut and sweets."
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Incredible India, Ministry of Tourism",
+            "pageOrSection": "Ganesh Chaturthi page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/ganesh-chaturthi"
+          }
+        ],
         "applicability": {
           "universal": true
-        }
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -27109,14 +27679,28 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Day seven is celebrated as the immersion day for seven-day Ganpati installations. Having blessed the home for an entire week with divine joy, the deity is prepared for departure. Family members apply sandalwood paste to Ganesha’s forehead, offer final prayers of gratitude, and carry the idol to coastal beaches, rivers, or home garden tanks amidst drumbeats and songs, seeking protection and wisdom for the coming year.",
-          "hi": "सातवां दिन सात दिवसीय गणेश प्रतिमाओं के विसर्जन का दिन है। एक सप्ताह तक घर में भक्ति और आनंद की वर्षा करने के उपरांत बाप्पा को विदाई दी जाती है। परिवार के सदस्य भगवान को चंदन और अक्षत लगाकर उत्तरपूजा करते हैं, मोदक का अंतिम भोग लगाते हैं और आंसुओं व उल्लास के संगम के बीच बाप्पा को जल में विसर्जित करते हैं।"
+          "en": "This is the seventh day of Ganeshotsav. Families who keep a seven-day Ganpati take the idol for immersion today. Homes and pandals carry on the worship with aarti and offerings of flowers, coconut and sweets."
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Incredible India, Ministry of Tourism",
+            "pageOrSection": "Ganesh Chaturthi page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/ganesh-chaturthi"
+          }
+        ],
         "applicability": {
           "universal": true
-        }
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -27236,14 +27820,28 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Day eight represents the sacred Ashtami of the festival. Temples and public pandals perform Ganesha Sahasranama Archana (offering a Durva grass blade or red flower with each of the 1,000 holy names of Ganesha). It is celebrated with grand Annakut and Bhandaras (free community feasts) feeding tens of thousands in major cities like Mumbai, Pune, and Hyderabad.",
-          "hi": "गणेशोत्सव के आठवें दिन अष्टम तिथि पर विशेष सहस्रनाम अर्चन किया जाता है। भगवान गणेश के १००० पावन नामों का उच्चारण करते हुए प्रत्येक नाम पर एक दूर्वा दल अथवा पुष्प अर्पित किया जाता है। इस दिन विशाल अन्नकूट और महाभंडारे आयोजित किए जाते हैं जहाँ हजारों श्रद्धालु पंगत में बैठकर प्रसाद ग्रहण करते हैं।"
+          "en": "This is the eighth day of Ganeshotsav. Homes and pandals carry on the worship with aarti and offerings of flowers, coconut and sweets."
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Incredible India, Ministry of Tourism",
+            "pageOrSection": "Ganesh Chaturthi page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/ganesh-chaturthi"
+          }
+        ],
         "applicability": {
           "universal": true
-        }
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -27363,14 +27961,28 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Day nine is the emotional eve of Anant Chaturdashi. Knowing that the grand farewell takes place the following day, devotees flock to pandals in massive numbers for late-night darshan. Cultural performances reach their fever pitch with traditional Lavani, powada, and dhol-tasha rehearsals filling the air. Devotees stay awake in prayer, thanking the Lord for nine days of unalloyed joy.",
-          "hi": "नौवां दिन अनंत चतुर्दशी की पूर्व संध्या है। अगले दिन होने वाले विसर्जन की भावुकता इस दिन चारों ओर दिखाई देती है। श्रद्धालु रातभर जागकर अंतिम दर्शन हेतु उमड़ते हैं। पंडालों में भजन, कीर्तन और पारंपरिक ढोल-ताशों के वादन से पूरा वातावरण भक्तिमय हो उठता है। साधक नौ दिनों तक घर-आंगन को पावन रखने हेतु बाप्पा के प्रति कृतज्ञता व्यक्त करते हैं।"
+          "en": "This is the ninth day of Ganeshotsav. Homes and pandals carry on the worship with aarti and offerings of flowers, coconut and sweets."
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Incredible India, Ministry of Tourism",
+            "pageOrSection": "Ganesh Chaturthi page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/ganesh-chaturthi"
+          }
+        ],
         "applicability": {
           "universal": true
-        }
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -27490,14 +28102,28 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       },
       "significance": {
         "value": {
-          "en": "Day ten concludes the ten-day period of Ganeshotsav before the mammoth immersion ceremonies of Anant Chaturdashi. Thousands of decorated chariots, floats, and palanquins are assembled across cities like Mumbai, Pune, and Nagpur. The sacred ten-day vows are reviewed, prayers are offered for forgiveness of any unintentional procedural lapses (Kshama Prarthana), and communities prepare for the monumental farewell march.",
-          "hi": "दसवां दिन गणेशोत्सव के दस दिवसीय अनुष्ठान की पूर्णता का प्रतीक है। अगले दिन अनंत चतुर्दशी पर होने वाले विशाल विसर्जन हेतु रथों, पालकियों और झांकियों को अंतिम रूप दिया जाता है। साधक पूजा में हुई किसी भी भूल-चूक के लिए भगवान से क्षमा-प्रार्थना करते हैं और पूरे नगर में उत्सव और विदाई का अभूतपूर्व उल्लास छा जाता है।"
+          "en": "This is the tenth day of Ganeshotsav, close to its great immersions. Idols are carried in procession with music and chants of Ganpati Bappa Morya and immersed."
         },
-        "status": "pending_source",
-        "sourceRefs": [],
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Incredible India, Ministry of Tourism",
+            "pageOrSection": "Ganesh Chaturthi page, read 2026-12-22",
+            "tier": 3,
+            "copyrightStatus": "copyrighted",
+            "usagePermitted": "paraphrase_only",
+            "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/ganesh-chaturthi"
+          }
+        ],
         "applicability": {
           "universal": true
-        }
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        },
+        "replacesStory": true
       },
       "rituals": {
         "value": {
@@ -27664,7 +28290,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -27701,7 +28327,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -27750,7 +28376,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -27791,7 +28417,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "donts": {
@@ -27853,7 +28479,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -27927,7 +28553,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "significance": {
@@ -27954,7 +28580,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "rituals": {
@@ -27991,7 +28617,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "dos": {
@@ -28060,7 +28686,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "reviewRef": "docs/content-reviews/card-approval-2026-12-15.md",
         "translationStatus": {
           "en": "source",
-          "hi": "pending"
+          "hi": "reviewed_translation"
         }
       },
       "mantra": {
@@ -28071,10 +28697,16 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
             "en": "I offer my respectful obeisances unto Srimati Radharani, whose bodily complexion is like molten gold, who is the Queen of Vrindavan, the beloved daughter of King Vrishabhanu, and the dearest to Lord Hari.",
             "hi": "तपे हुए सुवर्ण के समान गौर वर्ण वाली, श्री वृन्दावन की स्वामिनी, महाराज वृषभानु की राजदुलारी और श्री हरि की परम प्रिया श्री राधारानी को मैं प्रणाम करता हूँ।"
           },
-          "status": "pending_source",
+          "status": "council_reviewed_editorial",
           "sourceRefs": [],
           "applicability": {
             "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "replacesStory": true,
+          "translationStatus": {
+            "en": "source",
+            "hi": "reviewed_translation"
           }
         }
       }
@@ -45928,6 +46560,650 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         "translationStatus": {
           "en": "source",
           "hi": "reviewed_translation"
+        }
+      }
+    },
+    {
+      "definitionKey": "padmini-ekadashi",
+      "emoji": "🌿",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Padmini Ekadashi"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse colophon",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse 14-15",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse 14",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The bright Ekadashi of the extra month"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse colophon",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The Padma Purana calls the bright Ekadashi of Purushottama, the extra month, Kamada. It says this fast purifies, removes great sins and gives both enjoyment and liberation. One who keeps it gains what is wished for, here and hereafter, says the Padma Purana."
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse colophon",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse 14-15",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse 14",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        },
+        "replacesStory": true
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Worship Purushottama with flowers, incense and food offerings",
+            "Keep vigil through the night"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse 15-16",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse 21",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": [
+            "Take one meal on the tenth and break the fast on the twelfth",
+            "The Padma Purana praises keeping the eleventh without water"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse 12-13",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse 13",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "donts": {
+        "value": {
+          "en": [
+            "Avoid gambling, sleeping by day and betel",
+            "Avoid slander, theft, harm, anger and untrue words"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse 18",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse 18-19",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Flowers",
+            "Incense",
+            "Food offerings (naivedya)"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 63, verse 15-16",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "mantra": {
+        "sanskrit": "एकादश्यां निराहारः स्थित्वाहमपरेऽहनि। भोक्ष्यामि पुण्डरीकाक्ष शरणं मे भवाच्युत॥",
+        "transliteration": "ekādaśyāṃ nirāhāraḥ sthitvāham apare 'hani, bhokṣyāmi puṇḍarīkākṣa śaraṇaṃ me bhavācyuta",
+        "translation": {
+          "value": {
+            "en": "Fasting on Ekadashi, I shall eat on the next day. O lotus-eyed one, O Achyuta, be my refuge."
+          },
+          "status": "council_reviewed_editorial",
+          "sourceRefs": [
+            {
+              "sourceName": "Padma Purana, Uttara Khanda",
+              "textName": "Padma Purana",
+              "pageOrSection": "chapter 62, verse 33",
+              "tier": 2,
+              "scholarNotes": "Not checked against a printed edition.",
+              "copyrightStatus": "public_domain",
+              "usagePermitted": "public_domain",
+              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+            }
+          ],
+          "applicability": {
+            "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "translationStatus": {
+            "en": "source",
+            "hi": "pending"
+          },
+          "replacesStory": true
+        }
+      }
+    },
+    {
+      "definitionKey": "parama-ekadashi",
+      "emoji": "🌿",
+      "tradition": "hindu",
+      "name": {
+        "value": {
+          "en": "Parama Ekadashi"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 6",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse colophon",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 10-11",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 18-19",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 12-17",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 42",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "tagline": {
+        "value": {
+          "en": "The dark Ekadashi of the extra month"
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse colophon",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "significance": {
+        "value": {
+          "en": "The Padma Purana calls the dark Ekadashi of Purushottama, the extra month, Kamala. It tells of Jayasharma, a Brahmin's youngest son who had been cast out by his family. At Prayag he heard of this fast in a sage's ashram and kept it. At midnight Lakshmi appeared and blessed him, and he returned home prosperous."
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 6",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse colophon",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 10-11",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 18-19",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 12-17",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 42",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        },
+        "replacesStory": true
+      },
+      "rituals": {
+        "value": {
+          "en": [
+            "Rise before dawn, remember Purushottama, bathe and take the vow",
+            "Keep vigil with song, music and Purana reading",
+            "Bathe Vishnu with panchamrita on the Ekadashi",
+            "On the twelfth, worship Vishnu, feed Brahmins, give dakshina and eat with family"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 7-8",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 35",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 37",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          },
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 36-40",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "dos": {
+        "value": {
+          "en": [
+            "Do japa; the Padma Purana counts it most fruitful before Vishnu"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 8-10",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "donts": {
+        "value": {
+          "en": []
+        },
+        "status": "pending_source",
+        "sourceRefs": [],
+        "applicability": {
+          "universal": true
+        }
+      },
+      "pujaItems": {
+        "value": {
+          "en": [
+            "Panchamrita"
+          ]
+        },
+        "status": "council_reviewed_editorial",
+        "sourceRefs": [
+          {
+            "sourceName": "Padma Purana, Uttara Khanda",
+            "textName": "Padma Purana",
+            "pageOrSection": "chapter 62, verse 37",
+            "tier": 2,
+            "scholarNotes": "Not checked against a printed edition.",
+            "copyrightStatus": "public_domain",
+            "usagePermitted": "public_domain",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+          }
+        ],
+        "applicability": {
+          "universal": true
+        },
+        "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+        "translationStatus": {
+          "en": "source",
+          "hi": "pending"
+        }
+      },
+      "mantra": {
+        "sanskrit": "एकादश्यां निराहारः स्थित्वाहमपरेऽहनि। भोक्ष्यामि पुण्डरीकाक्ष शरणं मे भवाच्युत॥",
+        "transliteration": "ekādaśyāṃ nirāhāraḥ sthitvāham apare 'hani, bhokṣyāmi puṇḍarīkākṣa śaraṇaṃ me bhavācyuta",
+        "translation": {
+          "value": {
+            "en": "Fasting on Ekadashi, I shall eat on the next day. O lotus-eyed one, O Achyuta, be my refuge."
+          },
+          "status": "council_reviewed_editorial",
+          "sourceRefs": [
+            {
+              "sourceName": "Padma Purana, Uttara Khanda",
+              "textName": "Padma Purana",
+              "pageOrSection": "chapter 62, verse 33",
+              "tier": 2,
+              "scholarNotes": "Not checked against a printed edition.",
+              "copyrightStatus": "public_domain",
+              "usagePermitted": "public_domain",
+              "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)"
+            }
+          ],
+          "applicability": {
+            "universal": true
+          },
+          "reviewRef": "docs/content-reviews/card-approval-2026-12-23.md",
+          "translationStatus": {
+            "en": "source",
+            "hi": "pending"
+          },
+          "replacesStory": true
         }
       }
     }
