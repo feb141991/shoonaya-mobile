@@ -1146,3 +1146,13 @@ Rules:
   no build number (section 41 was not true). Guards: `__tests__/store-release.test.ts` (13 deliberate breaks each turned
   it red) and `__component_tests__/app-version.test.tsx` (red against the old file). Not verified on a device, and no
   build has yet been made with the command.
+
+### 57. The Sides of the Screen Are Safe Areas Too
+- `components/ui/RouteFrame.tsx` reserves the left and right safe areas for every screen, and `lib/bottomNavGeometry.ts` centres the
+  floating bar in what is left. `Screen` still reserves only the top, and the bottom stays each screen's own business (section 12).
+- A Modal is drawn outside that frame: one with controls near a side edge reserves its own side insets. The existing Modals have not
+  been checked for this.
+- Size from `useWindowDimensions`, never from a value read once at load: a folding iPhone changes size while the app runs.
+- Why this rule exists: 2026-12-24, preparing for iPhone Duo. Apple's guidance puts the status bar and camera down the right edge of
+  the inner display, and our screens kept clear of the top only. Guard: `__component_tests__/route-frame.test.tsx` and
+  `__tests__/bottom-nav-geometry.test.ts`. Not verified on an iPhone Duo or its simulator.

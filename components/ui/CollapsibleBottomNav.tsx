@@ -9,6 +9,7 @@ import {
   useWindowDimensions,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { bottomNavGeometry } from '@/lib/bottomNavGeometry';
 import { usePathname, useRouter, type Href } from 'expo-router';
 import Feather from '@expo/vector-icons/Feather';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -198,9 +199,7 @@ export function CollapsibleBottomNav() {
   const EXPANDED_HEIGHT = 78;
   const COLLAPSED_WIDTH = 58;
   const COLLAPSED_HEIGHT = 58;
-  const EXPANDED_WIDTH = Math.min(windowWidth - 30, 430);
-  const expandedLeft = (windowWidth - EXPANDED_WIDTH) / 2;
-  const collapsedLeft = Math.max(16, insets.left);
+  const { width: EXPANDED_WIDTH, left: expandedLeft, collapsedLeft } = bottomNavGeometry(windowWidth, insets);
   const bottom = insets.bottom + 12;
   const collapsedBottom = bottom + 22;
 
