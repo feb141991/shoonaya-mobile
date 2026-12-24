@@ -11,6 +11,7 @@ import { DatePickerField } from "@/components/ui/DatePickerField";
 import { TaskRow } from "@/components/kul/KulRows";
 import { KulTithiFromDeathSheet } from "@/components/kul/KulTithiFromDeathSheet";
 import { KulPitruDay, type KulPitruDayProps } from "@/components/kul/KulPitruDay";
+import { KulOccasionPerson, KulOccasionReminderLink } from "@/components/kul/KulOccasionFields";
 import {
   getKulTaskHref,
   type KulSnapshot,
@@ -290,6 +291,9 @@ export function KulHomeSection({
                 </PressableSurface>
               </>
             ) : null}
+            {eventType === "birthday" || eventType === "anniversary" ? (
+              <KulOccasionPerson people={familyMemberById.values()} selectedId={eventMember} onSelect={setEventMember} theme={theme} />
+            ) : null}
             <Text style={{ ...TYPE.caption, color: theme.dim }}>Calendar type</Text>
             <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 7 }}>
               <Choice label="Civil date" selected={eventDateSystem === "gregorian"} onPress={() => setEventDateSystem("gregorian")} theme={theme} />
@@ -346,8 +350,12 @@ export function KulHomeSection({
                   label={item.label}
                   selected={eventType === item.id}
                   onPress={() => {
+                    if (item.id === eventType) return;
                     setEventType(item.id);
-                    if (item.id === "death_anniversary") setEventRecurring(true);
+                    // A person chosen for one kind of date is not carried to another.
+                    setEventMember("");
+                    // These come round every year; "One time" can still be chosen below.
+                    if (item.id === "death_anniversary" || item.id === "birthday" || item.id === "anniversary") setEventRecurring(true);
                   }}
                   theme={theme}
                 />
@@ -453,6 +461,7 @@ export function KulHomeSection({
             No family dates coming up yet.
           </Text>
         )}
+        <KulOccasionReminderLink onPress={() => router.push("/settings/notifications")} theme={theme} />
         <Text style={{ ...TYPE.caption, color: theme.dim }}>
           Family dates stay private to this Kutumb. A tithi date follows
           the selected family calendar; confirm ritual timing with

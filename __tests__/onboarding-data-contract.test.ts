@@ -151,6 +151,7 @@ describe('Onboarding Data Contract & Draft Persistence Suite', () => {
       wants_sankalpa_midpoint_reminders: true,
       wants_family_remembrance_reminders: true,
       family_remembrance_time: '09:00',
+      wants_family_occasion_reminders: true,
     };
 
     const expectedAllDisabledPayload = {
@@ -174,6 +175,8 @@ describe('Onboarding Data Contract & Draft Persistence Suite', () => {
       wants_sankalpa_midpoint_reminders: false,
       wants_family_remembrance_reminders: false,
     };
+    // Named only when chosen: its column is newer than the app's other ones and defaults to off.
+    delete (expectedAllDisabledPayload as Record<string, unknown>).wants_family_occasion_reminders;
 
     const ALL_TRUE = Object.fromEntries(NOTIFICATION_CHOICE_KEYS.map((key) => [key, true])) as NotificationCategoryChoices;
     const ALL_FALSE = Object.fromEntries(NOTIFICATION_CHOICE_KEYS.map((key) => [key, false])) as NotificationCategoryChoices;
@@ -196,7 +199,7 @@ describe('Onboarding Data Contract & Draft Persistence Suite', () => {
     });
 
     it('saves no reminders when the form is skipped or no choices are passed', () => {
-      assert.equal(NOTIFICATION_CHOICE_KEYS.length, 17);
+      assert.equal(NOTIFICATION_CHOICE_KEYS.length, 18);
       assert.deepEqual(NO_NOTIFICATION_CATEGORY_CHOICES, ALL_FALSE);
       assert.deepEqual(getNotificationPersistencePayload(NO_NOTIFICATION_CATEGORY_CHOICES), expectedAllDisabledPayload);
       assert.deepEqual(getNotificationPersistencePayload(), expectedAllDisabledPayload);
@@ -211,7 +214,8 @@ describe('Onboarding Data Contract & Draft Persistence Suite', () => {
       midday: 'wants_madhyahn_reminder', evening: 'wants_evening_reminder', sattvic: 'wants_sattvic_reminders',
       japa: 'japa_reminder_enabled', mood: 'wants_mood_reminders', quiz: 'quiz_reminder_enabled',
       dharmVeer: 'dharm_veer_reminder_enabled', community: 'wants_community_notifications', family: 'wants_family_notifications',
-      familyRemembrance: 'wants_family_remembrance_reminders', brahmaMuhurta: 'wants_brahma_muhurta_reminders',
+      familyRemembrance: 'wants_family_remembrance_reminders', familyOccasions: 'wants_family_occasion_reminders',
+      brahmaMuhurta: 'wants_brahma_muhurta_reminders',
     };
 
     it('each notification writes only its own flag: no switch turns another one on', () => {
@@ -220,7 +224,9 @@ describe('Onboarding Data Contract & Draft Persistence Suite', () => {
       for (const key of NOTIFICATION_CHOICE_KEYS) {
         const payload = getNotificationPersistencePayload({ ...ALL_FALSE, [key]: true }) as Record<string, unknown>;
         for (const [other, column] of Object.entries(COLUMN_BY_KEY)) {
-          assert.equal(payload[column], other === key, `${key} on: ${column} should be ${other === key}`);
+          // The family birthdays switch is left out when off (the column defaults to off).
+          const value = other === 'familyOccasions' ? payload[column] ?? false : payload[column];
+          assert.equal(value, other === key, `${key} on: ${column} should be ${other === key}`);
         }
       }
     });
@@ -290,6 +296,7 @@ describe('Onboarding Data Contract & Draft Persistence Suite', () => {
       assert.equal(profile.wants_sankalpa_midpoint_reminders, true);
       assert.equal(profile.wants_family_remembrance_reminders, true);
       assert.equal(profile.family_remembrance_time, '09:00');
+      assert.equal(profile.wants_family_occasion_reminders, true);
       assert.equal(profile.onboarding_completed, true);
     });
 

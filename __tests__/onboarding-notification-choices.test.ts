@@ -28,7 +28,7 @@ describe('the catalogue of notifications shown in onboarding', () => {
   it('lists every notification exactly once, grouped', () => {
     assert.equal(ONBOARDING_NOTIFICATION_GROUPS.length, 6);
     const keys = ONBOARDING_NOTIFICATION_ITEMS.map((item) => item.key);
-    assert.equal(keys.length, 17);
+    assert.equal(keys.length, 18);
     assert.deepEqual([...keys].sort(), [...NOTIFICATION_CHOICE_KEYS].sort());
     assert.equal(new Set(keys).size, keys.length, 'no notification appears twice');
     for (const group of ONBOARDING_NOTIFICATION_GROUPS) {
@@ -38,7 +38,7 @@ describe('the catalogue of notifications shown in onboarding', () => {
 
   it('is exactly the set of notifications Settings lets a person control, in the same words', () => {
     const toggles = settingsToggles();
-    assert.equal(toggles.length, 17, 'the scan found every Settings toggle (a scan that finds nothing would pass vacuously)');
+    assert.equal(toggles.length, 18, 'the scan found every Settings toggle (a scan that finds nothing would pass vacuously)');
     assert.deepEqual([...ONBOARDING_NOTIFICATION_ITEMS.map((i) => i.settingsKey)].sort(), [...toggles.map((t) => t.key)].sort());
     for (const toggle of toggles) {
       const item = ONBOARDING_NOTIFICATION_ITEMS.find((i) => i.settingsKey === toggle.key)!;

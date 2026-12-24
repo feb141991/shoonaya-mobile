@@ -76,6 +76,8 @@ import {
 } from '@/lib/heroPreference';
 import { AccountDeletionSheet, type DeletionJourneySnapshot } from '@/components/settings/AccountDeletionSheet';
 import { ReminderTimePicker } from '@/components/settings/ReminderTimePicker';
+import { ToggleReminderTime } from '@/components/settings/ToggleReminderTime';
+import { readFamilyOccasionSettings } from '@/lib/familyOccasionReminder';
 import { accountDeletion, readDeletionReasons, useAccountDeletionStatus } from '@/lib/accountDeletion';
 import { accountDeletionCopy, reviewedDeletionLanguage } from '@/lib/accountDeletionCopy';
 import { getGreetingPick } from '@/lib/greetingPreference';
@@ -127,6 +129,9 @@ const INITIAL_SETTINGS: SettingsState = {
   wants_family_notifications: true,
   wants_family_remembrance_reminders: true,
   family_remembrance_time: '09:00',
+  // Off until the person turns it on (founder, 2026-12-24).
+  wants_family_occasion_reminders: false,
+  family_occasion_time: '09:00',
   // Brahma Muhurta is the one opt-in reminder (founder, 2026-10-11 and 2026-11-12): a missing value must read OFF, as onboarding and the database do.
   wants_brahma_muhurta_reminders: false,
   wants_evening_reminder: true,
@@ -161,6 +166,7 @@ const NOTIFICATION_TOGGLES: { key: keyof SettingsState; label: string; labelHi: 
   { key: 'wants_community_notifications', label: 'Community', labelHi: 'समुदाय', subtitle: 'Mandali posts, reactions & connections', subtitleHi: 'मंडली की पोस्ट, प्रतिक्रियाएं व जुड़ाव' },
   { key: 'wants_family_notifications', label: 'Family', labelHi: 'परिवार', subtitle: 'Kul & lineage activity', subtitleHi: 'कुल व वंश की गतिविधि', requiresAccount: true },
   { key: 'wants_family_remembrance_reminders', label: 'Family remembrance', labelHi: 'पारिवारिक स्मृति', subtitle: 'Private reminders for family dates you link to a deceased relative: the yearly day and the Pitru Paksha day', subtitleHi: 'किसी दिवंगत परिजन से जोड़ी गई पारिवारिक तिथि के निजी रिमाइंडर: वार्षिक दिन और पितृ पक्ष का दिन', requiresAccount: true },
+  { key: 'wants_family_occasion_reminders', label: 'Family birthdays & anniversaries', labelHi: 'परिवार के जन्मदिन व वर्षगांठ', subtitle: 'The day before and on the day, for dates saved in your Kutumb. No name is shown.', subtitleHi: 'आपके कुटुम्ब में सहेजी गई तिथियों के लिए एक दिन पहले और उसी दिन। कोई नाम नहीं दिखता।', requiresAccount: true },
   { key: 'wants_evening_reminder', label: 'Evening Sandhya', labelHi: 'सायं संध्या', subtitle: 'A second daily nudge for evening twilight practice', subtitleHi: 'सायंकालीन साधना के लिए दिन का दूसरा रिमाइंडर' },
   { key: 'wants_madhyahn_reminder', label: 'Midday Nitya', labelHi: 'मध्याह्न नित्य', subtitle: 'A midday nudge for your Nitya Karma practice', subtitleHi: 'आपकी नित्य कर्म साधना के लिए मध्याह्न का रिमाइंडर' },
   { key: 'wants_sattvic_reminders', label: 'Sattvic Mode evening', labelHi: 'सात्विक मोड शाम', subtitle: 'An evening nudge into prāṇāyāma, kīrtana, or quiet reflection', subtitleHi: 'प्राणायाम, कीर्तन या शांत चिंतन के लिए शाम का रिमाइंडर' },
@@ -239,6 +245,8 @@ function toSettingsState(value: Partial<SettingsState> | null | undefined): Sett
     wants_family_notifications: value?.wants_family_notifications ?? INITIAL_SETTINGS.wants_family_notifications,
     wants_family_remembrance_reminders: value?.wants_family_remembrance_reminders ?? INITIAL_SETTINGS.wants_family_remembrance_reminders,
     family_remembrance_time: value?.family_remembrance_time ?? INITIAL_SETTINGS.family_remembrance_time,
+    wants_family_occasion_reminders: value?.wants_family_occasion_reminders ?? INITIAL_SETTINGS.wants_family_occasion_reminders,
+    family_occasion_time: value?.family_occasion_time ?? INITIAL_SETTINGS.family_occasion_time,
     wants_brahma_muhurta_reminders: value?.wants_brahma_muhurta_reminders ?? INITIAL_SETTINGS.wants_brahma_muhurta_reminders,
     wants_evening_reminder: value?.wants_evening_reminder ?? INITIAL_SETTINGS.wants_evening_reminder,
     wants_madhyahn_reminder: value?.wants_madhyahn_reminder ?? INITIAL_SETTINGS.wants_madhyahn_reminder,
@@ -254,12 +262,6 @@ function toSettingsState(value: Partial<SettingsState> | null | undefined): Sett
     consent_notification_taps: value?.consent_notification_taps ?? INITIAL_SETTINGS.consent_notification_taps,
   };
 }
-
-// Server-enforced windows (quiz producer; profiles_family_remembrance_time_check).
-const QUIZ_REMINDER_EARLIEST = '07:00';
-const QUIZ_REMINDER_LATEST = '15:00';
-const FAMILY_REMEMBRANCE_EARLIEST = '08:00';
-const FAMILY_REMEMBRANCE_LATEST = '21:59';
 
 function SettingsSection({
   label,
@@ -374,6 +376,7 @@ export function SettingsDetailScreen({ section }: { section: SettingsSectionKey 
   const [settings, setSettings] = useState<SettingsState>(INITIAL_SETTINGS);
   const [familyRemembranceSchemaReady, setFamilyRemembranceSchemaReady] = useState(false);
   const [brahmaMuhurtaSchemaReady, setBrahmaMuhurtaSchemaReady] = useState(false);
+  const [familyOccasionSchemaReady, setFamilyOccasionSchemaReady] = useState(false);
   const [productAnalyticsSchemaReady, setProductAnalyticsSchemaReady] = useState(false);
   // False until a successful read of consent_notification_taps: the switch stays unavailable rather than guessing "off".
   const [tapConsentReady, setTapConsentReady] = useState(false);
@@ -578,6 +581,7 @@ export function SettingsDetailScreen({ section }: { section: SettingsSectionKey 
 
     if (guest) {
       setFamilyRemembranceSchemaReady(false);
+      setFamilyOccasionSchemaReady(false);
       identityRef.current = { kind: 'guest' };
       clearRetryTimer();
       setPendingWrite(null);
@@ -603,6 +607,7 @@ export function SettingsDetailScreen({ section }: { section: SettingsSectionKey 
 
     setFamilyRemembranceSchemaReady(false);
     setBrahmaMuhurtaSchemaReady(false);
+    setFamilyOccasionSchemaReady(false);
     setProductAnalyticsSchemaReady(false);
     setTapConsentReady(false);
     setReminderCoverageGapSchemaReady(false);
@@ -643,11 +648,12 @@ export function SettingsDetailScreen({ section }: { section: SettingsSectionKey 
       return { ...legacy, familyRemembranceSchemaReady: false, brahmaMuhurtaSchemaReady: false, productAnalyticsSchemaReady: false, reminderCoverageGapSchemaReady: false };
     })();
 
-    const [profileRes, cached, localTheme, tapConsent] = await Promise.all([
+    const [profileRes, cached, localTheme, tapConsent, occasion] = await Promise.all([
       profileSettingsPromise,
       readSettingsCache(identity),
       AsyncStorage.getItem(THEME_STORAGE_KEY),
       readServerNotificationTapConsent(appIdentity.userId),
+      readFamilyOccasionSettings(supabase, appIdentity.userId),
     ]);
     if (!lease.isCurrent()) return;
 
@@ -658,12 +664,14 @@ export function SettingsDetailScreen({ section }: { section: SettingsSectionKey 
 
     setFamilyRemembranceSchemaReady(profileRes.familyRemembranceSchemaReady);
     setBrahmaMuhurtaSchemaReady(profileRes.brahmaMuhurtaSchemaReady);
+    setFamilyOccasionSchemaReady(occasion.ready);
     setProductAnalyticsSchemaReady(profileRes.productAnalyticsSchemaReady);
     setReminderCoverageGapSchemaReady(profileRes.reminderCoverageGapSchemaReady);
     const profileRow = (profileRes.data ?? null) as (Partial<SettingsState> & { tradition?: string | null }) | null;
     setProfileTradition(profileRow?.tradition || 'hindu');
     setTapConsentReady(tapConsent !== 'unavailable');
-    const remote = { ...toSettingsState(profileRow ?? INITIAL_SETTINGS), consent_notification_taps: tapConsent === 'on' };
+    const occasionRow = occasion.ready ? { wants_family_occasion_reminders: occasion.wants, family_occasion_time: occasion.time ?? undefined } : {};
+    const remote = { ...toSettingsState({ ...(profileRow ?? INITIAL_SETTINGS), ...occasionRow }), consent_notification_taps: tapConsent === 'on' };
     const activePending = writeCoordinator.getPending();
     const pending = activePending ? [activePending] : (cached?.pendingOperations ?? []).filter((op) => op.status === 'pending' || op.status === 'failed');
     const merged = mergeServerWithPending(remote, pending);
@@ -1060,6 +1068,7 @@ export function SettingsDetailScreen({ section }: { section: SettingsSectionKey 
       wants_nitya_reminders: false,
       wants_community_notifications: false,
       wants_family_notifications: false,
+      wants_family_occasion_reminders: false,
     };
     await persistSettings({ ...settings, ...mutedSettings });
     Alert.alert(deletionCopy.remindersOffTitle, deletionCopy.remindersOffBody);
@@ -1229,6 +1238,7 @@ export function SettingsDetailScreen({ section }: { section: SettingsSectionKey 
                 // Newer opt-ins stay disabled until their profile column exists.
                 const awaitingServerUpdate =
                   (item.key === 'wants_family_remembrance_reminders' && !familyRemembranceSchemaReady) ||
+                  (item.key === 'wants_family_occasion_reminders' && !familyOccasionSchemaReady) ||
                   (item.key === 'wants_brahma_muhurta_reminders' && !brahmaMuhurtaSchemaReady) ||
                   (REMINDER_COVERAGE_GAP_KEYS.includes(item.key) && !reminderCoverageGapSchemaReady);
                 return (
@@ -1265,7 +1275,7 @@ export function SettingsDetailScreen({ section }: { section: SettingsSectionKey 
                       // can still be prompted.
                       const nextState = { ...settings, [item.key]: value };
                       if (value) {
-                        if (item.key === 'wants_family_remembrance_reminders') {
+                        if (item.key === 'wants_family_remembrance_reminders' || item.key === 'wants_family_occasion_reminders') {
                           void enableFamilyRemembranceReminder(nextState);
                           return;
                         }
@@ -1276,40 +1286,14 @@ export function SettingsDetailScreen({ section }: { section: SettingsSectionKey 
                     }}
                     theme={theme}
                   />
-                  {item.key === 'japa_reminder_enabled' && !isGuest && settings.japa_reminder_enabled ? (
-                    <ReminderTimePicker
-                      label="Japa reminder time"
-                      hint="Uses your profile timezone. Choose when you would like a daily nudge to practise."
-                      value={settings.japa_reminder_time}
-                      fallback={INITIAL_SETTINGS.japa_reminder_time}
-                      onSave={(clock) => { void persistSettings({ ...settings, japa_reminder_time: clock }); }}
+                  {isGuest ? null : (
+                    <ToggleReminderTime
+                      toggleKey={item.key}
+                      settings={settings}
+                      onSave={(next) => { void persistSettings({ ...settings, ...next }); }}
                       theme={theme}
                     />
-                  ) : null}
-                  {item.key === 'quiz_reminder_enabled' && !isGuest && settings.quiz_reminder_enabled ? (
-                    <ReminderTimePicker
-                      label="Quiz-ready reminder time"
-                      hint="Uses your profile timezone. Choose 7:00 AM–3:00 PM; quiet hours and the daily notification limit still apply."
-                      value={settings.quiz_reminder_time}
-                      fallback={INITIAL_SETTINGS.quiz_reminder_time}
-                      min={QUIZ_REMINDER_EARLIEST}
-                      max={QUIZ_REMINDER_LATEST}
-                      onSave={(clock) => { void persistSettings({ ...settings, quiz_reminder_time: clock }); }}
-                      theme={theme}
-                    />
-                  ) : null}
-                  {item.key === 'wants_family_remembrance_reminders' && !isGuest && settings.wants_family_remembrance_reminders ? (
-                    <ReminderTimePicker
-                      label="Family remembrance reminder time"
-                      hint="Uses your profile timezone. Choose 8:00 AM–9:59 PM. Quiet hours can move it to the next allowed time."
-                      value={settings.family_remembrance_time}
-                      fallback={INITIAL_SETTINGS.family_remembrance_time}
-                      min={FAMILY_REMEMBRANCE_EARLIEST}
-                      max={FAMILY_REMEMBRANCE_LATEST}
-                      onSave={(clock) => { void persistSettings({ ...settings, family_remembrance_time: clock }); }}
-                      theme={theme}
-                    />
-                  ) : null}
+                  )}
                 </View>
                 );
               })}

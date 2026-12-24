@@ -390,6 +390,8 @@ Rules:
   onboarding without seeing the choices, and the OS push prompt never stands in for any category. Settings' fallback for a missing
   profile value must read the same way (guard: `__tests__/notification-default-tier.test.ts`). Backend: migrations `20261112100000`
   (defaults) and `20261112110000` (Brahma opt-in reset), both APPLIED to production (confirmed in the production migration list on 2026-11-13).
+- Amended 2026-12-24 (founder approved the design): "Family birthdays & anniversaries" is also off until the person turns it on, in
+  onboarding, Settings and the database (section 57). Guard: `__tests__/notification-default-tier.test.ts`.
 - Why this rule exists: on 2026-10-26, the backend half of this same defect
   (nine reminder columns backfilled with `WHERE x = false OR x IS NULL`,
   destroying the record of real opt-outs) was recorded in the Shoonaya
@@ -656,7 +658,7 @@ Rules:
 - Origin: the 2026-11-12 Japa review found lost rounds on queue-write failure, duplicate partials after an unreadable success response, and late context from a prior account. The Japa auto-advance tests exercise the production handoff, reconciliation, identity and timer helpers.
 
 ### 34. Onboarding Reminders Require Individual Choices
-- Onboarding displays all 17 reminder switches individually and preserves the visible defaults in section 19. An unconfirmed or skipped step saves every reminder off. The app opens OS permission or recovery only when a reminder is selected. Legacy bundled drafts cannot opt someone in. Both Nitya columns mirror the one Nitya choice.
+- Onboarding displays all 18 reminder switches individually and preserves the visible defaults in section 19. An unconfirmed or skipped step saves every reminder off. The app opens OS permission or recovery only when a reminder is selected. Legacy bundled drafts cannot opt someone in. Both Nitya columns mirror the one Nitya choice.
 - Keep reminder preferences, notification tap measurement, and optional email consent independent. Verify server-side reminder defaults and eligibility separately from the Native form.
 - Origin: the 2026-11-07 notification audit found that bundled switches could enable more reminders than the copy described. Guarded by the onboarding notification and data contract tests.
 
@@ -1146,3 +1148,20 @@ Rules:
   no build number (section 41 was not true). Guards: `__tests__/store-release.test.ts` (13 deliberate breaks each turned
   it red) and `__component_tests__/app-version.test.tsx` (red against the old file). Not verified on a device, and no
   build has yet been made with the command.
+
+### 57. Family Birthday and Anniversary Reminders Are Each Person's Own Choice
+- The switch (`wants_family_occasion_reminders`) is separate from "Family remembrance" and off until turned on. The
+  reminder text never names anyone. The backend decides who is reminded (backend `AGENTS.md`, "Kutumb Birthday and
+  Anniversary Reminders"); the app only offers the switch, the time and, on "Add date", an optional "Who is it for?".
+- Its two profile columns are read and written on their own (`lib/familyOccasionReminder.ts`), never added to the
+  Settings column list or to the onboarding profile write: an app running before the backend migration must still load
+  every other setting and finish onboarding. Only "no such column" (42703) reads as unavailable; any other read failure
+  is a failure, never "off" (section 18).
+- "Who is it for?" offers living family members only and is cleared when the kind of date changes. Birthdays and
+  anniversaries start on "Repeats yearly".
+- Release order: the backend migration, then the backend deploy and its setting
+  `NOTIFICATION_CANDIDATE_MODE_FAMILY_OCCASION`, then the app update (no native module, so over the air).
+- Origin: 2026-12-24. Birthdays and anniversaries could be saved in a Kutumb, but nothing reminded anyone. Guards:
+  `__tests__/family-occasion-reminder.test.ts`, `__component_tests__/kul-family-occasion-form.test.tsx`. Not verified on a
+  device, in dark mode or with large text.
+

@@ -109,6 +109,9 @@ export const ONBOARDING_NOTIFICATION_GROUPS: readonly OnboardingNotificationGrou
       { key: "familyRemembrance", icon: "heart", settingsKey: "wants_family_remembrance_reminders",
         title: "Family remembrance", titleHi: "पारिवारिक स्मृति",
         description: "Private reminders for family dates you link to a deceased relative: the yearly day and the Pitru Paksha day", descriptionHi: "किसी दिवंगत परिजन से जोड़ी गई पारिवारिक तिथि के निजी रिमाइंडर: वार्षिक दिन और पितृ पक्ष का दिन" },
+      { key: "familyOccasions", icon: "gift", settingsKey: "wants_family_occasion_reminders",
+        title: "Family birthdays & anniversaries", titleHi: "परिवार के जन्मदिन व वर्षगांठ",
+        description: "The day before and on the day, for dates saved in your Kutumb. No name is shown.", descriptionHi: "आपके कुटुम्ब में सहेजी गई तिथियों के लिए एक दिन पहले और उसी दिन। कोई नाम नहीं दिखता।" },
     ],
   },
   {
