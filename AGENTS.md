@@ -701,6 +701,9 @@ Rules:
   the Japa launcher (10 tests) and the bead ring pendant (6 tests) replaced the source-grep assertions for the same behaviour.
 - Not done: converting the other ~100 files (the roughly 45 that pin UI layout are the best candidates); component tests run on Node, so they say
   nothing about Android or iOS rendering. Device verification is still required (section 7).
+- A component test may take 30 seconds (`testTimeout` in `jest.config.js`), not Jest's 5. Origin: 2026-12-24, a release dry run refused because
+  5 of 412 tests passed 5 seconds while the machine's load was about 130 (other sessions testing and building); all 412 passed with a longer
+  limit. `npm test` has no such limit. Guard: `__tests__/component-test-time-limit.test.ts`.
 
 ### 38. Abort Reasons Must Survive React Native's AbortController
 - React Native 0.86 installs the old `abort-controller` package as the global `AbortController`

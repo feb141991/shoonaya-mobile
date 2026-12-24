@@ -15,4 +15,6 @@ module.exports = {
   moduleNameMapper: { '^@/(.*)$': '<rootDir>/$1' },
   setupFilesAfterEnv: ['<rootDir>/jest.setup.ts'],
   clearMocks: true,
+  // Jest's default is 5 seconds, which a busy machine exceeds on tests that pass: it blocked a release check.
+  testTimeout: 30_000,
 };
