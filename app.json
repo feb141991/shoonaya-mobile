@@ -219,6 +219,7 @@
           },
           "ios": {
             "networkInspector": false,
+            "enableSceneSupport": true,
             "extraPods": [
               {
                 "name": "GoogleUtilities",
