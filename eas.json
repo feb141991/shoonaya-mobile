@@ -1,7 +1,7 @@
 {
   "cli": {
     "version": ">= 14.0.0",
-    "appVersionSource": "remote",
+    "appVersionSource": "local",
     "requireCommit": true
   },
   "build": {
@@ -51,7 +51,6 @@
       }
     },
     "production": {
-      "autoIncrement": true,
       "developmentClient": false,
       "distribution": "store",
       "channel": "production",

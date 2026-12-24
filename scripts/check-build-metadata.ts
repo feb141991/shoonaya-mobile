@@ -1,37 +1,42 @@
 import { readFileSync } from 'node:fs';
+import path from 'node:path';
 
-type ExpoConfig = {
-  version?: unknown;
+import withBuildNumber from '../app.config.js';
+import { versionProblems, type VersionInputs } from '../lib/storeRelease';
+
+type ExpoConfig = VersionInputs['appJson'] & {
   ios?: { bundleIdentifier?: unknown };
-  android?: { package?: unknown; versionCode?: unknown };
+  android?: { package?: unknown };
 };
 
 type EasConfig = { cli?: { appVersionSource?: unknown }; build?: Record<string, any> };
 
-const app = JSON.parse(readFileSync(new URL('../app.json', import.meta.url), 'utf8')) as { expo?: ExpoConfig };
-const eas = JSON.parse(readFileSync(new URL('../eas.json', import.meta.url), 'utf8')) as EasConfig;
+const ROOT = path.join(__dirname, '..');
+const readJson = (file: string) => JSON.parse(readFileSync(path.join(ROOT, file), 'utf8'));
+
+const app = readJson('app.json') as { expo?: ExpoConfig };
+const eas = readJson('eas.json') as EasConfig;
 const expo = app.expo;
 const errors: string[] = [];
 
-if (!expo || typeof expo.version !== 'string' || !/^\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?$/.test(expo.version)) {
-  errors.push('app.json expo.version must be a semantic version.');
-}
 if (typeof expo?.ios?.bundleIdentifier !== 'string' || !expo.ios.bundleIdentifier.includes('.')) {
   errors.push('app.json expo.ios.bundleIdentifier must be configured.');
 }
 if (typeof expo?.android?.package !== 'string' || !expo.android.package.includes('.')) {
   errors.push('app.json expo.android.package must be configured.');
 }
-const androidVersionCode = expo?.android?.versionCode;
-if (androidVersionCode !== undefined && (typeof androidVersionCode !== 'number' || !Number.isSafeInteger(androidVersionCode) || androidVersionCode < 1)) {
-  errors.push('app.json expo.android.versionCode must be a positive integer when configured.');
-}
 for (const profile of ['development', 'development-simulator', 'preview', 'production']) {
   if (!eas.build?.[profile]) errors.push(`eas.json is missing the ${profile} build profile.`);
 }
-if (eas.cli?.appVersionSource === 'remote' && eas.build?.production?.autoIncrement !== true && androidVersionCode === undefined) {
-  errors.push('Remote app versioning needs production autoIncrement or an explicit Android versionCode.');
-}
+errors.push(
+  ...versionProblems({
+    appJson: expo ?? {},
+    resolved: withBuildNumber({ config: structuredClone(expo ?? {}) }),
+    buildNumber: readJson('build-number.json').buildNumber,
+    packageJson: readJson('package.json'),
+    easJson: eas,
+  }),
+);
 
 if (errors.length) {
   for (const error of errors) console.error(`Build metadata: ${error}`);

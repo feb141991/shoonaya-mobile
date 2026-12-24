@@ -770,7 +770,7 @@ Rules:
 ### 41. Every Diagnostic Says Which Build and Update Produced It
 - Telemetry summaries, API and sign-in diagnostics, notification taps, product analytics and the consent record send `APP_RELEASE_ID`
   (`lib/appVersion.ts`, built by `buildReleaseId` in `lib/releaseId.ts`), never `APP_VERSION`: `1.0.0+47` for build 47 on its embedded
-  bundle, `1.0.0+47.ota.1a2b3c4d` while an over-the-air update runs. `APP_VERSION` stays only for comparing against store versions
+  bundle, `1.0.0+47.ota.1a2b3c4d` while an over-the-air update runs (the build number is the installed app's own, section 56). `APP_VERSION` stays only for comparing against store versions
   (`lib/updateManager.ts`) and for display. A new upload uses `APP_RELEASE_ID`.
 - The form is semver build metadata, at most 32 characters, because that is what the strictest backend endpoints accept (product
   analytics, notification taps) and the API-diagnostics endpoint drops a whole upload that fails it. The function drops the OTA part,
@@ -1122,3 +1122,24 @@ Rules:
   any chosen date's guidance "Today's guidance". Sweep of on-screen "today" wording: the other uses belong to places that show
   only today, or already switch (`VratFastingCard`). Guard: `__component_tests__/today-wording.test.tsx` (3 of its 4 tests
   fail against the old wording).
+
+### 56. One Version and One Build Number for Both Apps
+- The version is `expo.version` in `app.json`, equal to `package.json`. The build number is `build-number.json`, which
+  `app.config.js` gives to both `ios.buildNumber` and `android.versionCode` (100 or higher). Never set either in
+  `app.json`, give a platform its own `version` or `runtimeVersion`, or use `autoIncrement` (`eas.json` keeps
+  `appVersionSource: local`).
+- Cut store builds only with `npm run release:store` (`-- --dry-run` first). It refuses a folder with uncommitted work or
+  one behind `main`, runs `prebuild:release`, raises the number, commits, tags `v<version>+<build>` and builds both apps.
+  It never pushes or submits. The one bare `eas build --profile production` allowed is retrying a failed platform from
+  the tagged commit. Keep `docs/RELEASES.md` current: each update published and what the stores show.
+- Raise the version only when a store build is cut, on the founder's yes: it moves over-the-air updates to a new lane, so
+  installs on the old version stop receiving them. After both stores show it, set `NATIVE_APP_LATEST_VERSION` on the
+  website, or no install is told to update.
+- The installed version and build number are read from the app itself (`expo-application`, `lib/appVersion.ts`), never
+  taken from `Constants.expoConfig` for the build number: while an update runs, that is the publisher's config.
+- Origin: 2026-12-24. The version had stayed 1.0.0 while EAS raised a separate number for each store (Android 54, iOS 45),
+  so nothing in the repository said what a build was. `expo-constants` has no `nativeBuildVersion` any more, so the app
+  read the config: production diagnostics showed iPhones as `1.0.0+7`, from a stale line in `app.json`, and Android with
+  no build number (section 41 was not true). Guards: `__tests__/store-release.test.ts` (13 deliberate breaks each turned
+  it red) and `__component_tests__/app-version.test.tsx` (red against the old file). Not verified on a device, and no
+  build has yet been made with the command.

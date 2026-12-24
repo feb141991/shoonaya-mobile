@@ -8,6 +8,8 @@
 /* eslint-disable @typescript-eslint/no-require-imports */
 import { jest } from '@jest/globals';
 
+jest.mock('expo-application', () => ({ nativeApplicationVersion: '1.0.0', nativeBuildVersion: '100' }));
+
 jest.mock('expo-font', () => ({
   isLoaded: () => true,
   isLoading: () => false,

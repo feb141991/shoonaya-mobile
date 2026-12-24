@@ -1,22 +1,18 @@
+import * as Application from 'expo-application';
 import Constants from 'expo-constants';
 import * as Updates from 'expo-updates';
-import { Platform } from 'react-native';
 
 import { buildReleaseId } from '@/lib/releaseId';
 
 /**
  * Single source of truth for the installed app version and native build identifier.
+ *
+ * Both are read from the installed app itself. Never take the build number from `Constants.expoConfig`: while an
+ * over-the-air update runs, that is the config of whoever published it, so an older install would report a newer
+ * build (AGENTS.md section 56).
  */
-const rawVersion = Constants.nativeAppVersion ?? Constants.expoConfig?.version ?? '1.0.0';
-const rawBuild =
-  Constants.nativeBuildVersion ??
-  (Platform.OS === 'ios'
-    ? Constants.expoConfig?.ios?.buildNumber
-    : Constants.expoConfig?.android?.versionCode) ??
-  '';
-
-export const APP_VERSION = rawVersion;
-export const APP_BUILD_NUMBER = rawBuild ? String(rawBuild) : '';
+export const APP_VERSION = Application.nativeApplicationVersion ?? Constants.expoConfig?.version ?? '1.0.0';
+export const APP_BUILD_NUMBER = Application.nativeBuildVersion ?? '';
 export const APP_VERSION_LABEL = APP_BUILD_NUMBER ? `v${APP_VERSION} (${APP_BUILD_NUMBER})` : `v${APP_VERSION}`;
 
 /**

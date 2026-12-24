@@ -44,12 +44,15 @@ It fails if backend migrations are uncommitted and runs the backend's `verify:mi
 | Android internal APK | `npm run eas:android:apk` | preview |
 | Android dev client | `npm run eas:android:dev` | development |
 | iOS Simulator build | `npm run eas:ios:simulator` | development |
-| Play production AAB | `npm run eas:android:store` | production |
-| App Store / TestFlight | `npm run eas:ios:store` | production |
+| Play and App Store builds, together | `npm run release:store -- --dry-run`, then `npm run release:store` | production |
 | OTA update | `npm run eas:update -- --channel <channel> --message "<msg>"` | as given |
 
 Never run bare `eas update` or `eas build`: the npm scripts run the gates first. Builds can sit in the EAS queue for
 hours; a gate failure locally costs seconds.
+
+Store builds share one version and one build number (AGENTS.md section 56). `release:store` raises the number, commits,
+tags and builds both apps; it never pushes or submits. Change the version only when the founder says so for this build.
+Afterwards, record what was published and what the stores show in `docs/RELEASES.md`; do the same after an OTA update.
 
 Bare `eas update` also builds with the wrong settings (this machine's `.env`, or the EAS server's with `--environment`).
 `npm run eas:update` bundles with the `eas.json` profile that owns the channel, checks what the bundles hold, and uploads

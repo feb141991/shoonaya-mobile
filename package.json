@@ -17,6 +17,7 @@
     "base64-arraybuffer": "^1.0.2",
     "expo": "~57.0.20",
     "expo-apple-authentication": "~57.0.1",
+    "expo-application": "~57.0.2",
     "expo-asset": "~57.0.16",
     "expo-audio": "~57.0.4",
     "expo-build-properties": "~57.0.17",
@@ -96,9 +97,8 @@
     "prebuild:release": "npm run prebuild:verify && node scripts/check-backend-release-readiness.mjs",
     "eas:android:apk": "npm run prebuild:verify && eas build --platform android --profile preview",
     "eas:android:dev": "npm run prebuild:verify && eas build --platform android --profile development",
-    "eas:android:store": "npm run prebuild:release && eas build --platform android --profile production",
     "eas:ios:simulator": "npm run prebuild:verify && eas build --platform ios --profile development-simulator",
-    "eas:ios:store": "npm run prebuild:release && eas build --platform ios --profile production",
+    "release:store": "tsx scripts/release-store.ts",
     "eas:update": "npm run prebuild:release && tsx scripts/eas-update.ts",
     "test:components": "jest",
     "build:solar-scene": "node scripts/solar-scene/build.mjs"
