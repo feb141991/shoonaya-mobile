@@ -1164,4 +1164,15 @@ Rules:
 - Origin: 2026-12-24. Birthdays and anniversaries could be saved in a Kutumb, but nothing reminded anyone. Guards:
   `__tests__/family-occasion-reminder.test.ts`, `__component_tests__/kul-family-occasion-form.test.tsx`. Not verified on a
   device, in dark mode or with large text.
-
+- The family tree's Date of Birth and Anniversary are entries in "Family dates" linked to the person, not fields on the
+  person. The edit form opens with them and changes that entry (`lib/kulTreeDates.ts`); it adds one only when there is
+  none, never changes a lunar-tithi entry, and never overwrites an entry it did not show. A date that fails to save is
+  said, not swallowed. A person added in the tree keeps "passed away" and the partner link. Closing an edit on "Family
+  dates" empties the form.
+- Origin: 2026-12-26, found by reading code while reporting these reminders. The edit form opened with empty date fields
+  and saving always added another entry, so the wrong date stayed and would have been reminded; adding a person dropped
+  "Smriti (Memorial)", so a relative who had died was stored as living. Sweep: the other edit flows (Family dates,
+  Mandali post and comment) update in place; only closing a Family dates edit left its values for the next "Add date".
+  Guards: `__tests__/kul-tree-dates.test.ts`, `__component_tests__/kul-tree-date-edit.test.tsx`, the closed-edit case in
+  `kul-family-occasion-form.test.tsx`, and the backend's `api/native/kul/family/route.test.ts`. Known limits: an app not
+  yet updated still adds a second date, and the app receives only the first 100 family dates. Not verified on a device.

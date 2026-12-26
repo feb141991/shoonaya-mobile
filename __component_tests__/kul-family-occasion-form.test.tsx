@@ -131,6 +131,25 @@ describe('adding a birthday or anniversary to the Kutumb', () => {
     expect(selected('One time')).toBe(true);
   });
 
+  it('does not carry a closed edit into the next "Add date"', async () => {
+    const events = mockSnapshot.events as unknown[];
+    events.push({
+      id: 'e1', title: "Meera's Birthday", event_type: 'birthday', event_date: '1956-03-04', date_system: 'gregorian',
+      recurring: true, member_id: 'f1', description: null, resolved_civil_date: '2027-03-04', tithi_label: null,
+    });
+    try {
+      await render(<KulScreen />);
+      await fireEvent.press(await screen.findByLabelText("Edit Meera's Birthday"));
+      expect(screen.getByLabelText('Family event name').props.value).toBe("Meera's Birthday");
+      await fireEvent.press(screen.getByText('Close'));
+      await fireEvent.press(screen.getByText('Add date'));
+      expect(screen.getByLabelText('Family event name').props.value).toBe('');
+      expect(selected('Birthday')).toBe(false);
+    } finally {
+      events.length = 0;
+    }
+  });
+
   it('points each person to Settings for the reminder', async () => {
     await render(<KulScreen />);
     await fireEvent.press(await screen.findByLabelText('Birthday and anniversary reminders, open notification settings'));

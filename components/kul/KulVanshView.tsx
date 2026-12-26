@@ -352,6 +352,7 @@ export function KulVanshView({
               : null
           }
           existingMembers={snapshot.familyMembers}
+          events={snapshot.events}
           isDark={isDark}
         />
       ) : null}

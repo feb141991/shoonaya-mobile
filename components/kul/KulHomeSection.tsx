@@ -224,7 +224,15 @@ export function KulHomeSection({
           action={snapshot.role === "guardian" ? showEventForm ? "Close" : editingEventId ? "Edit date" : "Add date" : undefined}
           onAction={
             snapshot.role === "guardian"
-              ? () => { setEditingEventId(null); setShowEventForm((value) => !value); }
+              ? () => {
+                  // Values left from a closed edit would be saved by "Add date" as a second copy.
+                  if (editingEventId) {
+                    setEventTitle(""); setEventDescription(""); setEventMember(""); setEventDate("");
+                    setEventType("custom"); setEventRecurring(false); setEventDateSystem("gregorian");
+                  }
+                  setEditingEventId(null);
+                  setShowEventForm((value) => !value);
+                }
               : undefined
           }
         />

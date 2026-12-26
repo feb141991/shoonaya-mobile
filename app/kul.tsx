@@ -758,6 +758,7 @@ export default function KulScreen() {
               : null
           }
           existingMembers={snapshot.familyMembers}
+          events={snapshot.events}
           isDark={isDark}
         />
       ) : null}

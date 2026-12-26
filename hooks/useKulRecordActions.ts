@@ -23,7 +23,8 @@ import {
   type KulMonthSystem,
   type KulLineage,
 } from "@/lib/kul";
-import { parseDateOnly } from "@/lib/dateOnly";
+import { planTreeDateWrites, type TreeDateKind } from "@/lib/kulTreeDates";
+import { describeFailure } from "@/lib/user-facing-error";
 import * as Clipboard from "expo-clipboard";
 import { personLabel } from "@/lib/kulScreenData";
 import { useRouter } from "expo-router";
@@ -134,6 +135,12 @@ export function useKulRecordActions({
       return false;
     }
 
+    // Read before saving: this is the person, and the dates, the form opened with.
+    const before = editingFamilyMemberId
+      ? snapshot?.familyMembers.find((member) => member.id === editingFamilyMemberId) ?? null
+      : null;
+    const unsaved: { kind: TreeDateKind; error: unknown }[] = [];
+
     const success = await runMutation(
       async (userId) => {
         const saved = editingFamilyMemberId
@@ -151,37 +158,26 @@ export function useKulRecordActions({
               relationship: data.relationship.trim() || undefined,
               generation,
               parentId: data.parentId || undefined,
+              spouseId: data.spouseId || undefined,
+              isAlive: data.isAlive,
             });
 
-        if (data.dateOfBirth && parseDateOnly(data.dateOfBirth)) {
+        const writes = planTreeDateWrites({
+          events: snapshot?.events ?? [],
+          members: snapshot?.familyMembers ?? [],
+          before,
+          memberId: saved.id,
+          name: data.name.trim(),
+          spouseId: data.spouseId || null,
+          dateOfBirth: data.dateOfBirth,
+          anniversaryDate: data.anniversaryDate,
+        });
+        for (const write of writes) {
           try {
-            await saveKulEvent(userId, {
-              title: `${data.name.trim()}'s Birthday`,
-              eventType: "birthday",
-              description: `${data.name.trim()}'s Date of Birth`,
-              memberId: saved.id,
-              dateSystem: "gregorian",
-              eventDate: data.dateOfBirth,
-              recurring: true,
-            });
-          } catch (e) {
-            console.warn("Could not save birthday event", e);
-          }
-        }
-
-        if (data.anniversaryDate && parseDateOnly(data.anniversaryDate)) {
-          try {
-            await saveKulEvent(userId, {
-              title: `${data.name.trim()}'s Anniversary`,
-              eventType: "anniversary",
-              description: `${data.name.trim()}'s Wedding Anniversary`,
-              memberId: saved.id,
-              dateSystem: "gregorian",
-              eventDate: data.anniversaryDate,
-              recurring: true,
-            });
-          } catch (e) {
-            console.warn("Could not save anniversary event", e);
+            await saveKulEvent(userId, write.input, write.eventId);
+          } catch (error) {
+            console.warn("Could not save a family tree date", error);
+            unsaved.push({ kind: write.kind, error });
           }
         }
 
@@ -206,6 +202,12 @@ export function useKulRecordActions({
     if (success) {
       setEditingFamilyMemberId(null);
       setShowFamilyForm(false);
+      if (unsaved.length > 0) {
+        Alert.alert(
+          `The ${unsaved.map((item) => item.kind).join(" and ")} was not saved`,
+          describeFailure(unsaved[0].error, "The person was saved. Open them again and choose the date."),
+        );
+      }
       return true;
     }
     return false;
