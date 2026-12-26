@@ -391,7 +391,7 @@ Rules:
   profile value must read the same way (guard: `__tests__/notification-default-tier.test.ts`). Backend: migrations `20261112100000`
   (defaults) and `20261112110000` (Brahma opt-in reset), both APPLIED to production (confirmed in the production migration list on 2026-11-13).
 - Amended 2026-12-24 (founder approved the design): "Family birthdays & anniversaries" is also off until the person turns it on, in
-  onboarding, Settings and the database (section 57). Guard: `__tests__/notification-default-tier.test.ts`.
+  onboarding, Settings and the database (section 59). Guard: `__tests__/notification-default-tier.test.ts`.
 - Why this rule exists: on 2026-10-26, the backend half of this same defect
   (nine reminder columns backfilled with `WHERE x = false OR x IS NULL`,
   destroying the record of real opt-outs) was recorded in the Shoonaya
@@ -1149,7 +1149,7 @@ Rules:
   it red) and `__component_tests__/app-version.test.tsx` (red against the old file). Not verified on a device, and no
   build has yet been made with the command.
 
-### 57. Family Birthday and Anniversary Reminders Are Each Person's Own Choice
+### 59. Family Birthday and Anniversary Reminders Are Each Person's Own Choice
 - The switch (`wants_family_occasion_reminders`) is separate from "Family remembrance" and off until turned on. The
   reminder text never names anyone. The backend decides who is reminded (backend `AGENTS.md`, "Kutumb Birthday and
   Anniversary Reminders"); the app only offers the switch, the time and, on "Add date", an optional "Who is it for?".

@@ -1,6 +1,6 @@
 // The family tree's "Date of Birth" and "Anniversary" are not stored on the person: each is an entry in "Family dates"
 // linked to them. The form shows that entry and changes it; a new one is made only when there is none
-// (AGENTS.md section 57).
+// (AGENTS.md section 59).
 
 import { parseDateOnly } from '@/lib/dateOnly';
 import type { KulEvent, KulEventInput, KulFamilyMember } from '@/lib/kul';
