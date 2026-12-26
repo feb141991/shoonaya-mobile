@@ -9,7 +9,7 @@
     "scheme": "shoonaya",
     "ios": {
       "supportsTablet": true,
-      "requireFullScreen": true,
+      "requireFullScreen": false,
       "bundleIdentifier": "com.shoonaya.app",
       "associatedDomains": [
         "applinks:www.shoonaya.com",
@@ -219,6 +219,7 @@
           },
           "ios": {
             "networkInspector": false,
+            "enableSceneSupport": true,
             "extraPods": [
               {
                 "name": "GoogleUtilities",
