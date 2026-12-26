@@ -1146,3 +1146,24 @@ Rules:
   no build number (section 41 was not true). Guards: `__tests__/store-release.test.ts` (13 deliberate breaks each turned
   it red) and `__component_tests__/app-version.test.tsx` (red against the old file). Not verified on a device, and no
   build has yet been made with the command.
+
+### 57. The Sides of the Screen Are Safe Areas Too
+- `components/ui/RouteFrame.tsx` reserves the left and right safe areas for every screen, and `lib/bottomNavGeometry.ts` centres the
+  floating bar in what is left. `Screen` still reserves only the top, and the bottom stays each screen's own business (section 12).
+- A Modal is drawn outside that frame: one with controls near a side edge reserves its own side insets. The existing Modals have not
+  been checked for this.
+- Size from `useWindowDimensions`, never from a value read once at load: a folding iPhone changes size while the app runs.
+- Why this rule exists: 2026-12-24, preparing for iPhone Duo. Apple's guidance puts the status bar and camera down the right edge of
+  the inner display, and our screens kept clear of the top only. Guard: `__component_tests__/route-frame.test.tsx` and
+  `__tests__/bottom-nav-geometry.test.ts`. Not verified on an iPhone Duo or its simulator.
+
+### 58. iOS 27 Builds Need the Scene Life Cycle, and This Change Ships Only in a Store Build
+- Every `eas.json` build profile uses an Xcode 27 image, and `expo-build-properties` sets `ios.enableSceneSupport`. An app built with
+  the iOS 27 SDK without it does not launch. The option is for SDK 57 only; remove it at SDK 58.
+- It came with newer Expo patch versions, which change native code. The runtime version is the app version, so an over-the-air update
+  built from this code would reach installed 1.0.0 builds that lack it. Raise the app version with the first store build that carries
+  it, and publish no update from this code before then.
+- Why this rule exists: 2026-12-24, preparing for iPhone Duo. Built with the older tools the app does not fill the Duo's screens.
+  Guard: `__tests__/ios-27-build-settings.test.ts`. Checked: a development build made with Xcode 27.3 launched on the iPhone 17 Pro
+  Max simulator (iOS 26.5), ran as a guest and received a link. Not checked: iOS 27, an iPhone Duo, a real phone, sign-in,
+  notification taps, a cold start from a link, or an Android build.

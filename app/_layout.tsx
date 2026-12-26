@@ -38,7 +38,7 @@ import { AppProviders } from '@/components/providers/AppProviders';
 import { CollapsibleBottomNav } from '@/components/ui/CollapsibleBottomNav';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { Button } from '@/components/ui/Button';
-import { RouteTransition } from '@/components/ui/Motion';
+import { RouteFrame } from '@/components/ui/RouteFrame';
 import { ContextualStartupScene } from '@/components/startup/ContextualStartupScene';
 import { FEATURE_COLORS } from '@/lib/constants';
 import { APP_FONTS } from '@/lib/appFonts';
@@ -1265,9 +1265,9 @@ function RootLayout() {
             style={[StyleSheet.absoluteFill, { backgroundColor: FEATURE_COLORS.startup.splashSurface }]}
           />
         ) : null}
-        <RouteTransition>
+        <RouteFrame>
           <Slot />
-        </RouteTransition>
+        </RouteFrame>
         {showBottomNav ? <CollapsibleBottomNav /> : null}
         {showStartupScene ? (
           <Animated.View
