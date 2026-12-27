@@ -62,7 +62,7 @@ describe('Home Prewarming, Snapshot Hydration & Identity Isolation', () => {
       icon: 'book',
       original: 'कर्मण्येवाधिकारस्ते',
       transliteration: 'Karmanyevadhikaraste',
-      meaning: 'You have a right to perform your prescribed duty',
+      meaning: 'Thy business is with the action only',
       source: 'Bhagavad Gita',
       accentColour: '#D97706',
       accentLight: '#FEF3C7',

@@ -13,9 +13,9 @@ export const GUEST_SHLOKAS: Record<string, SacredText> = {
     label: "Gita 2.47",
     icon: "📖",
     original: "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥",
-    transliteration: "karmaṇy-evādhikāras te mā phaleṣu kadācena\nmā karma-phala-hetur bhūr mā te saṅgo ’stv akarmaṇi",
-    meaning: "You have a right to perform your prescribed duties, but you are not entitled to the fruits of your actions. Never consider yourself to be the cause of the results of your activities, nor be attached to inactive duty.",
-    source: "Bhagavad Gita",
+    transliteration: "karmaṇy-evādhikāras te mā phaleṣu kadācana\nmā karma-phala-hetur bhūr mā te saṅgo ’stv akarmaṇi",
+    meaning: "Thy business is with the action only, never with its fruits; so let not the fruit of action be thy motive, nor be thou to inaction attached.",
+    source: "Bhagavad Gita (tr. Annie Besant)",
   },
   sikh: {
     label: "Guru Nanak",

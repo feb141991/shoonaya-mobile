@@ -27,6 +27,7 @@ import { DayGuidance } from '@/components/panchang/DayGuidance';
 import { CalendarDatePicker } from '@/components/ui/CalendarDatePicker';
 import { formatLocalDateOnly, parseDateOnly } from '@/lib/dateOnly';
 import { notificationDate } from '@/lib/notificationDestination';
+import { skyPhaseAt, type SkyPhase } from '@/lib/skyPhase';
 import { SacredLoader } from '@/components/ui/SacredLoader';
 import { apiFetch } from '@/lib/api';
 import { describeFailure, requestErrorFromResponse } from '@/lib/user-facing-error';
@@ -95,28 +96,6 @@ const TRADITION_META: Record<string, { badge: string; accent: string }> = {
   buddhist: { badge: 'Buddhist', accent: COLORS.brandEarthLight },
   jain: { badge: 'Jain', accent: COLORS.sage },
 };
-
-type SkyPhase = 'night' | 'predawn' | 'dawn' | 'morning' | 'afternoon' | 'dusk' | 'evening';
-
-function parseSunTime(timeStr: string): number {
-  const [time, period] = timeStr.split(' ');
-  const [h, m] = time.split(':').map(Number);
-  let hours = h;
-  if (period === 'PM' && h !== 12) hours += 12;
-  if (period === 'AM' && h === 12) hours = 0;
-  return hours * 60 + (m || 0);
-}
-
-function getSkyPhase(nowMin: number, sunriseMin: number, sunsetMin: number): SkyPhase {
-  if (nowMin < sunriseMin - 60) return 'night';
-  if (nowMin < sunriseMin - 15) return 'predawn';
-  if (nowMin < sunriseMin + 45) return 'dawn';
-  if (nowMin < (sunriseMin + sunsetMin) / 2) return 'morning';
-  if (nowMin < sunsetMin - 45) return 'afternoon';
-  if (nowMin < sunsetMin + 45) return 'dusk';
-  if (nowMin < sunsetMin + 120) return 'evening';
-  return 'night';
-}
 
 // Adapted from the PWA living-sky idea, but warmed into the native
 // Shoonaya ivory/sandalwood/gold palette so Panchang matches the rest of
@@ -564,10 +543,7 @@ export default function PanchangScreen() {
 
   const now = useMemo(() => new Date(), []);
   const skyPhase = useMemo(() => {
-    const nowMin = now.getHours() * 60 + now.getMinutes();
-    const sunriseMin = parseSunTime(panchang.sunrise);
-    const sunsetMin = parseSunTime(panchang.sunset);
-    return getSkyPhase(nowMin, sunriseMin, sunsetMin);
+    return skyPhaseAt(now.getHours() * 60 + now.getMinutes(), panchang.sunrise, panchang.sunset);
   }, [now, panchang.sunrise, panchang.sunset]);
 
   const isNight = skyPhase === 'night' || skyPhase === 'predawn' || skyPhase === 'evening';

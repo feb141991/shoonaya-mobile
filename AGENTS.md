@@ -45,6 +45,8 @@ Read the exact versioned docs at https://docs.expo.dev/versions/v57.0.0/ before 
   two bundled Dharm Veer quotes, their source data and a withheld festival card mantra. It is now F. Max Müller's
   (Project Gutenberg ebook 2017). The card's mantra has no translator field. Guard:
   `__tests__/dhammapada-translations.test.ts`.
+  Same class, 2026-12-27: the guest Gita 2.47 followed a modern copyrighted translation. It is now Annie Besant's (4th edition, 1922),
+  read on Wikisource; an unlabelled "public domain" note on a downloaded Gita data set is not evidence. Guard: `__tests__/gita-translations.test.ts`.
 - Unsupported content must remain withheld or explicitly labelled, never
   filled with generic prose.
 - Tradition-specific claims must carry applicable tradition, sampradaya,
@@ -1146,3 +1148,12 @@ Rules:
   no build number (section 41 was not true). Guards: `__tests__/store-release.test.ts` (13 deliberate breaks each turned
   it red) and `__component_tests__/app-version.test.tsx` (red against the old file). Not verified on a device, and no
   build has yet been made with the command.
+
+### 59. A Formatted Time Is Read With the Shared Clock Parser
+- A time that came out of `Intl` (sunrise, sunset, muhurta and Rahu Kaal text from the Panchang engine) is read only with `parseClockMinutes` or
+  `parseClockRange` (`lib/solarDay.ts`). Never split it on an ordinary space or compare the piece after it: newer Android puts a narrow no-break
+  space (U+202F) before AM/PM, which looks the same on screen. Node and the iOS builds seen so far use an ordinary space, so tests must include both.
+- Origin: 2026-12-27, seen on an Android emulator while recording a video: Panchang said "Night" at midday. The screen had its own
+  parser that split on a space, so "05:44 PM" became 05:44 and every hour after about 07:45 counted as night. Sweep of `app/`, `components/`,
+  `hooks/` and `lib/`: this was the only one; `BrahmaMuhurtaPrompt` and `lib/solarDay.ts` accept any space.
+  Guard: `__tests__/sky-phase.test.ts`. Seen fixed on the same emulator (Android 16, 4:57 pm, "Afternoon"). (57 and 58 are taken on the iOS 27 branch.)

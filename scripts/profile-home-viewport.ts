@@ -99,7 +99,7 @@ export function createMockHomeSummaryPayload(): Record<string, unknown> {
       tradition: 'hindu',
       source: 'Bhagavad Gita 2.47',
       verse: 'कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।',
-      translation: 'You have a right to perform your prescribed duty, but not to the fruits of action.',
+      translation: 'Thy business is with the action only, never with its fruits.',
     },
     firstWeek: false,
   };
