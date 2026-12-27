@@ -10,7 +10,10 @@ One row for every store build of the two apps, newest first. `npm run release:st
 
 | Version | Build | Commit | Date | Updates published | Store status |
 |---|---|---|---|---|---|
-| 1.0.0 | iOS 45, Android 54 | d1dd48a | 2026-12-10 | `da050741` (1920554, 17 Dec), `4f2cddee` (8ded9dd, 21 Dec), `85136b6c` (f878842, 21 Dec), `cd26a247` (4ee0061, 22 Dec), `31a85eef` (fc13c7d, 22 Dec), `52e704ba` (82e16c3, 23 Dec), `0dde3e82` (1b18f87, 23 Dec) | not checked |
+| 1.0.0 | iOS 45, Android 54 | d1dd48a | 2026-12-10 | `da050741` (1920554, 17 Dec), `4f2cddee` (8ded9dd, 21 Dec), `85136b6c` (f878842, 21 Dec), `cd26a247` (4ee0061, 22 Dec), `31a85eef` (fc13c7d, 22 Dec), `52e704ba` (82e16c3, 23 Dec), `0dde3e82` (1b18f87, 23 Dec), `72400c98` (78393f9, 28 Dec) | not checked |
+
+`78393f9` is main's `81b9f33` without `9ad10e1`. From `9ad10e1` on, main holds newer native Expo parts than the 1.0.0 builds: never
+publish a 1.0.0 update from it. Start from `78393f9`, whose lock file matches those builds, until a new version is in the stores.
 
 The row above was filled from EAS on 2026-12-24. Earlier builds are listed by `eas build:list`. Up to build 45 and 54, EAS
 raised a separate number for each platform; from 101 on, both apps share one.
