@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, Alert, Modal, ScrollView, Text, useColorScheme, View } from 'react-native';
-import { HERO_CONTENT_POSITIONS, getHeroContentPosition, setHeroContentPosition, type HeroContentPosition } from '@/lib/heroContentLayout';
+import { HERO_CONTENT_POSITIONS, getHeroContentPosition, parseObjectPosition, setHeroContentPosition, type HeroContentPosition } from '@/lib/heroContentLayout';
 import { Image } from 'expo-image';
 import Feather from '@expo/vector-icons/Feather';
 
@@ -18,6 +18,7 @@ import {
   type HeroPick,
   type HeroSize,
 } from '@/lib/heroPreference';
+import { heroPickerThemes } from '@/lib/heroShortlist';
 
 type HeroTheme = {
   id: string;
@@ -85,24 +86,12 @@ export function HeroBackdropPicker({
         const payload = (await response.json()) as { themes?: HeroTheme[] };
         fetchedThemes = payload.themes ?? [];
       }
-      const matchingBundled = BUNDLED_HERO_THEMES.filter(
-        (t) => !t.traditions?.length || t.traditions.includes(tradition)
-      );
-      const seen = new Set<string>();
-      const merged: HeroTheme[] = [];
-      for (const t of [...fetchedThemes, ...matchingBundled]) {
-        if (!seen.has(t.id)) {
-          seen.add(t.id);
-          merged.push(t);
-        }
-      }
-      setThemes(merged);
+      setThemes(heroPickerThemes(fetchedThemes, BUNDLED_HERO_THEMES, tradition, pick?.id ?? null));
     } catch {
       // Best-effort fallback to bundled themes
-      const matchingBundled = BUNDLED_HERO_THEMES.filter(
-        (t) => !t.traditions?.length || t.traditions.includes(tradition)
-      );
-      setThemes(matchingBundled);
+      const pick = await getHeroPick();
+      setSelectedId(pick?.id ?? null);
+      setThemes(heroPickerThemes([], BUNDLED_HERO_THEMES, tradition, pick?.id ?? null));
     } finally {
       setLoading(false);
     }
@@ -328,6 +317,7 @@ export function HeroBackdropPicker({
                           source={LOCAL_HERO_ASSETS[item.id] ?? { uri: resolveThemeImageUrl(item.heroImage) }}
                           style={{ width: '100%', height: '100%' }}
                           contentFit="cover"
+                          contentPosition={parseObjectPosition(item.objectPosition)}
                         />
                         <View
                           style={{

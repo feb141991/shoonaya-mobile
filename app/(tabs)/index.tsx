@@ -48,7 +48,7 @@ import { MoodPulseSheet } from '@/components/home/MoodPulseSheet';
 import { DharmaMitraChatSheet } from '@/components/home/DharmaMitraChatSheet';
 import { FloatingDharmaScroll } from '@/components/home/FloatingDharmaScroll';
 import { GreetingPicker } from '@/components/home/GreetingPicker';
-import { getHeroContentPosition, resolveHeroContentLayout, type HeroContentPosition } from '@/lib/heroContentLayout';
+import { getHeroContentPosition, resolveHeroContentLayout, type HeroContentPosition, parseObjectPosition } from '@/lib/heroContentLayout';
 import { HeroBackdropPicker } from '@/components/home/HeroBackdropPicker';
 import { HomeHeroGuide } from '@/components/home/HomeHeroGuide';
 import { useReducedMotion } from '@/components/ui/Motion';
@@ -468,16 +468,6 @@ function resolveAssetUrl(url: string | null | undefined) {
   if (!url) return null;
   if (/^https?:\/\//i.test(url)) return url;
   return `${API_BASE}${url.startsWith('/') ? url : `/${url}`}`;
-}
-
-// The backend/PWA share a CSS-style `"58% 25%"` (horizontal% vertical%)
-// object-position string per hero theme; expo-image's contentPosition
-// prop wants `{ left, top }` instead.
-function parseObjectPosition(value: string | null | undefined): { left: string; top: string } | undefined {
-  if (!value) return undefined;
-  const parts = value.trim().split(/\s+/);
-  if (parts.length !== 2) return undefined;
-  return { left: parts[0], top: parts[1] };
 }
 
 // "View all practices" status badge — a filled colour disc with a white
@@ -1104,7 +1094,7 @@ function HomeContent() {
   // tuned per hero image so a face/detail stays in frame) was fetched from
   // the backend but never actually applied to the <Image> below — fixed
   // here for the local override, auto-rotated theme, and server default.
-  const heroObjectPosition = parseObjectPosition(effectiveHeroOverride?.objectPosition ?? autoRotatedTheme?.objectPosition ?? state.hero.objectPosition);
+  const heroObjectPosition = parseObjectPosition(BUNDLED_HERO_THEMES.find((t) => t.id === effectiveHeroOverride?.id)?.objectPosition ?? effectiveHeroOverride?.objectPosition ?? autoRotatedTheme?.objectPosition ?? state.hero.objectPosition);
   const avatarImageUrl = resolveAssetUrl(state.profile.avatarUrl);
   const relicImageUrl = resolveAssetUrl(state.profile.relicImageUrl);
 
