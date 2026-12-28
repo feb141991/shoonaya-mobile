@@ -1157,3 +1157,29 @@ Rules:
   parser that split on a space, so "05:44 PM" became 05:44 and every hour after about 07:45 counted as night. Sweep of `app/`, `components/`,
   `hooks/` and `lib/`: this was the only one; `BrahmaMuhurtaPrompt` and `lib/solarDay.ts` accept any space.
   Guard: `__tests__/sky-phase.test.ts`. Seen fixed on the same emulator (Android 16, 4:57 pm, "Afternoon"). (57 and 58 are taken on the iOS 27 branch.)
+
+### 60. A Step That Waits for a Position Stays Answerable, Ends, and Says What Failed
+- Read the current position only through `requireDevicePosition()` or `captureDeviceLocation()` (`lib/locationSync.ts`). `getCurrentPositionAsync` never
+  gives up by itself, so a direct call can leave a spinner up for good; ESLint (`no-restricted-syntax`) refuses it. `JoinMandaliPrompt` keeps its own limit
+  and says so where it switches the rule off.
+- A failure belongs to the try that produced it. After a restart only a refused permission may be shown again, never a saved "it failed" flag: the
+  founder's simulator drew a red error on reopening with permission granted and nothing yet tried (2026-12-28).
+- While an optional step is searching, its ways out ("Not now", Back) stay pressable, the previous failure is not shown, and the screen reader is told what
+  is happening, not "Saving".
+- Leaving the step abandons the search: a late answer neither moves the person nor changes their choice. "Not now" also drops a city an earlier try found.
+- A success says so too: the step names the city it found and moves on only when the person chooses Continue. The same day the founder pressed
+  "Allow location", the app went straight to the next screen, and they could not tell whether anything had happened (iOS asks for permission only once).
+- Every "use my location" control says how the tap ended, a success that changed nothing included, and shows a failure in full. Profile's row is
+  `components/profile/ProfileLocationRow.tsx` (test: `__component_tests__/profile-location-row.test.tsx`); it had ended a successful tap with no word at
+  all and cut its error to one line.
+- A simulator has no position until one is chosen, so the step looks broken when nothing is wrong. In a development build the "no position" card says how to
+  set one (Features → Location). Whoever tests in a shared simulator leaves a position set: clearing it brought the founder's red box back the same day.
+- A failure says which failure it was, chosen from a code (`LocationFailureCode`), never by reading the English reason text. "Not enabled" is said only when
+  permission was refused.
+- Origin: 2026-12-28, on the iOS Simulator: onboarding step 9 showed "Location not enabled" while a retry said "Finding your city…" and "Not now" was greyed
+  out. The simulator had no position set (the device log shows the request timing out) and permission had been granted. The screen kept the old error up
+  during the retry, locked the optional way out, called every failure "not enabled" and threw the reason away; a late answer could move a person who had
+  pressed Back. Testing the fix found that "Not now" kept a city found earlier, which finishing would then save. Sweep of every position read: the Tirtha tab
+  had two with no time limit; the Kundali city finder and the Mandali join prompt already ended.
+  Guards: `__component_tests__/onboarding-location-step.test.tsx`, `__component_tests__/location-sync-failures.test.tsx` and the ESLint rule. Seen on the iOS
+  Simulator only: not on Android, a real phone, in Hindi, dark mode or with large text. The Hindi lines are not natively reviewed.

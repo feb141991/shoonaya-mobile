@@ -278,7 +278,7 @@ export function OnboardingShell({
           ) : null}
 
           <PressableSurface
-            accessibilityLabel={primaryLoading ? 'Saving onboarding' : primaryActionLabel}
+            accessibilityLabel={primaryLoading ? loadingLabel : primaryActionLabel}
             accessibilityState={{ disabled: primaryDisabled || primaryLoading, busy: primaryLoading }}
             disabled={primaryDisabled || primaryLoading}
             onPress={onPrimaryAction}
