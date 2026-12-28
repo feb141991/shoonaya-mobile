@@ -1035,6 +1035,10 @@ Rules:
   instead of newly approved verses (found by rendering every page with the 31 published stories, before release). Story
   tagline, rituals and practice lines that the card has not replaced still show as before. Guard: the two "approved over it"
   tests in `__component_tests__/festival-unapproved-content.test.tsx` (both red without the fix). Not verified on a device.
+- Home's story cards print the published story the server sends, with no card check of their own. The server applies
+  this section's rule there (backend `src/lib/observance-story-gate.ts`); a change to the story helpers in
+  `lib/festival-content-helpers.ts` changes that file too, and the other way round. Origin: 2026-12-28, the Aja Ekadashi
+  story kept its old Purana on Home after the card was corrected.
 
 ### 50. An Over-the-Air Update Is Built With Its Channel's Profile, and Checked Before Upload
 - Publish with `npm run eas:update -- --channel <channel> --message "<msg>"`, never bare `eas update` and never a hand-run
