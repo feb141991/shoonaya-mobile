@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:C;font-weight:600;src:url(../../../node_modules/@expo-google-fonts/cormorant-garamond/600SemiBold/CormorantGaramond_600SemiBold.ttf)}
+@font-face{font-family:C;font-weight:700;src:url(../../../node_modules/@expo-google-fonts/cormorant-garamond/700Bold/CormorantGaramond_700Bold.ttf)}
+@font-face{font-family:C;font-weight:600;font-style:italic;src:url(../../../node_modules/@expo-google-fonts/cormorant-garamond/600SemiBold_Italic/CormorantGaramond_600SemiBold_Italic.ttf)}
+@font-face{font-family:I;src:url(../../../node_modules/@expo-google-fonts/inter/500Medium/Inter_500Medium.ttf)}
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;color:#FBF1DC;text-align:center}
+.a{position:absolute;left:0;width:1080px}.label{font:500 27px I;letter-spacing:.3em;text-transform:uppercase;color:#E6C27A}
+.h{font:600 84px/1.05 C}em{color:#E6C27A}.big{font:600 128px/1.06 C}
+.word{font:700 168px/1 C;background:linear-gradient(#FFFCF0,#F6DDA0 48%,#D9AC56);-webkit-background-clip:text;color:transparent}
+#panel{position:absolute;left:160px;top:314px;width:760px;height:1548px;border-radius:58px}
+</style><body><script>
+const k=location.hash.slice(1),B=document.body;
+const cap={vrat:['Vrat & fasting','The next <em>fasting days</em>'],panchang:['Panchang','Today’s <em>sacred time</em>'],japa:['Japa mala','Your daily <em>Japa</em>'],dharmveer:['Dharm Veer','Heroes of <em>Dharma</em>'],panchatantra:['Panchatantra','Illustrated <em>fables</em>']};
+if(k=='bg')B.innerHTML='<img style="position:absolute;inset:-60px;width:1200px;height:2040px;object-fit:cover;filter:blur(7px) brightness(.62) saturate(.85)" src="../../../assets/startup-scenes/neutral-portal.webp"><div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(12,10,7,.28),rgba(12,10,7,.86) 88%)"></div>';
+else if(k=='mask'){B.style.background='#000';B.innerHTML='<div id="panel" style="left:0;top:0;background:#fff"></div>'}
+else if(k=='frame')B.innerHTML='<div id="panel" style="box-shadow:0 34px 90px rgba(0,0,0,.72),0 0 0 2px rgba(230,194,122,.42),0 0 110px rgba(230,194,122,.13)"></div>';
+else if(k=='hook')B.innerHTML='<img class="a" style="left:415px;width:250px;top:520px" src="../../../assets/brand/shoonaya-emblem-transparent.png"><div class="a big" style="top:860px">When is the<br>next <em>Ekadashi?</em></div>';
+else if(k=='end')B.innerHTML='<img class="a" style="left:360px;width:360px;top:380px" src="../../../assets/brand/shoonaya-emblem-transparent.png"><div class="a word" style="top:800px">Shoonaya</div><div class="a" style="top:990px;font:italic 600 74px C">Find your infinite.</div><img class="a" style="left:320px;width:440px;top:1240px" src="cards/badge.svg"><div class="a" style="top:1440px;font:500 36px I;letter-spacing:.06em">shoonaya.com</div>';
+else B.innerHTML=`<div class="a label" style="top:118px">${cap[k][0]}</div><div class="a h" style="top:172px">${cap[k][1]}</div>`;
+</script>
