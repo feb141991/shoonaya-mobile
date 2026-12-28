@@ -5,11 +5,13 @@ import { useRouter, type Href } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { NAV_BAR_CLEARANCE } from '@/lib/nav-bar';
 
+import { AddWidgetCard } from '@/components/widgets/AddWidgetCard';
 import { BackButton } from '@/components/ui/BackButton';
 import { Card } from '@/components/ui/Card';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { Screen } from '@/components/ui/Screen';
 import { SectionHeader } from '@/components/ui/SectionHeader';
+import { useLanguage } from '@/lib/i18n/LanguageContext';
 import { MIN_TOUCH_TARGET, TYPE, themeColor } from '@/lib/constants';
 
 type SettingsDestination = {
@@ -55,6 +57,7 @@ export default function SettingsScreen() {
   const insets = useSafeAreaInsets();
   const isDark = useColorScheme() === 'dark';
   const theme = useMemo(() => themeColor(isDark), [isDark]);
+  const { language } = useLanguage();
 
   return (
     <Screen style={{ backgroundColor: theme.bg }}>
@@ -75,6 +78,7 @@ export default function SettingsScreen() {
             ))}
           </Card>
         </View>
+        <AddWidgetCard theme={theme} language={language} />
       </ScrollView>
     </Screen>
   );

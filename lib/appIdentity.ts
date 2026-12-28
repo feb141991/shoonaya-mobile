@@ -45,11 +45,11 @@ export function captureAppIdentity() {
   return { identity, revision, isCurrent: () => revision === identityRevision };
 }
 
-function subscribe(listener: () => void): () => void {
+export function subscribeAppIdentity(listener: () => void): () => void {
   listeners.add(listener);
   return () => listeners.delete(listener);
 }
 
 export function useAppIdentity(): AppIdentity {
-  return useSyncExternalStore(subscribe, getAppIdentity, getAppIdentity);
+  return useSyncExternalStore(subscribeAppIdentity, getAppIdentity, getAppIdentity);
 }

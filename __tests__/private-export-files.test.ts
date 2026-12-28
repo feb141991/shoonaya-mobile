@@ -474,14 +474,16 @@ const SELF_WRITING_LIBRARIES: Record<string, Record<string, string>> = {
   'expo-print': {},
   'expo-document-picker': {},
   'expo-camera': {},
-  'expo-media-library': {},
+  'expo-media-library': {
+    'lib/backdropWallpaperDevice.ts': 'public backdrop artwork saved to Photos on a button tap; resolved by expo-asset\'s own store, no file of ours in the cache',
+  },
 };
 
 test('every importer of a library that writes its own cache files is listed with how those files are purged', () => {
   const files = ['app', 'lib', 'components', 'hooks'].flatMap(sourceFiles).map((file) => file.split(sep).join('/'));
   for (const [library, allowed] of Object.entries(SELF_WRITING_LIBRARIES)) {
     const importers = files
-      .filter((file) => new RegExp(`(from|require\\()\\s*'${library}'`).test(source(file)))
+      .filter((file) => new RegExp(`(from|require\\()\\s*'${library}(/legacy)?'`).test(source(file)))
       .sort();
     assert.deepEqual(importers, Object.keys(allowed).sort(), `${library}: importers must be exactly the listed files`);
   }

@@ -1,5 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
+import { isShortlistedHero } from './heroShortlist';
+
 // Register .webp extension handler in Node.js test environments
 if (typeof require !== 'undefined' && require.extensions && !require.extensions['.webp']) {
   require.extensions['.webp'] = (module: any, filename: string) => {
@@ -154,7 +156,7 @@ export const BUNDLED_HERO_THEMES: Array<{
     id: 'shiva-golden-silhouette',
     label: 'Adiyogi Gold Silhouette',
     heroImage: '/assets/images/heroes/hindu/shiva-golden-silhouette.webp',
-    objectPosition: '50% 25%',
+    objectPosition: '74% 25%',
     traditions: ['hindu'],
   },
   {
@@ -182,7 +184,7 @@ export const BUNDLED_HERO_THEMES: Array<{
     id: 'shiva-sacred-fresco',
     label: 'Shiva Sacred Fresco',
     heroImage: '/assets/images/heroes/hindu/shiva-sacred-fresco.webp',
-    objectPosition: '70% 30%',
+    objectPosition: '66% 30%',
     traditions: ['hindu'],
   },
   {
@@ -224,7 +226,7 @@ export const BUNDLED_HERO_THEMES: Array<{
     id: 'krishna-cosmic-flute',
     label: 'Krishna Cosmic Flute',
     heroImage: '/assets/images/heroes/hindu/krishna-cosmic-flute.webp',
-    objectPosition: '65% 25%',
+    objectPosition: '82% 25%',
     traditions: ['hindu'],
   },
   {
@@ -238,7 +240,7 @@ export const BUNDLED_HERO_THEMES: Array<{
     id: 'krishna-sacred-pichwai',
     label: 'Krishna Sacred Pichwai',
     heroImage: '/assets/images/heroes/hindu/krishna-sacred-pichwai.webp',
-    objectPosition: '75% 25%',
+    objectPosition: '80% 25%',
     traditions: ['hindu'],
   },
   {
@@ -378,7 +380,7 @@ export const BUNDLED_HERO_THEMES: Array<{
     id: 'onam-kerala-dawn',
     label: 'Onam Kerala Dawn Sanctuary',
     heroImage: '/assets/images/heroes/hindu/onam-kerala-dawn.webp',
-    objectPosition: '50% 25%',
+    objectPosition: '93% 25%',
     traditions: ['hindu'],
   },
   {
@@ -392,21 +394,21 @@ export const BUNDLED_HERO_THEMES: Array<{
     id: 'vaikunta-ekadashi-dvaram',
     label: 'Vaikunta Ekadashi Golden Dvaram',
     heroImage: '/assets/images/heroes/hindu/vaikunta-ekadashi-dvaram.webp',
-    objectPosition: '50% 25%',
+    objectPosition: '86% 25%',
     traditions: ['hindu'],
   },
   {
     id: 'anant-chaturdashi-shesha',
     label: 'Anant Chaturdashi Cosmic Shesha',
     heroImage: '/assets/images/heroes/hindu/anant-chaturdashi-shesha.webp',
-    objectPosition: '50% 25%',
+    objectPosition: '95% 25%',
     traditions: ['hindu'],
   },
   {
     id: 'dev-deepawali-varanasi',
     label: 'Dev Deepawali Varanasi Ghats',
     heroImage: '/assets/images/heroes/hindu/dev-deepawali-varanasi.webp',
-    objectPosition: '50% 25%',
+    objectPosition: '64% 25%',
     traditions: ['hindu'],
   },
   {
@@ -427,12 +429,12 @@ export const BUNDLED_HERO_THEMES: Array<{
     id: 'pradosh-vrat-shiva',
     label: 'Pradosh Vrat Sandhya Shiva',
     heroImage: '/assets/images/heroes/hindu/pradosh-vrat-shiva.webp',
-    objectPosition: '50% 25%',
+    objectPosition: '89% 25%',
     traditions: ['hindu'],
   },
   {
     id: 'hindu-default',
-    label: 'Hindu Default',
+    label: 'Shiva in Himalayan Light',
     heroImage: '/assets/images/heroes/hindu/shiva-default.webp',
     objectPosition: '58% 25%',
     traditions: ['hindu'],
@@ -530,9 +532,9 @@ export const BUNDLED_HERO_THEMES: Array<{
   },
   {
     id: 'sikh-guru-arjan-dev-shaheedi',
-    label: 'Sri Guru Arjan Dev Ji Shaheedi',
+    label: 'Harmandir Sahib at Dusk',
     heroImage: '/assets/images/heroes/sikh/sikh-guru-arjan-dev-shaheedi.webp',
-    objectPosition: 'center 25%',
+    objectPosition: '70% 25%',
     traditions: ['sikh'],
   },
   {
@@ -553,7 +555,7 @@ export const BUNDLED_HERO_THEMES: Array<{
     id: 'sikh-guru-ram-das',
     label: 'Sri Guru Ram Das Ji Gurpurab',
     heroImage: '/assets/images/heroes/sikh/sikh-guru-ram-das-ji.webp',
-    objectPosition: 'center 20%',
+    objectPosition: '68% 20%',
     traditions: ['sikh'],
   },
   {
@@ -783,9 +785,7 @@ export function resolveAutoRotatedHeroTheme(
   if (!normTradition || normTradition === 'neutral' || normTradition === 'all') {
     return null;
   }
-  const matchingThemes = BUNDLED_HERO_THEMES.filter(
-    (t) => t.traditions?.includes(normTradition)
-  );
+  const matchingThemes = BUNDLED_HERO_THEMES.filter((t) => t.traditions?.includes(normTradition) && isShortlistedHero(t.id));
 
   if (matchingThemes.length === 0) {
     return null;

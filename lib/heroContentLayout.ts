@@ -53,3 +53,13 @@ export function resolveHeroContentLayout(
   }
   return { position: preferred, columnWidth: Math.min(360, availableColumn) };
 }
+
+// The backend/PWA share a CSS-style `"58% 25%"` (horizontal% vertical%)
+// object-position string per hero theme; expo-image's contentPosition
+// prop wants `{ left, top }` instead.
+export function parseObjectPosition(value: string | null | undefined): { left: string; top: string } | undefined {
+  if (!value) return undefined;
+  const parts = value.trim().split(/\s+/);
+  if (parts.length !== 2) return undefined;
+  return { left: parts[0], top: parts[1] };
+}
