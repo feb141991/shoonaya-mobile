@@ -68,7 +68,14 @@ describe('Quiz cache -- identity isolation', () => {
   });
 
   it('does not paint a cached quiz from another tradition or timezone', async () => {
-    await writeQuizCache({ kind: 'guest' }, state({ tradition: 'hindu', timezone: 'Asia/Kolkata' }));
+    await writeQuizCache(
+      { kind: 'guest' },
+      state({
+        tradition: 'hindu',
+        timezone: 'Asia/Kolkata',
+        quiz: { ...state().quiz!, date: spiritualDate('Asia/Kolkata') },
+      }),
+    );
     assert.equal(await readQuizCache({ kind: 'guest' }, 'en', { tradition: 'sikh', timezone: 'Asia/Kolkata' }), null);
     assert.equal(await readQuizCache({ kind: 'guest' }, 'en', { tradition: 'hindu', timezone: 'UTC' }), null);
     const valid = await readQuizCache({ kind: 'guest' }, 'en', { tradition: 'hindu', timezone: 'Asia/Kolkata' });
