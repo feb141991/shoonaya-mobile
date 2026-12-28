@@ -10,12 +10,18 @@ import {
 } from '../lib/festival-content-helpers';
 import { LOCAL_HERO_ASSETS, BUNDLED_HERO_THEMES } from '../lib/heroPreference';
 import approval23 from './approval-2026-12-23.json';
+import approval28 from './approval-2026-12-28.json';
 
 // Approved 2026-12-23 (backend docs/content-reviews/card-approval-2026-12-23.md): Hindi, 33 verses and 19 pages, field by
 // field. The founder's approval, not a native Hindi, Sikh or Jain scholar review. The JSON is a copy of the backend's list.
 const PAGES_23: Record<string, string[]> = approval23.pages;
 const HINDI_23: Record<string, string[]> = approval23.hindi;
 const VERSES_23 = new Set<string>([...approval23.verses, ...approval23.pageVerses]);
+
+// Approved 2026-12-28 (backend docs/content-reviews/card-approval-2026-12-28.md): corrections to 25 Ekadashi cards after
+// their stories and credits were checked against the source pages. The JSON is a copy of the backend's list.
+const APPROVED_28: Record<string, string[]> = approval28.fields;
+const approved28 = (key: string, field: string) => APPROVED_28[key]?.includes(field) ?? false;
 
 const ALL_HINDU_SLUGS = [
   // Batch 1 + established
@@ -485,14 +491,17 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
           // The do's, don'ts and puja items are household custom: the Padma Purana chapter once credited on them does
           // not give those lists. The Vaikuntha card's name and rituals credited a chapter that has neither. Those
           // carry no credit, and a Padma Purana credit must not come back to them without the page being read.
+          // 2026-12-28: the Devutthana list holds the Tulsi wedding, which the credited chapter does not give.
           const uncredited = ['dos', 'donts', 'pujaItems'].includes(fieldName)
-            || (slug === 'vaikunta-ekadashi' && (fieldName === 'name' || fieldName === 'rituals'));
+            || (slug === 'vaikunta-ekadashi' && (fieldName === 'name' || fieldName === 'rituals'))
+            || (slug === 'devutthana-ekadashi' && fieldName === 'rituals');
           if (uncredited) {
             assert.deepEqual(field.sourceRefs, [], `${slug}.${fieldName} carries a credit for a list nobody checked`);
           } else {
             assert.ok(field.sourceRefs.length > 0, `${slug}.${fieldName} missing source metadata`);
           }
-          assert.equal(field.reviewRef, 'docs/content-reviews/ekadashi-series-2026-v1.md', `${slug}.${fieldName} missing reviewRef`);
+          const record = approved28(slug, fieldName) ? approval28.record : 'docs/content-reviews/ekadashi-series-2026-v1.md';
+          assert.equal(field.reviewRef, record, `${slug}.${fieldName} missing reviewRef`);
         } else if (jainReviewed?.includes(fieldName)) {
           assert.equal(field.status, 'council_reviewed_editorial', `${slug}.${fieldName} should be council reviewed`);
           assert.ok(field.sourceRefs.length > 0, `${slug}.${fieldName} missing source metadata`);
@@ -717,7 +726,7 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
       for (const name of fields) {
         const field = fieldOf(key, name);
         assert.equal(field.status, 'council_reviewed_editorial', `${key}.${name}`);
-        assert.equal(field.reviewRef, approval23.record, `${key}.${name}`);
+        assert.equal(field.reviewRef, approved28(key, name) ? approval28.record : approval23.record, `${key}.${name}`);
         assert.equal(field.translationStatus?.hi, 'pending', `${key}.${name} Hindi`);
         assert.deepEqual(Object.keys(field.value), ['en'], `${key}.${name}: old Hindi must not stay under new English`);
         assert.ok(field.sourceRefs.length > 0, `${key}.${name} sources`);
@@ -745,6 +754,32 @@ describe('Batch 1, 2, 3, 4 & 5 Festival Content & Hero Integration Suite', () =>
       }
       const verse = card.mantra?.translation as { reviewRef?: string } | undefined;
       if (verse?.reviewRef === approval23.record) assert.ok(VERSES_23.has(card.definitionKey), `${card.definitionKey} verse`);
+    }
+  });
+
+  it('the 28 December corrections cover exactly their fields, and no published story takes them over', () => {
+    assert.equal(Object.keys(APPROVED_28).length, 25);
+    assert.equal(Object.values(APPROVED_28).flat().length, 33);
+    type Field = { status: string; reviewRef?: string; replacesStory?: boolean };
+    const fieldOf = (key: string, name: string) => (lookupFestivalContent(key) as unknown as Record<string, Field>)[name];
+
+    for (const [key, fields] of Object.entries(APPROVED_28)) {
+      for (const name of fields) {
+        assert.equal(fieldOf(key, name).status, 'council_reviewed_editorial', `${key}.${name}`);
+        assert.equal(fieldOf(key, name).reviewRef, approval28.record, `${key}.${name}`);
+      }
+    }
+    // The stories published earlier still say what these fields were corrected from, among it a health claim.
+    assert.equal(approval28.replacesStory.length, 4);
+    for (const item of approval28.replacesStory) {
+      const [key, name] = item.split('.');
+      assert.equal(fieldOf(key, name).replacesStory, true, `${item}: a story must not take this text's place`);
+    }
+    for (const card of FESTIVAL_CONTENT_SNAPSHOT.festivals) {
+      for (const [name, value] of Object.entries(card)) {
+        if ((value as { reviewRef?: string } | null)?.reviewRef !== approval28.record) continue;
+        assert.ok(APPROVED_28[card.definitionKey]?.includes(name), `${card.definitionKey}.${name} claims the 28 December approval`);
+      }
     }
   });
 
