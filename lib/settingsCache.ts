@@ -49,6 +49,9 @@ export type SettingsFields = {
   wants_family_notifications: boolean;
   wants_family_remembrance_reminders: boolean;
   family_remembrance_time: string;
+  // Optional: envelopes cached before these existed do not carry them.
+  wants_family_occasion_reminders?: boolean;
+  family_occasion_time?: string;
   // Optional: envelopes cached before this field existed do not carry it.
   wants_brahma_muhurta_reminders?: boolean;
   // Optional: these columns already existed on the server (or are new) but

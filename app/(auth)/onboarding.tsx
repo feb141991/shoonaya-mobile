@@ -68,6 +68,7 @@ import {
   type NotificationCategoryChoices,
   type NotificationChoiceKey,
 } from '@/lib/onboarding-contract';
+import { turnOnFamilyOccasionReminder } from '@/lib/familyOccasionReminder';
 import { ONBOARDING_NOTIFICATION_GROUPS } from '@/lib/onboardingNotificationCatalog';
 import { describeSaveError } from '@/lib/save-error';
 import { saveOnboardingDraft, readOnboardingDraft, clearOnboardingDraft, type OnboardingDraftData } from '@/lib/onboardingDraft';
@@ -823,7 +824,7 @@ export default function OnboardingScreen() {
       const pushEligible = computePushNotificationEligibility(notificationChoice, osPermissionGranted);
 
       const displayName = name.trim() || user.user_metadata?.full_name || user.email?.split('@')[0] || 'Seeker';
-      const profilePayload = buildOnboardingProfilePayload({
+      const { wants_family_occasion_reminders: wantsFamilyOccasions, ...profilePayload } = buildOnboardingProfilePayload({
         displayName,
         tradition,
         language,
@@ -880,6 +881,12 @@ export default function OnboardingScreen() {
         if (identityChanged(identityAtStart, getAppIdentity())) { setSaving(false); return; }
         if (!recorded) Alert.alert('Email choice not saved', 'You can finish setup now and update your email choices in Settings → Email.');
       }
+
+      // Saved on its own: its column is newer than the rest, and a failure here must not fail onboarding.
+      if (wantsFamilyOccasions && !(await turnOnFamilyOccasionReminder(supabase, user.id))) {
+        Alert.alert('Reminder choice not saved', 'You can turn on family birthdays and anniversaries in Settings.');
+      }
+      if (identityChanged(identityAtStart, getAppIdentity())) { setSaving(false); return; }
 
       if (pushEligible) {
         void registerPushToken(user.id);

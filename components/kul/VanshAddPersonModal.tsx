@@ -21,7 +21,8 @@ import {
   themeColor,
 } from '@/lib/constants';
 import { DatePickerField } from '@/components/ui/DatePickerField';
-import type { KulFamilyMember } from '@/lib/kul';
+import type { KulEvent, KulFamilyMember } from '@/lib/kul';
+import { savedTreeDates } from '@/lib/kulTreeDates';
 import { STANDARD_ROLES, type StandardRole } from '@/lib/vanshRoles';
 
 export interface VanshAddPersonModalProps {
@@ -39,6 +40,8 @@ export interface VanshAddPersonModalProps {
   }) => Promise<boolean | void>;
   editingMember?: KulFamilyMember | null;
   existingMembers: KulFamilyMember[];
+  /** Family dates already saved, so an edit opens with them and changes them. */
+  events: KulEvent[];
   isDark: boolean;
 }
 
@@ -58,6 +61,7 @@ function VanshAddPersonModalContent({
   onSave,
   editingMember,
   existingMembers,
+  events,
   isDark,
 }: VanshAddPersonModalProps) {
   const theme = themeColor(isDark);
@@ -81,8 +85,9 @@ function VanshAddPersonModalContent({
 
   // Additional Sacred Dates & Milestones section
   const [showMoreDetails, setShowMoreDetails] = useState(Boolean(editingMember));
-  const [dateOfBirth, setDateOfBirth] = useState<string | null>(null);
-  const [anniversaryDate, setAnniversaryDate] = useState<string | null>(null);
+  const [savedDates] = useState(() => (editingMember ? savedTreeDates(events, editingMember, existingMembers) : null));
+  const [dateOfBirth, setDateOfBirth] = useState<string | null>(savedDates?.birthday?.event_date ?? null);
+  const [anniversaryDate, setAnniversaryDate] = useState<string | null>(savedDates?.anniversary?.event_date ?? null);
   const [submitting, setSubmitting] = useState(false);
 
   const handleSelectRole = (item: StandardRole) => {

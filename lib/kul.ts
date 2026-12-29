@@ -322,7 +322,7 @@ export function saveKulPitruDay(userId: string, eventId: string, day: number | n
 export function deleteKulEvent(userId: string, eventId: string) {
   return requestJson<{ success: true }>("/api/native/kul/events", userId, { method: "DELETE", body: JSON.stringify({ eventId }) });
 }
-export function addKulFamilyMember(userId: string, input: { name: string; relationship?: string; generation?: number; parentId?: string }) {
+export function addKulFamilyMember(userId: string, input: { name: string; relationship?: string; generation?: number; parentId?: string; spouseId?: string; isAlive?: boolean }) {
   return requestJson<KulFamilyMember>("/api/native/kul/family", userId, { method: "POST", body: JSON.stringify(input) });
 }
 export function updateKulFamilyMember(userId: string, input: { memberId: string; name?: string; relationship?: string | null; generation?: number | null; parentId?: string | null; spouseId?: string | null; isAlive?: boolean }) {

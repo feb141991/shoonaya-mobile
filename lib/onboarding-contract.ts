@@ -119,7 +119,7 @@ export const NOTIFICATION_CHOICE_KEYS = [
   'shloka', 'nitya', 'midday', 'evening', 'sattvic', 'japa',
   'mood',
   'quiz', 'dharmVeer',
-  'community', 'family', 'familyRemembrance',
+  'community', 'family', 'familyRemembrance', 'familyOccasions',
   'brahmaMuhurta',
 ] as const;
 
@@ -132,7 +132,8 @@ export const NO_NOTIFICATION_CATEGORY_CHOICES: NotificationCategoryChoices = Obj
 
 // Only for the visible choices. An unconfirmed or skipped step persists the all-off set.
 export const DEFAULT_NOTIFICATION_CATEGORY_CHOICES: NotificationCategoryChoices = Object.freeze(
-  Object.fromEntries(NOTIFICATION_CHOICE_KEYS.map((key) => [key, key !== 'brahmaMuhurta'])),
+  // Brahma Muhurta and family birthdays & anniversaries stay off until the person turns them on.
+  Object.fromEntries(NOTIFICATION_CHOICE_KEYS.map((key) => [key, key !== 'brahmaMuhurta' && key !== 'familyOccasions'])),
 ) as NotificationCategoryChoices;
 
 export function isNotificationChoiceKey(value: unknown): value is NotificationChoiceKey {
@@ -200,6 +201,8 @@ export function getNotificationPersistencePayload(
     wants_family_notifications: on('family'),
     wants_family_remembrance_reminders: on('familyRemembrance'),
     family_remembrance_time: '09:00',
+    // Named only when chosen: the column defaults to off, and onboarding saves this one on its own (lib/familyOccasionReminder.ts).
+    ...(on('familyOccasions') ? { wants_family_occasion_reminders: true } : {}),
     wants_brahma_muhurta_reminders: on('brahmaMuhurta'),
   };
 }
