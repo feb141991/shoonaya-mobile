@@ -69,6 +69,11 @@ module.exports = defineConfig([
           selector: 'ObjectPattern > Property[key.name=/^(masaName|samvatName)$/]',
           message: 'Never show these engine fields. Use lunarMonthLabel() for the month (AGENTS.md section 51).',
         },
+        // A position request has no time limit of its own, so a direct call can leave a spinner up for good.
+        {
+          selector: 'MemberExpression[property.name="getCurrentPositionAsync"]',
+          message: 'Read the position with requireDevicePosition() from lib/locationSync, which gives up after a limit (AGENTS.md section 60).',
+        },
       ],
     },
   },

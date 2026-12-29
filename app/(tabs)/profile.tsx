@@ -53,7 +53,7 @@ import { apiFetch } from '@/lib/api';
 import { supabase } from '@/lib/supabase';
 import { setGuestMode } from '@/lib/guestSession';
 import { exitSession } from '@/lib/exitSession';
-import { useAppIdentity, getAppIdentity, captureAppIdentity } from '@/lib/appIdentity';
+import { useAppIdentity, getAppIdentity, captureAppIdentity, type AppIdentity } from '@/lib/appIdentity';
 import {
   getProfileCacheSnapshot,
   getOrReadProfileCache,
@@ -64,7 +64,7 @@ import {
 } from '@/lib/profileCache';
 import { clearAllHomeCaches } from '@/lib/homeCache';
 import { clearAllOnboardingDrafts } from '@/lib/onboardingDraft';
-import { requestAndSyncDeviceLocation } from '@/lib/locationSync';
+import { ProfileLocationRow } from '@/components/profile/ProfileLocationRow';
 import { AuthGate } from '@/components/ui/AuthGate';
 import { AccountDeletionBanner } from '@/components/profile/AccountDeletionBanner';
 import { accountDeletion, useAccountDeletionStatus } from '@/lib/accountDeletion';
@@ -385,8 +385,6 @@ export default function ProfileScreen() {
   const [email, setEmail] = useState(appIdentity.kind === 'authenticated' ? appIdentity.email ?? '' : '');
   const [isGuest, setIsGuest] = useState(appIdentity.kind === 'guest');
   const [authGateVisible, setAuthGateVisible] = useState(false);
-  const [locationSyncing, setLocationSyncing] = useState(false);
-  const [locationError, setLocationError] = useState<string | null>(null);
   const [catalog, setCatalog] = useState<any[] | null>(null);
   const [tourVisible, setTourVisible] = useState(false);
   const deletionStatus = useAccountDeletionStatus();
@@ -415,7 +413,6 @@ export default function ProfileScreen() {
       setLoadError(null);
       setAvatarUploading(false);
       setSaving(false);
-      setLocationSyncing(false);
       setEditVisible(false);
       if (appIdentity.kind === 'guest') {
         setProfile(GUEST_PROFILE_DATA);
@@ -922,22 +919,11 @@ export default function ProfileScreen() {
     }
   };
 
-  const updateLocation = async () => {
-    if (!profile || locationSyncing) return;
-    const { identity, isCurrent } = captureAppIdentity();
-    if (identity.kind !== 'authenticated' || identity.userId !== profile.id) return;
-    setLocationSyncing(true);
-    setLocationError(null);
-    const result = await requestAndSyncDeviceLocation(profile.id);
-    if (!isCurrent()) return;
-    if (result.ok) {
-      setProfile((current) => (current?.id === identity.userId ? { ...current, city: result.city } : current));
-      const snapshot = getProfileCacheSnapshot(identity);
-      if (snapshot) void writeProfileCache(identity, { ...snapshot, profile: { ...snapshot.profile, city: result.city } });
-    } else {
-      setLocationError(result.reason);
-    }
-    setLocationSyncing(false);
+  const applyLocationCity = (city: string, identity: AppIdentity) => {
+    if (identity.kind !== 'authenticated') return;
+    setProfile((current) => (current?.id === identity.userId ? { ...current, city } : current));
+    const snapshot = getProfileCacheSnapshot(identity);
+    if (snapshot) void writeProfileCache(identity, { ...snapshot, profile: { ...snapshot.profile, city } });
   };
 
   const shareProfileCard = async () => {
@@ -1598,48 +1584,7 @@ export default function ProfileScreen() {
           <Feather name="chevron-right" size={20} color={theme.dim} />
         </PressableSurface>
 
-        <PressableSurface
-          haptic="selection"
-          accessibilityLabel={profile.city ? `Location: ${profile.city}. Tap to update.` : 'Set your location'}
-          onPress={() => { void updateLocation(); }}
-          style={{
-            minHeight: 68,
-            borderRadius: 16,
-            backgroundColor: theme.glass,
-            paddingHorizontal: 14,
-            paddingVertical: 12,
-            flexDirection: 'row',
-            alignItems: 'center',
-            gap: 14,
-          }}
-        >
-          <View
-            style={{
-              width: 40,
-              height: 40,
-              borderRadius: 20,
-              backgroundColor: theme.brandSoft,
-              alignItems: 'center',
-              justifyContent: 'center',
-            }}
-          >
-            <Feather name="map-pin" size={20} color={theme.dim} />
-          </View>
-          <View style={{ flex: 1, gap: 3 }}>
-            <Text style={{ ...TYPE.caption, color: theme.dim }}>Location</Text>
-            <Text style={{ ...TYPE.label, color: theme.text }}>
-              {profile.city || 'Not set'}
-            </Text>
-            <Text numberOfLines={1} style={{ ...TYPE.caption, color: locationError ? COLORS.danger : theme.dim }}>
-              {locationError ?? 'Used for accurate Panchang & sunrise times'}
-            </Text>
-          </View>
-          {locationSyncing ? (
-            <ActivityIndicator color={theme.brand} />
-          ) : (
-            <Feather name="crosshair" size={22} color={theme.text} />
-          )}
-        </PressableSurface>
+        <ProfileLocationRow key={profile.id} profileId={profile.id} city={profile.city} isDark={isDark} onUpdated={applyLocationCity} />
 
         <Card tone="auto" style={{ backgroundColor: theme.card, borderColor: theme.border, gap: 14 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>

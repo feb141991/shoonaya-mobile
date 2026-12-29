@@ -208,10 +208,8 @@ export function CityFinder({
         }
       } else {
         if (queryRevisionRef.current === revision) {
-          const reason = res.reason.toLowerCase();
-          setLocationMessage(reason.includes('permission') ? copy.permission
-            : reason.includes('current location') ? copy.noPosition
-              : reason.includes('city') ? copy.noCity : copy.lookupFailed);
+          const messages = { permission: copy.permission, no_position: copy.noPosition, no_city: copy.noCity, failed: copy.lookupFailed };
+          setLocationMessage(messages[res.code]);
         }
       }
     } catch (error) {

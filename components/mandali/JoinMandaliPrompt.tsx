@@ -29,6 +29,7 @@ async function getFreshPositionWithTimeout(): Promise<Location.LocationObject> {
       finish(() => reject(new Error('Location lookup timed out')));
     }, LOCATION_TIMEOUT_MS);
 
+    // eslint-disable-next-line no-restricted-syntax -- this function has its own time limit, above
     void Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.High })
       .then((location) => finish(() => resolve(location)))
       .catch(() => {});

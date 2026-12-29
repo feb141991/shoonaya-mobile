@@ -33,6 +33,7 @@ import { SkeletonCard } from '@/components/ui/SkeletonLoader';
 import { YatraCircuitsSection } from '@/components/tirtha/YatraCircuitsSection';
 import { FEATURE_COLORS, COLORS, FONTS, MIN_TOUCH_TARGET, RADII, TYPE, themeColor } from '@/lib/constants';
 import { apiFetch } from '@/lib/api';
+import { requireDevicePosition } from '@/lib/locationSync';
 import { DIASPORA_TEMPLES, getCuratedNearbyTemples } from '@/lib/diaspora-temples';
 import {
   distanceKm,
@@ -102,6 +103,10 @@ const TRADITION_FILTERS: Array<{ key: TraditionFilter; label: string }> = [
   { key: 'buddhist', label: 'Buddhist' },
   { key: 'jain', label: 'Jain' },
 ];
+
+function regionAround({ latitude, longitude }: { latitude: number; longitude: number }) {
+  return { latitude, longitude, latitudeDelta: 0.18, longitudeDelta: 0.18 };
+}
 
 function normalizeOsmSourceId(sourceId: string): string {
   const parts = sourceId.split(':');
@@ -463,13 +468,8 @@ export default function TirthaScreen() {
 
           if (granted) {
             try {
-              const current = await Location.getCurrentPositionAsync({});
-              const nextRegion = {
-                latitude: current.coords.latitude,
-                longitude: current.coords.longitude,
-                latitudeDelta: 0.18,
-                longitudeDelta: 0.18,
-              };
+              const current = await requireDevicePosition();
+              const nextRegion = regionAround(current.coords);
               setUserCoords({ lat: current.coords.latitude, lon: current.coords.longitude });
               setRegion(nextRegion);
               setNotice('');
@@ -512,13 +512,8 @@ export default function TirthaScreen() {
       if (permission.status === 'granted') {
         setPermissionGranted(true);
         setLocationBlocked(false);
-        const current = await Location.getCurrentPositionAsync({});
-        const nextRegion = {
-          latitude: current.coords.latitude,
-          longitude: current.coords.longitude,
-          latitudeDelta: 0.18,
-          longitudeDelta: 0.18,
-        };
+        const current = await requireDevicePosition();
+        const nextRegion = regionAround(current.coords);
         setUserCoords({ lat: current.coords.latitude, lon: current.coords.longitude });
         setRegion(nextRegion);
         setNotice('');

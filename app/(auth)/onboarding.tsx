@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import {
+  AccessibilityInfo,
   AppState,
   Linking,
   ActivityIndicator,
@@ -46,7 +47,8 @@ import {
   getNotificationPermissionDetails,
   registerPushToken,
 } from '@/lib/notifications';
-import { captureDeviceLocation } from '@/lib/locationSync';
+import { captureDeviceLocation, type LocationFailureCode } from '@/lib/locationSync';
+import { LocationStep } from '@/components/onboarding/LocationStep';
 import { useEmailConsentWording, useOnboardingEmailChoice } from '@/hooks/useEmailConsentWording';
 import { recordOnboardingEmailOptIn } from '@/lib/emailOnboardingConsent';
 import { EmailOptInCard } from '@/components/onboarding/EmailOptInCard';
@@ -306,6 +308,8 @@ export default function OnboardingScreen() {
   const [locationChoice, setLocationChoice] = useState<NotificationChoice>('unset');
   const [locationDenied, setLocationDenied] = useState(false);
   const [locationCanAskAgain, setLocationCanAskAgain] = useState(true);
+  const [locationFailure, setLocationFailure] = useState<LocationFailureCode>('failed');
+  const locationAttemptRef = useRef(0);
   const [requestingLocation, setRequestingLocation] = useState(false);
   // Captured coordinates live only in memory, never in the persisted draft
   // (see onboardingDraft.ts's privacy invariants) -- if the app is killed
@@ -430,12 +434,12 @@ export default function OnboardingScreen() {
             setLocationChoice(draft.locationChoice);
           }
           if (draft.deniedLocationPromptShown) {
-            setLocationDenied(true);
-            try {
-              const permission = await Location.getForegroundPermissionsAsync();
-              if (isMounted) setLocationCanAskAgain(permission.canAskAgain);
-            } catch {
-              if (isMounted) setLocationCanAskAgain(false);
+            // Only a refusal survives a restart. Any other failure belonged to one earlier try.
+            const permission = await Location.getForegroundPermissionsAsync().catch(() => null);
+            if (isMounted && permission?.status === 'denied') {
+              setLocationDenied(true);
+              setLocationFailure('permission');
+              setLocationCanAskAgain(permission.canAskAgain);
             }
           }
           if (draft.step) setStep(draft.step);
@@ -526,7 +530,15 @@ export default function OnboardingScreen() {
     }
   };
 
+  // A location search can take many seconds. Leaving the step abandons it, so a late answer neither moves the person
+  // nor changes what they chose.
+  const abandonLocationSearch = () => {
+    locationAttemptRef.current += 1;
+    setRequestingLocation(false);
+  };
+
   const goToStep = (nextStep: Step, overrides: Partial<OnboardingDraftData> = {}) => {
+    if (nextStep !== 'location') abandonLocationSearch();
     setStep(nextStep);
     void syncDraft(nextStep, overrides);
   };
@@ -706,21 +718,27 @@ export default function OnboardingScreen() {
 
   const handleAllowLocation = async () => {
     if (requestingLocation || saving) return;
+    const attempt = ++locationAttemptRef.current;
+    const abandoned = () => attempt !== locationAttemptRef.current;
     setRequestingLocation(true);
     try {
       const result = await captureDeviceLocation();
+      if (abandoned()) return;
       if (result.ok) {
         setCapturedLocation(result.location);
         setLocationChoice('enabled');
         setLocationDenied(false);
-        goToStep('ready', { locationChoice: 'enabled', deniedLocationPromptShown: false });
+        AccessibilityInfo.announceForAccessibility(translated(`Found: ${result.location.city}`, `मिल गया: ${result.location.city}`));
+        void syncDraft('location', { locationChoice: 'enabled', deniedLocationPromptShown: false });
       } else {
+        setLocationFailure(result.code);
         try {
           const permission = await Location.getForegroundPermissionsAsync();
           setLocationCanAskAgain(permission.canAskAgain);
         } catch {
           setLocationCanAskAgain(false);
         }
+        if (abandoned()) return;
         setLocationChoice('disabled');
         setLocationDenied(true);
         void syncDraft('location', {
@@ -729,12 +747,15 @@ export default function OnboardingScreen() {
         });
       }
     } catch {
+      if (abandoned()) return;
+      setLocationFailure('failed');
       try {
         const permission = await Location.getForegroundPermissionsAsync();
         setLocationCanAskAgain(permission.canAskAgain);
       } catch {
         setLocationCanAskAgain(false);
       }
+      if (abandoned()) return;
       setLocationChoice('disabled');
       setLocationDenied(true);
       void syncDraft('location', {
@@ -742,7 +763,7 @@ export default function OnboardingScreen() {
         deniedLocationPromptShown: true,
       });
     } finally {
-      setRequestingLocation(false);
+      if (!abandoned()) setRequestingLocation(false);
     }
   };
   handleAllowLocationRef.current = handleAllowLocation;
@@ -771,6 +792,7 @@ export default function OnboardingScreen() {
             void handleAllowLocationRef.current?.();
           } else {
             setLocationDenied(true);
+            setLocationFailure('permission');
           }
         }).catch(() => setLocationCanAskAgain(false));
       }
@@ -779,9 +801,10 @@ export default function OnboardingScreen() {
   }, []);
 
   const handleSkipLocation = () => {
-    if (requestingLocation || saving) return;
+    if (saving) return;
     setLocationChoice('disabled');
     setLocationDenied(false);
+    setCapturedLocation(null);
     goToStep('ready', { locationChoice: 'disabled', deniedLocationPromptShown: false });
   };
 
@@ -1016,6 +1039,7 @@ export default function OnboardingScreen() {
   const notificationRecoveryAction = getPermissionRecoveryAction(notificationsDenied, notificationsCanAskAgain);
   const anyReminderChosen = hasAnyNotificationChoice(notificationCategories);
   const locationRecoveryAction = getPermissionRecoveryAction(locationDenied, locationCanAskAgain);
+  const foundLocation = requestingLocation || locationDenied ? null : capturedLocation;
 
   const primaryActionLabel =
     step === 'notifications'
@@ -1029,7 +1053,9 @@ export default function OnboardingScreen() {
         ? translated('Continue without reminders', 'बिना स्मरण के आगे बढ़ें')
         : translated('Allow notifications', 'सूचनाएँ अनुमति दें')
       : step === 'location'
-      ? locationRecoveryAction === 'settings'
+      ? foundLocation
+        ? translated('Continue', 'आगे बढ़ें')
+        : locationRecoveryAction === 'settings'
         ? translated('Open Settings', 'सेटिंग्स खोलें')
         : locationRecoveryAction === 'retry'
         ? translated('Try again', 'फिर प्रयास करें')
@@ -1046,7 +1072,8 @@ export default function OnboardingScreen() {
         goToStep('location', { notificationChoice: 'enabled', deniedNotificationPromptShown: false });
       } else void handleAllowNotifications();
     } else if (step === 'location') {
-      if (locationRecoveryAction === 'settings') openPermissionSettings('location');
+      if (foundLocation) goToStep('ready', { locationChoice: 'enabled', deniedLocationPromptShown: false });
+      else if (locationRecoveryAction === 'settings') openPermissionSettings('location');
       else void handleAllowLocation();
     } else if (step === 'ready') {
       void complete('/(tabs)');
@@ -1119,7 +1146,7 @@ export default function OnboardingScreen() {
         primaryLoading={requestingNotifications || requestingLocation || (step === 'ready' && saving)}
         secondaryActionLabel={secondaryActionLabel}
         onSecondaryAction={secondaryActionLabel ? onSecondaryAction : undefined}
-        secondaryDisabled={requestingNotifications || requestingLocation || saving}
+        secondaryDisabled={requestingNotifications || saving}
         errorMessage={saveError}
       >
         {step === 'preferences' ? (
@@ -1912,47 +1939,14 @@ export default function OnboardingScreen() {
         )}
 
         {step === 'location' && (
-          <>
-            <Text style={{ fontFamily: isHindi ? FONTS.devanagari : FONTS.sans, fontSize: 15, lineHeight: isHindi ? 23 : 21, color: dim }}>
-              {translated(
-                'Your city keeps Panchang, sunrise-based timings and Brahma Muhurta reminders accurate to where you actually are. You can change this anytime in Settings.',
-                'आपका शहर पंचांग, सूर्योदय-आधारित समय और ब्रह्म मुहूर्त स्मरण को आपके वास्तविक स्थान के अनुसार सटीक रखता है। इसे कभी भी सेटिंग्स में बदला जा सकता है।'
-              )}
-            </Text>
-            <View style={{ borderRadius: RADII.xl, borderWidth: 1, borderColor: border, backgroundColor: cardBg, padding: 20, gap: 16 }}>
-              {[
-                { icon: 'sunrise' as const, label: translated('Accurate sunrise, sunset and Panchang timings', 'सटीक सूर्योदय, सूर्यास्त और पंचांग समय') },
-                { icon: 'sun' as const, label: translated('Brahma Muhurta wake-up reminder at your real dawn', 'आपके वास्तविक भोर पर ब्रह्म मुहूर्त स्मरण') },
-                { icon: 'calendar' as const, label: translated('Festival and sacred day dates for your region', 'आपके क्षेत्र के लिए पर्व और पावन दिवस') },
-              ].map((item) => (
-                <View key={item.label} style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-                  <View style={{ width: 34, height: 34, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: wellBg }}>
-                    <Feather name={item.icon} size={16} color={accent} />
-                  </View>
-                  <Text style={{ flex: 1, fontFamily: isHindi ? FONTS.devanagari : FONTS.sansMedium, fontSize: 14, lineHeight: isHindi ? 21 : 20, color: text }}>
-                    {item.label}
-                  </Text>
-                </View>
-              ))}
-            </View>
-            {locationDenied ? (
-              <View style={{ borderRadius: RADII.lg, borderWidth: 1, borderColor: COLORS.dangerBorder, backgroundColor: COLORS.dangerBg, padding: 14, gap: 4 }}>
-                <Text style={{ fontFamily: isHindi ? FONTS.devanagariBold : FONTS.sansSemiBold, fontSize: 13, lineHeight: isHindi ? 19 : undefined, color: COLORS.danger }}>
-                  {translated('Location not enabled', 'स्थान अनुमति नहीं मिली')}
-                </Text>
-                <Text style={{ fontFamily: isHindi ? FONTS.devanagari : FONTS.sans, fontSize: 12, lineHeight: 18, color: COLORS.danger }}>
-                  {translated(
-                    locationCanAskAgain
-                      ? 'Location could not be set up. You can try again or continue; you can add your city in Settings later.'
-                      : 'Location is blocked in device settings. Open Settings to enable it, or continue and add your city later.',
-                    locationCanAskAgain
-                      ? 'स्थान सेट नहीं हो सका। आप फिर से प्रयास कर सकते हैं या आगे बढ़ सकते हैं; शहर बाद में सेटिंग्स में जोड़ें।'
-                      : 'डिवाइस सेटिंग्स में स्थान बंद है। उसे चालू करने के लिए सेटिंग्स खोलें, या आगे बढ़कर शहर बाद में जोड़ें।'
-                  )}
-                </Text>
-              </View>
-            ) : null}
-          </>
+          <LocationStep
+            isHindi={isHindi}
+            isDark={isDark}
+            accent={accent}
+            found={foundLocation}
+            failure={locationDenied && !requestingLocation ? locationFailure : null}
+            canAskAgain={locationCanAskAgain}
+          />
         )}
 
         {step === 'ready' && (

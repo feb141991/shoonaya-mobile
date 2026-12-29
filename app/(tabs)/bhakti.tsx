@@ -1,11 +1,13 @@
 import { useCallback, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { ScrollView, Text, useColorScheme, View } from 'react-native';
+import { ScrollView, StyleSheet, Text, useColorScheme, useWindowDimensions, View } from 'react-native';
 import Feather from '@expo/vector-icons/Feather';
 import { useRouter, type Href, useFocusEffect } from 'expo-router';
 import * as Haptics from 'expo-haptics';
+import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { BhaktiContinueLinks } from '@/components/bhakti/BhaktiContinueLinks';
 import { Card } from '@/components/ui/Card';
 import { MotionView } from '@/components/ui/Motion';
 import { PressableSurface } from '@/components/ui/PressableSurface';
@@ -13,7 +15,9 @@ import { Screen } from '@/components/ui/Screen';
 import type { SacredIconName } from '@/components/ui/SacredIcon';
 import { IconTile } from '@/components/ui/IconTile';
 import { SectionHeader } from '@/components/ui/SectionHeader';
-import { FEATURE_COLORS, COLORS, RADII, SHADOWS, TYPE, themeColor } from '@/lib/constants';
+import { FEATURE_COLORS, COLORS, LAYOUT, RADII, SHADOWS, TYPE, themeColor } from '@/lib/constants';
+import { resolveHeroBackdrop } from '@/lib/heroBackdrop';
+import { getHeroPick, type HeroPick } from '@/lib/heroPreference';
 import { navScrollHandler } from '@/lib/navScrollBus';
 import { NAV_BAR_CLEARANCE } from '@/lib/nav-bar';
 import { supabase } from '@/lib/supabase';
@@ -66,6 +70,12 @@ type FeatherCard = {
 };
 
 type BhaktiCard = TileCard | FeatherCard;
+
+const HERO_HEIGHT = 340;
+const HERO_FADE_HEIGHT = 96;
+// How far the soft circles sit past the column's edges, so they bleed off the screen as they do on a phone.
+const GLOW_RIGHT = 86;
+const GLOW_LEFT = 96;
 
 // Order mirrors PWA's CONTENT_CARDS exactly (tradition-specific kathas →
 // hymns/chants → universal katha content → Japa Mala → Sattvic Mode), with
@@ -134,6 +144,8 @@ export default function BhaktiScreen() {
   const router = useRouter();
   const { language } = useLanguage();
   const insets = useSafeAreaInsets();
+  const { width: windowWidth } = useWindowDimensions();
+  const columnMargin = Math.max(0, (windowWidth - LAYOUT.contentMaxWidth) / 2);
   const isDark = useColorScheme() === 'dark';
   const theme = useMemo(() => themeColor(isDark), [isDark]);
   const appIdentity = useAppIdentity();
@@ -212,6 +224,18 @@ export default function BhaktiScreen() {
     }, [appIdentity, identityKey])
   );
 
+  // Read again on every visit: the pick is made on Home.
+  const [heroPick, setHeroPickState] = useState<HeroPick | null>(null);
+  useFocusEffect(
+    useCallback(() => {
+      let active = true;
+      void getHeroPick().then((pick) => { if (active) setHeroPickState(pick); });
+      return () => { active = false; };
+    }, [])
+  );
+  const backdrop = resolveHeroBackdrop(heroPick, visibleTradition);
+  const overlayColor = isDark ? COLORS.homeHeroOverlayDark : COLORS.homeHeroOverlayLight;
+
   const hero = TRADITION_HERO[visibleTradition] ?? TRADITION_HERO.hindu;
   // Stotrams & Hymns / Sacred Chants route to the Phase 5 Sacred Library
   // pre-filtered by tradition, matching PWA's BhaktiClient.tsx `cards.map`
@@ -232,25 +256,57 @@ export default function BhaktiScreen() {
 
   return (
     <Screen style={{ backgroundColor: theme.bg, paddingHorizontal: 0, paddingVertical: 0 }}>
+      {/* The soft circles behind the Japa launcher, so the page is not flat below the header. */}
+      <View pointerEvents="none" style={{ position: 'absolute', top: 360, right: -GLOW_RIGHT - columnMargin, width: 220, height: 220, borderRadius: 110, backgroundColor: theme.brandSoft, opacity: 0.72 }} />
+      <View pointerEvents="none" style={{ position: 'absolute', top: 620, left: -GLOW_LEFT - columnMargin, width: 240, height: 240, borderRadius: 120, backgroundColor: isDark ? COLORS.navGlowIvoryDark : COLORS.navGlowGoldLight, opacity: 0.66 }} />
       <ScrollView
         contentContainerStyle={{ paddingBottom: insets.bottom + NAV_BAR_CLEARANCE, gap: 28 }}
         onScroll={navScrollHandler}
         scrollEventThrottle={16}
       >
 
-        {/* Hero — same warm golden hero-card gradient as Home/Mandali
-            (theme.brand family), not the tradition accent: this is the
-            app's own identity chrome, matching every other screen's hero
-            treatment rather than reading as a flat tradition-tinted wash. */}
+        {/* Hero — the same picture Home shows (the person's pick, or the
+            tradition's picture of the day) under Home's top scrim, over the
+            warm golden gradient that still shows when there is no picture. */}
         <LinearGradient
           colors={isDark
             ? [COLORS.homeHeroDark, COLORS.cardBgDark, COLORS.surfaceSoftDark]
             : [COLORS.homeRaisedLight, COLORS.homeHeroLight, COLORS.cardBgLight]}
           start={{ x: 0, y: 0 }}
           end={{ x: 1, y: 1 }}
-          style={{ paddingHorizontal: 20, paddingTop: 16, paddingBottom: 20 }}
+          style={{
+            minHeight: backdrop ? HERO_HEIGHT : undefined,
+            justifyContent: 'space-between',
+            paddingTop: 16,
+            overflow: 'hidden',
+            // On a wide screen the header is a column with space each side, so its picture gets rounded top corners.
+            borderTopLeftRadius: columnMargin > 0 ? RADII.xl : 0,
+            borderTopRightRadius: columnMargin > 0 ? RADII.xl : 0,
+          }}
         >
-          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+          {backdrop ? (
+            <>
+              <Image
+                testID="bhakti-backdrop"
+                source={backdrop.source}
+                contentFit="cover"
+                contentPosition={backdrop.contentPosition}
+                accessibilityIgnoresInvertColors
+                style={StyleSheet.absoluteFill}
+              />
+              <LinearGradient
+                pointerEvents="none"
+                colors={[
+                  isDark ? COLORS.heroScrimTopDark : COLORS.heroScrimTopLight,
+                  isDark ? COLORS.heroScrimMidDark : COLORS.heroScrimMidLight,
+                  'transparent',
+                ]}
+                locations={[0, 0.4, 0.8]}
+                style={StyleSheet.absoluteFill}
+              />
+            </>
+          ) : null}
+          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 20 }}>
             <PressableSurface
               haptic="selection"
               accessibilityLabel="Go back"
@@ -269,7 +325,7 @@ export default function BhaktiScreen() {
                 borderRadius: 22,
                 borderWidth: 1,
                 borderColor: theme.premiumBorder,
-                backgroundColor: theme.glass,
+                backgroundColor: backdrop ? overlayColor : theme.glass,
                 alignItems: 'center',
                 justifyContent: 'center',
               }}
@@ -280,26 +336,34 @@ export default function BhaktiScreen() {
               haptic="selection"
               onPress={() => router.push('/bhakti/insights' as Href)}
               accessibilityLabel="Bhakti insights"
-              style={{ borderRadius: 999 }}
+              style={{ borderRadius: 999, justifyContent: 'center' }}
             >
-              <View style={{ borderRadius: 999, backgroundColor: theme.brandSoft, paddingHorizontal: 12, paddingVertical: 6 }}>
+              <View style={{ borderRadius: 999, backgroundColor: backdrop ? overlayColor : theme.brandSoft, paddingHorizontal: 12, paddingVertical: 6 }}>
                 <Text style={{ ...TYPE.chip, color: theme.brand }}>Insights</Text>
               </View>
             </PressableSurface>
           </View>
 
-          <Text style={{ ...TYPE.chip, letterSpacing: 1.6, textTransform: 'uppercase', color: theme.brand, marginTop: 12 }}>
-            {hero.sub}
-          </Text>
-          <Text style={{ ...TYPE.hero, color: theme.text, marginTop: 2 }}>Bhakti</Text>
-          <Text style={{ ...TYPE.body, color: theme.dim, marginTop: 4 }}>{hero.greeting}</Text>
+          {/* The picture fades out above the words, which sit on the page's own colour: readable at any text size. */}
+          <View>
+            {backdrop ? (
+              <LinearGradient pointerEvents="none" colors={[`${theme.bg}00`, theme.bg]} style={{ height: HERO_FADE_HEIGHT }} />
+            ) : null}
+            <View style={{ paddingHorizontal: 20, paddingTop: backdrop ? 0 : 12, paddingBottom: 12, backgroundColor: backdrop ? theme.bg : undefined }}>
+              <Text style={{ ...TYPE.chip, letterSpacing: 1.6, textTransform: 'uppercase', color: theme.brand }}>
+                {hero.sub}
+              </Text>
+              <Text style={{ ...TYPE.hero, color: theme.text, marginTop: 2 }}>Bhakti</Text>
+              <Text style={{ ...TYPE.body, color: theme.dim, marginTop: 4 }}>{hero.greeting}</Text>
 
-          {(visibleJapaStreak > 0 || visibleSessionCountToday > 0) && (
-            <View style={{ flexDirection: 'row', gap: 8, marginTop: 14 }}>
-              {visibleJapaStreak > 0 ? <StatPill icon="zap" label={`${visibleJapaStreak}-day streak`} accent={theme.brand} /> : null}
-              {visibleSessionCountToday > 0 ? <StatPill icon="heart" label={`${visibleSessionCountToday} today`} accent={theme.brand} /> : null}
+              {(visibleJapaStreak > 0 || visibleSessionCountToday > 0) && (
+                <View style={{ flexDirection: 'row', gap: 8, marginTop: 14 }}>
+                  {visibleJapaStreak > 0 ? <StatPill icon="zap" label={`${visibleJapaStreak}-day streak`} accent={theme.brand} /> : null}
+                  {visibleSessionCountToday > 0 ? <StatPill icon="heart" label={`${visibleSessionCountToday} today`} accent={theme.brand} /> : null}
+                </View>
+              )}
             </View>
-          )}
+          </View>
         </LinearGradient>
 
         <View style={{ paddingHorizontal: 20, gap: 28 }}>
@@ -394,6 +458,7 @@ export default function BhaktiScreen() {
             </View>
           </View>
 
+          <BhaktiContinueLinks />
         </View>
       </ScrollView>
 

@@ -32,15 +32,32 @@ let lastSyncedUserId: string | null = null;
 let lastSyncedKey: string | null = null;
 
 async function getPosition(): Promise<Location.LocationObject | null> {
+  let timer: ReturnType<typeof setTimeout> | undefined;
   try {
     return await Promise.race([
+      // eslint-disable-next-line no-restricted-syntax -- this is the limited read every screen uses
       Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.Balanced }),
-      new Promise<never>((_, reject) => setTimeout(() => reject(new Error('timeout')), LOCATION_TIMEOUT_MS)),
+      new Promise<never>((_, reject) => {
+        timer = setTimeout(() => reject(new Error('timeout')), LOCATION_TIMEOUT_MS);
+      }),
     ]);
   } catch {
     return Location.getLastKnownPositionAsync({ maxAge: CACHED_LOCATION_MAX_AGE_MS });
+  } finally {
+    clearTimeout(timer);
   }
 }
+
+// The only way a screen reads the current position. Location.getCurrentPositionAsync has no time limit of its own
+// (on Android it can stay pending indefinitely), so calling it directly can leave a spinner on screen for good.
+export async function requireDevicePosition(): Promise<Location.LocationObject> {
+  const position = await getPosition();
+  if (!position) throw new Error('No position available');
+  return position;
+}
+
+// Why a capture failed. The screen chooses its words from this, never from the English `reason` text.
+export type LocationFailureCode = 'permission' | 'no_position' | 'no_city' | 'failed';
 
 export type CapturedLocation = { latitude: number; longitude: number; city: string; country: string | null };
 
@@ -51,22 +68,22 @@ export type CapturedLocation = { latitude: number; longitude: number; city: stri
 // instead of needing a separate `.update()` against a row that doesn't
 // exist yet.
 export async function captureDeviceLocation(): Promise<
-  { ok: true; location: CapturedLocation } | { ok: false; reason: string }
+  { ok: true; location: CapturedLocation } | { ok: false; code: LocationFailureCode; reason: string }
 > {
   try {
     const permission = await Location.requestForegroundPermissionsAsync();
     if (permission.status !== 'granted') {
-      return { ok: false, reason: 'Location permission denied.' };
+      return { ok: false, code: 'permission', reason: 'Location permission denied.' };
     }
 
     const position = await getPosition();
     if (!position) {
-      return { ok: false, reason: 'Could not get your current location.' };
+      return { ok: false, code: 'no_position', reason: 'Could not get your current location.' };
     }
 
     const geocoded = await reverseGeocode(position.coords.latitude, position.coords.longitude).catch(() => null);
     if (!geocoded?.city) {
-      return { ok: false, reason: 'Could not determine your city from that location.' };
+      return { ok: false, code: 'no_city', reason: 'Could not determine your city from that location.' };
     }
 
     return {
@@ -79,7 +96,7 @@ export async function captureDeviceLocation(): Promise<
       },
     };
   } catch {
-    return { ok: false, reason: 'Location lookup failed. Please try again.' };
+    return { ok: false, code: 'failed', reason: 'Location lookup failed. Please try again.' };
   }
 }
 
@@ -145,7 +162,7 @@ export async function requestAndSyncDeviceLocation(
   try {
     const permission = await Location.requestForegroundPermissionsAsync();
     if (permission.status !== 'granted') {
-      return { ok: false, reason: 'Location permission denied.' };
+      return { ok: false, reason: 'Location is off for Shoonaya. Allow it in your phone’s Settings.' };
     }
 
     const position = await getPosition();
