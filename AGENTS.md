@@ -397,7 +397,7 @@ Rules:
   profile value must read the same way (guard: `__tests__/notification-default-tier.test.ts`). Backend: migrations `20261112100000`
   (defaults) and `20261112110000` (Brahma opt-in reset), both APPLIED to production (confirmed in the production migration list on 2026-11-13).
 - Amended 2026-12-24 (founder approved the design): "Family birthdays & anniversaries" is also off until the person turns it on, in
-  onboarding, Settings and the database (section 59). Guard: `__tests__/notification-default-tier.test.ts`.
+  onboarding, Settings and the database (section 61). Guard: `__tests__/notification-default-tier.test.ts`.
 - Why this rule exists: on 2026-10-26, the backend half of this same defect
   (nine reminder columns backfilled with `WHERE x = false OR x IS NULL`,
   destroying the record of real opt-outs) was recorded in the Shoonaya

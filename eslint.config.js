@@ -72,7 +72,7 @@ module.exports = defineConfig([
         // A position request has no time limit of its own, so a direct call can leave a spinner up for good.
         {
           selector: 'MemberExpression[property.name="getCurrentPositionAsync"]',
-          message: 'Read the position with requireDevicePosition() from lib/locationSync, which gives up after a limit (AGENTS.md section 60).',
+          message: 'Read the position with requireDevicePosition() from lib/locationSync, which gives up after a limit (AGENTS.md section 62).',
         },
       ],
     },

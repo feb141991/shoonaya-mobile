@@ -72,6 +72,7 @@ import {
 } from '@/lib/onboarding-contract';
 import { turnOnFamilyOccasionReminder } from '@/lib/familyOccasionReminder';
 import { ONBOARDING_NOTIFICATION_GROUPS } from '@/lib/onboardingNotificationCatalog';
+import { nameStoryTradition, normalizeFirstName, type NameStory } from '@/lib/nameStory';
 import { describeSaveError } from '@/lib/save-error';
 import { saveOnboardingDraft, readOnboardingDraft, clearOnboardingDraft, type OnboardingDraftData } from '@/lib/onboardingDraft';
 import {
@@ -231,28 +232,6 @@ const STEP_TITLES_HI: Record<Step, string> = {
   location: 'आपका स्थान',
   ready: 'तैयार',
 };
-
-type NameStory = {
-  sacred_meaning?: string | null;
-  name_story?: string | null;
-  inner_quality?: string | null;
-  life_blessing?: string | null;
-  practice_suggestion?: string | null;
-  name_mantra?: string | null;
-  scripture_original?: string | null;
-  scripture_translation?: string | null;
-  scripture_source?: string | null;
-  share_slug?: string | null;
-};
-
-function normalizeFirstName(value: string) {
-  return value.trim().split(/\s+/)[0] ?? '';
-}
-
-function nameStoryTradition(value: TraditionKey) {
-  if (value === 'hindu' || value === 'sikh' || value === 'buddhist' || value === 'jain') return value;
-  return 'all';
-}
 
 export default function OnboardingScreen() {
   const router = useRouter();
