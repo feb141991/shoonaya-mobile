@@ -20,7 +20,7 @@ const OUT = join(root, 'lib', 'solarScene.generated.ts');
 const THREE_NAMES = [
   'AdditiveBlending', 'BackSide', 'BoxGeometry', 'BufferGeometry', 'CanvasTexture', 'CatmullRomCurve3', 'Color',
   'ColorManagement', 'ConeGeometry', 'CylinderGeometry', 'DirectionalLight', 'DoubleSide', 'ExtrudeGeometry',
-  'Float32BufferAttribute', 'Fog', 'Group', 'HemisphereLight', 'InstancedMesh', 'LatheGeometry', 'Line',
+  'Float32BufferAttribute', 'Fog', 'FogExp2', 'Group', 'HemisphereLight', 'InstancedMesh', 'LatheGeometry', 'Line',
   'LineDashedMaterial', 'Mesh', 'MeshBasicMaterial', 'MeshStandardMaterial', 'Object3D', 'PCFShadowMap', 'Path',
   'PerspectiveCamera', 'PlaneGeometry', 'PointLight', 'Points', 'PointsMaterial', 'RepeatWrapping', 'SRGBColorSpace',
   'Scene', 'ShaderMaterial', 'Shape', 'ShapeGeometry', 'SphereGeometry', 'Sprite', 'SpriteMaterial', 'TubeGeometry',

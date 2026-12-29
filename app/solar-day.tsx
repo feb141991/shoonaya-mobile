@@ -1,3 +1,4 @@
+import { computeAstronomy } from '@sangam/panchang-engine';
 import { useFocusEffect, useRouter } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AppState, ScrollView, Text, View, useColorScheme } from 'react-native';
@@ -10,7 +11,7 @@ import { Pill } from '@/components/ui/Pill';
 import { Screen } from '@/components/ui/Screen';
 import { useSolarDayLocation } from '@/hooks/useSolarDayLocation';
 import { COLORS, SPACING, TYPE, themeColor } from '@/lib/constants';
-import { buildSolarDay, minutesNowIn, type SolarEventId, type SolarWindowId } from '@/lib/solarDay';
+import { buildSolarDay, localNoonInstant, minutesNowIn, type SolarEventId, type SolarWindowId } from '@/lib/solarDay';
 import { describeSolarMoment } from '@/lib/solarDayText';
 import { wrapMinutes } from '@/lib/solarGeometry';
 
@@ -43,6 +44,10 @@ export default function SolarDayScreen() {
 
   const [dayOffset, setDayOffset] = useState(0);
   const civilDate = useMemo(() => civilDateIn(location.timezone, dayOffset), [location.timezone, dayOffset]);
+  const moonPhaseFrac = useMemo(
+    () => computeAstronomy(localNoonInstant(civilDate, location.timezone)).elongation / 360,
+    [civilDate, location.timezone],
+  );
   const result = useMemo(
     () => buildSolarDay({ civilDate, lat: location.lat, lon: location.lon, timezone: location.timezone }),
     [civilDate, location.lat, location.lon, location.timezone],
@@ -134,6 +139,7 @@ export default function SolarDayScreen() {
               <SolarSceneView
                 day={day}
                 minutes={minutes}
+                moonPhaseFrac={moonPhaseFrac}
                 motion={!reduceMotion && focused}
                 windowColors={WINDOW_COLORS}
                 description={text.spoken}

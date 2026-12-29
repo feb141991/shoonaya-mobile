@@ -1,49 +1,39 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  AccessibilityInfo,
   Alert,
   ActivityIndicator,
-  Animated,
-  Easing,
+  AppState,
   Pressable,
   ScrollView,
   Share,
-  StyleSheet,
   Text,
   View,
+  useColorScheme,
 } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Feather from '@expo/vector-icons/Feather';
-import { LinearGradient } from 'expo-linear-gradient';
-import { useLocalSearchParams, useRouter } from 'expo-router';
+import { useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
+import { calculatePanchang, computeAstronomy, type PanchangData } from '@sangam/panchang-engine';
 
-import { LunarDay } from '@/components/panchang/LunarDay';
+import { PanchaAngaBento } from '@/components/panchang/PanchaAngaBento';
+import { PanchangCardsSection, type PanchangFestivalItem } from '@/components/panchang/PanchangCardsSection';
+import { PanchangHero } from '@/components/panchang/PanchangHero';
 import { GlassCard, PanchangRow } from '@/components/panchang/PanchangRow';
+import { SolarHorizonArc } from '@/components/panchang/SolarHorizonArc';
+import { DayGuidance } from '@/components/panchang/DayGuidance';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { useFallbackBackHandler } from '@/components/ui/BackButton';
-import { RitualWindowNote } from '@/components/calendar/RitualWindowNote';
-import { WhyTodayModal, type WhyTodayObservance } from '@/components/calendar/WhyTodayModal';
-import { DayGuidance } from '@/components/panchang/DayGuidance';
+import { WhyTodayModal } from '@/components/calendar/WhyTodayModal';
 import { CalendarDatePicker } from '@/components/ui/CalendarDatePicker';
-import { formatLocalDateOnly, parseDateOnly } from '@/lib/dateOnly';
-import { notificationDate } from '@/lib/notificationDestination';
-import { skyPhaseAt, type SkyPhase } from '@/lib/skyPhase';
+import { useReducedMotion } from '@/components/ui/Motion';
 import { SacredLoader } from '@/components/ui/SacredLoader';
 import { apiFetch } from '@/lib/api';
-import { describeFailure, requestErrorFromResponse } from '@/lib/user-facing-error';
-import {
-  recordRouteOpen,
-  recordRefreshFailure,
-  recordServerTiming,
-  parseServerTimingHeader,
-  type TelemetryIdentity,
-} from '@/lib/telemetry';
-import { FEATURE_COLORS, OVERLAYS, COLORS, FONTS } from '@/lib/constants';
-import { calculatePanchang, type PanchangData } from '@sangam/panchang-engine';
-import { supabase } from '@/lib/supabase';
-import { RASHI_MAP } from '@/lib/jyotish';
 import { captureAppIdentity, isSameAppIdentity, useAppIdentity } from '@/lib/appIdentity';
+import { COLORS, FONTS, themeColor } from '@/lib/constants';
+import { formatLocalDateOnly, parseDateOnly } from '@/lib/dateOnly';
+import { notificationDate } from '@/lib/notificationDestination';
 import { getPanchangScreenSnapshot, writePanchangScreenSnapshot } from '@/lib/panchangScreenCache';
+import { shouldBlockPanchangScreen } from '@/lib/panchang-screen-policy';
 import {
   claimPromptForSession,
   getPromptDismissedAt,
@@ -51,23 +41,22 @@ import {
   recordPromptDismissal,
 } from '@/lib/progressiveProfiling';
 import { trackProgressivePromptEvent } from '@/lib/progressiveProfilingAnalytics';
-import { shouldBlockPanchangScreen } from '@/lib/panchang-screen-policy';
-
-// ── Panchang — rebuilt to match PWA's src/app/(main)/panchang/today/
-// PanchangDetail.tsx living-sky design (sky-phase gradient, glow orb,
-// twinkling stars, glass rows, info tooltips) instead of the flat card list
-// this screen previously had. This is a fixed atmospheric treatment, same
-// idea as Home's gold Sadhana CTA card (see index.tsx comment) — PWA renders
-// this page identically regardless of the site's light/dark toggle, so
-// native intentionally doesn't theme-switch it either. The Rashiphala/
-// Kundali entry points and the day strip are native-only additions (PWA
-// splits those into a separate /panchang hub page); kept here since a single
-// consolidated screen is the better shape for a stacked native route.
+import { skyPhaseAt, type SkyPhase } from '@/lib/skyPhase';
+import { buildSolarDay, localNoonInstant, minutesNowIn } from '@/lib/solarDay';
+import { describeSolarMoment } from '@/lib/solarDayText';
+import { wrapMinutes } from '@/lib/solarGeometry';
+import { supabase } from '@/lib/supabase';
+import {
+  parseServerTimingHeader,
+  recordRefreshFailure,
+  recordRouteOpen,
+  recordServerTiming,
+  type TelemetryIdentity,
+} from '@/lib/telemetry';
+import { describeFailure, requestErrorFromResponse } from '@/lib/user-facing-error';
 
 type Tradition = 'hindu' | 'sikh' | 'buddhist' | 'jain' | 'all';
-
-// The observance fields the "Why today?" sheet reads, plus what this list groups by.
-type UpcomingFestival = WhyTodayObservance & { kind: 'major' | 'vrat' | 'regional'; tradition: Tradition };
+type UpcomingFestival = PanchangFestivalItem;
 
 type PanchangState = {
   lat: number;
@@ -87,9 +76,6 @@ const INITIAL_STATE: PanchangState = {
   city: '',
 };
 
-const CREAM = COLORS.creamBg;
-const GOLD = COLORS.brandGoldDark;
-
 const TRADITION_META: Record<string, { badge: string; accent: string }> = {
   hindu: { badge: 'Vedic', accent: COLORS.brandPrimaryStrongLight },
   sikh: { badge: 'Nanakshahi', accent: COLORS.navy },
@@ -97,33 +83,13 @@ const TRADITION_META: Record<string, { badge: string; accent: string }> = {
   jain: { badge: 'Jain', accent: COLORS.sage },
 };
 
-// Adapted from the PWA living-sky idea, but warmed into the native
-// Shoonaya ivory/sandalwood/gold palette so Panchang matches the rest of
-// the app instead of reading as a separate blue-purple feature.
-const SKY_GRADIENTS: Record<SkyPhase, [string, string, string]> = {
-  night: [COLORS.darkBg, FEATURE_COLORS.panchang.skyGradientsNightMiddle, FEATURE_COLORS.panchang.skyGradientsNightEnd],
-  predawn: [FEATURE_COLORS.panchang.skyGradientsPredawnStart, FEATURE_COLORS.panchang.skyGradientsPredawnMiddle, FEATURE_COLORS.panchang.skyGradientsPredawnEnd],
-  dawn: [FEATURE_COLORS.panchang.skyGradientsDawnStart, FEATURE_COLORS.panchang.skyGradientsDawnMiddle, FEATURE_COLORS.panchang.skyGradientsDawnEnd],
-  morning: [FEATURE_COLORS.panchang.skyGradientsMorningStart, COLORS.brandGoldLight, FEATURE_COLORS.panchang.skyGradientsDawnEnd],
-  afternoon: [FEATURE_COLORS.panchang.skyGradientsPredawnEnd, FEATURE_COLORS.panchang.skyGradientsAfternoonMiddle, FEATURE_COLORS.panchang.skyGradientsAfternoonEnd],
-  dusk: [FEATURE_COLORS.panchang.skyGradientsDawnStart, FEATURE_COLORS.panchang.skyGradientsDuskMiddle, FEATURE_COLORS.panchang.skyGradientsDuskEnd],
-  evening: [FEATURE_COLORS.panchang.skyGradientsEveningStart, FEATURE_COLORS.panchang.skyGradientsEveningMiddle, FEATURE_COLORS.panchang.skyGradientsPredawnEnd],
-};
-
-const SKY_ORB: Record<SkyPhase, { color: string; size: number; opacity: number }> = {
-  night: { color: FEATURE_COLORS.panchang.nightOrb, size: 80, opacity: 0.9 },
-  predawn: { color: FEATURE_COLORS.panchang.predawnOrb, size: 64, opacity: 0.6 },
-  dawn: { color: FEATURE_COLORS.panchang.dawnOrb, size: 96, opacity: 0.8 },
-  morning: { color: FEATURE_COLORS.panchang.morningOrb, size: 128, opacity: 0.9 },
-  afternoon: { color: FEATURE_COLORS.panchang.afternoonOrb, size: 160, opacity: 0.7 },
-  dusk: { color: FEATURE_COLORS.panchang.duskOrb, size: 144, opacity: 0.85 },
-  evening: { color: FEATURE_COLORS.panchang.eveningOrb, size: 96, opacity: 0.5 },
-};
-
 const PHASE_LABELS: Record<SkyPhase, string> = {
   night: 'Night', predawn: 'Pre-dawn', dawn: 'Dawn',
   morning: 'Morning', afternoon: 'Afternoon', dusk: 'Dusk', evening: 'Evening',
 };
+
+const PLAY_MINUTES_PER_SECOND = 48;
+const PLAY_TICK_MS = 66;
 
 function isRealToday(date: Date) {
   return date.toDateString() === new Date().toDateString();
@@ -137,125 +103,16 @@ function buildDateRange(selectedDate: Date) {
   });
 }
 
-function GlowOrb({ phase }: { phase: SkyPhase }) {
-  const pulse = useRef(new Animated.Value(0)).current;
-  const [reduceMotion, setReduceMotion] = useState(false);
-
-  useEffect(() => {
-    let mounted = true;
-    void AccessibilityInfo.isReduceMotionEnabled().then((enabled) => {
-      if (mounted) setReduceMotion(enabled);
-    }).catch(() => {});
-    const subscription = AccessibilityInfo.addEventListener?.('reduceMotionChanged', setReduceMotion);
-    return () => {
-      mounted = false;
-      subscription?.remove?.();
-    };
-  }, []);
-
-  useEffect(() => {
-    if (reduceMotion) {
-      pulse.setValue(0.6);
-      return;
-    }
-    const loop = Animated.loop(
-      Animated.sequence([
-        Animated.timing(pulse, { toValue: 1, duration: 2600, easing: Easing.inOut(Easing.ease), useNativeDriver: true }),
-        Animated.timing(pulse, { toValue: 0, duration: 2600, easing: Easing.inOut(Easing.ease), useNativeDriver: true }),
-      ])
-    );
-    loop.start();
-    return () => loop.stop();
-  }, [pulse, reduceMotion]);
-
-  const orb = SKY_ORB[phase];
-  const scale = pulse.interpolate({ inputRange: [0, 1], outputRange: [1, 1.12] });
-  const opacity = pulse.interpolate({ inputRange: [0, 1], outputRange: [orb.opacity * 0.75, orb.opacity] });
-
-  return (
-    <Animated.View
-      pointerEvents="none"
-      style={{
-        position: 'absolute',
-        top: '3%',
-        left: '50%',
-        marginLeft: -orb.size / 2,
-        width: orb.size,
-        height: orb.size,
-        borderRadius: orb.size / 2,
-        backgroundColor: orb.color,
-        opacity,
-        transform: [{ scale }],
-      }}
-    />
-  );
-}
-
-function Stars({ count = 20 }: { count?: number }) {
-  const opacity = useRef(new Animated.Value(0.35)).current;
-  const [reduceMotion, setReduceMotion] = useState(false);
-
-  useEffect(() => {
-    let mounted = true;
-    void AccessibilityInfo.isReduceMotionEnabled().then((enabled) => {
-      if (mounted) setReduceMotion(enabled);
-    }).catch(() => {});
-    const subscription = AccessibilityInfo.addEventListener?.('reduceMotionChanged', setReduceMotion);
-    return () => {
-      mounted = false;
-      subscription?.remove?.();
-    };
-  }, []);
-
-  useEffect(() => {
-    if (reduceMotion) {
-      opacity.setValue(0.45);
-      return;
-    }
-    const loop = Animated.loop(
-      Animated.sequence([
-        Animated.timing(opacity, { toValue: 0.8, duration: 2200, easing: Easing.inOut(Easing.ease), useNativeDriver: true }),
-        Animated.timing(opacity, { toValue: 0.3, duration: 2200, easing: Easing.inOut(Easing.ease), useNativeDriver: true }),
-      ])
-    );
-    loop.start();
-    return () => loop.stop();
-  }, [opacity, reduceMotion]);
-
-  return (
-    <View pointerEvents="none" style={StyleSheet.absoluteFill}>
-      {Array.from({ length: count }, (_, i) => (
-        <Animated.View
-          key={i}
-          style={{
-            position: 'absolute',
-            width: 1 + (i % 3),
-            height: 1 + (i % 3),
-            borderRadius: 2,
-            backgroundColor: CREAM,
-            opacity: opacity.interpolate({
-              inputRange: [0, 1],
-              outputRange: [0.12 + (i % 4) * 0.04, 0.55 + (i % 3) * 0.1],
-            }),
-            left: `${(i * 37 + 7) % 97}%`,
-            top: `${(i * 23 + 5) % 55}%`,
-          }}
-        />
-      ))}
-    </View>
-  );
-}
-
-const iconBtnStyle = {
-  width: 40, height: 40, borderRadius: 20, alignItems: 'center' as const, justifyContent: 'center' as const,
-  backgroundColor: OVERLAYS.white[0.1], borderWidth: 1, borderColor: OVERLAYS.white[0.15],
-};
-
 export default function PanchangScreen() {
   const router = useRouter();
+  const isDark = useColorScheme() === 'dark';
+  const theme = themeColor(isDark);
+  const insets = useSafeAreaInsets();
+  const reduceMotion = useReducedMotion();
   const { date: linkedDate } = useLocalSearchParams<{ date?: string | string[] }>();
   const appIdentity = useAppIdentity();
   const handleBack = useFallbackBackHandler('/(tabs)', true);
+
   const cacheIdentity = appIdentity.kind === 'authenticated'
     ? `user:${appIdentity.userId}`
     : appIdentity.kind === 'guest'
@@ -266,6 +123,7 @@ export default function PanchangScreen() {
   const initialSnapshot = cacheIdentity
     ? getPanchangScreenSnapshot<UpcomingFestival, Tradition>(cacheIdentity)
     : null;
+
   const [profileState, setProfileState] = useState<PanchangState>(initialSnapshot?.profile ?? INITIAL_STATE);
   const [selectedDate, setSelectedDate] = useState(() => notificationDate(linkedDate) ?? new Date());
   const [festivals, setFestivals] = useState<UpcomingFestival[]>(initialSnapshot?.festivals ?? []);
@@ -281,9 +139,15 @@ export default function PanchangScreen() {
   const [rashiPromptDismissed, setRashiPromptDismissed] = useState(false);
   const [savingRashi, setSavingRashi] = useState(false);
   const [openInfo, setOpenInfo] = useState<string | null>(null);
-  const [detailsOpen, setDetailsOpen] = useState(false);
   const [displayTz, setDisplayTz] = useState<'local' | 'ist'>('local');
   const [showCalendarModal, setShowCalendarModal] = useState(false);
+
+  const effectiveTimezone = displayTz === 'ist' ? 'Asia/Kolkata' : profileState.timezone;
+  const civilDate = useMemo(() => formatLocalDateOnly(selectedDate), [selectedDate]);
+  const [minutes, setMinutes] = useState(() => minutesNowIn(effectiveTimezone));
+  const [playing, setPlaying] = useState(false);
+  const [moonPeek, setMoonPeek] = useState(false);
+  const [focused, setFocused] = useState(true);
 
   const previousLinkedDate = useRef(linkedDate);
   useEffect(() => {
@@ -308,7 +172,6 @@ export default function PanchangScreen() {
       setRashiPromptDismissed(true);
       return;
     }
-
     let cancelled = false;
     getPromptDismissedAt(userId, 'panchang_rashi').then((dismissedAt) => {
       if (cancelled) return;
@@ -328,20 +191,9 @@ export default function PanchangScreen() {
     };
   }, [profileState.rashi, profileState.tradition, userId]);
 
-  // Returns an explicit outcome plus the identity the load resolved to
-  // (rather than swallowing errors and re-deriving identity a second time
-  // in the caller), so the caller can tell a real failure from a
-  // successful load, and from the "redirected to login, nothing to
-  // measure" case -- matches the same fix already applied to Pathshala's
-  // loadData (a load that throws must not be recorded as a successful
-  // route-open).
   const loadPanchangContext = useCallback(async (): Promise<
     { outcome: 'ready' | 'failed'; identity: TelemetryIdentity } | { outcome: 'redirected'; identity: null }
   > => {
-    // Auth-waterfall fix (reliability plan item 5): appIdentity reads the
-    // already-centrally-resolved identity instead of independently
-    // re-verifying the session/guest flag on every mount. The calling
-    // effect only invokes this once appIdentity.kind !== 'loading'.
     const lease = captureAppIdentity();
     if (!isSameAppIdentity(lease.identity, appIdentity) || appIdentity.kind === 'loading') {
       return { outcome: 'redirected', identity: null };
@@ -361,22 +213,13 @@ export default function PanchangScreen() {
       setLoading(false);
     }
     const guest = appIdentity.kind === 'guest';
-    // Reassigned to the real authenticated identity as soon as it's known,
-    // so a thrown error further down attributes the failure correctly
-    // instead of always falling back to guest.
     let identity: TelemetryIdentity = { kind: 'guest' };
 
     try {
       if (guest) {
-        // Guests browse Panchang with INITIAL_STATE's fallback location —
-        // same defaults a signed-in user with no saved location gets. Only
-        // the personal Rashi-save (guarded by `!userId` in saveRashi) and
-        // "mark viewed" actions need an account; isGuest below gates the
-        // latter with a real explanation instead of a misleading "check
-        // your connection" error.
         setIsGuest(true);
         const festivalsResponse = await apiFetch(
-          `/api/calendar/upcoming?days=14&tradition=${INITIAL_STATE.tradition}&tz=${encodeURIComponent(INITIAL_STATE.timezone)}`
+          `/api/calendar/upcoming?days=14&tradition=${INITIAL_STATE.tradition}&tz=${encodeURIComponent(INITIAL_STATE.timezone)}`,
         );
         if (!lease.isCurrent()) return { outcome: 'redirected', identity: null };
         const serverTiming = parseServerTimingHeader(festivalsResponse.headers.get('Server-Timing'));
@@ -404,9 +247,6 @@ export default function PanchangScreen() {
         .eq('id', appIdentity.userId)
         .single();
       if (!lease.isCurrent()) return { outcome: 'redirected', identity: null };
-      // A failed profile read is not "no saved location" -- it must not
-      // silently overwrite an already-shown (cached or prior) profile state
-      // with INITIAL_STATE's generic defaults.
       if (profileError) return { outcome: 'failed', identity };
 
       const nextState: PanchangState = {
@@ -423,7 +263,7 @@ export default function PanchangScreen() {
 
       const [festivalsResponse, viewedResponse] = await Promise.all([
         apiFetch(
-          `/api/calendar/upcoming?days=14&tradition=${nextState.tradition}&tz=${encodeURIComponent(nextState.timezone)}`
+          `/api/calendar/upcoming?days=14&tradition=${nextState.tradition}&tz=${encodeURIComponent(nextState.timezone)}`,
         ),
         apiFetch('/api/native/panchang-viewed', { expectedUserId: appIdentity.userId }).catch(() => null),
       ]);
@@ -431,7 +271,6 @@ export default function PanchangScreen() {
 
       const serverTiming = parseServerTimingHeader(festivalsResponse.headers.get('Server-Timing'));
       if (serverTiming) recordServerTiming(identity, 'panchang', serverTiming);
-
       if (!festivalsResponse.ok) return { outcome: 'failed', identity };
       const payload = (await festivalsResponse.json()) as { observances?: UpcomingFestival[] };
       if (!lease.isCurrent()) return { outcome: 'redirected', identity: null };
@@ -446,10 +285,6 @@ export default function PanchangScreen() {
       }
       return { outcome: 'ready', identity };
     } catch {
-      // A thrown exception (network error, malformed JSON, etc.) is still a
-      // failed load, not a silently-skipped one. `identity` reflects
-      // whatever was resolved before the throw -- guest by default, or the
-      // real authenticated user if the throw happened after auth.getUser().
       return { outcome: 'failed', identity };
     }
   }, [router, appIdentity]);
@@ -486,6 +321,30 @@ export default function PanchangScreen() {
       .finally(() => { if (lease.isCurrent()) setLoading(false); });
   }, [loadPanchangContext, appIdentity.kind, cacheIdentity]);
 
+  useFocusEffect(
+    useCallback(() => {
+      setFocused(true);
+      return () => {
+        setFocused(false);
+        setPlaying(false);
+      };
+    }, []),
+  );
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (next) => {
+      if (next !== 'active') setPlaying(false);
+    });
+    return () => sub.remove();
+  }, []);
+  useEffect(() => {
+    if (!playing) return;
+    const id = setInterval(
+      () => setMinutes((m) => wrapMinutes(m + (PLAY_MINUTES_PER_SECOND * PLAY_TICK_MS) / 1000)),
+      PLAY_TICK_MS,
+    );
+    return () => clearInterval(id);
+  }, [playing]);
+
   const saveRashi = async (rashi: string) => {
     if (!userId || savingRashi) return;
     setSavingRashi(true);
@@ -494,9 +353,7 @@ export default function PanchangScreen() {
         method: 'PATCH',
         body: JSON.stringify({ rashi }),
       });
-      if (!response.ok) {
-        throw new Error('Failed to update rashi');
-      }
+      if (!response.ok) throw new Error('Failed to update rashi');
       setProfileState((prev) => ({ ...prev, rashi }));
       setShowRashiPicker(false);
       trackProgressivePromptEvent('panchang_rashi', 'completed');
@@ -509,12 +366,10 @@ export default function PanchangScreen() {
 
   const markObserved = useCallback(async () => {
     if (viewedToday || markingViewed) return;
-
     if (isGuest) {
       setMarkError('Sign in to track your Panchang observances.');
       return;
     }
-
     setMarkingViewed(true);
     setMarkError(null);
     try {
@@ -532,25 +387,51 @@ export default function PanchangScreen() {
     }
   }, [viewedToday, markingViewed, isGuest]);
 
-  const effectiveTimezone = displayTz === 'ist' ? 'Asia/Kolkata' : profileState.timezone;
-
   const panchang = useMemo<PanchangData>(
     () => calculatePanchang(selectedDate, profileState.lat, profileState.lon, effectiveTimezone),
-    [profileState.lat, profileState.lon, effectiveTimezone, selectedDate]
+    [profileState.lat, profileState.lon, effectiveTimezone, selectedDate],
+  );
+  const solarResult = useMemo(
+    () => buildSolarDay({ civilDate, lat: profileState.lat, lon: profileState.lon, timezone: effectiveTimezone }),
+    [civilDate, profileState.lat, profileState.lon, effectiveTimezone],
+  );
+  const solarDay = solarResult.ok ? solarResult.day : null;
+  const moonPhaseFrac = useMemo(
+    () => computeAstronomy(localNoonInstant(civilDate, effectiveTimezone)).elongation / 360,
+    [civilDate, effectiveTimezone],
   );
 
+  const dayKey = `${civilDate}|${effectiveTimezone}`;
+  const prevDayKey = useRef(dayKey);
+  useEffect(() => {
+    if (prevDayKey.current === dayKey) return;
+    prevDayKey.current = dayKey;
+    setPlaying(false);
+    setMinutes(isRealToday(selectedDate) ? minutesNowIn(effectiveTimezone) : (solarDay?.noonMinutes ?? 720));
+  }, [dayKey, selectedDate, effectiveTimezone, solarDay]);
+
+  const moveMinutes = useCallback((delta: number) => {
+    setPlaying(false);
+    setMinutes((m) => wrapMinutes(m + delta));
+  }, []);
+  const setClockMinutes = useCallback((nextMin: number) => {
+    setPlaying(false);
+    setMinutes(wrapMinutes(nextMin));
+  }, []);
+  const resetNow = useCallback(() => {
+    setPlaying(false);
+    setMinutes(isRealToday(selectedDate) ? minutesNowIn(effectiveTimezone) : (solarDay?.noonMinutes ?? 720));
+  }, [selectedDate, effectiveTimezone, solarDay]);
+
   const dateStrip = useMemo(() => buildDateRange(selectedDate), [selectedDate]);
-
-  const now = useMemo(() => new Date(), []);
-  const skyPhase = useMemo(() => {
-    return skyPhaseAt(now.getHours() * 60 + now.getMinutes(), panchang.sunrise, panchang.sunset);
-  }, [now, panchang.sunrise, panchang.sunset]);
-
+  const skyPhase = useMemo(
+    () => skyPhaseAt(minutes, panchang.sunrise, panchang.sunset),
+    [minutes, panchang.sunrise, panchang.sunset],
+  );
   const isNight = skyPhase === 'night' || skyPhase === 'predawn' || skyPhase === 'evening';
   const tradMeta = TRADITION_META[profileState.tradition] ?? TRADITION_META.hindu;
-  const rashiObj = profileState.rashi ? RASHI_MAP[profileState.rashi.toLowerCase()] : null;
-
   const dateLabel = selectedDate.toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  const momentText = useMemo(() => (solarDay ? describeSolarMoment(minutes, solarDay) : null), [minutes, solarDay]);
 
   const share = useCallback(async () => {
     const text = `🪔 Panchang — ${dateLabel}\n\n` +
@@ -561,400 +442,270 @@ export default function PanchangScreen() {
     try {
       await Share.share({ message: text });
     } catch {
-      // user cancelled or share sheet unavailable — no-op
+      // cancelled
     }
   }, [dateLabel, panchang]);
 
-  if (shouldBlockPanchangScreen({
-    panchangOwner,
-    cacheIdentity,
-    identityKind: appIdentity.kind,
-  })) {
+  if (shouldBlockPanchangScreen({ panchangOwner, cacheIdentity, identityKind: appIdentity.kind })) {
     return (
-      <SafeAreaView style={{ flex: 1, backgroundColor: COLORS.darkBg }} edges={['top']}>
+      <View style={{ flex: 1, backgroundColor: theme.bg, paddingTop: insets.top }}>
         <SacredLoader
           icon="panchang"
           title="Calculating Sacred Panchang"
           subtitle="Aligning with celestial positions and cosmic rhythms..."
           showBack={true}
         />
-      </SafeAreaView>
+      </View>
     );
   }
 
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: SKY_GRADIENTS[skyPhase][0] }} edges={['top']}>
-      <LinearGradient colors={SKY_GRADIENTS[skyPhase]} style={StyleSheet.absoluteFill} />
-      {isNight ? <Stars /> : null}
-      <GlowOrb phase={skyPhase} />
+    <View style={{ flex: 1, backgroundColor: theme.bg }}>
+      <ScrollView contentContainerStyle={{ paddingBottom: insets.bottom + 110 }} showsVerticalScrollIndicator={false}>
+        <PanchangHero
+          phase={skyPhase}
+          isNight={isNight}
+          isDark={isDark}
+          topInset={insets.top}
+          day={panchang}
+          date={selectedDate}
+          tradition={profileState.tradition}
+          badgeLabel={tradMeta.badge}
+          badgeAccent={tradMeta.accent}
+          locationLabel={profileState.city || PHASE_LABELS[skyPhase]}
+          timezoneLabel={effectiveTimezone}
+          solarDay={solarDay}
+          minutes={minutes}
+          moonPhaseFrac={moonPhaseFrac}
+          moonPeek={moonPeek}
+          playing={playing}
+          motion={!reduceMotion && focused}
+          description={momentText?.spoken ?? dateLabel}
+          onScrubDelta={moveMinutes}
+          onTogglePlay={() => setPlaying((p) => !p)}
+          onToggleMoonPeek={() => setMoonPeek((m) => !m)}
+          onBack={handleBack}
+          onShare={share}
+        />
 
-      <ScrollView contentContainerStyle={{ paddingHorizontal: 16, paddingTop: 8, paddingBottom: 110, gap: 12 }} showsVerticalScrollIndicator={false}>
-        {/* Header */}
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-          <Pressable accessibilityLabel="Back" onPress={handleBack} hitSlop={8} style={iconBtnStyle}>
-            <Feather name="chevron-left" size={18} color={CREAM} />
-          </Pressable>
-          <View style={{ flex: 1 }}>
-            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-              <Text style={{ fontFamily: FONTS.serifBold, fontSize: 22, color: CREAM }}>Panchang</Text>
-              <View style={{ paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999, backgroundColor: tradMeta.accent }}>
-                <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 10, color: COLORS.onMediaWhite }}>{tradMeta.badge}</Text>
-              </View>
-            </View>
-            <Text style={{ fontFamily: FONTS.sans, fontSize: 13, lineHeight: 19, color: CREAM, marginTop: 2 }}>
-              {profileState.city || PHASE_LABELS[skyPhase]} · {effectiveTimezone}
+        <View style={{ paddingHorizontal: 16, paddingTop: 4, gap: 14 }}>
+          {profileState.lat === INITIAL_STATE.lat && profileState.lon === INITIAL_STATE.lon && !profileState.city ? (
+            <Text accessibilityRole="text" style={{ color: theme.dim, fontFamily: FONTS.sans, fontSize: 12, lineHeight: 17 }}>
+              Using Ujjain reference timings{loading ? ' while your profile and upcoming observances load.' : '. Add or confirm your city in Profile for local timings.'}
             </Text>
-          </View>
-          <Pressable accessibilityLabel="Share this Panchang" onPress={share} hitSlop={8} style={iconBtnStyle}>
-            <Feather name="share-2" size={16} color={CREAM} />
-          </Pressable>
-        </View>
+          ) : null}
 
-        {profileState.lat === INITIAL_STATE.lat && profileState.lon === INITIAL_STATE.lon && !profileState.city ? (
-          <Text accessibilityRole="text" style={{ color: OVERLAYS.white[0.68], fontFamily: FONTS.sans, fontSize: 12 }}>
-            Using Ujjain reference timings{loading ? ' while your profile and upcoming observances load.' : '. Add or confirm your city in Profile for local timings.'}
-          </Text>
-        ) : null}
-
-        {profileState.timezone && profileState.timezone !== 'Asia/Kolkata' ? (
-          <Pressable
-            onPress={() => setDisplayTz((t) => (t === 'local' ? 'ist' : 'local'))}
-            style={{
-              alignSelf: 'flex-start', minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: 6,
-              borderRadius: 999, paddingHorizontal: 10, paddingVertical: 5,
-              backgroundColor: OVERLAYS.white[0.08], borderWidth: 1, borderColor: OVERLAYS.white[0.12],
-            }}
-          >
-            <Text style={{ fontSize: 10, fontFamily: FONTS.sansSemiBold, color: displayTz === 'local' ? GOLD : OVERLAYS.white[0.6] }}>Your time</Text>
-            <Text style={{ fontSize: 10, color: OVERLAYS.white[0.4] }}>↔</Text>
-            <Text style={{ fontSize: 10, fontFamily: FONTS.sansSemiBold, color: displayTz === 'ist' ? GOLD : OVERLAYS.white[0.6] }}>IST</Text>
-          </Pressable>
-        ) : null}
-
-        {/* Date strip with Calendar Pick Button */}
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-          <PressableSurface
-            haptic="selection"
-            accessibilityRole="button"
-            accessibilityLabel="Pick date from calendar"
-            accessibilityHint="Opens the calendar to choose any date"
-            onPress={() => setShowCalendarModal(true)}
-            style={{
-              height: 48,
-              paddingHorizontal: 12,
-              borderRadius: 16,
-              backgroundColor: COLORS.homeShlokaGlassDark,
-              borderWidth: 1,
-              borderColor: GOLD,
-              flexDirection: 'row',
-              alignItems: 'center',
-              gap: 6,
-            }}
-          >
-            <Feather name="calendar" size={16} color={GOLD} />
-            <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 11, color: GOLD }}>Pick</Text>
-          </PressableSurface>
-
-          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingVertical: 2 }}>
-            {dateStrip.map((date) => {
-              const active = date.toDateString() === selectedDate.toDateString();
-              return (
-                <Pressable
-                  key={date.toISOString()}
-                  onPress={() => setSelectedDate(date)}
-                  style={{
-                    minWidth: 56, borderRadius: 16, paddingVertical: 9, paddingHorizontal: 12, alignItems: 'center', gap: 2,
-                    minHeight: 44,
-                    backgroundColor: active ? GOLD : OVERLAYS.white[0.08],
-                    borderWidth: 1, borderColor: active ? GOLD : OVERLAYS.white[0.12],
-                  }}
-                >
-                  <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 10, color: active ? COLORS.heroBgDark : OVERLAYS.white[0.5] }}>
-                    {date.toLocaleDateString('en-GB', { weekday: 'short' })}
-                  </Text>
-                  <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 15, color: active ? COLORS.heroBgDark : CREAM }}>
-                    {date.getDate()}
-                  </Text>
-                </Pressable>
-              );
-            })}
-          </ScrollView>
-        </View>
-
-        <LunarDay day={panchang} date={selectedDate} tradition={profileState.tradition} />
-
-        {isRealToday(selectedDate) ? (
-          viewedToday ? (
-            <View
-              accessible
-              accessibilityLabel="Today's Panchang marked as observed"
+          {profileState.timezone && profileState.timezone !== 'Asia/Kolkata' ? (
+            <Pressable
+              onPress={() => setDisplayTz((t) => (t === 'local' ? 'ist' : 'local'))}
               style={{
-                flexDirection: 'row', alignItems: 'center', gap: 8, paddingVertical: 10, paddingHorizontal: 14,
-                borderRadius: 14, backgroundColor: OVERLAYS.gold[0.15], borderWidth: 1, borderColor: OVERLAYS.gold[0.3],
                 alignSelf: 'flex-start',
+                minHeight: 44,
+                flexDirection: 'row',
+                alignItems: 'center',
+                gap: 6,
+                borderRadius: 999,
+                paddingHorizontal: 12,
+                paddingVertical: 6,
+                backgroundColor: theme.cardSoft,
+                borderWidth: 1,
+                borderColor: theme.border,
               }}
             >
-              <Feather name="check-circle" size={16} color={GOLD} />
-              <Text style={{ color: GOLD, fontFamily: FONTS.sansSemiBold, fontSize: 13 }}>Observed today</Text>
-            </View>
-          ) : (
-            <View style={{ gap: 8 }}>
-              <PressableSurface
-                accessibilityLabel="Mark today's Panchang as observed"
-                onPress={markObserved}
-                disabled={markingViewed}
+              <Text style={{ fontSize: 11, fontFamily: FONTS.sansSemiBold, color: displayTz === 'local' ? theme.brandStrong : theme.dim }}>Your time</Text>
+              <Text style={{ fontSize: 11, color: theme.dim }}>↔</Text>
+              <Text style={{ fontSize: 11, fontFamily: FONTS.sansSemiBold, color: displayTz === 'ist' ? theme.brandStrong : theme.dim }}>IST</Text>
+            </Pressable>
+          ) : null}
+
+          {/* Date strip with Calendar Pick Button */}
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <PressableSurface
+              haptic="selection"
+              accessibilityRole="button"
+              accessibilityLabel="Pick date from calendar"
+              accessibilityHint="Opens the calendar to choose any date"
+              onPress={() => setShowCalendarModal(true)}
+              style={{
+                height: 48,
+                paddingHorizontal: 12,
+                borderRadius: 16,
+                backgroundColor: theme.brandSoft,
+                borderWidth: 1,
+                borderColor: theme.brand,
+                flexDirection: 'row',
+                alignItems: 'center',
+                gap: 6,
+              }}
+            >
+              <Feather name="calendar" size={16} color={theme.brandStrong} />
+              <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 11, color: theme.brandStrong }}>Pick</Text>
+            </PressableSurface>
+
+            <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingVertical: 2 }}>
+              {dateStrip.map((date) => {
+                const active = date.toDateString() === selectedDate.toDateString();
+                return (
+                  <Pressable
+                    key={date.toISOString()}
+                    onPress={() => setSelectedDate(date)}
+                    style={{
+                      minWidth: 56,
+                      borderRadius: 16,
+                      paddingVertical: 8,
+                      paddingHorizontal: 12,
+                      alignItems: 'center',
+                      gap: 2,
+                      minHeight: 44,
+                      backgroundColor: active ? theme.brand : theme.card,
+                      borderWidth: 1,
+                      borderColor: active ? theme.brand : theme.border,
+                    }}
+                  >
+                    <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 10, color: active ? theme.textOnBrand : theme.dim }}>
+                      {date.toLocaleDateString('en-GB', { weekday: 'short' })}
+                    </Text>
+                    <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 15, color: active ? theme.textOnBrand : theme.text }}>
+                      {date.getDate()}
+                    </Text>
+                  </Pressable>
+                );
+              })}
+            </ScrollView>
+          </View>
+
+          {isRealToday(selectedDate) ? (
+            viewedToday ? (
+              <View
+                accessible
+                accessibilityLabel="Today's Panchang marked as observed"
                 style={{
-                  minHeight: 48, borderRadius: 14, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center',
-                  justifyContent: 'center', gap: 8, backgroundColor: GOLD,
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  gap: 8,
+                  paddingVertical: 10,
+                  paddingHorizontal: 14,
+                  borderRadius: 14,
+                  backgroundColor: theme.brandSoft,
+                  borderWidth: 1,
+                  borderColor: theme.premiumBorder,
+                  alignSelf: 'flex-start',
                 }}
               >
-                {markingViewed ? (
-                  <ActivityIndicator color={COLORS.heroBgDark} />
-                ) : (
-                  <>
-                    <Feather name="check" size={16} color={COLORS.heroBgDark} />
-                    <Text style={{ color: COLORS.heroBgDark, fontFamily: FONTS.sansSemiBold, fontSize: 14 }}>
-                      Mark today&apos;s Panchang as observed
-                    </Text>
-                  </>
-                )}
-              </PressableSurface>
-              {markError ? (
-                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-                  <Text style={{ color: OVERLAYS.white[0.6], fontFamily: FONTS.sans, fontSize: 12, flex: 1 }}>{markError}</Text>
-                  <Pressable onPress={markObserved} hitSlop={8}>
-                    <Text style={{ color: GOLD, fontFamily: FONTS.sansSemiBold, fontSize: 12 }}>Retry</Text>
-                  </Pressable>
-                </View>
-              ) : null}
-            </View>
-          )
-        ) : null}
-
-        <GlassCard>
-          <Pressable accessibilityRole="button" accessibilityState={{ expanded: detailsOpen }}
-            onPress={() => setDetailsOpen(value => !value)}
-            style={{ minHeight: 48, flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-            <Text style={{ flex: 1, color: CREAM, fontFamily: FONTS.serifBold, fontSize: 21, lineHeight: 28 }}>Panchang details</Text>
-            <Feather name={detailsOpen ? 'chevron-up' : 'chevron-down'} size={20} color={GOLD} />
-          </Pressable>
-          {detailsOpen ? <>
-          <PanchangRow emoji="⏳" label="Tithi (Lunar Day)" value={panchang.tithi} upto={panchang.tithiUpto} infoKey="Tithi" isOpen={openInfo === 'Tithi'} onToggleInfo={() => setOpenInfo((k) => (k === 'Tithi' ? null : 'Tithi'))} />
-          <PanchangRow emoji="🌙" label="Paksha (Moon Phase)" value={`${panchang.paksha} Paksha`} />
-          <PanchangRow emoji="⭐" label="Nakshatra (Star Mansion)" value={panchang.nakshatra} upto={panchang.nakshatraUpto} infoKey="Nakshatra" isOpen={openInfo === 'Nakshatra'} onToggleInfo={() => setOpenInfo((k) => (k === 'Nakshatra' ? null : 'Nakshatra'))} />
-          <PanchangRow emoji="🕉️" label="Yoga (Alignment)" value={panchang.yoga} upto={panchang.yogaUpto} infoKey="Yoga" isOpen={openInfo === 'Yoga'} onToggleInfo={() => setOpenInfo((k) => (k === 'Yoga' ? null : 'Yoga'))} />
-          <PanchangRow emoji="⚙️" label="Karana (Half-Tithi)" value={panchang.karana} upto={panchang.karanaUpto} infoKey="Karana" isOpen={openInfo === 'Karana'} onToggleInfo={() => setOpenInfo((k) => (k === 'Karana' ? null : 'Karana'))} />
-          <PanchangRow emoji="📅" label="Vara (Weekday)" value={panchang.vara} infoKey="Vara" isOpen={openInfo === 'Vara'} onToggleInfo={() => setOpenInfo((k) => (k === 'Vara' ? null : 'Vara'))} />
-          </> : null}
-        </GlassCard>
-
-        {/* Daily timings */}
-        <GlassCard>
-          <Text style={{ fontSize: 10, fontFamily: FONTS.sansSemiBold, textTransform: 'uppercase', letterSpacing: 1, color: OVERLAYS.white[0.35] }}>
-            Daily Timings
-          </Text>
-          <PanchangRow emoji="🌅" label="Sunrise" value={panchang.sunrise} infoKey="Sunrise" isOpen={openInfo === 'Sunrise'} onToggleInfo={() => setOpenInfo((k) => (k === 'Sunrise' ? null : 'Sunrise'))} />
-          <PanchangRow emoji="🌆" label="Sunset" value={panchang.sunset} infoKey="Sunset" isOpen={openInfo === 'Sunset'} onToggleInfo={() => setOpenInfo((k) => (k === 'Sunset' ? null : 'Sunset'))} />
-          <PanchangRow emoji="✨" label="Brahma Muhurta (Sacred)" value={panchang.brahmaMuhurta} infoKey="Brahma Muhurta" isOpen={openInfo === 'Brahma Muhurta'} onToggleInfo={() => setOpenInfo((k) => (k === 'Brahma Muhurta' ? null : 'Brahma Muhurta'))} />
-          <PanchangRow emoji="☀️" label="Abhijit Muhurat (Auspicious)" value={panchang.abhijitMuhurat} infoKey="Abhijit Muhurat" isOpen={openInfo === 'Abhijit Muhurat'} onToggleInfo={() => setOpenInfo((k) => (k === 'Abhijit Muhurat' ? null : 'Abhijit Muhurat'))} />
-          <PanchangRow emoji="⚠️" label="Rahu Kaal (Avoid Starts)" value={panchang.rahuKaal} warn infoKey="Rahu Kaal" isOpen={openInfo === 'Rahu Kaal'} onToggleInfo={() => setOpenInfo((k) => (k === 'Rahu Kaal' ? null : 'Rahu Kaal'))} />
-          <PressableSurface accessibilityLabel="See the Sun's path through today" onPress={() => router.push('/solar-day')} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 8 }}>
-            <Text style={{ flex: 1, color: GOLD, fontFamily: FONTS.sansSemiBold, fontSize: 13 }}>See the Sun&apos;s path through today</Text>
-            <Feather name="chevron-right" size={20} color={OVERLAYS.white[0.4]} />
-          </PressableSurface>
-        </GlassCard>
-
-        <DayGuidance isToday={isRealToday(selectedDate)} paksha={panchang.paksha} />
-
-        {/* Your Rashiphala */}
-        <GlassCard style={{ padding: 0, overflow: 'hidden', gap: 0 }}>
-          <PressableSurface
-            accessibilityLabel="Open your Rashiphala reading"
-            onPress={() => router.push('/rashiphala')}
-            style={{ minHeight: 0, flexDirection: 'row', alignItems: 'center', gap: 16, padding: 16 }}
-          >
-            <View style={{ width: 48, height: 48, borderRadius: 24, backgroundColor: OVERLAYS.white[0.08], alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ fontSize: 24 }}>{rashiObj ? rashiObj.symbol : '✨'}</Text>
-            </View>
-            <View style={{ flex: 1, gap: 4 }}>
-              <Text style={{ color: CREAM, fontFamily: FONTS.serifBold, fontSize: 19 }}>Your Rashiphala</Text>
-              <Text style={{ color: OVERLAYS.white[0.55], fontFamily: FONTS.sans, fontSize: 13 }}>
-                {rashiObj ? (
-                  <Text><Text style={{ fontFamily: FONTS.sansSemiBold, color: CREAM }}>{rashiObj.sa}</Text> · Today&apos;s reading</Text>
-                ) : (
-                  <Text style={{ fontStyle: 'italic' }}>Set your Rashi below to personalise</Text>
-                )}
-              </Text>
-              <Text style={{ color: GOLD, fontFamily: FONTS.sansSemiBold, fontSize: 10, textTransform: 'uppercase', letterSpacing: 1, marginTop: 4 }}>
-                Daily · Weekly · Monthly
-              </Text>
-            </View>
-            <Feather name="chevron-right" size={20} color={OVERLAYS.white[0.4]} />
-          </PressableSurface>
-
-          {(showRashiPicker || (!profileState.rashi && !rashiPromptDismissed)) && (
-            <View style={{ paddingHorizontal: 16, paddingBottom: 16, paddingTop: 4, borderTopWidth: 1, borderTopColor: OVERLAYS.white[0.08] }}>
-              <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
-                <Text style={{ color: GOLD, fontFamily: FONTS.sansSemiBold, fontSize: 11, textTransform: 'uppercase', letterSpacing: 0.5 }}>
-                  {profileState.rashi ? 'Change your Rashi' : '✦ Set your Rashi for personalised readings'}
-                </Text>
-                {profileState.rashi && showRashiPicker ? (
-                  <Pressable onPress={() => setShowRashiPicker(false)} style={{ minHeight: 44, justifyContent: 'center' }}>
-                    <Text style={{ color: OVERLAYS.white[0.5], fontFamily: FONTS.sans, fontSize: 12, textDecorationLine: 'underline' }}>Cancel</Text>
-                  </Pressable>
-                ) : !profileState.rashi ? (
-                  <Pressable
-                    onPress={async () => {
-                      setRashiPromptDismissed(true);
-                      if (userId) {
-                        await recordPromptDismissal(userId, 'panchang_rashi');
-                        trackProgressivePromptEvent('panchang_rashi', 'dismissed');
-                      }
-                    }}
-                    style={{ minHeight: 44, justifyContent: 'center' }}
-                  >
-                    <Text style={{ color: OVERLAYS.white[0.6], fontFamily: FONTS.sans, fontSize: 12 }}>Not now</Text>
-                  </Pressable>
+                <Feather name="check-circle" size={16} color={theme.brandStrong} />
+                <Text style={{ color: theme.brandStrong, fontFamily: FONTS.sansSemiBold, fontSize: 13 }}>Observed today</Text>
+              </View>
+            ) : (
+              <View style={{ gap: 8 }}>
+                <PressableSurface
+                  accessibilityLabel="Mark today's Panchang as observed"
+                  onPress={markObserved}
+                  disabled={markingViewed}
+                  style={{
+                    minHeight: 48,
+                    borderRadius: 14,
+                    paddingHorizontal: 16,
+                    flexDirection: 'row',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: 8,
+                    backgroundColor: theme.brand,
+                  }}
+                >
+                  {markingViewed ? (
+                    <ActivityIndicator color={theme.textOnBrand} />
+                  ) : (
+                    <>
+                      <Feather name="check" size={16} color={theme.textOnBrand} />
+                      <Text style={{ color: theme.textOnBrand, fontFamily: FONTS.sansSemiBold, fontSize: 14 }}>
+                        Mark today&apos;s Panchang as observed
+                      </Text>
+                    </>
+                  )}
+                </PressableSurface>
+                {markError ? (
+                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+                    <Text style={{ color: theme.dim, fontFamily: FONTS.sans, fontSize: 12, flex: 1 }}>{markError}</Text>
+                    <Pressable onPress={markObserved} hitSlop={8}>
+                      <Text style={{ color: theme.brandStrong, fontFamily: FONTS.sansSemiBold, fontSize: 12 }}>Retry</Text>
+                    </Pressable>
+                  </View>
                 ) : null}
               </View>
-              <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
-                {Object.entries(RASHI_MAP).map(([key, r]) => {
-                  const isSelected = profileState.rashi === key;
-                  return (
-                    <Pressable
-                      key={key}
-                      disabled={savingRashi}
-                      onPress={() => saveRashi(key)}
-                      style={{
-                        width: '23%', alignItems: 'center', justifyContent: 'center', paddingVertical: 12,
-                        minHeight: 64,
-                        borderRadius: 12, borderWidth: 1,
-                        backgroundColor: isSelected ? OVERLAYS.gold[0.18] : OVERLAYS.white[0.05],
-                        borderColor: isSelected ? GOLD : OVERLAYS.white[0.1],
-                      }}
-                    >
-                      <Text style={{ fontSize: 20 }}>{r.symbol}</Text>
-                      <Text style={{ marginTop: 6, color: isSelected ? GOLD : OVERLAYS.white[0.5], fontFamily: FONTS.sansSemiBold, fontSize: 10 }}>{r.en}</Text>
-                    </Pressable>
-                  );
-                })}
-              </View>
-            </View>
-          )}
+            )
+          ) : null}
 
-          {profileState.rashi && !showRashiPicker && (
-          <Pressable onPress={() => setShowRashiPicker(true)} hitSlop={8} style={{ paddingBottom: 16, alignItems: 'center', minHeight: 44, justifyContent: 'center' }}>
-              <Text style={{ color: OVERLAYS.white[0.5], fontFamily: FONTS.sans, fontSize: 11, textDecorationLine: 'underline' }}>Change Rashi</Text>
-            </Pressable>
-          )}
-        </GlassCard>
-
-        {/* Kundali entry */}
-        <GlassCard style={{ padding: 0, overflow: 'hidden', gap: 0 }}>
-          <PressableSurface
-            accessibilityLabel="Generate your Vedic Kundali birth chart"
-            onPress={() => router.push('/kundali')}
-            style={{ minHeight: 0, flexDirection: 'row', alignItems: 'center', gap: 16, padding: 16 }}
-          >
-            <View style={{ width: 48, height: 48, borderRadius: 24, backgroundColor: OVERLAYS.white[0.08], alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ fontSize: 24 }}>🛕</Text>
-            </View>
-            <View style={{ flex: 1, gap: 4 }}>
-              <Text style={{ color: CREAM, fontFamily: FONTS.serifBold, fontSize: 19 }}>Vedic Kundali</Text>
-              <Text style={{ color: OVERLAYS.white[0.55], fontFamily: FONTS.sans, fontSize: 13 }}>Generate your birth chart</Text>
-            </View>
-            <Feather name="chevron-right" size={20} color={OVERLAYS.white[0.4]} />
-          </PressableSurface>
-        </GlassCard>
-
-        {/* Upcoming festivals */}
-        <GlassCard>
-          <Text style={{ color: CREAM, fontFamily: FONTS.serifBold, fontSize: 19 }}>Upcoming festivals</Text>
-          {festivals.length === 0 ? (
-            <Text style={{ color: OVERLAYS.white[0.5], fontFamily: FONTS.sans, fontSize: 13 }}>
-              {loading ? 'Loading upcoming observances…' : 'No upcoming observances loaded.'}
-            </Text>
+          {/* 24h Interactive Solar Horizon ARC */}
+          {solarDay ? (
+            <SolarHorizonArc
+              day={solarDay}
+              panchang={panchang}
+              minutes={minutes}
+              isDark={isDark}
+              isToday={isRealToday(selectedDate)}
+              timezoneLabel={effectiveTimezone}
+              onChangeMinutes={setClockMinutes}
+              onResetNow={resetNow}
+              onOpenSolarDay={() => router.push('/solar-day')}
+            />
           ) : (
-            // Deduplicate on date+slug before rendering to prevent React key
-            // collisions when the API returns the same observance twice (e.g.
-            // Ganesh Chaturthi appearing in two profiles on the same date).
-            festivals
-              .filter(
-                (f, idx, arr) =>
-                  arr.findIndex((o) => o.date === f.date && o.slug === f.slug) === idx
-              )
-              .slice(0, 8)
-              .map((festival, i) => (
-              <PressableSurface
-                key={`${festival.date}-${festival.slug}-${i}`}
-                onPress={() => setWhyTodayFestival(festival)}
-                accessibilityLabel={`Why ${festival.display_name} is on ${festival.date}`}
-                style={{
-                  borderRadius: 14, borderWidth: 1, borderColor: OVERLAYS.white[0.08], backgroundColor: OVERLAYS.white[0.05],
-                  padding: 12, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 12,
-                }}
-              >
-                <View style={{ flex: 1 }}>
-                  <Text style={{ color: CREAM, fontFamily: FONTS.sansSemiBold, fontSize: 14 }}>
-                    {festival.emoji} {festival.display_name}
-                  </Text>
-                  <Text style={{ color: OVERLAYS.white[0.45], fontFamily: FONTS.sans, fontSize: 11, marginTop: 2 }}>
-                    {festival.status === 'unresolved'
-                      ? 'Date under review'
-                      : festival.monthLabel
-                        ? `${festival.date} · ${festival.monthLabel.formattedLabel}`
-                        : festival.date}
-                  </Text>
-                  {festival.status !== 'unresolved' && <RitualWindowNote observance={festival} timeZone={festival.location?.tz ?? profileState.timezone} />}
-                </View>
-                <View style={{ alignItems: 'flex-end', gap: 4 }}>
-                  <Text style={{ color: GOLD, fontFamily: FONTS.sansSemiBold, fontSize: 10 }}>{festival.kind.toUpperCase()}</Text>
-                  {festival.status === 'unresolved' && (
-                    <Text style={{ color: GOLD, fontFamily: FONTS.sansSemiBold, fontSize: 9 }}>UNDER REVIEW</Text>
-                  )}
-                  {festival.status !== 'unresolved' && festival.alternatives && festival.alternatives.length > 0 && (
-                    <Text style={{ color: GOLD, fontFamily: FONTS.sansSemiBold, fontSize: 9 }}>VARIANTS</Text>
-                  )}
-                </View>
-              </PressableSurface>
-            ))
+            <GlassCard isDark={isDark}>
+              <Text style={{ fontSize: 10, fontFamily: FONTS.sansSemiBold, textTransform: 'uppercase', letterSpacing: 1, color: theme.dim }}>
+                Daily Timings
+              </Text>
+              <PanchangRow isDark={isDark} emoji="🌅" label="Sunrise" value={panchang.sunrise} infoKey="Sunrise" isOpen={openInfo === 'Sunrise'} onToggleInfo={() => setOpenInfo((k) => (k === 'Sunrise' ? null : 'Sunrise'))} />
+              <PanchangRow isDark={isDark} emoji="🌆" label="Sunset" value={panchang.sunset} infoKey="Sunset" isOpen={openInfo === 'Sunset'} onToggleInfo={() => setOpenInfo((k) => (k === 'Sunset' ? null : 'Sunset'))} />
+              <PanchangRow isDark={isDark} emoji="✨" label="Brahma Muhurta (Sacred)" value={panchang.brahmaMuhurta} infoKey="Brahma Muhurta" isOpen={openInfo === 'Brahma Muhurta'} onToggleInfo={() => setOpenInfo((k) => (k === 'Brahma Muhurta' ? null : 'Brahma Muhurta'))} />
+              <PanchangRow isDark={isDark} emoji="☀️" label="Abhijit Muhurat (Auspicious)" value={panchang.abhijitMuhurat} infoKey="Abhijit Muhurat" isOpen={openInfo === 'Abhijit Muhurat'} onToggleInfo={() => setOpenInfo((k) => (k === 'Abhijit Muhurat' ? null : 'Abhijit Muhurat'))} />
+              <PanchangRow isDark={isDark} emoji="⚠️" label="Rahu Kaal (Avoid Starts)" value={panchang.rahuKaal} warn infoKey="Rahu Kaal" isOpen={openInfo === 'Rahu Kaal'} onToggleInfo={() => setOpenInfo((k) => (k === 'Rahu Kaal' ? null : 'Rahu Kaal'))} />
+            </GlassCard>
           )}
-        </GlassCard>
 
-        <WhyTodayModal
-          visible={!!whyTodayFestival}
-          observance={whyTodayFestival}
-          onClose={() => setWhyTodayFestival(null)}
-          timeZone={profileState.timezone}
-        />
+          {/* Always-visible 5-Limb Pancha-Anga Bento */}
+          <PanchaAngaBento panchang={panchang} isDark={isDark} />
 
-        <CalendarDatePicker
-          visible={showCalendarModal}
-          onClose={() => setShowCalendarModal(false)}
-          onSelectDate={handleSelectCalendarDate}
-          initialDate={formatLocalDateOnly(selectedDate)}
-          title="Select Panchang Date"
-          forceDark
-        />
+          <DayGuidance isToday={isRealToday(selectedDate)} paksha={panchang.paksha} isDark={isDark} />
 
-        <View style={{
-          borderRadius: 14,
-          padding: 12,
-          borderWidth: 1,
-          borderColor: OVERLAYS.white[0.15],
-          backgroundColor: OVERLAYS.white[0.04],
-          flexDirection: 'row',
-          alignItems: 'center',
-          gap: 12,
-          marginTop: 12,
-          marginBottom: 16,
-        }}>
-          <Feather name="globe" size={16} color={OVERLAYS.white[0.6]} style={{ flexShrink: 0 }} />
-          <Text style={{ flex: 1, color: OVERLAYS.white[0.5], fontFamily: FONTS.sans, fontSize: 11, lineHeight: 16 }}>
-            Observance dates and timings depend on tradition and location. Verify calculations locally.
-          </Text>
+          <PanchangCardsSection
+            isDark={isDark}
+            rashi={profileState.rashi}
+            showRashiPicker={showRashiPicker}
+            rashiPromptEligible={!rashiPromptDismissed}
+            savingRashi={savingRashi}
+            loadingFestivals={loading}
+            timezone={profileState.timezone}
+            festivals={festivals}
+            onOpenRashiphala={() => router.push('/rashiphala')}
+            onOpenKundali={() => router.push('/kundali')}
+            onShowRashiPicker={() => setShowRashiPicker(true)}
+            onHideRashiPicker={() => setShowRashiPicker(false)}
+            onDismissRashiPrompt={async () => {
+              setRashiPromptDismissed(true);
+              if (userId) {
+                await recordPromptDismissal(userId, 'panchang_rashi');
+                trackProgressivePromptEvent('panchang_rashi', 'dismissed');
+              }
+            }}
+            onSaveRashi={saveRashi}
+            onSelectFestival={setWhyTodayFestival}
+          />
+
+          <WhyTodayModal
+            visible={!!whyTodayFestival}
+            observance={whyTodayFestival}
+            onClose={() => setWhyTodayFestival(null)}
+            timeZone={profileState.timezone}
+          />
+
+          <CalendarDatePicker
+            visible={showCalendarModal}
+            onClose={() => setShowCalendarModal(false)}
+            onSelectDate={handleSelectCalendarDate}
+            initialDate={formatLocalDateOnly(selectedDate)}
+            title="Select Panchang Date"
+          />
         </View>
       </ScrollView>
-    </SafeAreaView>
+    </View>
   );
 }

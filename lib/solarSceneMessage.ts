@@ -31,7 +31,9 @@ export function parseSolarSceneMessage(raw: unknown): SolarSceneInbound | null {
 export type SolarSceneOutbound =
   | { type: 'day'; geo: { latitudeDeg: number; declinationRad: number; noonMinutes: number }; windows: { start: number; end: number; color: string }[] }
   | { type: 'time'; minutes: number }
-  | { type: 'motion'; on: boolean };
+  | { type: 'motion'; on: boolean }
+  | { type: 'moon'; phaseFrac: number; peek?: boolean }
+  | { type: 'mode'; mode: 'solar' | 'panchang' };
 
 export function dayMessage(day: SolarDay, colors: Record<SolarWindowId, string>): SolarSceneOutbound {
   return {

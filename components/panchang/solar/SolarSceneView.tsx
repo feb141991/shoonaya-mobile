@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { View, type AccessibilityActionEvent } from 'react-native';
+import { type StyleProp, View, type ViewStyle, type AccessibilityActionEvent } from 'react-native';
 import { WebView, type WebViewMessageEvent } from 'react-native-webview';
 import { RADII } from '@/lib/constants';
 import type { SolarDay, SolarWindowId } from '@/lib/solarDay';
@@ -16,14 +16,21 @@ type Props = {
   onDragMinutes: (deltaMinutes: number) => void;
   onStep: (deltaMinutes: number) => void;
   onUnsupported: () => void;
+  moonPhaseFrac?: number;
+  moonPeek?: boolean;
+  variant?: 'solar' | 'panchang';
+  containerStyle?: StyleProp<ViewStyle>;
 };
 
 /**
- * The 3D sky for the Solar Day screen: an offline page (lib/solarScene.generated.ts) in the
- * app's WebView. The page draws only; the screen owns the time and shows every fact as text.
- * Screen readers get one adjustable element with a spoken description, not the canvas.
+ * The 3D sky for the Solar Day and Panchang screens: an offline page
+ * (lib/solarScene.generated.ts) in the app's WebView. The page draws only;
+ * the screen owns the time and shows every fact as text.
  */
-export function SolarSceneView({ day, minutes, motion, windowColors, description, onDragMinutes, onStep, onUnsupported }: Props) {
+export function SolarSceneView({
+  day, minutes, motion, windowColors, description, onDragMinutes, onStep, onUnsupported,
+  moonPhaseFrac, moonPeek = false, variant = 'solar', containerStyle,
+}: Props) {
   const ref = useRef<WebView>(null);
   const [ready, setReady] = useState(false);
 
@@ -33,8 +40,16 @@ export function SolarSceneView({ day, minutes, motion, windowColors, description
 
   // The day goes before the time, and both go again whenever the page reloads.
   useEffect(() => {
+    if (ready) send({ type: 'mode', mode: variant });
+  }, [ready, variant, send]);
+  useEffect(() => {
     if (ready) send(dayMessage(day, windowColors));
   }, [ready, day, windowColors, send]);
+  useEffect(() => {
+    if (ready && typeof moonPhaseFrac === 'number') {
+      send({ type: 'moon', phaseFrac: moonPhaseFrac, peek: moonPeek });
+    }
+  }, [ready, moonPhaseFrac, moonPeek, send]);
   useEffect(() => {
     if (ready) send({ type: 'time', minutes });
   }, [ready, minutes, day, send]);
@@ -70,7 +85,7 @@ export function SolarSceneView({ day, minutes, motion, windowColors, description
       accessibilityHint="Swipe up or down to move the time by 15 minutes."
       accessibilityActions={[{ name: 'increment' }, { name: 'decrement' }]}
       onAccessibilityAction={onAccessibilityAction}
-      style={{ width: '100%', aspectRatio: 1.6, borderRadius: RADII.lg, overflow: 'hidden' }}
+      style={containerStyle ?? { width: '100%', aspectRatio: 1.6, borderRadius: RADII.lg, overflow: 'hidden' }}
       testID="solar-scene"
     >
       <WebView

@@ -27,6 +27,7 @@
   var scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(84, 1.6, 0.5, 400);
   var sRGB = function (hex) { return new THREE.Color(hex).convertSRGBToLinear(); };
   var geo = null, windows = [], minutes = 720, facing = Math.PI, motionOn = false;
+  var moonPhaseFrac = 0.35, moonPeek = false, sceneMode = 'solar', cloudU, moonMat, moonMesh, moonHalo;
   var sunLight, hemi, sunCore, sunGlow, skyU, ground, hillMat, stars, arcGroup, labelEls = [];
 
   function wrapPi(a) { return Math.atan2(Math.sin(a), Math.cos(a)); }
@@ -39,8 +40,16 @@
   }
   function sunDir(m) { return dirFrom(G.sunAltitudeDeg(m, geo) * RAD, G.sunAzimuthRad(m, geo)); }
 
-  var STOPS = [[-18, '#070B22', '#101A3A'], [-9, '#141C45', '#3B3F78'], [-3, '#3A3F7E', '#E07A5F'], [2, '#6D8FD0', '#F6B26B'],
-    [10, '#7FB2E8', '#F9DDB0'], [30, '#6FB0EE', '#CFE6F8'], [90, '#5EA3EA', '#BFE0F7']];
+  // Real atmospheric 24h palette: midnight slate -> Brahma sapphire -> dawn peach -> clear daylight blue -> sunset saffron
+  var STOPS = [
+    [-18, '#060913', '#161F32'],
+    [-9,  '#0F172C', '#48384A'],
+    [-3,  '#243052', '#C97B4B'],
+    [2,   '#2F5C96', '#F4C992'],
+    [12,  '#2866AC', '#D8E6F2'],
+    [35,  '#1D5596', '#C9DFEF'],
+    [90,  '#1A4B88', '#BFD9EC']
+  ];
   function palette(alt) {
     var i = 0; while (i < STOPS.length - 2 && alt > STOPS[i + 1][0]) i++;
     var A = STOPS[i], B = STOPS[i + 1], t = Math.max(0, Math.min(1, (alt - A[0]) / (B[0] - A[0])));
@@ -54,14 +63,116 @@
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
   stage.appendChild(renderer.domElement);
   camera.position.set(0, 1.5, 6); camera.rotation.order = 'YXZ'; camera.rotation.x = 0.15;
-  scene.fog = new THREE.Fog(0xffffff, 50, 170);
+  scene.fog = new THREE.FogExp2(0xffffff, 0.0085);
 
   skyU = { top: { value: new THREE.Color() }, hor: { value: new THREE.Color() } };
   scene.add(new THREE.Mesh(new THREE.SphereGeometry(180, 32, 16), new THREE.ShaderMaterial({
     side: THREE.BackSide, depthWrite: false, fog: false, uniforms: skyU,
     vertexShader: 'varying vec3 vP;void main(){vP=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-    fragmentShader: 'uniform vec3 top;uniform vec3 hor;varying vec3 vP;void main(){float h=clamp(vP.y,0.,1.);gl_FragColor=vec4(mix(hor,top,pow(h,.5)),1.);}'
+    fragmentShader: 'uniform vec3 top;uniform vec3 hor;varying vec3 vP;void main(){float h=clamp(vP.y,0.,1.);gl_FragColor=vec4(mix(hor,top,pow(h,.52)),1.);}'
   })));
+
+  // Volumetric drifting FBM cloud sky shell (1 batched draw call + Mie forward light scattering)
+  (function () {
+    var W = 256, H = 256, c = document.createElement('canvas'); c.width = W; c.height = H;
+    var x = c.getContext('2d'), img = x.createImageData(W, H);
+    function h2(ix, iy) { var n = Math.sin(ix * 127.1 + iy * 311.7) * 43758.5453; return n - Math.floor(n); }
+    function vn(px, py) {
+      var ix = Math.floor(px), iy = Math.floor(py), fx = px - ix, fy = py - iy;
+      var ux = fx * fx * (3 - 2 * fx), uy = fy * fy * (3 - 2 * fy);
+      var a = h2(ix % 32, iy % 32), b = h2((ix + 1) % 32, iy % 32), cx = h2(ix % 32, (iy + 1) % 32), d = h2((ix + 1) % 32, (iy + 1) % 32);
+      return a + (b - a) * ux + (cx - a) * uy + (a - b - cx + d) * ux * uy;
+    }
+    for (var py = 0; py < H; py++) for (var px = 0; px < W; px++) {
+      var u = (px / W) * 8, v = (py / H) * 8;
+      var n = vn(u, v) * 0.5 + vn(u * 2, v * 2) * 0.25 + vn(u * 4, v * 4) * 0.125;
+      var idx = (py * W + px) * 4, val = Math.max(0, Math.min(255, Math.round(n * 255)));
+      img.data[idx] = val; img.data[idx + 1] = val; img.data[idx + 2] = val; img.data[idx + 3] = 255;
+    }
+    x.putImageData(img, 0, 0);
+    var tx = new THREE.CanvasTexture(c); tx.wrapS = tx.wrapT = THREE.RepeatWrapping;
+    cloudU = {
+      uTex: { value: tx }, uTime: { value: 0 },
+      uSunDir: { value: new THREE.Vector3(0, 1, 0) },
+      uCloudCol: { value: new THREE.Color('#E8EEF5') },
+      uScatterCol: { value: new THREE.Color('#FFE2B0') },
+      uScatterK: { value: 0.7 }
+    };
+    var cm = new THREE.Mesh(new THREE.SphereGeometry(132, 32, 16, 0, TAU, 0, Math.PI * 0.52), new THREE.ShaderMaterial({
+      side: THREE.BackSide, transparent: true, depthWrite: false, fog: false, uniforms: cloudU,
+      vertexShader: 'varying vec3 vP;varying vec2 vUv;void main(){vP=normalize(position);vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+      fragmentShader:
+        'uniform sampler2D uTex;uniform float uTime;uniform vec3 uSunDir;uniform vec3 uCloudCol;uniform vec3 uScatterCol;uniform float uScatterK;varying vec3 vP;varying vec2 vUv;' +
+        'void main(){' +
+          'float elev=clamp(vP.y,0.,1.);if(elev<0.02)discard;' +
+          'vec2 p1=vUv*vec2(2.6,1.8)+vec2(uTime*0.008,uTime*0.002);' +
+          'vec2 p2=vUv*vec2(5.2,3.4)-vec2(uTime*0.004,uTime*0.003);' +
+          'float n=texture2D(uTex,p1).r*0.65+texture2D(uTex,p2).r*0.35;' +
+          'float dens=smoothstep(0.45,0.78,n)*smoothstep(0.02,0.22,elev)*(1.0-smoothstep(0.65,0.98,elev)*0.35);' +
+          'float bloom=pow(max(dot(vP,normalize(uSunDir)),0.0),6.0)*uScatterK;' +
+          'vec3 col=mix(uCloudCol,uScatterCol,clamp(bloom*1.1,0.0,0.9));' +
+          'gl_FragColor=vec4(col,dens*0.58);' +
+        '}'
+    }));
+    scene.add(cm);
+  })();
+
+  // Tidally-locked 3D Tithi Moon (procedural crater height + tangent bump relief + daylight atmospheric blend)
+  (function () {
+    var MW = 512, MH = 256, c = document.createElement('canvas'); c.width = MW; c.height = MH;
+    var x = c.getContext('2d'), r = rng(11);
+    x.fillStyle = '#c4beb2'; x.fillRect(0, 0, MW, MH);
+    for (var m = 0; m < 10; m++) {
+      var cx = r() * MW, cy = MH * (0.25 + r() * 0.5), sz = 28 + r() * 52;
+      for (var j = 0; j < 10; j++) {
+        var bx = cx + (r() - 0.5) * sz * 1.5, by = cy + (r() - 0.5) * sz, br = sz * (0.3 + r() * 0.45);
+        var gr = x.createRadialGradient(bx, by, 0, bx, by, br);
+        gr.addColorStop(0, 'rgba(72,66,58,0.52)'); gr.addColorStop(1, 'rgba(80,74,66,0)');
+        x.fillStyle = gr; x.beginPath(); x.arc(bx, by, br, 0, TAU); x.fill();
+      }
+    }
+    for (var i = 0; i < 240; i++) {
+      var kx = r() * MW, ky = r() * MH, kr = 1.5 + Math.pow(r(), 2.8) * 14;
+      x.fillStyle = 'rgba(56,50,44,' + (0.2 + r() * 0.2) + ')'; x.beginPath(); x.arc(kx, ky, kr, 0, TAU); x.fill();
+      x.strokeStyle = 'rgba(255,248,236,' + (0.14 + r() * 0.16) + ')'; x.lineWidth = Math.max(0.8, kr * 0.16);
+      x.beginPath(); x.arc(kx - kr * 0.1, ky - kr * 0.1, kr * 0.9, Math.PI * 0.85, Math.PI * 1.85); x.stroke();
+    }
+    var tx = new THREE.CanvasTexture(c); tx.wrapS = THREE.RepeatWrapping; tx.colorSpace = THREE.SRGBColorSpace;
+    moonMat = new THREE.ShaderMaterial({
+      transparent: true, fog: false, depthWrite: false,
+      uniforms: {
+        uTex: { value: tx }, uPhase: { value: moonPhaseFrac * TAU },
+        uDayBlend: { value: 0.0 }, uSkyBg: { value: new THREE.Color('#0C0A07') }
+      },
+      vertexShader: 'varying vec3 vN;varying vec2 vUv;void main(){vUv=uv;vN=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+      fragmentShader:
+        'uniform sampler2D uTex;uniform float uPhase;uniform float uDayBlend;uniform vec3 uSkyBg;varying vec3 vN;varying vec2 vUv;' +
+        'void main(){' +
+          'vec3 N0=normalize(vN);float h=texture2D(uTex,vUv).r;' +
+          'float hx=texture2D(uTex,vUv+vec2(0.0025,0.)).r-h;float hy=texture2D(uTex,vUv+vec2(0.,0.005)).r-h;' +
+          'vec3 N=normalize(vec3(N0.x-hx*1.8,N0.y-hy*1.8,N0.z));' +
+          'vec3 L=normalize(vec3(sin(uPhase),-0.14,-cos(uPhase)));' +
+          'float d=max(dot(N,L),0.0);float mask=smoothstep(-0.02,0.12,dot(N,L));' +
+          'vec3 lit=mix(vec3(0.48,0.32,0.15),vec3(1.0,0.98,0.93),clamp(pow(d,0.85)*h*1.25,0.,1.));' +
+          'float earth=0.09*h*(1.0-uDayBlend);' +
+          'vec3 col=mix(uSkyBg+lit*earth,max(uSkyBg*uDayBlend*0.75,lit),mask);' +
+          'float rim=pow(1.0-max(N0.z,0.),3.2)*0.18*(0.3+d);col+=vec3(0.85,0.65,0.35)*rim*(1.0-uDayBlend*0.7);' +
+          'float alpha=mix(1.0,clamp(0.06+mask*0.88,0.,1.),uDayBlend);' +
+          'gl_FragColor=vec4(col,alpha);' +
+          '#include <colorspace_fragment>' +
+        '}'
+    });
+    moonMesh = new THREE.Mesh(new THREE.SphereGeometry(2.8, 36, 24), moonMat);
+    moonMesh.rotation.y = -0.5; // Tidally locked Moon face
+    scene.add(moonMesh);
+
+    var gc = document.createElement('canvas'); gc.width = gc.height = 128;
+    var gx = gc.getContext('2d'), ggr = gx.createRadialGradient(64, 64, 0, 64, 64, 64);
+    ggr.addColorStop(0, 'rgba(250,242,222,0.9)'); ggr.addColorStop(0.38, 'rgba(216,178,112,0.28)'); ggr.addColorStop(1, 'rgba(216,178,112,0)');
+    gx.fillStyle = ggr; gx.fillRect(0, 0, 128, 128);
+    moonHalo = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(gc), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false }));
+    scene.add(moonHalo);
+  })();
 
   (function () { // decorative stars, not a star map
     var r = rng(7), p = [];
@@ -103,6 +214,7 @@
 
   function makeLabels() {
     var box = document.getElementById('labels'); box.innerHTML = ''; labelEls = [];
+    box.style.display = sceneMode === 'panchang' ? 'none' : 'block';
     var names = facing === Math.PI ? ['East', 'South', 'West'] : ['West', 'North', 'East'];
     var bearings = facing === Math.PI ? [90, 180, 270] : [270, 0, 90];
     names.forEach(function (t, i) { var e = document.createElement('div'); e.className = 'lab'; e.textContent = t; box.appendChild(e); labelEls.push({ e: e, az: bearings[i] * RAD }); });
@@ -137,6 +249,34 @@
     var low = Math.max(0, Math.min(1, 1 - (a - 2) / 24));
     sunCore.material.color.set(new THREE.Color('#FFE08A').lerp(new THREE.Color('#FF8A3D'), low));
     sunGlow.scale.setScalar(26 + 30 * low); sunGlow.material.opacity = Math.max(0, Math.min(1, (a + 4) / 10));
+
+    // Update 3D Moon position from real Tithi elongation + daylight scatter uniforms
+    var moonMin = (minutes - moonPhaseFrac * 1440 + 1440) % 1440;
+    var moonAltDeg = G.sunAltitudeDeg(moonMin, geo), moonD = sunDir(moonMin);
+    var dayBlend = Math.max(0, Math.min(1, (a + 2) / 14));
+    moonMat.uniforms.uPhase.value = moonPhaseFrac * TAU;
+    moonMat.uniforms.uDayBlend.value = moonPeek ? Math.min(0.35, dayBlend) : dayBlend;
+    moonMat.uniforms.uSkyBg.value.copy(pal.hor).lerp(pal.top, moonPeek ? 0.55 : Math.max(0, Math.min(1, moonAltDeg / 45)));
+    if (moonPeek) {
+      moonMesh.position.set(0, 14.5, -36); moonMesh.scale.setScalar(1.9); moonMesh.visible = true;
+      moonHalo.position.copy(moonMesh.position); moonHalo.scale.setScalar(16); moonHalo.visible = true;
+      moonHalo.material.opacity = 0.55 * (1 - dayBlend * 0.5);
+    } else {
+      var mPos = moonD.clone().multiplyScalar(62);
+      var mVis = moonAltDeg > -6;
+      moonMesh.position.copy(mPos); moonMesh.scale.setScalar(sceneMode === 'panchang' ? 1.25 : 1.0); moonMesh.visible = mVis;
+      moonHalo.position.copy(mPos); moonHalo.scale.setScalar(sceneMode === 'panchang' ? 14 : 11); moonHalo.visible = mVis && dayBlend < 0.7;
+      moonHalo.material.opacity = (1 - dayBlend) * 0.55 * Math.max(0, Math.min(1, (moonAltDeg + 6) / 14));
+    }
+
+    // Update volumetric cloud uniforms
+    if (cloudU) {
+      cloudU.uSunDir.value.copy(vis ? d : moonD);
+      cloudU.uCloudCol.value.copy(new THREE.Color('#2D3648').lerp(new THREE.Color('#EEF3F8'), dayBlend));
+      cloudU.uScatterCol.value.copy(vis ? new THREE.Color('#FFB878').lerp(new THREE.Color('#FFF8EC'), 1 - low) : new THREE.Color('#D8C094'));
+      cloudU.uScatterK.value = vis ? 0.85 : 0.45 * (1 - dayBlend);
+    }
+
     sunLight.position.copy(d.clone().multiplyScalar(60)).add(sunLight.target.position);
     sunLight.intensity = 1.5 * LIGHT * k;
     sunLight.color.copy(new THREE.Color('#FFB878').lerp(new THREE.Color('#FFF6E4'), 1 - low)).convertSRGBToLinear();
@@ -166,6 +306,7 @@
   function anim(ts) {
     animId = 0; if (!motionOn || document.hidden) return;
     animId = requestAnimationFrame(anim); if (ts - lastAnim < 33) return; lastAnim = ts;
+    if (cloudU) cloudU.uTime.value = ts / 1000;
     windU.value = ts / 1000; worldTick(ts / 1000); draw();
   }
   function setMotion(on) { motionOn = !!on; if (motionOn && !animId) animId = requestAnimationFrame(anim); else draw(); }
@@ -190,6 +331,20 @@
         makeLabels(); rebuildArc(); resize();
       } else if (msg.type === 'time' && typeof msg.minutes === 'number' && isFinite(msg.minutes)) {
         minutes = ((msg.minutes % 1440) + 1440) % 1440; if (!motionOn) draw();
+      } else if (msg.type === 'moon' && typeof msg.phaseFrac === 'number' && isFinite(msg.phaseFrac)) {
+        moonPhaseFrac = ((msg.phaseFrac % 1) + 1) % 1;
+        moonPeek = !!msg.peek;
+        if (!motionOn) draw();
+      } else if (msg.type === 'mode' && (msg.mode === 'solar' || msg.mode === 'panchang')) {
+        sceneMode = msg.mode;
+        if (sceneMode === 'panchang') {
+          camera.position.set(0, 1.85, 7.6); camera.rotation.x = 0.24;
+          arcGroup.visible = false;
+        } else {
+          camera.position.set(0, 1.5, 6); camera.rotation.x = 0.15;
+          arcGroup.visible = true;
+        }
+        makeLabels(); draw();
       } else if (msg.type === 'motion') {
         setMotion(msg.on);
       }
