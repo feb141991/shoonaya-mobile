@@ -253,6 +253,14 @@
       ],
       "expo-web-browser",
       [
+        "expo-media-library",
+        {
+          "photosPermission": false,
+          "savePhotosPermission": "Shoonaya saves a Sanctuary backdrop to your photos when you tap Save to Photos.",
+          "granularPermissions": ["photo"]
+        }
+      ],
+      [
         "expo-image-picker",
         {
           "photosPermission": "Shoonaya uses your photo library so you can update your profile picture.",
@@ -281,7 +289,126 @@
           "enableBackgroundPlayback": true
         }
       ],
-      "expo-asset"
+      "expo-asset",
+      "./plugins/with-widget-first-run",
+      [
+        "expo-widgets",
+        {
+          "groupIdentifier": "group.com.shoonaya.app",
+          "widgets": [
+            {
+              "name": "NextDayWidget",
+              "displayName": "Next sacred day",
+              "description": "Your next vrat or festival.",
+              "ios": { "supportedFamilies": ["systemSmall", "accessoryRectangular", "accessoryInline"] }
+            },
+            {
+              "name": "DharmVeerWidget",
+              "displayName": "Dharm Veer",
+              "description": "Today’s Dharm Veer.",
+              "ios": { "supportedFamilies": ["systemSmall", "systemMedium"] }
+            },
+            {
+              "name": "PanchangWidget",
+              "displayName": "Panchang today",
+              "description": "Today’s tithi and nakshatra for your place.",
+              "ios": { "supportedFamilies": ["systemSmall", "systemMedium", "accessoryRectangular"] }
+            },
+            {
+              "name": "SunWidget",
+              "displayName": "Sunrise and sunset",
+              "description": "Counts down to the next sunrise or sunset at your place.",
+              "ios": { "supportedFamilies": ["systemSmall", "systemMedium", "accessoryRectangular", "accessoryInline"] }
+            },
+            {
+              "name": "JapaWidget",
+              "displayName": "Japa today",
+              "description": "Whether today’s mala is done. Home screen only.",
+              "ios": { "supportedFamilies": ["systemSmall"] }
+            },
+            {
+              "name": "ComingUpWidget",
+              "displayName": "Coming up",
+              "description": "Your next three vrats and festivals.",
+              "ios": { "supportedFamilies": ["systemMedium"] }
+            }
+          ]
+        }
+      ],
+      [
+        "react-native-android-widget",
+        {
+          "fonts": ["./node_modules/@expo-google-fonts/cormorant-garamond/700Bold/CormorantGaramond_700Bold.ttf"],
+          "widgets": [
+            {
+              "name": "NextDayWidget",
+              "label": "Next sacred day",
+              "description": "Your next vrat or festival.",
+              "minWidth": "110dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 2,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "DharmVeerWidget",
+              "label": "Dharm Veer",
+              "description": "Today’s Dharm Veer.",
+              "minWidth": "110dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 2,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "PanchangWidget",
+              "label": "Panchang today",
+              "description": "Today’s tithi and nakshatra for your place.",
+              "minWidth": "180dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 3,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "SunWidget",
+              "label": "Sunrise and sunset",
+              "description": "Counts down to the next sunrise or sunset at your place.",
+              "minWidth": "180dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 3,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "JapaWidget",
+              "label": "Japa today",
+              "description": "Whether today’s mala is done.",
+              "minWidth": "110dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 2,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "ComingUpWidget",
+              "label": "Coming up",
+              "description": "Your next three vrats and festivals.",
+              "minWidth": "250dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true

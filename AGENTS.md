@@ -1149,6 +1149,27 @@ Rules:
   it red) and `__component_tests__/app-version.test.tsx` (red against the old file). Not verified on a device, and no
   build has yet been made with the command.
 
+### 57. The Sides of the Screen Are Safe Areas Too
+- `components/ui/RouteFrame.tsx` reserves the left and right safe areas for every screen, and `lib/bottomNavGeometry.ts` centres the
+  floating bar in what is left. `Screen` still reserves only the top, and the bottom stays each screen's own business (section 12).
+- A Modal is drawn outside that frame: one with controls near a side edge reserves its own side insets. The existing Modals have not
+  been checked for this.
+- Size from `useWindowDimensions`, never from a value read once at load: a folding iPhone changes size while the app runs.
+- Why this rule exists: 2026-12-24, preparing for iPhone Duo. Apple's guidance puts the status bar and camera down the right edge of
+  the inner display, and our screens kept clear of the top only. Guard: `__component_tests__/route-frame.test.tsx` and
+  `__tests__/bottom-nav-geometry.test.ts`. Not verified on an iPhone Duo or its simulator.
+
+### 58. iOS 27 Builds Need the Scene Life Cycle, and This Change Ships Only in a Store Build
+- Every `eas.json` build profile uses an Xcode 27 image, and `expo-build-properties` sets `ios.enableSceneSupport`. An app built with
+  the iOS 27 SDK without it does not launch. The option is for SDK 57 only; remove it at SDK 58.
+- It came with newer Expo patch versions, which change native code. The runtime version is the app version, so an over-the-air update
+  built from this code would reach installed 1.0.0 builds that lack it. Raise the app version with the first store build that carries
+  it, and publish no update from this code before then.
+- Why this rule exists: 2026-12-24, preparing for iPhone Duo. Built with the older tools the app does not fill the Duo's screens.
+  Guard: `__tests__/ios-27-build-settings.test.ts`. Checked: a development build made with Xcode 27.3 launched on the iPhone 17 Pro
+  Max simulator (iOS 26.5), ran as a guest and received a link. Not checked: iOS 27, an iPhone Duo, a real phone, sign-in,
+  notification taps, a cold start from a link, or an Android build.
+
 ### 59. A Formatted Time Is Read With the Shared Clock Parser
 - A time that came out of `Intl` (sunrise, sunset, muhurta and Rahu Kaal text from the Panchang engine) is read only with `parseClockMinutes` or
   `parseClockRange` (`lib/solarDay.ts`). Never split it on an ordinary space or compare the piece after it: newer Android puts a narrow no-break
@@ -1156,4 +1177,43 @@ Rules:
 - Origin: 2026-12-27, seen on an Android emulator while recording a video: Panchang said "Night" at midday. The screen had its own
   parser that split on a space, so "05:44 PM" became 05:44 and every hour after about 07:45 counted as night. Sweep of `app/`, `components/`,
   `hooks/` and `lib/`: this was the only one; `BrahmaMuhurtaPrompt` and `lib/solarDay.ts` accept any space.
-  Guard: `__tests__/sky-phase.test.ts`. Seen fixed on the same emulator (Android 16, 4:57 pm, "Afternoon"). (57 and 58 are taken on the iOS 27 branch.)
+  Guard: `__tests__/sky-phase.test.ts`. Seen fixed on the same emulator (Android 16, 4:57 pm, "Afternoon").
+
+### 60. A Home Screen Widget Shows Confirmed Days Only, and Never the Wrong Person's
+- What a widget says comes from `lib/widgets/sacredDays.ts`: days the server returned as `resolved`, counted from the civil date in the
+  person's own time zone. It never works out a date (section 2). It says when its saved copy is over 14 days old, and past the last day it was
+  fetched for it shows no day at all and asks the person to open the app. A failed refresh keeps the saved days (section 18).
+- A widget is drawn while no one has opened the app, so it cannot ask who is signed in. `lib/widgets/store.ts` keeps one record per account,
+  and the background task draws nothing when it finds two. `index.js` clears the record and the widget at sign-out and when somebody else
+  signs in. Widgets hold day names and dates only: never a name, a family date, a practice or anything typed, because anyone who sees the
+  phone sees the widget.
+- The iPhone gets one entry per midnight in advance; Android is woken every 30 minutes. New days are fetched at most every 20 hours, when
+  Home is open. Do not shorten that without looking at the load on the server.
+- An iPhone widget function runs alone, without the rest of its file: no imports, hooks or outside constants. Its colours arrive with its text.
+- Widgets are native code. They reach people only in a store build with a new version, and every use is behind `widgetsAvailable`, so an update
+  that reaches an older build does nothing there. `index.js` is the app's entry because Android must find the widget task before any screen.
+- Never put `x.ts` beside `x.ios.tsx` or `x.android.tsx`: Metro tries every `.ts` name before any `.tsx`, so the phone silently gets the
+  shared stand-in. Guard: `__tests__/platform-file-extensions.test.ts`.
+- `plugins/with-widget-first-run.js` must stay listed before `expo-widgets`; without it the iPhone widget is a red error box until first opened.
+- Test Android widgets in a release-type build. In a development build a widget can start the app before Expo's launcher does: it then
+  loads whatever code port 8081 serves, or crashes with "App react context shouldn't be created before".
+- Origin: 2026-12-27, first widgets. Guard: `__tests__/sacred-days-widget.test.ts`.
+- Amended 2026-12-28 (founder request: Dharm Veer, Panchang, sunrise countdown and Japa widgets, and a backdrop saved to Photos). The four
+  card widgets (`lib/widgets/cards.ts`, record in `lib/widgets/extrasStore.ts`, saved by `extrasSync.ts`) follow every rule above:
+  one record per account, cleared at sign-out and on an account switch, English and Hindi only.
+  - Dharm Veer is the hero Home itself was given by the server, saved with the civil date it was given for. It is named only while that date
+    is today in the profile's time zone; any other day the widget asks the person to open the app. A widget never picks a hero (the local
+    rotation in `lib/dharm-veer.ts` can disagree with Home).
+  - Panchang and the sunrise countdown are worked out in the app from the saved place with the same engine call the screens use. The place
+    comes from the profile read in `lib/solarDayLocationLoader.ts`; a failed read keeps the saved place, never the reference. A heading names
+    the city only for a place the person saved; the Ujjain reference is labelled "Ujjain reference" (section 15). The city is shown on the
+    home screen and so is visible to anyone who sees the phone: that is the founder's choice for these two widgets. They never print
+    `masaName` or `samvatName` (section 51).
+  - **Japa is a decided exception to "never a practice"**: the widget says only whether today's mala is done and the streak, never a
+    count of rounds (no reliable source for one exists on the device or in `progress-summary`). It is registered for the home screen
+    family `systemSmall` only, with no lock-screen or inline family on iPhone, and the person chooses to show it by adding it. Anyone who
+    sees the home screen can see it. Guard: `__tests__/widget-cards.test.ts` pins the registered families.
+  - Backdrop to Photos (`lib/backdropWallpaper.ts`): iOS and Android do not let an app set the wallpaper, so the picker offers "Save to Photos".
+    Write-only access, asked for directly by the button (section 46), `expo-media-library` listed in `private-export-files.test.ts`.
+  - Not verified on any device, in a release build or in any store build: none of this exists in an installed app until a new version is
+    built. The iPhone timelines, the Android card widget, the permission flow and the saved picture have been typechecked and unit-tested only.

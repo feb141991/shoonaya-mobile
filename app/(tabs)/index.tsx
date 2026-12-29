@@ -82,6 +82,7 @@ import { readMoodStatusCache } from '@/lib/moodStatusCache';
 import { isMoodStatusOwnedBy, shouldShowMoodPulse } from '@/lib/moodPulsePolicy';
 import { isRashiphalNudgeDismissed, setRashiphalNudgeDismissed } from '@/lib/rashiphalPreference';
 import { AuthGate } from '@/components/ui/AuthGate';
+import { useWidgetSync } from '@/hooks/useWidgetSync';
 import { getAppIdentity, useAppIdentity } from '@/lib/appIdentity';
 import { getDharmVeerCardCopy } from '@/lib/dharm-veer';
 import {
@@ -1754,6 +1755,8 @@ function HomeContent() {
     timezone: state.date.timezone,
     spiritualDateIso: state.date.iso,
   });
+  // What the Dharm Veer and Japa widgets say is what this screen was given for state.date.iso, never worked out again.
+  useWidgetSync(isContentRendered, `${state.profile.tradition}|${state.panchang.calendarProfile ?? ''}|${state.panchang.sampradaya ?? ''}`, state.date.timezone, state.profile.appLanguage, state.date.iso, state.dharmVeer.id ? dharmVeerCardCopy : null, state.practices);
   useEffect(() => {
     if (!isPanchangPending || appIdentity.kind !== 'authenticated') {
       panchangRetryRef.current?.cancel();

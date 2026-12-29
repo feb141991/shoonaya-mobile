@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { ActivityIndicator, Alert, Modal, ScrollView, Text, useColorScheme, View } from 'react-native';
+import { ActivityIndicator, Alert, Linking, Modal, ScrollView, Text, useColorScheme, View } from 'react-native';
 import { HERO_CONTENT_POSITIONS, getHeroContentPosition, parseObjectPosition, setHeroContentPosition, type HeroContentPosition } from '@/lib/heroContentLayout';
 import { Image } from 'expo-image';
 import Feather from '@expo/vector-icons/Feather';
@@ -19,6 +19,8 @@ import {
   type HeroSize,
 } from '@/lib/heroPreference';
 import { heroPickerThemes } from '@/lib/heroShortlist';
+import { WALLPAPER_MESSAGES } from '@/lib/backdropWallpaper';
+import { saveBackdropToPhotos } from '@/lib/backdropWallpaperDevice';
 
 type HeroTheme = {
   id: string;
@@ -69,6 +71,7 @@ export function HeroBackdropPicker({
   const [themes, setThemes] = useState<HeroTheme[]>([]);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [selectedSize, setSelectedSize] = useState<HeroSize>(currentSize ?? 'standard');
+  const [savingToPhotos, setSavingToPhotos] = useState(false);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -109,6 +112,22 @@ export function HeroBackdropPicker({
     setSelectedId(pick?.id ?? null);
     onPickChange(pick);
     onClose();
+  };
+
+  const selectedTheme = selectedId ? themes.find((item) => item.id === selectedId) ?? null : null;
+
+  // A button made for this purpose, so the system's own Photos request may follow it directly (AGENTS.md section 46).
+  const handleSaveToPhotos = async () => {
+    if (!selectedTheme || savingToPhotos) return;
+    setSavingToPhotos(true);
+    const result = await saveBackdropToPhotos(LOCAL_HERO_ASSETS[selectedTheme.id] ?? { uri: resolveThemeImageUrl(selectedTheme.heroImage) });
+    setSavingToPhotos(false);
+    const message = WALLPAPER_MESSAGES[result];
+    if (result === 'denied') {
+      Alert.alert(message.title, message.body, [{ text: 'Not now', style: 'cancel' }, { text: 'Open Settings', onPress: () => void Linking.openSettings() }]);
+    } else {
+      Alert.alert(message.title, message.body);
+    }
   };
 
   const handleSizeSelect = async (size: HeroSize) => {
@@ -356,6 +375,20 @@ export function HeroBackdropPicker({
                   })}
                 </View>
               </View>
+              {selectedTheme ? (
+                <PressableSurface
+                  accessibilityRole="button"
+                  accessibilityLabel={`Save ${selectedTheme.label} to Photos, to use as your wallpaper`}
+                  accessibilityState={{ disabled: savingToPhotos, busy: savingToPhotos }}
+                  disabled={savingToPhotos}
+                  haptic="selection"
+                  onPress={() => void handleSaveToPhotos()}
+                  style={{ minHeight: 44, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, borderRadius: 16, borderWidth: 1, borderColor: theme.border, backgroundColor: theme.cardSoft, paddingHorizontal: 12 }}
+                >
+                  {savingToPhotos ? <ActivityIndicator color={theme.brand} /> : <Feather name="download" size={16} color={theme.brand} />}
+                  <Text style={{ ...TYPE.heroPickerMicro, color: theme.text, flexShrink: 1 }}>Save to Photos for your wallpaper</Text>
+                </PressableSurface>
+              ) : null}
             </View>
           )}
           </ScrollView>

@@ -7,6 +7,9 @@
   "build": {
     "development": {
       "developmentClient": true,
+      "ios": {
+        "image": "macos-tahoe-26.6-xcode-27.2"
+      },
       "distribution": "internal",
       "channel": "development",
       "env": {
@@ -23,7 +26,8 @@
       "distribution": "internal",
       "channel": "development",
       "ios": {
-        "simulator": true
+        "simulator": true,
+        "image": "macos-tahoe-26.6-xcode-27.2"
       },
       "env": {
         "EXPO_PUBLIC_APP_ENV": "development",
@@ -36,6 +40,9 @@
     },
     "preview": {
       "developmentClient": false,
+      "ios": {
+        "image": "macos-tahoe-26.6-xcode-27.2"
+      },
       "distribution": "internal",
       "channel": "preview",
       "android": {
@@ -60,7 +67,8 @@
       },
       "ios": {
         "buildConfiguration": "Release",
-        "resourceClass": "m-medium"
+        "resourceClass": "m-medium",
+        "image": "macos-tahoe-26.6-xcode-27.2"
       },
       "env": {
         "EXPO_PUBLIC_APP_ENV": "production",

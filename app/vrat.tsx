@@ -11,6 +11,7 @@ import Feather from '@expo/vector-icons/Feather';
 import { useRouter } from 'expo-router';
 
 import { BackButton } from '@/components/ui/BackButton';
+import { AddWidgetCard } from '@/components/widgets/AddWidgetCard';
 import { Card } from '@/components/ui/Card';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { Screen } from '@/components/ui/Screen';
@@ -636,6 +637,8 @@ export default function VratScreen() {
             <Text style={{ ...TYPE.body, color: theme.dim }}>{copy.noUpcomingVrats}</Text>
           </Card>
         )}
+
+        <View style={{ marginBottom: 24 }}><AddWidgetCard theme={theme} language={isLocal ? 'hi' : 'en'} /></View>
 
         {/* Section: Complete Vrat Library (Catalogue Overview) */}
         <Text style={{ ...TYPE.section, color: theme.brand, marginBottom: 8 }}>{copy.vratLibrary}</Text>
