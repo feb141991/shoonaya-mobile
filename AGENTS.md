@@ -60,6 +60,10 @@ Read the exact versioned docs at https://docs.expo.dev/versions/v57.0.0/ before 
   Ekadashi cards credited Padma Purana chapters on 77 lists the chapters mostly do not give, and a temple gate legend on the
   Vaikuntha card was credited to the same Purana, where it was not found. Guard: `__tests__/festival-batch1.test.ts`.
 
+- A book named inside card text is a credit too: a card that names a Purana credits that Purana on the same field.
+  Origin: 2026-12-28, fourteen Ekadashi cards credited Padma Purana chapters while their stories named another Purana,
+  which none of those chapters names. Guard: the backend's `card-purana-credits.test.ts`.
+
 ### 4. Database and Auth Safety
 - Derive user identity server-side; never trust a request-body user ID.
 - Backend routes serving Native must explicitly support Bearer and cookie auth
@@ -1033,6 +1037,10 @@ Rules:
   instead of newly approved verses (found by rendering every page with the 31 published stories, before release). Story
   tagline, rituals and practice lines that the card has not replaced still show as before. Guard: the two "approved over it"
   tests in `__component_tests__/festival-unapproved-content.test.tsx` (both red without the fix). Not verified on a device.
+- Home's story cards print the published story the server sends, with no card check of their own. The server applies
+  this section's rule there (backend `src/lib/observance-story-gate.ts`); a change to the story helpers in
+  `lib/festival-content-helpers.ts` changes that file too, and the other way round. Origin: 2026-12-28, the Aja Ekadashi
+  story kept its old Purana on Home after the card was corrected.
 
 ### 50. An Over-the-Air Update Is Built With Its Channel's Profile, and Checked Before Upload
 - Publish with `npm run eas:update -- --channel <channel> --message "<msg>"`, never bare `eas update` and never a hand-run
