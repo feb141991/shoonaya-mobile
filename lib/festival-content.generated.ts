@@ -22439,7 +22439,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 53 (Shayani Ekadashi Vrata Katha & King Mandhata)",
+            "pageOrSection": "Adhyaya 53 (Shayani Ekadashi Vrata Katha, Vamana & Bali)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22459,7 +22459,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 53 (Shayani Ekadashi Vrata Katha & King Mandhata)",
+            "pageOrSection": "Adhyaya 53 (Shayani Ekadashi Vrata Katha, Vamana & Bali)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22479,7 +22479,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 53 (Shayani Ekadashi Vrata Katha & King Mandhata)",
+            "pageOrSection": "Adhyaya 53 (Shayani Ekadashi Vrata Katha, Vamana & Bali)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -22509,7 +22509,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 53 (Shayani Ekadashi Vrata Katha & King Mandhata)",
+            "pageOrSection": "Adhyaya 53 (Shayani Ekadashi Vrata Katha, Vamana & Bali)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23274,7 +23274,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 50 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
+            "pageOrSection": "Adhyaya 50 (Apara Ekadashi Vrata Mahatmya)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23294,7 +23294,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 50 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
+            "pageOrSection": "Adhyaya 50 (Apara Ekadashi Vrata Mahatmya)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23314,7 +23314,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 50 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
+            "pageOrSection": "Adhyaya 50 (Apara Ekadashi Vrata Mahatmya)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
@@ -23344,7 +23344,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
           {
             "sourceName": "Padma Purana, Uttarakhanda (Ekadashi Mahatmya)",
             "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)",
-            "pageOrSection": "Adhyaya 50 (Apara Ekadashi Vrata Katha & King Mahadhwaja)",
+            "pageOrSection": "Adhyaya 50 (Apara Ekadashi Vrata Mahatmya)",
             "usagePermitted": "public_domain",
             "tier": 2
           }
