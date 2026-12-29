@@ -1,6 +1,7 @@
 /* eslint-disable @typescript-eslint/no-require-imports -- a jest.mock factory can only reference what it requires itself */
 import { beforeEach, describe, expect, it, jest } from '@jest/globals';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react-native';
+import { StyleSheet } from 'react-native';
 
 import BhaktiScreen from '@/app/(tabs)/bhakti';
 import { LOCAL_HERO_ASSETS, resolveAutoRotatedHeroTheme, setHeroPick } from '@/lib/heroPreference';
@@ -55,6 +56,20 @@ describe('Bhakti screen', () => {
     await waitFor(() => {
       expect(screen.getByTestId('bhakti-backdrop').props.source).toEqual(LOCAL_HERO_ASSETS[other]);
     });
+  });
+
+  it('leaves no empty strip above the picture', async () => {
+    await render(<BhaktiScreen />);
+    // The shared Screen pads its content by 16 at the top, and paddingVertical: 0 does not undo a paddingTop.
+    let node = screen.getByTestId('bhakti-backdrop').parent;
+    const tops: unknown[] = [];
+    while (node) {
+      const top = StyleSheet.flatten(node.props.style)?.paddingTop;
+      if (top !== undefined) tops.push(top);
+      node = node.parent;
+    }
+    // The last one found is the outermost, the Screen's own; the header has padding of its own inside.
+    expect(tops.at(-1)).toBe(0);
   });
 
   it('ends with four links, each opening its screen', async () => {

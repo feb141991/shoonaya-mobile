@@ -255,7 +255,7 @@ export default function BhaktiScreen() {
   };
 
   return (
-    <Screen style={{ backgroundColor: theme.bg, paddingHorizontal: 0, paddingVertical: 0 }}>
+    <Screen style={{ backgroundColor: theme.bg, paddingHorizontal: 0, paddingTop: 0, paddingBottom: 0 }}>
       {/* The soft circles behind the Japa launcher, so the page is not flat below the header. */}
       <View pointerEvents="none" style={{ position: 'absolute', top: 360, right: -GLOW_RIGHT - columnMargin, width: 220, height: 220, borderRadius: 110, backgroundColor: theme.brandSoft, opacity: 0.72 }} />
       <View pointerEvents="none" style={{ position: 'absolute', top: 620, left: -GLOW_LEFT - columnMargin, width: 240, height: 240, borderRadius: 120, backgroundColor: isDark ? COLORS.navGlowIvoryDark : COLORS.navGlowGoldLight, opacity: 0.66 }} />
