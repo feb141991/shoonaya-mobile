@@ -10,7 +10,7 @@ These are release assets, not application-bundle assets.
   future non-destructive revisions.
 - `google-play/phone-screenshots/`: eight 1080 x 1920 opaque PNG screenshots.
 
-The banner (2027-01-01) is the emblem, SHOONAYA and the promise "Know when tomorrow is sacred." beside a real guest capture of Home
+The banner (2027-01-01) is the emblem, SHOONAYA and the promise "Know when tomorrow is sacred." and the signature "Find your infinite." beside a real guest capture of Home
 (Krishna backdrop), in the ivory look of the `store-shots` skill. It replaced two banners with a retired tagline, one of which had a line
 drawn through the name. The older background picture was generated with OpenAI image generation on 2026-08-30.
 
