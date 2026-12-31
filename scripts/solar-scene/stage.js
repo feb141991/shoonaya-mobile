@@ -74,23 +74,36 @@
 
   // Volumetric drifting FBM cloud sky shell (1 batched draw call + Mie forward light scattering)
   (function () {
-    var W = 256, H = 256, c = document.createElement('canvas'); c.width = W; c.height = H;
+    var W = 512, H = 512, c = document.createElement('canvas'); c.width = W; c.height = H;
     var x = c.getContext('2d'), img = x.createImageData(W, H);
-    function h2(ix, iy) { var n = Math.sin(ix * 127.1 + iy * 311.7) * 43758.5453; return n - Math.floor(n); }
+    // A sin()-based hash relies on float32 precision loss to scramble its output; JS's float64
+    // keeps too much of that structure, so neighbouring cells stayed visibly correlated and showed
+    // as a soft "quilt" once the picture was shown larger. A plain lookup table built from the same
+    // seeded PRNG the rest of this scene already uses (rng()) has no such structure.
+    // HASH_N must equal the base sampling frequency below (16): the canvas is tiled edge-to-edge by
+    // RepeatWrapping, so unless the sampled noise range is an exact whole number of hash periods,
+    // the texture's own left and right edge don't match and the mismatch shows as a seam once it
+    // scrolls across the sphere's UV wrap. Every added octave below (16, 32, 64, 128) stays a clean
+    // multiple of 16, so each tiles too.
+    var HASH_N = 16, hashTable = (function () { var r = rng(31), t = new Float64Array(HASH_N * HASH_N); for (var i = 0; i < t.length; i++) t[i] = r(); return t; })();
+    function h2(ix, iy) { return hashTable[((iy % HASH_N + HASH_N) % HASH_N) * HASH_N + ((ix % HASH_N + HASH_N) % HASH_N)]; }
     function vn(px, py) {
       var ix = Math.floor(px), iy = Math.floor(py), fx = px - ix, fy = py - iy;
       var ux = fx * fx * (3 - 2 * fx), uy = fy * fy * (3 - 2 * fy);
-      var a = h2(ix % 32, iy % 32), b = h2((ix + 1) % 32, iy % 32), cx = h2(ix % 32, (iy + 1) % 32), d = h2((ix + 1) % 32, (iy + 1) % 32);
+      var a = h2(ix, iy), b = h2(ix + 1, iy), cx = h2(ix, iy + 1), d = h2(ix + 1, iy + 1);
       return a + (b - a) * ux + (cx - a) * uy + (a - b - cx + d) * ux * uy;
     }
     for (var py = 0; py < H; py++) for (var px = 0; px < W; px++) {
-      var u = (px / W) * 8, v = (py / H) * 8;
-      var n = vn(u, v) * 0.5 + vn(u * 2, v * 2) * 0.25 + vn(u * 4, v * 4) * 0.125;
+      var u = (px / W) * 16, v = (py / H) * 16;
+      var n = vn(u, v) * 0.5 + vn(u * 2, v * 2) * 0.25 + vn(u * 4, v * 4) * 0.125 + vn(u * 8, v * 8) * 0.125;
       var idx = (py * W + px) * 4, val = Math.max(0, Math.min(255, Math.round(n * 255)));
       img.data[idx] = val; img.data[idx + 1] = val; img.data[idx + 2] = val; img.data[idx + 3] = 255;
     }
     x.putImageData(img, 0, 0);
     var tx = new THREE.CanvasTexture(c); tx.wrapS = tx.wrapT = THREE.RepeatWrapping;
+    // The dome is seen at extreme grazing angles near the horizon; its automatic mip chain picked
+    // different prefiltered levels across neighbouring screen pixels there, showing as soft seams.
+    tx.generateMipmaps = false; tx.minFilter = THREE.LinearFilter;
     cloudU = {
       uTex: { value: tx }, uTime: { value: 0 },
       uSunDir: { value: new THREE.Vector3(0, 1, 0) },
@@ -196,7 +209,26 @@
 
   buildWorld();
 
-  sunCore = new THREE.Mesh(new THREE.SphereGeometry(2.4, 24, 16), new THREE.MeshBasicMaterial({ color: 0xffe08a, fog: false }));
+  // A shaded disc, not a flat colour: limb darkening (bright centre, softer grazing edge, the real
+  // look of a star seen through air) plus a slow animated granulation shimmer for surface motion.
+  sunCore = new THREE.Mesh(new THREE.SphereGeometry(2.4, 32, 24), new THREE.ShaderMaterial({
+    fog: false,
+    uniforms: { uTime: { value: 0 }, uTint: { value: new THREE.Color(0xffe08a) } },
+    vertexShader: 'varying vec3 vN;varying vec3 vWorldPos;void main(){vN=normalize(normalMatrix*normal);vWorldPos=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+    fragmentShader:
+      'uniform float uTime;uniform vec3 uTint;varying vec3 vN;varying vec3 vWorldPos;' +
+      'float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}' +
+      'float noise(vec2 p){vec2 i=floor(p),f=fract(p);float a=hash(i),b=hash(i+vec2(1.,0.)),c=hash(i+vec2(0.,1.)),d=hash(i+vec2(1.,1.));vec2 u=f*f*(3.-2.*f);return mix(mix(a,b,u.x),mix(c,d,u.x),u.y);}' +
+      'void main(){' +
+        'vec3 vd=normalize(cameraPosition-vWorldPos);' +
+        'float limb=pow(clamp(dot(normalize(vN),vd),0.0,1.0),0.4);' +
+        'vec2 gp=vN.xz*6.0+vec2(uTime*0.06,uTime*0.04);' +
+        'float gran=noise(gp)*0.5+noise(gp*2.3-uTime*0.03)*0.5;' +
+        'vec3 col=uTint*mix(0.6,1.08,limb);col+=uTint*0.16*(gran-0.5);' +
+        'gl_FragColor=vec4(col,1.0);' +
+        '#include <colorspace_fragment>' +
+      '}'
+  }));
   scene.add(sunCore);
   (function () {
     var c = document.createElement('canvas'); c.width = c.height = 256;
@@ -247,8 +279,9 @@
     sunCore.position.copy(P); sunGlow.position.copy(P);
     var vis = a > -4; sunCore.visible = vis; sunGlow.visible = vis;
     var low = Math.max(0, Math.min(1, 1 - (a - 2) / 24));
-    sunCore.material.color.set(new THREE.Color('#FFE08A').lerp(new THREE.Color('#FF8A3D'), low));
-    sunGlow.scale.setScalar(26 + 30 * low); sunGlow.material.opacity = Math.max(0, Math.min(1, (a + 4) / 10));
+    sunCore.material.uniforms.uTint.value.set(new THREE.Color('#FFE08A').lerp(new THREE.Color('#FF8A3D'), low));
+    var pulse = 1 + 0.035 * Math.sin(animTime * 1.4);
+    sunGlow.scale.setScalar((26 + 30 * low) * pulse); sunGlow.material.opacity = Math.max(0, Math.min(1, (a + 4) / 10));
 
     // Update 3D Moon position from real Tithi elongation + daylight scatter uniforms
     var moonMin = (minutes - moonPhaseFrac * 1440 + 1440) % 1440;
@@ -302,11 +335,13 @@
   if (window.ResizeObserver) new ResizeObserver(resize).observe(stage); else window.addEventListener('resize', resize);
 
   // Breeze, flames and water move only while motion is on (the screen turns it off for reduced motion).
-  var animId = 0, lastAnim = 0;
+  var animId = 0, lastAnim = 0, animTime = 0;
   function anim(ts) {
     animId = 0; if (!motionOn || document.hidden) return;
     animId = requestAnimationFrame(anim); if (ts - lastAnim < 33) return; lastAnim = ts;
-    if (cloudU) cloudU.uTime.value = ts / 1000;
+    animTime = ts / 1000;
+    if (cloudU) cloudU.uTime.value = animTime;
+    sunCore.material.uniforms.uTime.value = animTime;
     windU.value = ts / 1000; worldTick(ts / 1000); draw();
   }
   function setMotion(on) { motionOn = !!on; if (motionOn && !animId) animId = requestAnimationFrame(anim); else draw(); }

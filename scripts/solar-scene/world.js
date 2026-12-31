@@ -5,13 +5,38 @@ const windU={value:0};
 const world={trees:[],flames:[],lamps:[],sprites:[],flag:null,flagBase:null,doorGlow:null,flick:1,lampK:0};
 function rng(seed){let s=seed;return()=>(s=(s*16807)%2147483647)/2147483647;}
 
+/* Builds a normal map from another canvas's own rendered marks, so the bumps line up exactly
+   with what the eye already sees painted there (mortar grooves, speckle) — the same height-field
+   -> Sobel -> normal technique waterNormalTexture() uses, reading a real canvas instead of a
+   formula. */
+function heightToNormal(srcCanvas,strength){
+  const S=srcCanvas.width,c=document.createElement('canvas');c.width=c.height=S;const cx=c.getContext('2d');
+  const src=srcCanvas.getContext('2d').getImageData(0,0,S,S).data,h=new Float32Array(S*S);
+  for(let i=0;i<S*S;i++)h[i]=src[i*4]/255;
+  const img=cx.createImageData(S,S);
+  for(let y=0;y<S;y++)for(let x=0;x<S;x++){
+    const nx=(h[y*S+(x+S-1)%S]-h[y*S+(x+1)%S])*strength,ny=(h[((y+S-1)%S)*S+x]-h[((y+1)%S)*S+x])*strength,l=Math.hypot(nx,ny,1),i=(y*S+x)*4;
+    img.data[i]=(nx/l*.5+.5)*255;img.data[i+1]=(ny/l*.5+.5)*255;img.data[i+2]=(1/l*.5+.5)*255;img.data[i+3]=255;}
+  cx.putImageData(img,0,0);const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;return t;
+}
+let stoneNormalMap=null;
 function stoneTexture(){
   const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d'),r=rng(5);
   x.fillStyle='#E4D2AB';x.fillRect(0,0,256,256);
   for(let i=0;i<1100;i++){const v=r()<.5;x.fillStyle=`rgba(${v?'120,95,60':'255,245,220'},${.04+r()*.08})`;x.fillRect(r()*256,r()*256,2+r()*14,2+r()*8);}
   x.strokeStyle='rgba(90,66,38,.5)';x.lineWidth=2;
   for(let j=0;j<4;j++){const y=j*64;x.beginPath();x.moveTo(0,y);x.lineTo(256,y);x.stroke();const off=j%2?64:0;for(let k=0;k<2;k++){const xx=off+k*128;x.beginPath();x.moveTo(xx,y);x.lineTo(xx,y+64);x.stroke();}}
+  stoneNormalMap=heightToNormal(c,3.4);
   const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;return t;
+}
+let barkNormalMap=null;
+function barkTexture(){
+  // Vertical streaks, not stone's blocky grid: bark ridges run along the trunk, not across it.
+  const c=document.createElement('canvas');c.width=64;c.height=128;const x=c.getContext('2d'),r=rng(41);
+  x.fillStyle='#5E4630';x.fillRect(0,0,64,128);
+  for(let i=0;i<340;i++){const v=r()<.5;x.fillStyle=`rgba(${v?'38,27,17':'118,88,56'},${.1+r()*.22})`;x.fillRect(r()*64,r()*128,1+r()*3,8+r()*44);}
+  barkNormalMap=heightToNormal(c,2.8);
+  const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.colorSpace=THREE.SRGBColorSpace;return t;
 }
 function groundTexture(){
   const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d'),r=rng(9);
@@ -25,13 +50,14 @@ function glowTexture(){
 }
 
 const stoneTx=stoneTexture();
-const mStone=new THREE.MeshStandardMaterial({map:stoneTx,color:sRGB('#FFFFFF'),roughness:.95});
-const mStone2=new THREE.MeshStandardMaterial({map:stoneTx,color:sRGB('#D6C095'),roughness:.95});
+const mStone=new THREE.MeshStandardMaterial({map:stoneTx,color:sRGB('#FFFFFF'),roughness:.95,normalMap:stoneNormalMap,normalScale:new THREE.Vector2(1,1)});
+const mStone2=new THREE.MeshStandardMaterial({map:stoneTx,color:sRGB('#D6C095'),roughness:.95,normalMap:stoneNormalMap,normalScale:new THREE.Vector2(1,1)});
 const mDark=new THREE.MeshStandardMaterial({color:sRGB('#1E1611'),roughness:1});
 const mGold=new THREE.MeshStandardMaterial({color:sRGB('#D9A93A'),metalness:.8,roughness:.35});
 const mSaff=new THREE.MeshStandardMaterial({color:sRGB('#E5761B'),roughness:.8,side:THREE.DoubleSide});
 const mClay=new THREE.MeshStandardMaterial({color:sRGB('#B5651D'),roughness:.9});
-const mBark=new THREE.MeshStandardMaterial({color:sRGB('#5E4630'),roughness:1});
+const barkTx=barkTexture();
+const mBark=new THREE.MeshStandardMaterial({map:barkTx,color:sRGB('#FFFFFF'),roughness:1,normalMap:barkNormalMap,normalScale:new THREE.Vector2(.85,.85)});
 
 /* a box whose stone texture keeps the same block size whatever the box size */
 function blk(w,h,d,x,y,z,mat,parent,cast){
@@ -70,10 +96,10 @@ function makeTree(seed){
   }
   const flare=new THREE.Mesh(new THREE.CylinderGeometry(.5,.95,.7,9),mBark);flare.position.y=.3;flare.castShadow=true;g.add(flare);
   branch(new THREE.Vector3(0,.4,0),up,3.2,.42,3);
-  const per=60,mesh=new THREE.InstancedMesh(leafGeo,leafMaterial(),tips.length*per),dm=new THREE.Object3D(),col=new THREE.Color();
+  const per=80,mesh=new THREE.InstancedMesh(leafGeo,leafMaterial(),tips.length*per),dm=new THREE.Object3D(),col=new THREE.Color();
   let n=0;tips.forEach(t=>{for(let i=0;i<per;i++){
-    dm.position.set(t.x+(r()-.5)*3.2,t.y+(r()-.3)*2.4,t.z+(r()-.5)*3.2);
-    dm.rotation.set(r()*TAU,r()*TAU,r()*TAU);dm.scale.setScalar(.75+r()*.7);dm.updateMatrix();mesh.setMatrixAt(n,dm.matrix);
+    dm.position.set(t.x+(r()-.5)*3.7,t.y+(r()-.35)*2.8,t.z+(r()-.5)*3.7);
+    dm.rotation.set(r()*TAU,r()*TAU,r()*TAU);dm.scale.setScalar(.7+r()*.75);dm.updateMatrix();mesh.setMatrixAt(n,dm.matrix);
     col.set(['#4C7A34','#5E8F3A','#3F6B2E','#6FA042','#557F36'][Math.floor(r()*5)]).convertSRGBToLinear();mesh.setColorAt(n,col);n++;}});
   mesh.castShadow=true;mesh.receiveShadow=true;g.add(mesh);
   return g;
@@ -135,6 +161,7 @@ function buildWorld(){
   ground.material.map=groundTexture();ground.material.map.repeat.set(.25,.25);ground.material.needsUpdate=true;
   const T=buildTemple();T.scale.setScalar(1.45);T.position.set(0,0,-25);scene.add(T);
   buildRiver();
+  buildPromenade();
   [[-21,-21,1.05,3],[22,-23,1.15,9],[-9,-41,1.6,5],[11,-38,1.4,17]].forEach(([x,z,k,seed])=>{
     const g=makeTree(seed);g.position.set(x,0,z);g.scale.setScalar(k);scene.add(g);world.trees.push({g,ph:seed});});
 }
@@ -148,7 +175,7 @@ function lampUpdate(alt){
 }
 /* time-driven life: breeze in the trees, flag flutter, flame flicker */
 function worldTick(t){
-  if(world.water&&world.water.material.uniforms)world.water.material.uniforms['time'].value=t*.6;
+  if(world.water&&world.water.material.uniforms)world.water.material.uniforms['time'].value=t*.22;
   if(world.boat){world.boat.position.y=-.93+Math.sin(t*.9)*.03;world.boat.rotation.z=Math.sin(t*.7)*.015;}
   (world.floats||[]).forEach((o,i)=>{o.f.position.y=-.92+Math.sin(t*1.1+i)*.012;o.fl.scale.y=.9+.25*Math.sin(t*15+i*2);o.f.position.x=((((i*3.7-20+t*(.25+.1*(i%3)))%40)+40)%40)-20;});
   world.trees.forEach(o=>{o.g.rotation.z=Math.sin(t*.8+o.ph)*.012;o.g.rotation.x=Math.cos(t*.6+o.ph)*.009;});
@@ -189,10 +216,26 @@ function buildBoat(){
   const m=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:.9,bevelEnabled:false}),mWood);m.position.z=-.45;m.castShadow=true;g.add(m);
   blk(.2,.08,.9,.4,.3,0,mWood,g);return g;
 }
+/* A paved walking deck along the top of the existing riverbank wall, with a bollard-and-rail line
+   at the water's edge. One InstancedMesh for every post on a side, so the row costs one draw call,
+   not one mesh per post. */
+function buildPromenade(){
+  const postGeo=new THREE.CylinderGeometry(.08,.1,.5,8);
+  [-1,1].forEach(s=>{
+    blk(112,.14,2.2,s*64,.07,-9.7,mStone2,scene,false);
+    const n=46,posts=new THREE.InstancedMesh(postGeo,mStone,n),dm=new THREE.Object3D();
+    for(let i=0;i<n;i++){dm.position.set(s*64-54+i*(108/(n-1)),.39,-8.75);dm.updateMatrix();posts.setMatrixAt(i,dm.matrix);}
+    posts.castShadow=true;posts.receiveShadow=true;scene.add(posts);
+    blk(112,.05,.1,s*64,.65,-8.75,mDark,scene,false);
+  });
+}
 function buildRiver(){
   const geo=new THREE.PlaneGeometry(240,13.2);let water;
   if(THREE.Water){
-    water=new THREE.Water(geo,{textureWidth:512,textureHeight:512,waterNormals:waterNormalTexture(),sunDirection:new THREE.Vector3(0,1,0),sunColor:0xffffff,waterColor:0x3e7384,distortionScale:3.2,size:4,fog:true});
+    // A mirror-sharp reflection reads as a glass plate, not a river. More distortion breaks the
+    // reflected temple and trees into soft ripples; a touch less alpha blends in the water colour
+    // so the reflection never reads as a perfect duplicate of the scene above it.
+    water=new THREE.Water(geo,{textureWidth:512,textureHeight:512,waterNormals:waterNormalTexture(),sunDirection:new THREE.Vector3(0,1,0),sunColor:0xffffff,waterColor:0x3e7384,distortionScale:2.6,alpha:0.94,size:3.2,fog:true});
   }else{
     water=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:sRGB('#3E7384'),transparent:true,opacity:.85,roughness:.1,metalness:.2}));world.waterFallback=true;
   }
@@ -217,4 +260,7 @@ function riverUpdate(alt,dir){
   if(world.waterFallback){w.material.color.copy(col).convertSRGBToLinear();return;}
   const u=w.material.uniforms;u.sunDirection.value.copy(dir).normalize();u.waterColor.value.copy(col).convertSRGBToLinear();
   u.sunColor.value.setScalar(Math.max(0,Math.min(1,(alt+1)/8)));
+  // Night air is stiller than day: let the river settle toward near-glass after dark and only
+  // ripple gently at midday, instead of the same motion at every hour.
+  u.distortionScale.value=1.1+k*1.7;
 }
