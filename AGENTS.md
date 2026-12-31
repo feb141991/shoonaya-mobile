@@ -1281,3 +1281,24 @@ Rules:
   had two with no time limit; the Kundali city finder and the Mandali join prompt already ended.
   Guards: `__component_tests__/onboarding-location-step.test.tsx`, `__component_tests__/location-sync-failures.test.tsx` and the ESLint rule. Seen on the iOS
   Simulator only: not on Android, a real phone, in Hindi, dark mode or with large text. The Hindi lines are not natively reviewed.
+
+### 63. A Guide Tip Points at Its Control, and Docks When It Cannot Be Sure Where That Is
+- Home's first-visit guide (`components/home/HomeHeroGuide.tsx`, drawn by `components/home/GuideSpotlight.tsx`, placement rules in
+  `lib/homeGuideLayout.ts`) dims Home, lights the control a step is about in a rounded cut-out, and puts the tip beside it with an
+  arrow. Home attaches one ref per control through `useHomeGuideTargets` (each with `collapsable={false}`, or Android may flatten the
+  view and report no position). A new step needs its ref added there and in Home.
+- A control that was not measured, has no size, or is not fully inside the visible area (under the status bar, behind the floating tab
+  bar, scrolled away) is NOT lit and no arrow is drawn: the tip docks to the bottom, where the earlier fixed guide sat. Never point an
+  arrow at a rectangle that was not checked. Positions come from `measureInWindow` and the overlay subtracts its own window origin.
+- Touches outside the cut-out are blocked; touches inside it reach the control (`guideTouchBlockers`). The copy says "tap here", so
+  the lit control must stay tappable. Opening a sheet from it hides the guide (`hasBlockingHomeSurface`) and it returns on the same step.
+- Motion uses React Native's own `Animated` and `react-native-svg`, no new dependency (section 8). The cut-out glides between steps
+  on the JS thread, five numbers for 320 ms, by design (it changes layout values); the tip and the one pulse of the ring use the native
+  driver. The pulse plays once per step, never in a loop. Reduce-motion removes the movement, not the pointing.
+- Origin: 2026-12-31, the founder found Home's tips static. The guide was one card pinned at the bottom for all four steps, however far
+  that was from the mood pill, the greeting pencil, the Panchang pills or the backdrop button it described. Guards:
+  `__tests__/home-guide-layout.test.ts` (17 tests) and `__component_tests__/home-hero-guide.test.tsx` (13 tests, six mutations each proven
+  red). Seen on the iOS Simulator (iPad Pro 13-inch, build 1.0.0 (101), light mode, English, a signed-in account): each of the four steps lit and
+  pointed correctly; a tap on the lit backdrop button opened the picker and the guide came back on the same step; a tap on a dimmed
+  control did nothing. Not verified: Android, dark mode, a phone-sized screen, large text, Hindi or Punjabi (copy unchanged), or the
+  glide itself (a screenshot cannot show motion).

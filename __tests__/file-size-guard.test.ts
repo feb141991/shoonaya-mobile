@@ -55,7 +55,7 @@ export function findSizeViolations(files: Array<{ path: string; lines: number }>
 // Files over their limit on 2026-11-12, with their line counts then. This list may only shrink.
 const OVER_LIMIT_CEILINGS: Record<string, number> = {
   'app/(tabs)/mandali.tsx': 2933,
-  'app/(tabs)/index.tsx': 2910,
+  'app/(tabs)/index.tsx': 2898,
   'app/(tabs)/profile.tsx': 2139,
   'app/(auth)/onboarding.tsx': 1981,
   'app/settings/detail-screen.tsx': 1674,

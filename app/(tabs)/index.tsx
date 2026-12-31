@@ -50,7 +50,7 @@ import { FloatingDharmaScroll } from '@/components/home/FloatingDharmaScroll';
 import { GreetingPicker } from '@/components/home/GreetingPicker';
 import { getHeroContentPosition, resolveHeroContentLayout, type HeroContentPosition, parseObjectPosition } from '@/lib/heroContentLayout';
 import { HeroBackdropPicker } from '@/components/home/HeroBackdropPicker';
-import { HomeHeroGuide } from '@/components/home/HomeHeroGuide';
+import { HomeHeroGuide, useHomeGuideTargets } from '@/components/home/HomeHeroGuide';
 import { useReducedMotion } from '@/components/ui/Motion';
 import { apiFetch } from '@/lib/api';
 import { FEATURE_COLORS, OVERLAYS, API_BASE, COLORS, FONTS, MIN_TOUCH_TARGET, RADII, SHADOWS, SPACING, TRADITION_ACCENT, TYPE } from '@/lib/constants';
@@ -977,6 +977,7 @@ function HomeContent() {
     isFirstWeek: Boolean(state.firstWeek),
     hasBlockingHomeSurface,
   });
+  const guideTargets = useHomeGuideTargets();
   const advanceHomeHeroGuide = () => { void advanceGuidedTour(appIdentity).then(setDiscoveryState); };
   const skipHomeHeroGuide = () => { void finishGuidedTour(appIdentity).then(setDiscoveryState); };
 
@@ -1903,7 +1904,7 @@ function HomeContent() {
                   void Haptics.selectionAsync().catch(() => {});
                   setGreetingPickerVisible(true);
                 }}
-                hitSlop={{ top: 14, bottom: 14, left: 14, right: 14 }}
+                hitSlop={{ top: 14, bottom: 14, left: 14, right: 14 }} ref={guideTargets.greeting} collapsable={false}
                 style={({ pressed }) => ({
                   width: 20,
                   height: 20,
@@ -1917,7 +1918,7 @@ function HomeContent() {
               </Pressable>
             </View>
 
-            <View style={{ marginTop: 6, alignItems: 'flex-start', gap: 6 }}>
+            <View ref={guideTargets.panchang} collapsable={false} style={{ marginTop: 6, alignItems: 'flex-start', gap: 6 }}>
               <PanchangPill panchang={panchang} summary={state.panchang} theme={theme} onSurface={heroDetailsBelow} />
               <PanchangPill panchang={panchang} summary={state.panchang} theme={theme} onSurface={heroDetailsBelow} kind="observance" onRetryUnavailable={retryPanchang} />
               <PressableSurface
@@ -2100,7 +2101,7 @@ function HomeContent() {
                 }
                 navigate('/mood');
               }}
-              hitSlop={8}
+              hitSlop={8} ref={guideTargets.mood} collapsable={false}
               style={({ pressed }) => getHomeMoodPillStyle(pressed, isDark)}
             >
               {moodStatusForCurrentUser?.hasLoggedMoodToday && moodStatusForCurrentUser.lastMood ? (
@@ -2243,7 +2244,7 @@ function HomeContent() {
               void markHeroArtworkPickerOpened(appIdentity).then(setDiscoveryState);
               setHeroPickerVisible(true);
             }}
-            hitSlop={8}
+            hitSlop={8} ref={guideTargets.backdrop} collapsable={false}
             style={{
               position: 'absolute',
               zIndex: 3,
@@ -2801,20 +2802,14 @@ function HomeContent() {
       </ScrollView>
 
       {showHomeHeroGuide ? (
-        // Fixed overlay, not part of the scrollable content -- the tour is
-        // meant to be visible the instant Home loads, and a card embedded
-        // in the scroll flow can land exactly where the floating tab bar
-        // covers it depending on how tall the hero renders. Same
-        // NAV_BAR_CLEARANCE already used for the ScrollView's own bottom
-        // padding, so it never fights the tab bar for space.
-        <View style={{ position: 'absolute', left: 20, right: 20, bottom: insets.bottom + NAV_BAR_CLEARANCE + 12 }}>
-          <HomeHeroGuide
-            lang={state.profile.appLanguage}
-            step={discoveryState.guidedTourStep}
-            onNext={advanceHomeHeroGuide}
-            onSkip={skipHomeHeroGuide}
-          />
-        </View>
+        <HomeHeroGuide
+          lang={state.profile.appLanguage}
+          step={discoveryState.guidedTourStep}
+          targets={guideTargets}
+          safe={{ top: insets.top, bottom: insets.bottom + NAV_BAR_CLEARANCE }}
+          onNext={advanceHomeHeroGuide}
+          onSkip={skipHomeHeroGuide}
+        />
       ) : null}
 
       <AuthGate

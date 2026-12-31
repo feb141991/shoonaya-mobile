@@ -1,24 +1,29 @@
-import { Text, View, useColorScheme } from 'react-native';
+import { useEffect, useMemo, useRef, useState, type RefObject } from 'react';
+import { Text, View, useColorScheme, useWindowDimensions } from 'react-native';
 import Feather from '@expo/vector-icons/Feather';
 
+import { GuideSpotlight } from '@/components/home/GuideSpotlight';
 import { PressableSurface } from '@/components/ui/PressableSurface';
-import { COLORS, FEATURE_COLORS, FONTS, MIN_TOUCH_TARGET, TYPE, themeColor } from '@/lib/constants';
+import { FONTS, MIN_TOUCH_TARGET, TYPE, themeColor } from '@/lib/constants';
 import type { AppLanguage } from '@/lib/language-runtime';
 import { GUIDED_TOUR_STEP_COUNT } from '@/lib/homeDiscovery';
+import type { Rect } from '@/lib/homeGuideLayout';
 
-// Replaces the earlier static HeroTip banner with a real, small step-by-step
-// guide -- same compact chip language as the existing hero-artwork discovery
-// cue (app/(tabs)/index.tsx's "Change artwork" cue: theme.card surface,
-// theme.premiumBorder border, 14px radius, same shadow recipe) rather than
-// the heavier bordered/shadowless banner HeroTip used, since that's this
-// app's one existing precedent for a small anchored discovery hint.
+// Home's first-visit guide. Each step lights the control it is about (the rest of Home is dimmed) and the tip sits
+// beside it with an arrow; see GuideSpotlight for the motion and lib/homeGuideLayout.ts for the placement rules.
+// Where a target cannot be measured, or is not fully on screen, the tip docks to the bottom and nothing is lit.
 //
-// Runs once per account, session 1, before the artwork cue's own session-3+
-// gate -- see isGuidedTourEligible/isHeroArtworkCueEligible in
-// lib/homeDiscovery.ts, which also makes sure the two never show at once
-// (the tour's last step already covers backdrop selection).
+// This replaced an earlier tip card pinned to one spot at the bottom of the screen for every step, however far that
+// was from the control it described. It runs once per account, session 1, before the artwork cue's own session-3+
+// gate -- see isGuidedTourEligible/isHeroArtworkCueEligible in lib/homeDiscovery.ts, which also makes sure the two
+// never show at once (the last step already covers backdrop selection).
+//
+// The lit control stays tappable (touches pass through the cut-out), so the copy's "tap here" is true; the rest of Home
+// is blocked until the guide is finished or skipped. Tapping a control that opens a sheet hides the guide while the
+// sheet is open (hasBlockingHomeSurface), and it returns on the same step.
 
-type StepKey = 'mood' | 'greeting' | 'panchang' | 'backdrop';
+export type HomeGuideStep = 'mood' | 'greeting' | 'panchang' | 'backdrop';
+type StepKey = HomeGuideStep;
 const STEP_ORDER: StepKey[] = ['mood', 'greeting', 'panchang', 'backdrop'];
 
 const STEP_ICON: Record<StepKey, keyof typeof Feather.glyphMap> = {
@@ -64,14 +69,33 @@ const COPY: Record<AppLanguage, { skip: string; next: string; done: string; step
   },
 };
 
+export type HomeGuideTargets = Record<HomeGuideStep, RefObject<View | null>>;
+
+/** One ref per control the guide points at. The caller attaches each to its control (with `collapsable={false}`). */
+export function useHomeGuideTargets(): HomeGuideTargets {
+  const mood = useRef<View>(null);
+  const greeting = useRef<View>(null);
+  const panchang = useRef<View>(null);
+  const backdrop = useRef<View>(null);
+  return useMemo(() => ({ mood, greeting, panchang, backdrop }), []);
+}
+
+// A first read can arrive before the hero has finished laying out, so the target is read again shortly afterwards.
+const REMEASURE_DELAY_MS = 400;
+
 export function HomeHeroGuide({
   lang,
   step,
+  targets,
+  safe,
   onNext,
   onSkip,
 }: {
   lang: AppLanguage;
   step: number;
+  targets: HomeGuideTargets;
+  /** Space to keep clear: the status bar above, the floating tab bar and home indicator below. */
+  safe: { top: number; bottom: number };
   onNext: () => void;
   onSkip: () => void;
 }) {
@@ -82,25 +106,34 @@ export function HomeHeroGuide({
   const key = STEP_ORDER[step] ?? STEP_ORDER[0];
   const content = copy.steps[key];
   const isLastStep = step >= GUIDED_TOUR_STEP_COUNT - 1;
+  const { width, height, fontScale } = useWindowDimensions();
+
+  // The previous step's rectangle stays until the new one is read, so the lit area glides instead of blinking out.
+  const [target, setTarget] = useState<Rect | null>(null);
+  useEffect(() => {
+    let cancelled = false;
+    const measure = () => {
+      const node = targets[key].current;
+      if (!node) return;
+      node.measureInWindow((x, y, w, h) => {
+        if (!cancelled) setTarget(w > 0 && h > 0 ? { x, y, width: w, height: h } : null);
+      });
+    };
+    measure();
+    const timer = setTimeout(measure, REMEASURE_DELAY_MS);
+    return () => {
+      cancelled = true;
+      clearTimeout(timer);
+    };
+  }, [key, targets, width, height, fontScale]);
 
   return (
-    <View
-      accessible
+    <GuideSpotlight
+      target={target}
+      stepKey={key}
+      safe={safe}
+      isDark={isDark}
       accessibilityLabel={`${content.title}. ${content.body}`}
-      style={{
-        backgroundColor: theme.card,
-        borderColor: theme.premiumBorder,
-        borderWidth: 1,
-        borderRadius: 14,
-        paddingHorizontal: 12,
-        paddingVertical: 10,
-        gap: 6,
-        shadowColor: isDark ? COLORS.black : FEATURE_COLORS.homeHeroGuide.shadowColorLight,
-        shadowOpacity: isDark ? 0.3 : 0.1,
-        shadowRadius: 8,
-        shadowOffset: { width: 0, height: 4 },
-        elevation: 4,
-      }}
     >
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
         <Feather name={STEP_ICON[key]} size={13} color={theme.brand} />
@@ -148,6 +181,6 @@ export function HomeHeroGuide({
           </PressableSurface>
         </View>
       </View>
-    </View>
+    </GuideSpotlight>
   );
 }
