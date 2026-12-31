@@ -215,26 +215,6 @@ export function PanchangCardsSection({
             ))
         )}
       </GlassCard>
-
-      <View
-        style={{
-          borderRadius: 14,
-          padding: 12,
-          borderWidth: 1,
-          borderColor: theme.border,
-          backgroundColor: theme.cardSoft,
-          flexDirection: 'row',
-          alignItems: 'center',
-          gap: 12,
-          marginTop: 8,
-          marginBottom: 16,
-        }}
-      >
-        <Feather name="globe" size={16} color={theme.dim} style={{ flexShrink: 0 }} />
-        <Text style={{ flex: 1, color: theme.dim, fontFamily: FONTS.sans, fontSize: 11, lineHeight: 16 }}>
-          Observance dates and timings depend on tradition and location. Verify calculations locally.
-        </Text>
-      </View>
     </>
   );
 }
