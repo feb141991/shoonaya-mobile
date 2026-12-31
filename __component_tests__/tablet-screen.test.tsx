@@ -26,6 +26,15 @@ describe('tablet screen', () => {
     expect(back).toHaveBeenCalledTimes(1);
   });
 
+  // The back button and the first card start at the same edge: the header and the content take one inset.
+  it('gives the header and the content the same side inset', async () => {
+    await render(<Screen entrance="none" testID="content" header={{ title: 'Profile', onBack: jest.fn() }}><Text>Body</Text></Screen>);
+    const content = StyleSheet.flatten(screen.getByTestId('content').props.style);
+    const header = StyleSheet.flatten(screen.getByText('Profile').parent?.parent?.props.style);
+    expect(content.paddingHorizontal).toBe(20);
+    expect(header.paddingHorizontal).toBe(content.paddingHorizontal);
+  });
+
   it('leaves fullscreen canvases unconstrained', async () => {
     await render(<Screen entrance="none" fullscreen testID="content"><Text>Canvas</Text></Screen>);
     expect(StyleSheet.flatten(screen.getByTestId('content').props.style)?.maxWidth).toBeUndefined();

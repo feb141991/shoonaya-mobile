@@ -1,5 +1,5 @@
 import { useReducedMotion } from "@/components/ui/Motion";
-import { useState, type PropsWithChildren } from 'react';
+import { useState, type PropsWithChildren, type Ref } from 'react';
 import {
   Pressable,
   StyleSheet,
@@ -18,6 +18,8 @@ type PressableSurfaceProps = PropsWithChildren<Omit<PressableProps, 'style' | 'c
   style?: StyleProp<ViewStyle>;
   pressedStyle?: StyleProp<ViewStyle>;
   haptic?: HapticKind;
+  /** Passed on to the Pressable (a first-visit guide measures the control through it, lib/guideTargets.ts). */
+  ref?: Ref<View>;
 };
 
 // Reusable tappable surface for cards/rows/chips. It keeps the app's native

@@ -10,6 +10,7 @@ import { resolveNativeRoute } from "@/lib/routes";
 import { spiritualDate } from "@/lib/spiritualDate";
 import { supabase } from "@/lib/supabase";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
+import { guideTarget } from "@/lib/guideTargets";
 
 type DailyQuiz = {
   question: string;
@@ -170,7 +171,7 @@ export function QuizSparkCard({
 
   return (
     <Pressable
-      accessibilityRole="button"
+      {...guideTarget('home.quiz')} accessibilityRole="button"
       accessibilityLabel={`${title}: ${quizDone ? copy.accessibilityDone : quiz.question}. Tap to ${quizDone ? copy.accessibilityReview : copy.accessibilityPlay}`}
       onPress={() => router.push(resolveNativeRoute("/quiz", "/(tabs)"))}
       style={{

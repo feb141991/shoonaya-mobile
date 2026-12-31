@@ -28,6 +28,7 @@ import {
   type SacredDaysObservance,
 } from '@/lib/sacred-days-deck';
 import { upcomingMelaObservances } from '@/lib/melaSchedule';
+import { guideTarget } from '@/lib/guideTargets';
 import { ObservanceSeriesCard } from './ObservanceSeriesCard';
 import { SacredDaysCard } from './SacredDaysCard';
 import { SacredCalendarSheet } from './SacredCalendarSheet';
@@ -237,7 +238,7 @@ export function SacredDaysCarousel({
   const SHOW_CALENDAR_SUBSCRIPTION = false; // Put on hold as requested
 
   return (
-    <View accessibilityLabel={copy.title} style={{ marginBottom: 4 }}>
+    <View {...guideTarget('home.sacredDays')} accessibilityLabel={copy.title} style={{ marginBottom: 4 }}>
       {SHOW_CALENDAR_SUBSCRIPTION && calendarOpen ? (
         <SacredCalendarSheet
           lang={lang}

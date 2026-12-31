@@ -37,6 +37,7 @@ jest.mock('expo-router', () => ({
   useRouter: () => ({ push: jest.fn(), replace: jest.fn(), back: jest.fn(), navigate: jest.fn(), canGoBack: () => true }),
   router: { push: jest.fn(), replace: jest.fn(), back: jest.fn(), navigate: jest.fn(), canGoBack: () => true },
   useFocusEffect: () => undefined,
+  useIsFocused: () => true,
   useLocalSearchParams: () => ({}),
   usePathname: () => '/',
   Link: 'Link',

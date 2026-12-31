@@ -33,6 +33,9 @@ import {
   advanceGuidedTour,
   finishGuidedTour,
   GUIDED_TOUR_STEP_COUNT,
+  isScreenGuideEligible,
+  markScreenGuideSeen,
+  getDiscoveryStorageKey,
   type CueEvaluationContext,
 } from '@/lib/homeDiscovery';
 import type { AppIdentity } from '@/lib/appIdentity';
@@ -149,6 +152,7 @@ describe('Home Discovery — Cue Eligibility & Overlay Suppression', () => {
       heroArtworkCueDismissed: false,
       guidedTourStep: 0,
       guidedTourFinished: true,
+      screenGuidesSeen: [],
       updatedAt: Date.now(),
     };
     assert.equal(isHeroArtworkCueEligible(state, baseContext), false);
@@ -163,6 +167,7 @@ describe('Home Discovery — Cue Eligibility & Overlay Suppression', () => {
       heroArtworkCueDismissed: false,
       guidedTourStep: 0,
       guidedTourFinished: true,
+      screenGuidesSeen: [],
       updatedAt: Date.now(),
     };
     assert.equal(isHeroArtworkCueEligible(state, baseContext), true);
@@ -177,6 +182,7 @@ describe('Home Discovery — Cue Eligibility & Overlay Suppression', () => {
       heroArtworkCueDismissed: false,
       guidedTourStep: 0,
       guidedTourFinished: true,
+      screenGuidesSeen: [],
       updatedAt: Date.now(),
     };
     assert.equal(isHeroArtworkCueEligible(state, { ...baseContext, isFirstWeek: true }), false);
@@ -191,6 +197,7 @@ describe('Home Discovery — Cue Eligibility & Overlay Suppression', () => {
       heroArtworkCueDismissed: false,
       guidedTourStep: 0,
       guidedTourFinished: true,
+      screenGuidesSeen: [],
       updatedAt: Date.now(),
     };
     assert.equal(isHeroArtworkCueEligible(state, { ...baseContext, hasBlockingHomeSurface: true }), false);
@@ -205,6 +212,7 @@ describe('Home Discovery — Cue Eligibility & Overlay Suppression', () => {
       heroArtworkCueDismissed: false,
       guidedTourStep: 0,
       guidedTourFinished: true,
+      screenGuidesSeen: [],
       updatedAt: Date.now(),
     };
     assert.equal(isHeroArtworkCueEligible(state, { ...baseContext, hasRenderedContent: false }), false);
@@ -381,5 +389,104 @@ describe('Home Hero Guided Tour', () => {
     assert.equal(isGuidedTourEligible(state, { ...baseContext, isFirstWeek: true }), true, 'unlike the artwork cue, the tour is meant for brand-new first-week users');
     assert.equal(isGuidedTourEligible(state, { ...baseContext, hasBlockingHomeSurface: true }), false);
     assert.equal(isGuidedTourEligible(state, { ...baseContext, hasRenderedContent: false }), false);
+  });
+});
+
+describe('Screen first-visit guides (Japa, Pathshala, Mandali, Bhakti, Tirtha)', () => {
+  beforeEach(async () => {
+    await AsyncStorage.clear();
+  });
+
+  it('19. Home\'s tour is nine steps: four hero controls and five more', () => {
+    assert.equal(GUIDED_TOUR_STEP_COUNT, 9);
+  });
+
+  it('20. a screen guide is eligible until that screen is marked seen, and only that screen', async () => {
+    const identity: AppIdentity = { kind: 'authenticated', userId: 'screen_user_1' };
+    let state = await getHomeDiscoveryState(identity);
+    assert.deepEqual(state.screenGuidesSeen, []);
+    assert.equal(isScreenGuideEligible(state, 'japa'), true);
+    state = await markScreenGuideSeen(identity, 'japa');
+    assert.deepEqual(state.screenGuidesSeen, ['japa']);
+    assert.equal(isScreenGuideEligible(state, 'japa'), false);
+    assert.equal(isScreenGuideEligible(state, 'tirtha'), true);
+    // Still seen after a fresh read from storage.
+    assert.equal(isScreenGuideEligible(await getHomeDiscoveryState(identity), 'japa'), false);
+  });
+
+  it('21. marking the same screen twice records it once', async () => {
+    const identity: AppIdentity = { kind: 'authenticated', userId: 'screen_user_2' };
+    await markScreenGuideSeen(identity, 'bhakti');
+    const again = await markScreenGuideSeen(identity, 'bhakti');
+    assert.deepEqual(again.screenGuidesSeen, ['bhakti']);
+  });
+
+  it('22. it is kept per person: one account finishing a guide does not hide it from another', async () => {
+    await markScreenGuideSeen({ kind: 'authenticated', userId: 'screen_user_3' }, 'mandali');
+    const other = await getHomeDiscoveryState({ kind: 'authenticated', userId: 'screen_user_4' });
+    assert.equal(isScreenGuideEligible(other, 'mandali'), true);
+    const guest = await getHomeDiscoveryState({ kind: 'guest' });
+    assert.equal(isScreenGuideEligible(guest, 'mandali'), true);
+  });
+
+  it('23. it never changes the Home tour, the artwork cue or the session count, and they never change it', async () => {
+    const identity: AppIdentity = { kind: 'authenticated', userId: 'screen_user_5' };
+    await recordHomeFocusSession(identity, true, 'sess_a');
+    await finishGuidedTour(identity);
+    await markScreenGuideSeen(identity, 'pathshala');
+    let state = await getHomeDiscoveryState(identity);
+    assert.equal(state.sessionCount, 1);
+    assert.equal(state.guidedTourFinished, true);
+    assert.deepEqual(state.screenGuidesSeen, ['pathshala']);
+    // Home's own writes keep what the screens recorded.
+    await recordHomeFocusSession(identity, true, 'sess_b');
+    await advanceGuidedTour(identity);
+    await dismissHeroArtworkCue(identity);
+    state = await getHomeDiscoveryState(identity);
+    assert.deepEqual(state.screenGuidesSeen, ['pathshala']);
+  });
+
+  it('24. "Replay first-use tips" brings every screen guide back too', async () => {
+    const identity: AppIdentity = { kind: 'authenticated', userId: 'screen_user_6' };
+    await markScreenGuideSeen(identity, 'japa');
+    await markScreenGuideSeen(identity, 'tirtha');
+    await replayHomeDiscovery(identity);
+    const state = await getHomeDiscoveryState(identity);
+    assert.deepEqual(state.screenGuidesSeen, []);
+    assert.equal(state.guidedTourFinished, false);
+  });
+
+  it('25. a state saved by an older build, with no such field, reads as nothing seen', async () => {
+    await AsyncStorage.setItem(
+      getDiscoveryStorageKey('user_screen_user_7'),
+      JSON.stringify({ version: 1, identityKey: 'user_screen_user_7', sessionCount: 2, lastCountedSessionId: 's', heroArtworkCueDismissed: false, guidedTourStep: 4, guidedTourFinished: true, updatedAt: 1 }),
+    );
+    const state = await getHomeDiscoveryState({ kind: 'authenticated', userId: 'screen_user_7' });
+    assert.deepEqual(state.screenGuidesSeen, []);
+    assert.equal(state.sessionCount, 2);
+  });
+
+  it('26. a corrupt or non-text value in the list is ignored rather than trusted', async () => {
+    await AsyncStorage.setItem(
+      getDiscoveryStorageKey('user_screen_user_8'),
+      JSON.stringify({ version: 1, identityKey: 'user_screen_user_8', sessionCount: 0, lastCountedSessionId: null, heroArtworkCueDismissed: false, guidedTourStep: 0, guidedTourFinished: false, screenGuidesSeen: ['japa', 7, null, { a: 1 }, 'tirtha'], updatedAt: 1 }),
+    );
+    assert.deepEqual((await getHomeDiscoveryState({ kind: 'authenticated', userId: 'screen_user_8' })).screenGuidesSeen, ['japa', 'tirtha']);
+    await AsyncStorage.setItem(
+      getDiscoveryStorageKey('user_screen_user_9'),
+      JSON.stringify({ version: 1, identityKey: 'user_screen_user_9', sessionCount: 0, lastCountedSessionId: null, heroArtworkCueDismissed: false, guidedTourStep: 0, guidedTourFinished: false, screenGuidesSeen: 'japa', updatedAt: 1 }),
+    );
+    assert.deepEqual((await getHomeDiscoveryState({ kind: 'authenticated', userId: 'screen_user_9' })).screenGuidesSeen, []);
+  });
+
+  it('27. nothing is stored for a signed-out visitor', async () => {
+    await markScreenGuideSeen({ kind: 'unauthenticated' }, 'japa');
+    assert.deepEqual(await AsyncStorage.getAllKeys(), []);
+  });
+
+  it('28. signing out removes the record with the rest of the discovery state', async () => {
+    await markScreenGuideSeen({ kind: 'authenticated', userId: 'screen_user_10' }, 'japa');
+    await clearAllHomeDiscoveryStates();
+    assert.deepEqual((await getHomeDiscoveryState({ kind: 'authenticated', userId: 'screen_user_10' })).screenGuidesSeen, []);
   });
 });

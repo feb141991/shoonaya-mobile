@@ -23,6 +23,7 @@ import { useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { TempleCard } from '@/components/tirtha/TempleCard';
+import { guideTarget, useScreenGuide } from '@/components/guide/useScreenGuide';
 import { BackButton } from '@/components/ui/BackButton';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { IconTile } from '@/components/ui/IconTile';
@@ -802,6 +803,8 @@ export default function TirthaScreen() {
     [temples, traditionFilter]
   );
 
+  const guide = useScreenGuide({ screen: 'tirtha', ready: !initialLoading && passportTab === 'map' });
+
   if (initialLoading) {
     return (
       <Screen style={{ backgroundColor: bg, paddingHorizontal: 0, paddingVertical: 0 }}>
@@ -817,23 +820,17 @@ export default function TirthaScreen() {
   return (
     <Screen style={{ backgroundColor: bg, paddingHorizontal: 0, paddingVertical: 0 }}>
       <ScrollView
-        refreshControl={
-          <RefreshControl refreshing={refreshing} onRefresh={() => void initialize(true)} tintColor={brand} />
-        }
+        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={() => void initialize(true)} tintColor={brand} />}
         contentContainerStyle={{ paddingTop: 16, paddingBottom: insets.bottom + NAV_BAR_CLEARANCE }}
         onScroll={navScrollHandler}
         scrollEventThrottle={16}
       >
         <View style={{ paddingHorizontal: 20, gap: 16 }}>
-          <BackButton
-            fallbackHref="/(tabs)"
-            handleHardwareBack
-            onPress={passportTab !== 'map' ? () => setPassportTab('map') : undefined}
-          />
+          <BackButton fallbackHref="/(tabs)" handleHardwareBack onPress={passportTab !== 'map' ? () => setPassportTab('map') : undefined} />
           <Text style={{ fontFamily: FONTS.serifBold, fontSize: 30, color: text }}>Tirtha</Text>
 
           <PressableSurface
-            accessibilityRole="button"
+            {...guideTarget('tirtha.liveDarshan')} accessibilityRole="button"
             accessibilityLabel="Open Live Darshan"
             onPress={() => router.push('/live-darshan')}
             style={{
@@ -859,7 +856,7 @@ export default function TirthaScreen() {
           </PressableSurface>
 
           <View
-            style={{
+            {...guideTarget('tirtha.tabs')} style={{
               borderRadius: 24,
               backgroundColor: cardBg,
               borderWidth: 1,
@@ -904,7 +901,7 @@ export default function TirthaScreen() {
         ) : passportTab === 'map' ? (
           <View style={{ gap: 16 }}>
             <View style={{ paddingHorizontal: 20, marginTop: 4, gap: 10 }}>
-              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+              <View {...guideTarget('tirtha.search')} style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
                 <View
                   style={{
                     flex: 1,
@@ -1027,6 +1024,7 @@ export default function TirthaScreen() {
               ) : null}
 
               {/* Radius + tradition filters with MIN_TOUCH_TARGET and high contrast text */}
+              <View {...guideTarget('tirtha.filters')} style={{ gap: 10 }}>
               <View style={{ flexDirection: 'row', gap: 8 }}>
                 {RADIUS_OPTIONS_KM.map((km) => {
                   const active = radiusKm === km;
@@ -1075,6 +1073,7 @@ export default function TirthaScreen() {
                   );
                 })}
               </ScrollView>
+              </View>
             </View>
 
             <View
@@ -1306,6 +1305,7 @@ export default function TirthaScreen() {
           </View>
         )}
       </ScrollView>
+      {guide}
 
       <Modal
         transparent

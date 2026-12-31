@@ -564,6 +564,16 @@ export function maxWidthFor(width: ContentWidth): number | undefined {
   return width === 'reading' ? LAYOUT.contentMaxWidth : width === 'wide' ? LAYOUT.wideMaxWidth : undefined;
 }
 
+/**
+ * The space left on each side of a column in a window `windowWidth` wide: 0 on a phone, where the column is the window.
+ * A screen whose header picture is rounded when there is room beside it (Bhakti, Home, Panchang) reads this, so the
+ * corners round exactly when a margin exists. The column width is `windowWidth - 2 * columnMarginFor(...)`.
+ */
+export function columnMarginFor(windowWidth: number, width: ContentWidth): number {
+  const maxWidth = maxWidthFor(width);
+  return maxWidth === undefined ? 0 : Math.max(0, (windowWidth - maxWidth) / 2);
+}
+
 /** The style that centres a screen's content in the column its width allows. `full` adds nothing. Spread it into a container's style. */
 export function columnStyle(width: ContentWidth): { width?: '100%'; maxWidth?: number; alignSelf?: 'center' } {
   const maxWidth = maxWidthFor(width);

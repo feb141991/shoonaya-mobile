@@ -1358,12 +1358,20 @@ Rules:
 - Every route file in `app/` is placed in `ROUTES` in `__tests__/screen-widths.test.ts`, and the placement is read back from the code (a `Screen`,
   `ContentColumn`, `columnStyle` call or `ReaderShell` in the syntax tree), so it cannot drift from what the screen draws. A screen that draws no
   column is `full` and says why; a new screen fails until it is placed.
-- Placed `full` on purpose: Home and Panchang (hero pictures paint edge to edge; bounding them is a redesign, section 8, and would need the
-  rounded-corner treatment Bhakti gives its header), Yatra and Lineage (canvases), onboarding, Japa's practice view, the preparation scene.
+- Placed `full` on purpose: Yatra and Lineage (canvases), onboarding, Japa's practice view, the preparation scene.
+- Home and Panchang are `reading` since 2026-12-31 (they were `full`, so on an iPad they ran edge to edge beside every other screen's column). They take the
+  iPhone's layout in a 760-point column: the hero picture keeps its phone shape and, when there is room beside it, rounds its top corners as Bhakti's does.
+  `useColumn` (`hooks/useColumn.ts`, maths in `columnMarginFor`, `lib/constants.ts`) says whether there is room; a screen never derives it from a number.
+  Home's hero sits below the safe area already. Panchang's sky stage used to bleed under the status bar, so with room beside it the screen reserves
+  the top inset itself and hands the stage `topInset={0}` and `roundedTop`; on a phone nothing changes. `HomeSkeleton` has the same column and corners, so
+  the page does not change shape when it loads. The backdrop glows still bleed off the window's edge, not the column's. The floating Dharma Mitra scroll
+  stays a window-level control (it is draggable and its place is saved), like the other floating controls.
   Placed `wide`: Solar Day only; it replaced its own negative-margin bleed with `width="wide"`. No other `Screen` was promoted to `wide`: they are
   single columns of cards, and a wider window would only stretch them. Promote one only when its layout is built for the room.
-- Not changed, found on the way: `Screen`'s header pads 20 points and its content 24, so the back button and the first card start 4 points apart
-  on every screen (on phones too). A Modal is drawn outside the column. Bhakti's header picture widens past the column on its own.
+- Not changed, found on the way: a Modal is drawn outside the column.
+- Corrected the same day: the first version of this section said `Screen`'s header pads 20 and its content 24. Both are 20 (`SPACING.xl`); the
+  claim came from reading the value wrongly and was never measured. Guard: "gives the header and the content the same side inset" in
+  `__component_tests__/tablet-screen.test.tsx` (red against a 24-point header).
 - Origin: 2026-12-31, the founder noted that on an iPad some pages ran the full width and others sat in large margins. 51 screens had `Screen`'s
   760 cap, Bhakti and Solar Day each worked around it, and 20 had no rule: Notifications showed one card about 914 points wide, reader paragraphs
   ran about 900 points, and the full-screen AI chat, Sanskara and the Pathshala lesson did the same. Now Notifications, the AI chat, Sanskara, the
@@ -1375,3 +1383,88 @@ Rules:
   portrait, Solar Day in portrait and landscape, the AI chat and Sanskara in landscape. Not seen: the Pathshala lesson (needs a lesson open), the
   other five reader pages (same shell), iPhone with a signed-in account, Android, dark mode, large text, or the reader's floating controls and
   the lesson's bottom controls beside a column (they stay centred on the window by design, not checked on a device).
+- Home and Panchang in the column (2026-12-31): seen on the iPad Pro 13-inch simulator (light mode, English, a signed-in account, JavaScript from a Metro
+  serving this checkout; the installed build is 1.0.0 (101), whose embedded bundle predates it): Home and Panchang in portrait, Panchang in landscape (the live
+  sky scene clipped to the rounded corners), and Home's first tip anchored on the mood pill inside the new layout. Guards: `__tests__/column-margin.test.ts`,
+  `__component_tests__/home-panchang-column.test.tsx` (the hook, the loading placeholder and Panchang's stage; five mutations each turned a test red) and the
+  `reading` placement of both screens in `__tests__/screen-widths.test.ts`, which reads `columnStyle('reading')` from their syntax trees. The first version said the
+  loaded screens themselves were not render-tested; they are now (next bullet).
+- Closed 2026-12-31 (second change, the "not covered" list): the real loaded Home and the real Panchang screen are rendered, as a guest, at 390, 1032 and 700 points
+  (`__component_tests__/home-screen-column.test.tsx`, 3 column tests, and `panchang-screen-column.test.tsx`, 3 tests). They read the 760 column, the rounded top corners
+  that appear only when there is room beside it, and Panchang's `topInset`/`roundedTop` hand-over from what is drawn. Nine breaks on scratch copies each turned the
+  expected tests red (Home: no rounding, always rounding, no column, a zero margin; Panchang: no rounding, the inset passed on, no top padding, no column, always
+  rounding). A split iPad is covered only as a 700-point render, never as a real Split View window.
+  Seen on the iPad Pro 13-inch simulator in dark mode: Home, Panchang with its live scene inside the rounded corners, and Home guide steps 1 to 5. Seen on Android:
+  a debug development client (`com.shoonaya.app` 1.0.0, versionCode 101, built 2026-12-31 22:00 from a scratch copy of this uncommitted working tree with
+  `expo prebuild` and `assembleDebug`, arm64 only; not an installed store build and not the build 100 the other emulator holds) on an Android 16 emulator, JavaScript from
+  a Metro serving this checkout, as a guest, gesture navigation: the nine Home guide steps on a 1080x2400 phone window (below), and Home in a 1200 dp-wide window
+  (the same emulator with its display size overridden): the 760 column centred, the hero's top corners rounded, the glows bleeding to the window edge.
+  NOT seen: Panchang on a wide Android window (the emulator's system process crashed twice, `DeadSystemException`, with the host's swap 14 to 19 GB in use), Android
+  3-button navigation, any real phone or tablet, the guide on an iPhone, dark mode on Android, a real Split View window.
+  Found and not changed, both pre-existing and seen on the iPad at accessibility-extra-large text: Home's hero details pills ("Ashtami · VS...") are clipped
+  vertically in the details-below layout, and the floating menu's labels overlap and truncate ("Paths", "Mand"). Neither comes from the column change.
+
+### 67. Every Main Screen Has a First-Visit Guide, Built From One Registry, and It Must Always Be Able to End
+- Home's tour has nine steps (the four hero controls, then Sacred Days, Dharm Veer, the daily quiz, Dharma Mitra and the bottom menu) and
+  Japa, Pathshala, Mandali, Bhakti and Tirtha each have their own. All of them are one `GuideTour` (`components/guide/GuideTour.tsx`) over the
+  `GuideSpotlight` of section 63. The steps are data in `lib/screenGuides.ts`; a screen calls `useScreenGuide({ screen, ready, blocked?, scrollRef? })`
+  (`components/guide/useScreenGuide.tsx`), puts `{...guideTarget('screen.key')}` on each control a step points at, and draws the returned element as
+  the LAST child of its root. `lib/guideTargets.ts` hands out one ref per name, so a step and its control cannot drift apart.
+- A step may `scrollIntoView` (the tour scrolls the screen's own ScrollView, then looks again), be `floating` (the control floats over any scroll position,
+  so the bottom clearance is dropped), be `optional` (a control that is not always there; the tour gives up after 1.8 s and moves on) or `scrollToTop`
+  (the bottom menu folds into one button while Home scrolls down, so its step goes back to the top first). Finishing or skipping returns the screen to the top.
+- Seen is kept with Home's own first-use state (`screenGuidesSeen` in `lib/homeDiscovery.ts`): per identity, purged at sign-out and account switch (section 24),
+  put back by Settings > About > "Replay first-use tips". A guide shows only for a signed-in or guest identity, only while its screen is in front, loaded and not
+  under a sheet. A person who finished the old four-step Home tour will not see the five new steps until they replay it.
+- **A guide must always be able to end.** The dimmed layer blocks every touch outside the lit control, so a guide that draws no tip traps the person behind it.
+  Two ways that happened on the iPad simulator on 2026-12-31, both fixed:
+  (1) the tip's entrance restarted whenever a step switched between lit and docked (a step starts with the previous rectangle in place and docks a moment later):
+  stopping a running native-driven animation and resetting its value left the tip at opacity 0, with no Skip or Next. The entrance now runs once per step
+  (`GuideSpotlight`, the effect keyed on `stepKey` only); only the ring's pulse reacts to lit/docked. Do not put `anchored` back in that effect.
+  (2) the overlay's own window position was read once, at its first layout, while the screen was still settling (42 and 48 against the settled 32), so a header
+  button looked "not fully visible" and its step docked. It is now read again as the screen settles and at every step.
+- The tip is not one grouped accessibility element. A `View` marked `accessible` becomes a single element on iOS: VoiceOver reads it as one block and cannot press
+  Skip or Next inside it. The text and both buttons are separate, named elements (`testID="guide-tip"` is for tests).
+- A step's words say only what the control does on the screen as it is (checked against the code, not remembered): the quiz step first promised "your streak
+  shows here" when the card shows one only above a streak of 1, and the Pathshala steps said "keeps" where the tab only opens links. Interface wording is English and
+  Hindi; neither the new steps' Hindi nor a Punjabi version has had a native review (section 27), so a Punjabi interface falls back to English for the new steps.
+- The product's name is "Dharma Mitra", never "AI Guide". ESLint (`no-restricted-syntax` in `eslint.config.js`) refuses the phrase in code strings, JSX text and templates.
+- Guards: `__component_tests__/home-hero-guide.test.tsx` (29: the nine steps, scroll-into-view offsets, floating, optional, reduce-motion, the tip's separate buttons),
+  `use-screen-guide.test.tsx` (16: identity, focus, blocked, ready, saved), `guide-spotlight-settling.test.tsx` (4: origin read again, entrance started once;
+  each proven red by reverting its fix on a scratch copy), `__tests__/screen-guide-targets.test.ts` (every step has its control and every control a step, no
+  duplicate target, no "AI guide", every screen draws its guide) and the discovery-state cases in `__tests__/home-discovery.test.ts`. About 25 mutations each turned a test red.
+- Observed on the iPad Pro 13-inch simulator (light mode, English, a signed-in account): all nine Home steps, the Japa, Pathshala, Bhakti (3), Tirtha (4) and
+  Mandali (3) steps, including the scroll to Sacred Days, Dharm Veer and the quiz, Bhakti's scroll to "Continue your practice", and the bottom-menu step after going back
+  to the top; Home's first step again on the new reading column (section 66). Later the same day, on the iPad in dark mode, Home steps 1 to 5, and at
+  accessibility-extra-large text the first step only (the tip wraps to four lines, Skip and Next stay visible and pressable). On an Android 16 emulator phone as a guest
+  (debug development client described in section 66): all nine Home steps; steps 1 to 8 lit their control with the arrow on it, including Dharm Veer and the quiz after the
+  page scrolled and Dharma Mitra's floating scroll, and the ninth (the bottom menu) kept its ring on the folded one-button menu (see the last bullet of this
+  section). Pathshala's three steps were walked to "Got it" on the iPad and the tour did not return after leaving and coming back.
+  Not observed: any step on an iPhone (an attempt on the iPhone Duo simulator was dropped: its Settings is a two-screen layout where the "Replay first-use tips" row sits
+  at the bottom edge), the other screens' guides on Android, large text beyond step 1, reduce motion on a device, Hindi, or the glide (a screenshot cannot show motion;
+  the Android emulator was starved of CPU and a glide there was caught half-finished). The Mandali guide ran on a real account: only Next, Skip and Got it were pressed, nothing was posted. The stuck
+  tip was seen and its absence after the fix was seen; the Jest tests count how often the entrance starts, because Jest runs Animated on the JS thread and cannot show
+  the native driver.
+- The guide's overlay is drawn above every control of the screen it guides (`GUIDE_LAYER` in `GuideSpotlight`: zIndex 120 and elevation 30, the same layer as
+  `AnchoredTip`). A control with a higher z-order than the overlay stays bright and pressable through the dim layer and can cover a tip's text, Skip or Next, which
+  is a guide that cannot end. A step that points at a floating control still reaches it: the control is seen and pressed through the cut-out, the only place the
+  dim layer and its blockers leave open (not pressed on a device: that would open the AI chat). Before adding a floating control to a guided screen, give it a
+  zIndex below 120, or raise `GUIDE_LAYER`. Origin: 2026-12-31, on the Android phone emulator the Dharma Mitra scroll (zIndex 99) was bright over the dim layer and
+  covered "sacred days" in step 3's text; the same was true on the iPad, where it sat in the gutter outside the column and hid nothing. Sweep of every `zIndex` in
+  `app/`, `components/`, `lib/` and `hooks/`: in a guided screen only the scroll (99) was ever on screen together with a guide and above it; `ScrollUnrollPanel` (200)
+  exists only while the chat is open, when the guide is hidden, and the other values (the menu 50, the Japa practice view 40, the reader and Vansh bars) belong to
+  views or screens that have no guide. Guard: "the first-visit guide is drawn above the floating Dharma
+  Mitra scroll" in `__component_tests__/home-screen-column.test.tsx` (renders the real Home; three breaks each turned it red: the old style, no elevation, a lower
+  zIndex). Seen fixed on the Android emulator (the scroll dimmed with everything else in steps 4 and 5, bright only inside its own cut-out in step 8).
+- Known limit, not changed: `GuideTour` reads a step's control when the step starts and again at 0.4, 0.45, 0.9 and 1.4 seconds (the last three only for a step that
+  scrolls), and then stops. On an Android emulator that the host had starved of CPU (load average 16 to 27, up to 19.5 GB of 21.5 GB of swap), the bottom-menu step (which first scrolls Home to the top, where the one-button menu unfolds into the bar)
+  was last read while the bar was still folded: the ring stayed about 195 points wide around the old button while the bar had grown to the whole width. Seen once, on
+  that emulator only; on the iPad the same step was walked and not noted as wrong. The tip's text and "Got it" were right and the guide ended normally. If it is seen on a real device, the
+  remedy is to keep reading until two reads agree (bounded), not a longer fixed list; it would need a test with a control that moves for several seconds.
+
+### 68. A Verse Reaches the Screen With Real Line Breaks
+- The apps print a verse as the API sends it. A doubled escape in the backend's text (`\\n`) shows the two characters backslash and "n" between the halves of the
+  verse. The rule and its guard live in the backend's `AGENTS.md` ("A Verse's Line Breaks Are Real Line Breaks") and `src/lib/sacred-texts/sacred-texts.test.ts`;
+  Native holds no copy of those strings (`lib/guestShlokas.ts` uses the single escape) and needs no change. A verse bundled here must carry `\n`, never `\\n`.
+- Origin: 2026-12-31, Gita 2.47 on Home and Pathshala for a signed-in person. 196 verse fields in the backend's `hindu.ts` since 2026-11-13. The fix reaches phones
+  only when the backend is deployed; not verified on a device after the fix.

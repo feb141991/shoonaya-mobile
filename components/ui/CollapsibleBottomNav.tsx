@@ -20,6 +20,7 @@ import { COLORS, FONTS, SHADOWS, TYPE, themeColor } from '@/lib/constants';
 import { subscribeNavScroll } from '@/lib/navScrollBus';
 import { subscribeBottomNavHidden, setBottomNavHidden } from '@/lib/nav-bar';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
+import { guideTarget } from '@/lib/guideTargets';
 
 // Custom-rendered bottom nav replacing Expo Router's built-in tab bar
 // (hidden via tabBarStyle:{display:'none'} in app/(tabs)/_layout.tsx).
@@ -238,7 +239,7 @@ export function CollapsibleBottomNav() {
 
   return (
     <Animated.View
-      pointerEvents="box-none"
+      {...guideTarget('nav')} pointerEvents="box-none"
       style={{
         position: 'absolute',
         bottom: animatedBottom,

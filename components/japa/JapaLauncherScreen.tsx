@@ -1,9 +1,10 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import Feather from '@expo/vector-icons/Feather';
 import { LinearGradient } from 'expo-linear-gradient';
 import * as Haptics from 'expo-haptics';
 
+import { guideTarget, useScreenGuide } from '@/components/guide/useScreenGuide';
 import { BackButton } from '@/components/ui/BackButton';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { SacredLoader } from '@/components/ui/SacredLoader';
@@ -90,12 +91,15 @@ export function JapaLauncherScreen({
   onStart,
 }: Props) {
   const [beginPressed, setBeginPressed] = useState(false);
+  const scrollRef = useRef<ScrollView>(null);
+  const guide = useScreenGuide({ screen: 'japa', ready: !loading, scrollRef });
 
   return (
       <>
         <View pointerEvents="none" style={{ position: 'absolute', top: 90, right: -86, width: 220, height: 220, borderRadius: 110, backgroundColor: theme.brandSoft, opacity: 0.72 }} />
         <View pointerEvents="none" style={{ position: 'absolute', top: 420, left: -96, width: 240, height: 240, borderRadius: 120, backgroundColor: isDark ? COLORS.navGlowIvoryDark : COLORS.navGlowGoldLight, opacity: 0.66 }} />
         <ScrollView
+          ref={scrollRef}
           contentContainerStyle={{ paddingTop: 16, paddingHorizontal: 20, paddingBottom: 150, gap: 16 }}
           onScroll={navScrollHandler}
           scrollEventThrottle={16}
@@ -210,6 +214,7 @@ export function JapaLauncherScreen({
 
               {/* Selected Mantra hero card */}
               <View
+                {...guideTarget('japa.mantra')}
                 style={{
                   borderRadius: 28,
                   borderWidth: 1,
@@ -278,14 +283,16 @@ export function JapaLauncherScreen({
                 </View>
               </View>
 
-              <TargetRoundSelector
-                value={targetRounds}
-                theme={theme}
-                isDark={isDark}
-                onChange={onSelectTargetRounds}
-              />
+              <View {...guideTarget('japa.target')}>
+                <TargetRoundSelector
+                  value={targetRounds}
+                  theme={theme}
+                  isDark={isDark}
+                  onChange={onSelectTargetRounds}
+                />
+              </View>
 
-              <View style={{ flexDirection: 'row', gap: 10 }}>
+              <View {...guideTarget('japa.options')} style={{ flexDirection: 'row', gap: 10 }}>
                 <PressableSurface
                   haptic="selection"
                   accessibilityRole="button"
@@ -464,6 +471,7 @@ export function JapaLauncherScreen({
               </View>
 
               <Pressable
+                {...guideTarget('japa.begin')}
                 accessibilityRole="button"
                 accessibilityLabel="Begin Japa"
                 onPress={onStart}
@@ -533,6 +541,7 @@ export function JapaLauncherScreen({
             </>
           )}
         </ScrollView>
+        {guide}
       </>
   );
 }

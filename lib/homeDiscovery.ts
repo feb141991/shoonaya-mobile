@@ -9,6 +9,8 @@ export type HomeDiscoveryState = {
   heroArtworkCueDismissed: boolean;
   guidedTourStep: number;
   guidedTourFinished: boolean;
+  /** Screens whose first-visit guide this person has finished or skipped (components/guide/useScreenGuide). */
+  screenGuidesSeen: string[];
   updatedAt: number;
 };
 
@@ -42,6 +44,7 @@ export function createInitialDiscoveryState(identityKey: string): HomeDiscoveryS
     heroArtworkCueDismissed: false,
     guidedTourStep: 0,
     guidedTourFinished: false,
+    screenGuidesSeen: [],
     updatedAt: Date.now(),
   };
 }
@@ -61,6 +64,10 @@ function parseDiscoveryState(raw: string | null, identityKey: string): HomeDisco
       heroArtworkCueDismissed: Boolean(parsed.heroArtworkCueDismissed),
       guidedTourStep: typeof parsed.guidedTourStep === 'number' && parsed.guidedTourStep >= 0 ? parsed.guidedTourStep : 0,
       guidedTourFinished: Boolean(parsed.guidedTourFinished),
+      // Absent in a blob saved by an older build: nothing seen yet.
+      screenGuidesSeen: Array.isArray(parsed.screenGuidesSeen)
+        ? parsed.screenGuidesSeen.filter((key): key is string => typeof key === 'string')
+        : [],
       updatedAt: typeof parsed.updatedAt === 'number' ? parsed.updatedAt : Date.now(),
     };
   } catch {
@@ -147,7 +154,9 @@ export function isHeroArtworkCueEligible(
   return true;
 }
 
-export const GUIDED_TOUR_STEP_COUNT = 4;
+// Home's guide: the four hero controls, then Sacred Days, Dharm Veer, the quiz, Dharma Mitra and the bottom menu
+// (components/home/HomeHeroGuide.tsx keeps its own step list and a test pins the two numbers together).
+export const GUIDED_TOUR_STEP_COUNT = 9;
 
 /**
  * Pure evaluation helper for the "explore your Home" guided tour.
@@ -206,6 +215,23 @@ export async function markHeroArtworkPickerOpened(identity: AppIdentity): Promis
   return dismissHeroArtworkCue(identity);
 }
 
+/** True while this person has not yet finished or skipped the guide for `screen`. */
+export function isScreenGuideEligible(state: Pick<HomeDiscoveryState, 'screenGuidesSeen'>, screen: string): boolean {
+  return !state.screenGuidesSeen.includes(screen);
+}
+
+export async function markScreenGuideSeen(identity: AppIdentity, screen: string): Promise<HomeDiscoveryState> {
+  const current = await getHomeDiscoveryState(identity);
+  if (current.screenGuidesSeen.includes(screen)) return current;
+  const nextState: HomeDiscoveryState = {
+    ...current,
+    screenGuidesSeen: [...current.screenGuidesSeen, screen],
+    updatedAt: Date.now(),
+  };
+  await persistHomeDiscoveryState(nextState);
+  return nextState;
+}
+
 export async function clearHomeDiscoveryState(identity: AppIdentity): Promise<void> {
   const identityKey = resolveIdentityKey(identity);
   if (identityKey === 'unauthenticated') return;
@@ -229,6 +255,7 @@ export async function replayHomeDiscovery(identity: AppIdentity): Promise<void> 
     // this same stored blob, or one write would silently clobber the other.
     guidedTourStep: 0,
     guidedTourFinished: false,
+    screenGuidesSeen: [],
     updatedAt: Date.now(),
   });
 }

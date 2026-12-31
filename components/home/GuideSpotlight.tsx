@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Animated, Easing, StyleSheet, View, type LayoutChangeEvent } from 'react-native';
 import Svg, { Defs, Mask, Rect as SvgRect } from 'react-native-svg';
 
@@ -33,7 +33,15 @@ const MORPH_MS = 320;
 const ENTER_MS = 240;
 const PULSE_MS = 700;
 const ESTIMATED_TIP_HEIGHT = 132;
+// The overlay is read again as its screen settles and at every step: a screen that is still sliding in or resizing when the
+// overlay first lays out reports a window position that is a few points off, and the target's position is subtracted from it.
+const ORIGIN_REMEASURE_MS = [0, 150, 450, 1000];
 const RING_WIDTH = 2;
+// The whole overlay is drawn above every control of the screen it guides, as `AnchoredTip` is (zIndex 120, elevation 30). Home's
+// floating Dharma Mitra scroll has zIndex 99: without this it stayed bright and pressable through the dim layer, and on a phone it
+// covered the tip's text (seen on an Android phone, 2026-12-31). A step that points at a floating control still reaches it: it is
+// seen and pressed through the cut-out, the one place the dim layer and its blockers leave open.
+const GUIDE_LAYER = { zIndex: 120, elevation: 30 } as const;
 
 type Props = {
   /** The target as `measureInWindow` reports it (window coordinates), or null when it could not be measured. */
@@ -43,11 +51,10 @@ type Props = {
   /** Space the tip keeps clear of: status bar above, floating tab bar and home indicator below. */
   safe: { top: number; bottom: number };
   isDark: boolean;
-  accessibilityLabel: string;
   children: ReactNode;
 };
 
-export function GuideSpotlight({ target, stepKey, safe, isDark, accessibilityLabel, children }: Props) {
+export function GuideSpotlight({ target, stepKey, safe, isDark, children }: Props) {
   const theme = themeColor(isDark);
   const reducedMotion = useReducedMotion();
   const rootRef = useRef<View>(null);
@@ -55,12 +62,21 @@ export function GuideSpotlight({ target, stepKey, safe, isDark, accessibilityLab
   const [origin, setOrigin] = useState({ x: 0, y: 0 });
   const [tipHeight, setTipHeight] = useState(ESTIMATED_TIP_HEIGHT);
 
+  // The target is measured in window coordinates; this overlay may not start at the window's top-left.
+  const measureOrigin = useCallback(() => {
+    rootRef.current?.measureInWindow((x, y) => setOrigin((previous) => (previous.x === x && previous.y === y ? previous : { x, y })));
+  }, []);
+
   const onRootLayout = (event: LayoutChangeEvent) => {
     const { width, height } = event.nativeEvent.layout;
     setSize((previous) => (previous && previous.width === width && previous.height === height ? previous : { width, height }));
-    // The target is measured in window coordinates; this overlay may not start at the window's top-left.
-    rootRef.current?.measureInWindow((x, y) => setOrigin((previous) => (previous.x === x && previous.y === y ? previous : { x, y })));
+    measureOrigin();
   };
+
+  useEffect(() => {
+    const timers = ORIGIN_REMEASURE_MS.map((delay) => setTimeout(measureOrigin, delay));
+    return () => timers.forEach(clearTimeout);
+  }, [stepKey, measureOrigin]);
 
   const targetX = target?.x;
   const targetY = target?.y;
@@ -136,22 +152,32 @@ export function GuideSpotlight({ target, stepKey, safe, isDark, accessibilityLab
     return () => run.stop();
   }, [reducedMotion, scrimOpacity]);
 
+  // The tip rises in once per step. It must NOT restart when `anchored` changes: a step usually starts with the previous
+  // step's rectangle still in place (anchored) and docks a moment later, when its own control proves unusable. Stopping
+  // a running native-driven animation and resetting its value in that window left the tip at opacity 0 on a device (iPad
+  // simulator, 2026-12-31): a dimmed screen that blocked every touch, with no tip, no Skip and no Next to end it.
   useEffect(() => {
     if (reducedMotion) {
       enter.setValue(1);
-      pulse.setValue(1);
       return undefined;
     }
     enter.setValue(0);
-    pulse.setValue(0);
-    const run = Animated.parallel([
-      Animated.timing(enter, { toValue: 1, duration: ENTER_MS, easing: Easing.out(Easing.cubic), useNativeDriver: true }),
-      Animated.timing(pulse, { toValue: 1, duration: PULSE_MS, easing: Easing.out(Easing.quad), useNativeDriver: true }),
-    ]);
+    const run = Animated.timing(enter, { toValue: 1, duration: ENTER_MS, easing: Easing.out(Easing.cubic), useNativeDriver: true });
     run.start();
     return () => run.stop();
-    // `anchored` is here so the ring plays when the target is found shortly after the step starts.
-  }, [stepKey, anchored, reducedMotion, enter, pulse]);
+  }, [stepKey, reducedMotion, enter]);
+
+  // The ring pulses once per step, and again if the control is found only after the step has started (`anchored`).
+  useEffect(() => {
+    if (reducedMotion) {
+      pulse.setValue(1);
+      return undefined;
+    }
+    pulse.setValue(0);
+    const run = Animated.timing(pulse, { toValue: 1, duration: PULSE_MS, easing: Easing.out(Easing.quad), useNativeDriver: true });
+    run.start();
+    return () => run.stop();
+  }, [stepKey, anchored, reducedMotion, pulse]);
 
   const placement = layout?.mode === 'anchored' ? layout.placement : null;
   const riseFrom = placement === 'above' ? 8 : placement === 'below' ? -8 : 8;
@@ -172,7 +198,7 @@ export function GuideSpotlight({ target, stepKey, safe, isDark, accessibilityLab
       testID="home-guide"
       collapsable={false}
       pointerEvents="box-none"
-      style={StyleSheet.absoluteFill}
+      style={[StyleSheet.absoluteFill, GUIDE_LAYER]}
       onLayout={onRootLayout}
       accessibilityViewIsModal
     >
@@ -240,8 +266,9 @@ export function GuideSpotlight({ target, stepKey, safe, isDark, accessibilityLab
 
       {tipStyle ? (
         <Animated.View
-          accessible
-          accessibilityLabel={accessibilityLabel}
+          // Not `accessible`: that would fold the title, the text, Skip and Next into one element a screen reader
+          // cannot press into (AGENTS.md section 67). Each is read, and reachable, on its own.
+          testID="guide-tip"
           onLayout={(event) => {
             const height = event.nativeEvent.layout.height;
             setTipHeight((previous) => (Math.abs(previous - height) < 0.5 ? previous : height));

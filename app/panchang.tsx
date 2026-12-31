@@ -29,7 +29,8 @@ import { useReducedMotion } from '@/components/ui/Motion';
 import { SacredLoader } from '@/components/ui/SacredLoader';
 import { apiFetch } from '@/lib/api';
 import { captureAppIdentity, isSameAppIdentity, useAppIdentity } from '@/lib/appIdentity';
-import { COLORS, FONTS, themeColor } from '@/lib/constants';
+import { useColumn } from '@/hooks/useColumn';
+import { COLORS, FONTS, columnStyle, themeColor } from '@/lib/constants';
 import { formatLocalDateOnly, parseDateOnly } from '@/lib/dateOnly';
 import { notificationDate } from '@/lib/notificationDestination';
 import { getPanchangScreenSnapshot, writePanchangScreenSnapshot } from '@/lib/panchangScreenCache';
@@ -108,6 +109,7 @@ export default function PanchangScreen() {
   const isDark = useColorScheme() === 'dark';
   const theme = themeColor(isDark);
   const insets = useSafeAreaInsets();
+  const column = useColumn('reading');
   const reduceMotion = useReducedMotion();
   const { date: linkedDate } = useLocalSearchParams<{ date?: string | string[] }>();
   const appIdentity = useAppIdentity();
@@ -461,12 +463,17 @@ export default function PanchangScreen() {
 
   return (
     <View style={{ flex: 1, backgroundColor: theme.bg }}>
-      <ScrollView contentContainerStyle={{ paddingBottom: insets.bottom + 110 }} showsVerticalScrollIndicator={false}>
+      {/* One reading column. With room beside it the hero sits below the status bar with rounded top corners, as Bhakti's does. */}
+      <ScrollView
+        contentContainerStyle={[columnStyle('reading'), { paddingTop: column.margin > 0 ? insets.top : 0, paddingBottom: insets.bottom + 110 }]}
+        showsVerticalScrollIndicator={false}
+      >
         <PanchangHero
           phase={skyPhase}
           isNight={isNight}
           isDark={isDark}
-          topInset={insets.top}
+          topInset={column.margin > 0 ? 0 : insets.top}
+          roundedTop={column.margin > 0}
           day={panchang}
           date={selectedDate}
           tradition={profileState.tradition}

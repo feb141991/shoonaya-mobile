@@ -13,6 +13,7 @@ import * as Haptics from 'expo-haptics';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { PathCard } from '@/components/pathshala/PathCard';
+import { guideTarget, useScreenGuide } from '@/components/guide/useScreenGuide';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { BackButton } from '@/components/ui/BackButton';
 import { Screen } from '@/components/ui/Screen';
@@ -529,6 +530,7 @@ function PathshalaContent() {
   }, [sacredText, sharing]);
 
   const seatLabel = TRADITION_SEAT[tradition] ?? TRADITION_SEAT.hindu;
+  const guide = useScreenGuide({ screen: 'pathshala', ready: !loading, scrollRef });
 
   return (
     <Screen style={{ backgroundColor: bg }}>
@@ -590,8 +592,7 @@ function PathshalaContent() {
             </View>
           ) : null}
           <PressableSurface
-            haptic="selection"
-            accessibilityLabel="Saved verses"
+            haptic="selection" accessibilityLabel="Saved verses" {...guideTarget('pathshala.saved')}
             onPress={() => router.push('/pathshala/saved')}
             style={{
               width: 40,
@@ -631,7 +632,7 @@ function PathshalaContent() {
             app/shloka.tsx and the Home hero card; presented here with a
             "Share this verse" action, matching PWA's Pathshala hero section. */}
         {sacredText ? (
-          <View
+          <View {...guideTarget('pathshala.verse')}
             style={{
               borderRadius: 24,
               backgroundColor: isDark ? COLORS.homeShlokaSurfaceDark : COLORS.homeShlokaSurfaceLight,
@@ -644,9 +645,7 @@ function PathshalaContent() {
           >
             <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'flex-end', gap: 12 }}>
               <PressableSurface
-                haptic="selection"
-                accessibilityLabel="Share today's verse"
-                disabled={sharing}
+                haptic="selection" accessibilityLabel="Share today's verse" disabled={sharing}
                 onPress={() => { void shareVerse(); }}
                 style={{
                   width: 44,
@@ -677,7 +676,7 @@ function PathshalaContent() {
           </View>
         ) : null}
 
-        <View
+        <View {...guideTarget('pathshala.tabs')}
           style={{
             borderRadius: 24,
             backgroundColor: theme.cardSoft,
@@ -1217,6 +1216,7 @@ function PathshalaContent() {
           />
         </View>
       ) : null}
+      {guide}
     </Screen>
   );
 }

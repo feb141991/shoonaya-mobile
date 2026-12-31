@@ -27,6 +27,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ErrorBoundary } from '@/components/ui/ErrorBoundary';
 import { Card } from '@/components/ui/Card';
 import { BackButton } from '@/components/ui/BackButton';
+import { guideTarget, useScreenGuide } from '@/components/guide/useScreenGuide';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { Screen } from '@/components/ui/Screen';
 import { EmptyState } from '@/components/ui/EmptyState';
@@ -167,7 +168,6 @@ type MandaliFeedItem =
   | { type: 'members' };
 
 type MandaliSection = 'feed' | 'events' | 'people';
-
 
 type MandaliTheme = {
   bg: string;
@@ -2537,7 +2537,7 @@ function MandaliScreen() {
         {profile?.mandaliId ? (
           <>
             <PressableSurface
-              haptic="selection"
+              haptic="selection" {...guideTarget('mandali.requests')}
               onPress={() => setRequestsSheetVisible(true)}
               accessibilityLabel={`Connection requests${pendingRequests.length > 0 ? ` (${pendingRequests.length} pending)` : ''}`}
               style={{ minHeight: 44, width: 44, borderRadius: 15, alignItems: 'center', justifyContent: 'center' }}
@@ -2569,7 +2569,7 @@ function MandaliScreen() {
             </Text>
           </LinearGradient>
           <PressableSurface
-            haptic="selection"
+            haptic="selection" {...guideTarget('mandali.composer')}
             onPress={() => {
               resetComposeState();
               if (activeSection === 'events') setComposeType('event');
@@ -2599,7 +2599,7 @@ function MandaliScreen() {
       {profile?.mandaliId ? <FestivalQuizMandaliStat /> : null}
 
       {profile?.mandaliId ? (
-        <View style={{ flexDirection: 'row', marginHorizontal: 8, marginTop: 6, borderBottomWidth: 1, borderBottomColor: theme.premiumBorder }}>
+        <View {...guideTarget('mandali.tabs')} style={{ flexDirection: 'row', marginHorizontal: 8, marginTop: 6, borderBottomWidth: 1, borderBottomColor: theme.premiumBorder }}>
           {([
             ['feed', 'Feed'],
             ['events', `Events${posts.some((post) => post.type === 'event') ? ` · ${posts.filter((post) => post.type === 'event').length}` : ''}`],
@@ -2685,6 +2685,8 @@ function MandaliScreen() {
     );
   }, [activeSection, loadingMore, loadingSeekers, openSeekerInfo, profile?.latitude, profile?.longitude, profile?.mandaliId, seekers, theme]);
 
+  const guide = useScreenGuide({ screen: 'mandali', ready: !loading && !isGuest && Boolean(profile?.mandaliId), blocked: sheetVisible || requestsSheetVisible });
+
   if (loading) {
     return (
       <Screen style={{ backgroundColor: theme.bg, paddingHorizontal: 0, paddingTop: 0, paddingBottom: 0 }}>
@@ -2699,8 +2701,7 @@ function MandaliScreen() {
 
   if (!profile && feedLoadFailed) {
     return <Screen><EmptyState icon="cloud-off" title="Mandali is temporarily unavailable"
-      subtitle="Please try again in a moment." ctaLabel={refreshing ? 'Retrying…' : 'Retry'}
-      onCta={() => { if (!refreshing) void onRefresh(); }} /></Screen>;
+      subtitle="Please try again in a moment." ctaLabel={refreshing ? 'Retrying…' : 'Retry'} onCta={() => { if (!refreshing) void onRefresh(); }} /></Screen>;
   }
 
   if (isGuest) {
@@ -2729,10 +2730,9 @@ function MandaliScreen() {
         scrollEventThrottle={16}
         onEndReached={activeSection === 'people' ? undefined : loadMorePosts}
         onEndReachedThreshold={0.5}
-        refreshControl={
-          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor={theme.brand} colors={[theme.brand]} />
-        }
+        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor={theme.brand} colors={[theme.brand]} />}
       />
+      {guide}
 
       <Modal visible={sheetVisible} transparent animationType="slide" onRequestClose={requestComposerClose} statusBarTranslucent>
         <View style={{ flex: 1, backgroundColor: COLORS.celebrationScrim }}>

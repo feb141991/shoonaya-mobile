@@ -64,7 +64,6 @@ function routeFiles(dir: string): string[] {
   });
 }
 
-const FULL_BLEED_HERO = 'The hero picture and backdrop paint edge to edge by design; bounding them would redesign the screen (AGENTS.md section 8).';
 const SETTINGS_ALIAS = 'Renders settings/detail-screen, which is classified below.';
 
 // Every file under app/. A screen lists the class or classes it draws; a screen with no column must say why.
@@ -85,6 +84,8 @@ export const ROUTES: Record<string, Entry> = {
   '+not-found.tsx': { widths: 'reading' },
   'auth/callback.tsx': { widths: 'reading' },
   '(tabs)/bhakti.tsx': { widths: 'reading', why: 'Its header picture also widens past the column on its own (columnMargin).' },
+  '(tabs)/index.tsx': { widths: 'reading', why: 'Home. Its hero picture rounds its top corners when there is room beside the column, as Bhakti\'s does.' },
+  'panchang.tsx': { widths: 'reading', why: 'Panchang. Its sky stage sits below the status bar with rounded top corners when there is room beside the column.' },
   '(tabs)/mandali.tsx': { widths: 'reading' },
   '(tabs)/pathshala.tsx': { widths: 'reading' },
   '(tabs)/profile.tsx': { widths: 'reading' },
@@ -150,8 +151,6 @@ export const ROUTES: Record<string, Entry> = {
   '(tabs)/japa.tsx': { widths: ['full', 'reading'], why: 'The practice view is a full-screen canvas; the launcher is a reading column.' },
 
   // Draw no column of their own, on purpose. Each says why; a new one needs a reason a reviewer accepts.
-  '(tabs)/index.tsx': { widths: 'full', why: `Home. ${FULL_BLEED_HERO}` },
-  'panchang.tsx': { widths: 'full', why: `Panchang. The sky hero and its sections run edge to edge. ${FULL_BLEED_HERO}` },
   'yatra/[id].tsx': { widths: 'full', why: 'A circuit map drawn on a canvas.' },
   'lineage/[id].tsx': { widths: 'full', why: 'A lineage tree drawn on a canvas.' },
   'sanctuary-preparing.tsx': { widths: 'full', why: 'A full-screen preparation scene shown once after sign-up.' },

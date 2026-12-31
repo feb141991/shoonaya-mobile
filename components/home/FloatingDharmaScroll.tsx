@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { COLORS, MIN_TOUCH_TARGET, SHADOWS } from '@/lib/constants';
 import { NAV_BAR_CLEARANCE } from '@/lib/nav-bar';
+import { guideTarget } from '@/lib/guideTargets';
 import {
   HERO_SIZE_CONFIG,
   clampFloatingScrollPosition,
@@ -182,10 +183,10 @@ export function FloatingDharmaScroll({
         },
       ]}
     >
-      <View {...panResponder.panHandlers} style={styles.anchor}>
+      <View {...panResponder.panHandlers} {...guideTarget('home.dharmaMitra')} style={styles.anchor}>
         <Pressable
           accessibilityRole="button"
-          accessibilityLabel="Open Dharma Mitra AI guide"
+          accessibilityLabel="Open Dharma Mitra"
           accessibilityHint="Drag to move it around the Home screen."
           onPress={() => {
             void Haptics.selectionAsync().catch(() => {});

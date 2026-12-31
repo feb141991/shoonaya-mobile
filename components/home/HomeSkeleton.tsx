@@ -2,7 +2,8 @@ import { useEffect, useRef } from 'react';
 import { Animated, Easing, useColorScheme, View, type StyleProp, type ViewStyle } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { COLORS } from '@/lib/constants';
+import { useColumn } from '@/hooks/useColumn';
+import { COLORS, RADII, columnStyle } from '@/lib/constants';
 import { HERO_SIZE_CONFIG } from '@/lib/heroPreference';
 import { useReducedMotion } from '@/components/ui/Motion';
 
@@ -32,6 +33,8 @@ export function HomeSkeleton({
   const border = isDark ? COLORS.borderDark : COLORS.borderLight;
 
   const reducedMotion = useReducedMotion();
+  // The same column and rounded hero as the loaded Home, so the page does not change shape when the data arrives.
+  const hasMargin = useColumn('reading').margin > 0;
   const shimmer = useRef(new Animated.Value(0.5)).current;
 
   useEffect(() => {
@@ -73,9 +76,22 @@ export function HomeSkeleton({
       accessibilityLabel="Loading Home"
       aria-busy={true}
     >
-      <View style={{ flex: 1 }} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+      <View testID="home-skeleton-column" style={[{ flex: 1 }, columnStyle('reading')]} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
         {/* Hero */}
-        <View style={{ minHeight: heroHeight, width: '100%', paddingHorizontal: 20, paddingTop: 18, paddingBottom: 34, backgroundColor: hero, justifyContent: 'flex-start' }}>
+        <View
+          testID="home-skeleton-hero"
+          style={{
+            minHeight: heroHeight,
+            width: '100%',
+            paddingHorizontal: 20,
+            paddingTop: 18,
+            paddingBottom: 34,
+            backgroundColor: hero,
+            justifyContent: 'flex-start',
+            overflow: 'hidden',
+            ...(hasMargin ? { borderTopLeftRadius: RADII.xl, borderTopRightRadius: RADII.xl } : null),
+          }}
+        >
           <Animated.View style={{ opacity: shimmer }}>
             <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
               <Block dark={isDark} style={{ width: 44, height: 44, borderRadius: 22 }} />

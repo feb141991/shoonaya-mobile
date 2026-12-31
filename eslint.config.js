@@ -74,6 +74,11 @@ module.exports = defineConfig([
           selector: 'MemberExpression[property.name="getCurrentPositionAsync"]',
           message: 'Read the position with requireDevicePosition() from lib/locationSync, which gives up after a limit (AGENTS.md section 62).',
         },
+        // The assistant's name on screen is Dharma Mitra. The internal icon id 'ai-guide' (with a hyphen) is not shown and is fine.
+        {
+          selector: 'Literal[value=/\\bAI guide\\b/i], JSXText[value=/\\bAI guide\\b/i], TemplateElement[value.raw=/\\bAI guide\\b/i]',
+          message: 'Say "Dharma Mitra", never "AI Guide" (AGENTS.md section 67).',
+        },
       ],
     },
   },

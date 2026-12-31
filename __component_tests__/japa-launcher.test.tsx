@@ -1,8 +1,11 @@
 import { describe, expect, it, jest } from '@jest/globals';
-import { fireEvent, render, screen } from '@testing-library/react-native';
+import { act, fireEvent, render, screen } from '@testing-library/react-native';
 import type { ComponentProps } from 'react';
 
 import { JapaLauncherScreen } from '@/components/japa/JapaLauncherScreen';
+import { setAppIdentity } from '@/lib/appIdentity';
+import { guideTargetRef } from '@/lib/guideTargets';
+import { SCREEN_GUIDES } from '@/lib/screenGuides';
 import { themeColor } from '@/lib/constants';
 import { getJapaSoundById } from '@/lib/japa-audio';
 import { pickDharmaFact } from '@/lib/dharma-facts';
@@ -12,6 +15,11 @@ import { getNityaRankProgress } from '@/lib/nitya-rank';
 
 // Children that are not under test and reach into notifications, storage and the network.
 jest.mock('@/components/japa/ContextualJapaReminderPrompt', () => ({ ContextualJapaReminderPrompt: 'ContextualJapaReminderPrompt' }));
+// The first-visit guide the launcher mounts reads the language and the app identity.
+jest.mock('@/lib/supabase', () => ({ supabase: {} }));
+jest.mock('@/lib/i18n/LanguageContext', () => ({ useLanguage: () => ({ language: 'en', lang: 'en' }) }));
+jest.mock('react-native-svg', () => ({ __esModule: true, default: 'Svg', Svg: 'Svg', Defs: 'Defs', Mask: 'Mask', Rect: 'Rect' }));
+jest.mock('@/components/ui/Motion', () => ({ useReducedMotion: () => false }));
 
 type LauncherProps = ComponentProps<typeof JapaLauncherScreen>;
 
@@ -121,5 +129,47 @@ describe('JapaLauncherScreen', () => {
     await render(<JapaLauncherScreen {...props({ selectedSoundId: 'tanpura-a', activeSound: { ...getJapaSoundById('off'), label: 'Tanpura (Key A)', subtitle: 'Deep' } })} />);
     expect(screen.getByText('Tanpura (Key A)')).toBeTruthy();
     expect(screen.getByLabelText('Ambient sound. Current sound is Tanpura (Key A)')).toBeTruthy();
+  });
+});
+
+describe('JapaLauncherScreen first-visit guide', () => {
+  const settle = async () => {
+    await act(async () => {
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+  };
+
+  it('points at the four things it describes: the mantra, the target, the options and Begin Japa', async () => {
+    setAppIdentity({ kind: 'authenticated', userId: 'japa-guide-user' });
+    await render(<JapaLauncherScreen {...props()} />);
+    await settle();
+    for (const step of SCREEN_GUIDES.japa) {
+      expect(guideTargetRef(step.target).current).not.toBeNull();
+    }
+    setAppIdentity({ kind: 'unauthenticated' });
+  });
+
+  it('shows the guide to a signed-in person once the practice has loaded', async () => {
+    setAppIdentity({ kind: 'authenticated', userId: 'japa-guide-user-2' });
+    await render(<JapaLauncherScreen {...props()} />);
+    await settle();
+    expect(screen.getByTestId('home-guide')).toBeTruthy();
+    setAppIdentity({ kind: 'unauthenticated' });
+  });
+
+  it('does not show it while the practice is still loading, so it never points at a loader', async () => {
+    setAppIdentity({ kind: 'authenticated', userId: 'japa-guide-user-3' });
+    await render(<JapaLauncherScreen {...props({ loading: true })} />);
+    await settle();
+    expect(screen.queryByTestId('home-guide')).toBeNull();
+    setAppIdentity({ kind: 'unauthenticated' });
+  });
+
+  it('does not show it to a signed-out visitor', async () => {
+    setAppIdentity({ kind: 'unauthenticated' });
+    await render(<JapaLauncherScreen {...props()} />);
+    await settle();
+    expect(screen.queryByTestId('home-guide')).toBeNull();
   });
 });

@@ -50,10 +50,10 @@ import { FloatingDharmaScroll } from '@/components/home/FloatingDharmaScroll';
 import { GreetingPicker } from '@/components/home/GreetingPicker';
 import { getHeroContentPosition, resolveHeroContentLayout, type HeroContentPosition, parseObjectPosition } from '@/lib/heroContentLayout';
 import { HeroBackdropPicker } from '@/components/home/HeroBackdropPicker';
-import { HomeHeroGuide, useHomeGuideTargets } from '@/components/home/HomeHeroGuide';
+import { HomeHeroGuide, guideTarget, useHomeGuideTargets } from '@/components/home/HomeHeroGuide';
 import { useReducedMotion } from '@/components/ui/Motion';
 import { apiFetch } from '@/lib/api';
-import { FEATURE_COLORS, OVERLAYS, API_BASE, COLORS, FONTS, MIN_TOUCH_TARGET, RADII, SHADOWS, SPACING, TRADITION_ACCENT, TYPE } from '@/lib/constants';
+import { FEATURE_COLORS, OVERLAYS, API_BASE, COLORS, FONTS, MIN_TOUCH_TARGET, RADII, SHADOWS, SPACING, TRADITION_ACCENT, TYPE, columnStyle } from '@/lib/constants';
 import { recordLoaderShown, type TelemetryIdentity } from '@/lib/telemetry';
 import { getGreetingPick } from '@/lib/greetingPreference';
 import { resolveHomeGreeting } from '@/lib/greetings';
@@ -82,6 +82,7 @@ import { readMoodStatusCache } from '@/lib/moodStatusCache';
 import { isMoodStatusOwnedBy, shouldShowMoodPulse } from '@/lib/moodPulsePolicy';
 import { isRashiphalNudgeDismissed, setRashiphalNudgeDismissed } from '@/lib/rashiphalPreference';
 import { AuthGate } from '@/components/ui/AuthGate';
+import { useColumn } from '@/hooks/useColumn';
 import { useWidgetSync } from '@/hooks/useWidgetSync';
 import { getAppIdentity, useAppIdentity } from '@/lib/appIdentity';
 import { getDharmVeerCardCopy } from '@/lib/dharm-veer';
@@ -899,7 +900,8 @@ function HomeContent() {
   const handleCloseChatSheet = useCallback(() => setChatSheetVisible(false), []);
   const [heroPickerVisible, setHeroPickerVisible] = useState(false);
   const [heroOverride, setHeroOverride] = useState<HeroPick | null>(null);
-  const { width: heroViewportWidth, fontScale: heroFontScale } = useWindowDimensions();
+  const { fontScale: heroFontScale } = useWindowDimensions();
+  const { margin: columnMargin, width: heroViewportWidth } = useColumn('reading');
   const [heroContentPosition, setHeroContentPositionState] = useState<HeroContentPosition>('auto');
   const [heroSize, setHeroSizeState] = useState<HeroSize>('standard');
   const [greetingPickerVisible, setGreetingPickerVisible] = useState(false);
@@ -1966,25 +1968,21 @@ function HomeContent() {
 
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: theme.background }} edges={['top']}>
-      {/* Ambient backdrop glow — matches japa.tsx's launcher pattern. The
-          hero above has its own image background, but everything below fold
-          (practice cards, Jyotish & Panchang / Sadhana / Community tile
-          rows) sat on flat theme.background with no atmosphere. Fixed here
-          (siblings before ScrollView, not scrolling with content) so the
-          glow reads behind whichever cards are on screen at any scroll
-          position, same as japa's launcher screen. */}
+      {/* Ambient backdrop glow, as japa.tsx's launcher: the cards below the hero sat on a flat background. Fixed here
+          (siblings before the ScrollView, not scrolling) so it shows behind whichever cards are on screen. It bleeds off
+          the window's edge, not the column's, as Bhakti's does. */}
       <View pointerEvents="none" style={{ position: 'absolute', top: 90, right: -86, width: 220, height: 220, borderRadius: 110, backgroundColor: theme.soft, opacity: 0.72 }} />
       <View pointerEvents="none" style={{ position: 'absolute', top: 420, left: -96, width: 240, height: 240, borderRadius: 120, backgroundColor: isDark ? COLORS.navGlowIvoryDark : COLORS.navGlowGoldLight, opacity: 0.66 }} />
       <ScrollView
         ref={scrollRef}
         contentInsetAdjustmentBehavior="automatic"
-        contentContainerStyle={{ paddingBottom: insets.bottom + NAV_BAR_CLEARANCE }}
+        contentContainerStyle={[columnStyle('reading'), { paddingBottom: insets.bottom + NAV_BAR_CLEARANCE }]}
         refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor={theme.brand} />}
         showsVerticalScrollIndicator={false}
         onScroll={navScrollHandler}
         scrollEventThrottle={16}
       >
-        <View
+        <View testID="home-hero"
           style={{
             height: heroHeight,
             width: '100%',
@@ -1994,6 +1992,7 @@ function HomeContent() {
             backgroundColor: theme.hero,
             overflow: 'hidden',
             justifyContent: 'flex-start',
+            ...(columnMargin > 0 ? { borderTopLeftRadius: RADII.xl, borderTopRightRadius: RADII.xl } : null),
           }}
         >
           {heroImageSource ? (
@@ -2577,7 +2576,7 @@ function HomeContent() {
           />
 
           <Pressable
-            accessibilityRole="button"
+            {...guideTarget('home.dharmVeer')} accessibilityRole="button"
             accessibilityLabel={`${dharmVeerCardCopy.name}, ${dharmVeerDone ? 'seva given today' : (dharmVeerCardCopy.tagline || state.dharmVeer.tagline)}`}
             onPress={() => navigate(resolveNativeRoute(state.dharmVeer.href))}
             style={{
@@ -2716,7 +2715,7 @@ function HomeContent() {
               {([
                 { label: 'Nitya',    href: '/nitya-karma', sacredId: 'nitya' as SacredIconName,    fallbackGlyph: 'sunrise' as const,     accent: COLORS.tileGold },
                 { label: 'Quiz',     href: '/quiz',        sacredId: 'quiz' as SacredIconName,     fallbackGlyph: 'help-circle' as const, accent: COLORS.tilePurple },
-                { label: 'AI Guide', href: '/ai-chat',     sacredId: 'ai-guide' as SacredIconName, fallbackGlyph: 'message-circle' as const, accent: COLORS.tileViolet },
+                { label: 'Dharma Mitra', href: '/ai-chat',     sacredId: 'ai-guide' as SacredIconName, fallbackGlyph: 'message-circle' as const, accent: COLORS.tileViolet },
                 { label: 'Progress', href: '/my-progress', sacredId: 'progress' as SacredIconName, fallbackGlyph: 'trending-up' as const, accent: COLORS.tileGreen },
               ] satisfies HomeMenuTileItem[]).map((item) => (
                 <HomeMenuTile
@@ -2803,7 +2802,7 @@ function HomeContent() {
 
       {showHomeHeroGuide ? (
         <HomeHeroGuide
-          lang={state.profile.appLanguage}
+          lang={state.profile.appLanguage} scrollRef={scrollRef}
           step={discoveryState.guidedTourStep}
           targets={guideTargets}
           safe={{ top: insets.top, bottom: insets.bottom + NAV_BAR_CLEARANCE }}
@@ -2821,7 +2820,7 @@ function HomeContent() {
       <AuthGate
         visible={aiAuthGateVisible}
         onClose={() => setAiAuthGateVisible(false)}
-        title="Talk to your AI Guide"
+        title="Talk to Dharma Mitra"
         message="Sign in to chat with Dharma Mitra and get personalized guidance."
       />
       <AuthGate

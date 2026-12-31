@@ -18,6 +18,7 @@ import { SectionHeader } from '@/components/ui/SectionHeader';
 import { FEATURE_COLORS, COLORS, LAYOUT, RADII, SHADOWS, TYPE, themeColor } from '@/lib/constants';
 import { resolveHeroBackdrop } from '@/lib/heroBackdrop';
 import { getHeroPick, type HeroPick } from '@/lib/heroPreference';
+import { guideTarget, useScreenGuide } from '@/components/guide/useScreenGuide';
 import { navScrollHandler } from '@/lib/navScrollBus';
 import { NAV_BAR_CLEARANCE } from '@/lib/nav-bar';
 import { supabase } from '@/lib/supabase';
@@ -146,6 +147,8 @@ export default function BhaktiScreen() {
   const insets = useSafeAreaInsets();
   const { width: windowWidth } = useWindowDimensions();
   const columnMargin = Math.max(0, (windowWidth - LAYOUT.contentMaxWidth) / 2);
+  const scrollRef = useRef<ScrollView>(null);
+  const guide = useScreenGuide({ screen: 'bhakti', ready: true, scrollRef });
   const isDark = useColorScheme() === 'dark';
   const theme = useMemo(() => themeColor(isDark), [isDark]);
   const appIdentity = useAppIdentity();
@@ -260,6 +263,7 @@ export default function BhaktiScreen() {
       <View pointerEvents="none" style={{ position: 'absolute', top: 360, right: -GLOW_RIGHT - columnMargin, width: 220, height: 220, borderRadius: 110, backgroundColor: theme.brandSoft, opacity: 0.72 }} />
       <View pointerEvents="none" style={{ position: 'absolute', top: 620, left: -GLOW_LEFT - columnMargin, width: 240, height: 240, borderRadius: 120, backgroundColor: isDark ? COLORS.navGlowIvoryDark : COLORS.navGlowGoldLight, opacity: 0.66 }} />
       <ScrollView
+        ref={scrollRef}
         contentContainerStyle={{ paddingBottom: insets.bottom + NAV_BAR_CLEARANCE, gap: 28 }}
         onScroll={navScrollHandler}
         scrollEventThrottle={16}
@@ -333,6 +337,7 @@ export default function BhaktiScreen() {
               <Feather name="chevron-left" size={20} color={theme.text} />
             </PressableSurface>
             <PressableSurface
+              {...guideTarget('bhakti.insights')}
               haptic="selection"
               onPress={() => router.push('/bhakti/insights' as Href)}
               accessibilityLabel="Bhakti insights"
@@ -373,7 +378,7 @@ export default function BhaktiScreen() {
           <View style={{ gap: 12 }}>
             <SectionHeader label="Explore" />
 
-            <View style={{ gap: 12 }}>
+            <View {...guideTarget('bhakti.explore')} style={{ gap: 12 }}>
               {chunkPairs(activeCards).map((row, rowIndex) => (
                 <View key={row[0]?.id ?? rowIndex} style={{ flexDirection: 'row', gap: 12 }}>
                   {row.map((card, columnIndex) => {
@@ -458,10 +463,12 @@ export default function BhaktiScreen() {
             </View>
           </View>
 
-          <BhaktiContinueLinks />
+          <View {...guideTarget('bhakti.continue')}>
+            <BhaktiContinueLinks />
+          </View>
         </View>
       </ScrollView>
-
+      {guide}
     </Screen>
   );
 }

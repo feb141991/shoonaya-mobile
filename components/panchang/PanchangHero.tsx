@@ -7,7 +7,7 @@ import type { PanchangData } from '@sangam/panchang-engine';
 
 import { LunarDay } from '@/components/panchang/LunarDay';
 import { SolarSceneView } from '@/components/panchang/solar/SolarSceneView';
-import { COLORS, FEATURE_COLORS, FONTS, OVERLAYS, themeColor } from '@/lib/constants';
+import { COLORS, FEATURE_COLORS, FONTS, OVERLAYS, RADII, themeColor } from '@/lib/constants';
 import type { SkyPhase } from '@/lib/skyPhase';
 import { formatClock, type SolarDay, type SolarWindowId } from '@/lib/solarDay';
 
@@ -162,6 +162,8 @@ type Props = {
   isNight: boolean;
   isDark: boolean;
   topInset: number;
+  /** True when the window is wider than the column: the stage then sits below the status bar with rounded top corners (AGENTS.md section 66). */
+  roundedTop?: boolean;
   day: PanchangData;
   date: Date;
   tradition: string;
@@ -193,6 +195,7 @@ export function PanchangHero({
   isNight,
   isDark,
   topInset,
+  roundedTop = false,
   day,
   date,
   tradition,
@@ -222,7 +225,17 @@ export function PanchangHero({
   return (
     <View style={{ width: '100%', backgroundColor: theme.bg }}>
       {/* Upper interactive 3D Sky Stage (top-bleed to status bar) */}
-      <View style={{ width: '100%', height: stageHeight, overflow: 'hidden', justifyContent: 'space-between' }}>
+      <View
+        testID="panchang-stage"
+        style={{
+          width: '100%',
+          height: stageHeight,
+          overflow: 'hidden',
+          justifyContent: 'space-between',
+          borderTopLeftRadius: roundedTop ? RADII.xl : 0,
+          borderTopRightRadius: roundedTop ? RADII.xl : 0,
+        }}
+      >
         {showWebGl && solarDay ? (
           <SolarSceneView
             day={solarDay}
