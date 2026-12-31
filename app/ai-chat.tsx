@@ -29,7 +29,7 @@ import { useAiChat, DAILY_AI_MESSAGE_LIMIT, type ChatMessage } from '@/hooks/use
 import { reportAiChatResponse, type AiReportReason } from '@/lib/ai-safety';
 import { useAppIdentity } from '@/lib/appIdentity';
 import { parseAiMessageCitations } from '@/lib/ai-citations';
-import { OVERLAYS, COLORS, FONTS, SHADOWS, themeColor } from '@/lib/constants';
+import { OVERLAYS, COLORS, FONTS, SHADOWS, themeColor, columnStyle } from '@/lib/constants';
 import { getTraditionGreeting, getTraditionPrompts, getTraditionSymbol } from '@/lib/dharma-mitra-content';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 import { describeFailure } from '@/lib/user-facing-error';
@@ -622,7 +622,7 @@ function AiChatScreen() {
 
       <View
         style={{
-          flex: 1,
+          flex: 1, ...columnStyle('reading'),
           paddingHorizontal: 16,
           paddingTop: Math.max(insets.top + 6, 20),
           paddingBottom: Math.max(insets.bottom, 10),

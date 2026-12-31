@@ -22,7 +22,7 @@ import { ConfettiOverlay } from '@/components/ui/ConfettiOverlay';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { SacredLoader } from '@/components/ui/SacredLoader';
 import { apiFetch } from '@/lib/api';
-import { FEATURE_COLORS, OVERLAYS, COLORS, FONTS, READER_PAPER } from '@/lib/constants';
+import { FEATURE_COLORS, OVERLAYS, COLORS, FONTS, READER_PAPER, columnStyle } from '@/lib/constants';
 import type { PathshalaPath } from '@/lib/pathshala-types';
 import { supabase } from '@/lib/supabase';
 import { isGuestMode } from '@/lib/guestSession';
@@ -869,7 +869,7 @@ function LessonReaderContent() {
             ref={scrollRef}
             contentContainerStyle={{
               paddingTop: Math.max(insets.top, 16) + 8,
-              paddingHorizontal: 20,
+              paddingHorizontal: 20, ...columnStyle('reading'),
               paddingBottom: Math.max(insets.bottom, 16) + 176,
               gap: 18,
             }}

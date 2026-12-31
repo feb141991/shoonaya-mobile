@@ -11,7 +11,7 @@ import { BackButton } from '@/components/ui/BackButton';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { SkeletonRow } from '@/components/ui/SkeletonLoader';
 import { apiFetch } from '@/lib/api';
-import { FEATURE_COLORS, OVERLAYS, COLORS, FONTS, MIN_TOUCH_TARGET, RADII, TYPE } from '@/lib/constants';
+import { FEATURE_COLORS, OVERLAYS, COLORS, FONTS, MIN_TOUCH_TARGET, RADII, TYPE, columnStyle } from '@/lib/constants';
 import {
   clearNotifications,
   fetchNotifications,
@@ -722,6 +722,7 @@ export default function NotificationsScreen() {
         ListFooterComponent={listFooter}
         ItemSeparatorComponent={() => <View style={{ height: 10 }} />}
         contentContainerStyle={{
+          ...columnStyle('reading'),
           paddingTop: Math.max(insets.top + 10, 54),
           paddingHorizontal: 20,
           paddingBottom: Math.max(insets.bottom + 20, 36),

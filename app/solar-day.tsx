@@ -1,7 +1,7 @@
 import { computeAstronomy } from '@sangam/panchang-engine';
 import { useFocusEffect, useRouter } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { AppState, ScrollView, Text, useColorScheme, useWindowDimensions, View } from 'react-native';
+import { AppState, ScrollView, Text, useColorScheme, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { SolarDayFacts } from '@/components/panchang/solar/SolarDayFacts';
 import { SolarEventList } from '@/components/panchang/solar/SolarEventList';
@@ -10,7 +10,7 @@ import { useReducedMotion } from '@/components/ui/Motion';
 import { Pill } from '@/components/ui/Pill';
 import { Screen } from '@/components/ui/Screen';
 import { useSolarDayLocation } from '@/hooks/useSolarDayLocation';
-import { COLORS, LAYOUT, SPACING, TYPE, themeColor } from '@/lib/constants';
+import { COLORS, SPACING, TYPE, themeColor } from '@/lib/constants';
 import { buildSolarDay, localNoonInstant, minutesNowIn, type SolarEventId, type SolarWindowId } from '@/lib/solarDay';
 import { describeSolarMoment } from '@/lib/solarDayText';
 import { wrapMinutes } from '@/lib/solarGeometry';
@@ -41,16 +41,6 @@ export default function SolarDayScreen() {
   const insets = useSafeAreaInsets();
   const reduceMotion = useReducedMotion();
   const { location, status, retry } = useSolarDayLocation();
-  const { width: windowWidth } = useWindowDimensions();
-
-  // Screen caps its content at LAYOUT.contentMaxWidth (760) on every device, so on a phone this is
-  // a no-op. On a wide screen (iPad) that leaves a wide, empty margin on both sides once the sky
-  // picture inside it is already this screen's biggest element — so here the whole screen (not
-  // just the picture) bleeds past that cap, up to a still-bounded 1100pt, not the bare window edge.
-  const availableWidth = windowWidth - insets.left - insets.right;
-  const columnWidth = Math.min(availableWidth, LAYOUT.contentMaxWidth);
-  const contentWidth = Math.min(availableWidth, 1100);
-  const contentBleed = Math.max(0, (contentWidth - columnWidth) / 2);
 
   const [dayOffset, setDayOffset] = useState(0);
   const civilDate = useMemo(() => civilDateIn(location.timezone, dayOffset), [location.timezone, dayOffset]);
@@ -114,9 +104,8 @@ export default function SolarDayScreen() {
   const placeLabel = location.source === 'saved' ? location.city ?? 'Your saved location' : 'Ujjain (reference)';
 
   return (
-    <Screen style={{ flex: 1, backgroundColor: theme.bg, paddingHorizontal: 0, paddingBottom: 0 }} header={{ title: 'Solar Day', onBack: () => router.back() }}>
+    <Screen width="wide" style={{ flex: 1, backgroundColor: theme.bg, paddingHorizontal: 0, paddingBottom: 0 }} header={{ title: 'Solar Day', onBack: () => router.back() }}>
       <ScrollView
-        style={{ width: contentWidth, alignSelf: 'center', marginHorizontal: -contentBleed }}
         contentContainerStyle={{ paddingHorizontal: SPACING.lg, paddingBottom: insets.bottom + SPACING.xxl, gap: SPACING.lg }}
       >
         <View style={{ gap: SPACING.xs }}>

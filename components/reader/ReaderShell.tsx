@@ -27,7 +27,7 @@ import {
   SheetChip,
   type OptionsSheetSection,
 } from '@/components/reader/ReaderControls';
-import { TYPE } from '@/lib/constants';
+import { READER_PAPER, TYPE, columnStyle } from '@/lib/constants';
 import { trackReaderEvent } from '@/lib/analytics/reader-events';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 import { chapterSwipe, createReaderChromeController, isPageTap } from '@/lib/readerChrome';
@@ -44,7 +44,6 @@ import { clampChapterIndex, usesChapterLayout } from '@/lib/readerChapters';
 import { readerControlsPalette } from '@/lib/readerAppearance';
 import { useReaderAppearance } from '@/lib/useReaderAppearance';
 import { ReaderAppearanceContext } from '@/lib/readerAppearanceContext';
-import { READER_PAPER } from '@/lib/constants';
 
 // Shared reader frame for Dharm Veer, Stotram, Katha, Vrat and Festival.
 //
@@ -662,6 +661,7 @@ export function ReaderShell<LanguageCode extends string = string>({
           contentContainerStyle={[
             {
               flexGrow: 1,
+              ...columnStyle('reading'), // the paper runs edge to edge; the text keeps one column (section 66)
               paddingHorizontal: 16,
               paddingTop: topBarHeight + 16,
               paddingBottom: bottomPadding,

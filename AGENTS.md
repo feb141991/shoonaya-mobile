@@ -1346,3 +1346,32 @@ Rules:
   connection requests (a person could not tell which was which), the month arrows in Bhakti insights, close buttons in Kundali, the festival quiz, the
   Sanskara milestone sheet, the Vrat prompt and the Japa sound sheet, and Zen reset. All labelled; the checker, run over the code before the fix,
   finds exactly those 12. Labels are English, like the other interface labels in those files. Not verified with a screen reader on a device.
+
+### 66. A Screen's Width Is One of Three Named Classes, and a Background Is Never Bounded
+- `reading` (760), `wide` (1100) and `full` (no bound) are in `lib/constants.ts` (`LAYOUT`, `maxWidthFor`, `columnStyle`). A screen picks one by name and
+  never writes a number. `Screen` takes `width` (default `reading`, exactly the cap it always had; `fullscreen` still means `full` and wins);
+  a screen that does not use `Screen` spreads `columnStyle('reading')` into the container of its content or uses `ContentColumn`
+  (`components/ui/ContentColumn.tsx`); every reader page gets its column from `ReaderShell`.
+- Bound the content, never the background. `RouteFrame` deliberately adds no cap: it sits outside every screen's own background and outside a
+  reader's paper, so bands beside a capped frame would be painted the wrong colour. A list keeps scrolling across the window and bounds its
+  `contentContainerStyle`; a screen with a coloured root uses `ContentColumn`, whose outer view takes the colour and whose inner view is the column.
+- Every route file in `app/` is placed in `ROUTES` in `__tests__/screen-widths.test.ts`, and the placement is read back from the code (a `Screen`,
+  `ContentColumn`, `columnStyle` call or `ReaderShell` in the syntax tree), so it cannot drift from what the screen draws. A screen that draws no
+  column is `full` and says why; a new screen fails until it is placed.
+- Placed `full` on purpose: Home and Panchang (hero pictures paint edge to edge; bounding them is a redesign, section 8, and would need the
+  rounded-corner treatment Bhakti gives its header), Yatra and Lineage (canvases), onboarding, Japa's practice view, the preparation scene.
+  Placed `wide`: Solar Day only; it replaced its own negative-margin bleed with `width="wide"`. No other `Screen` was promoted to `wide`: they are
+  single columns of cards, and a wider window would only stretch them. Promote one only when its layout is built for the room.
+- Not changed, found on the way: `Screen`'s header pads 20 points and its content 24, so the back button and the first card start 4 points apart
+  on every screen (on phones too). A Modal is drawn outside the column. Bhakti's header picture widens past the column on its own.
+- Origin: 2026-12-31, the founder noted that on an iPad some pages ran the full width and others sat in large margins. 51 screens had `Screen`'s
+  760 cap, Bhakti and Solar Day each worked around it, and 20 had no rule: Notifications showed one card about 914 points wide, reader paragraphs
+  ran about 900 points, and the full-screen AI chat, Sanskara and the Pathshala lesson did the same. Now Notifications, the AI chat, Sanskara, the
+  lesson and the six reader pages (Festival, Vrat, Mela, Dharm Veer, Stotram, Katha) keep to one column.
+- Guards: `__tests__/content-width.test.ts`, `__tests__/screen-widths.test.ts`, and render tests for `Screen`, `ContentColumn`, `ReaderShell`,
+  Notifications and the AI chat (`tablet-screen`, `content-column`, `reader-shell-column`, `notifications-column`, `ai-chat-column`); 10 breaks on
+  scratch copies each turned one red, and the placement checker, run over the previous version of each of the six files changed, flags every one.
+- Seen on the iPad Pro 13-inch simulator (light mode, English, a signed-in account): Notifications in portrait and landscape, the Diwali page in
+  portrait, Solar Day in portrait and landscape, the AI chat and Sanskara in landscape. Not seen: the Pathshala lesson (needs a lesson open), the
+  other five reader pages (same shell), iPhone with a signed-in account, Android, dark mode, large text, or the reader's floating controls and
+  the lesson's bottom controls beside a column (they stay centred on the window by design, not checked on a device).

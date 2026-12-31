@@ -552,5 +552,20 @@ export const STORE_LINKS = {
   androidMarket: 'market://details?id=com.shoonaya.app',
 } as const;
 
-// Two existing 380-point picker columns: keep forms and prose readable on iPad.
-export const LAYOUT = { contentMaxWidth: 760 } as const;
+// How wide a screen's content may grow on a tablet or a landscape phone (AGENTS.md section 66). Each width is a statement about
+// what the screen is, so a screen picks one by name and does not invent a number.
+//   reading  760   text, forms and lists: one column (two existing 380-point picker columns), readable on iPad.
+//   wide    1100   screens built to use the room, such as Solar Day's sky; the bound Solar Day already used (d6a6d8e).
+//   full       -   canvases, heroes and games that paint edge to edge.
+export type ContentWidth = 'reading' | 'wide' | 'full';
+export const LAYOUT = { contentMaxWidth: 760, wideMaxWidth: 1100 } as const;
+
+export function maxWidthFor(width: ContentWidth): number | undefined {
+  return width === 'reading' ? LAYOUT.contentMaxWidth : width === 'wide' ? LAYOUT.wideMaxWidth : undefined;
+}
+
+/** The style that centres a screen's content in the column its width allows. `full` adds nothing. Spread it into a container's style. */
+export function columnStyle(width: ContentWidth): { width?: '100%'; maxWidth?: number; alignSelf?: 'center' } {
+  const maxWidth = maxWidthFor(width);
+  return maxWidth === undefined ? {} : { width: '100%', maxWidth, alignSelf: 'center' };
+}

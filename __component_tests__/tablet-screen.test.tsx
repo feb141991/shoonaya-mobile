@@ -30,6 +30,27 @@ describe('tablet screen', () => {
     await render(<Screen entrance="none" fullscreen testID="content"><Text>Canvas</Text></Screen>);
     expect(StyleSheet.flatten(screen.getByTestId('content').props.style)?.maxWidth).toBeUndefined();
   });
+
+  // AGENTS.md section 66: three named widths.
+  it('draws a wide screen and its header in the same 1100-point column', async () => {
+    await render(<Screen entrance="none" width="wide" testID="content" header={{ title: 'Solar Day', onBack: jest.fn() }}><Text>Sky</Text></Screen>);
+    expect(StyleSheet.flatten(screen.getByTestId('content').props.style)).toMatchObject({ width: '100%', maxWidth: 1100, alignSelf: 'center' });
+    const header = screen.getByText('Solar Day').parent?.parent;
+    expect(StyleSheet.flatten(header?.props.style)).toMatchObject({ width: '100%', maxWidth: 1100, alignSelf: 'center' });
+  });
+
+  it('keeps the reading column when no width is given, and draws no bound for width="full"', async () => {
+    await render(<Screen entrance="none" testID="plain"><Text>Body</Text></Screen>);
+    expect(StyleSheet.flatten(screen.getByTestId('plain').props.style)?.maxWidth).toBe(760);
+    await render(<Screen entrance="none" width="full" testID="open" header={{ title: 'Open', onBack: jest.fn() }}><Text>Body</Text></Screen>);
+    expect(StyleSheet.flatten(screen.getByTestId('open').props.style)?.maxWidth).toBeUndefined();
+    expect(StyleSheet.flatten(screen.getByText('Open').parent?.parent?.props.style)?.maxWidth).toBeUndefined();
+  });
+
+  it('lets fullscreen win over a width, because fullscreen also removes the safe-area top', async () => {
+    await render(<Screen entrance="none" fullscreen width="reading" testID="content"><Text>Canvas</Text></Screen>);
+    expect(StyleSheet.flatten(screen.getByTestId('content').props.style)?.maxWidth).toBeUndefined();
+  });
 });
 
 

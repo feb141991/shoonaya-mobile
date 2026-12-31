@@ -1,16 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import {
-  ActivityIndicator,
-  Alert,
-  Modal,
-  Pressable,
-  ScrollView,
-  StyleSheet,
-  Text,
-  TextInput,
-  View,
-  useColorScheme,
-} from 'react-native';
+import { ActivityIndicator, Alert, Modal, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useColorScheme } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import Feather from '@expo/vector-icons/Feather';
@@ -18,6 +7,7 @@ import * as Haptics from 'expo-haptics';
 
 import { FEATURE_COLORS, COLORS, FONTS, MIN_TOUCH_TARGET, RADII, SHADOWS, SPACING, TYPE, themeColor } from '@/lib/constants';
 import { Card } from '@/components/ui/Card';
+import { ContentColumn } from '@/components/ui/ContentColumn';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { DatePickerField } from '@/components/ui/DatePickerField';
 import { supabase } from '@/lib/supabase';
@@ -416,7 +406,7 @@ export default function SanskaraScreen() {
   );
 
   return (
-    <View style={[styles.container, { backgroundColor: theme.bg, paddingTop: insets.top }]}>
+    <ContentColumn style={[styles.container, { backgroundColor: theme.bg, paddingTop: insets.top }]}>
       {/* Top Header */}
       <View style={styles.topBar}>
         <PressableSurface
@@ -962,7 +952,7 @@ export default function SanskaraScreen() {
           </Pressable>
         </Pressable>
       </Modal>
-    </View>
+    </ContentColumn>
   );
 }
 

@@ -11,7 +11,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSchemeOrReaderAppearance } from '@/lib/readerAppearanceContext';
 import Feather from '@expo/vector-icons/Feather';
 
-import { SPACING, FONTS, LAYOUT, MIN_TOUCH_TARGET } from '@/lib/constants';
+import { SPACING, FONTS, MIN_TOUCH_TARGET, columnStyle, type ContentWidth } from '@/lib/constants';
 
 type ScreenProps = PropsWithChildren<ViewProps> & {
   header?: {
@@ -21,6 +21,9 @@ type ScreenProps = PropsWithChildren<ViewProps> & {
   };
   entrance?: 'none' | 'fade-up';
   fullscreen?: boolean;
+  // How wide the content and the header may grow (AGENTS.md section 66). `reading` unless a screen says otherwise;
+  // `fullscreen` also means `full`.
+  width?: ContentWidth;
 };
 
 // Default background stays COLORS.creamBg unconditionally (not system-theme
@@ -33,7 +36,8 @@ type ScreenProps = PropsWithChildren<ViewProps> & {
 // resolve left-to-right), so this default only matters for screens that
 // haven't opted into their own theming, and changing it would have altered
 // Login's appearance without being asked to touch it.
-export function Screen({ children, style, header, entrance = 'fade-up', fullscreen = false, ...props }: ScreenProps) {
+export function Screen({ children, style, header, entrance = 'fade-up', fullscreen = false, width = 'reading', ...props }: ScreenProps) {
+  const column = columnStyle(fullscreen ? 'full' : width);
   // Follows the reader paper theme inside a ReaderPaperScope / ReaderShell.
   const { isDark, theme } = useSchemeOrReaderAppearance();
   const contentOpacity = useRef(new Animated.Value(entrance === 'none' ? 1 : 0)).current;
@@ -85,8 +89,8 @@ export function Screen({ children, style, header, entrance = 'fade-up', fullscre
         <View
           style={{
             width: '100%',
-            maxWidth: fullscreen ? undefined : LAYOUT.contentMaxWidth,
             alignSelf: 'center',
+            ...column,
             paddingTop: 12,
             paddingBottom: 16,
             paddingHorizontal: 20,
@@ -137,7 +141,7 @@ export function Screen({ children, style, header, entrance = 'fade-up', fullscre
             transform: [{ translateY: contentTranslate }],
           },
           style,
-          !fullscreen && { width: '100%', maxWidth: LAYOUT.contentMaxWidth, alignSelf: 'center' },
+          column,
         ]}
         {...props}
       >

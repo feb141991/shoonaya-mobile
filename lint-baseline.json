@@ -3,17 +3,17 @@
   "rules": {
     "@typescript-eslint/no-explicit-any": 207,
     "@typescript-eslint/no-require-imports": 13,
-    "@typescript-eslint/no-unused-vars": 209,
-    "import/first": 199,
-    "import/no-duplicates": 10,
+    "@typescript-eslint/no-unused-vars": 203,
+    "import/first": 196,
+    "import/no-duplicates": 8,
     "no-console": 50,
     "no-empty": 42,
     "no-unused-vars": 2,
     "react-hooks/exhaustive-deps": 36,
-    "react-hooks/immutability": 43,
+    "react-hooks/immutability": 33,
     "react-hooks/preserve-manual-memoization": 25,
     "react-hooks/purity": 10,
-    "react-hooks/refs": 476,
+    "react-hooks/refs": 464,
     "react-hooks/set-state-in-effect": 108,
     "unused-eslint-disable-directive": 1
   }
