@@ -1,0 +1,124 @@
+{
+  "brand": "SHOONAYA",
+  "captures": "artifacts/screenshots/aso/store-v3/raw",
+  "out": "artifacts/screenshots/aso/store-v3/ios",
+  "statusReference": "pathshala.png",
+  "creative": {
+    "out": "artifacts/screenshots/aso/store-v3/creative/final",
+    "background": "assets/heroes/hindu/diwali-deepam-serenity.webp",
+    "header": ["Know when tomorrow", "is sacred."],
+    "search": ["Know when", "tomorrow is", "sacred."],
+    "main": "panchang.png",
+    "side": "japa.png",
+    "cards": [
+      { "crop": [228, 1716, 242, 208], "center": [2278, 1632], "roll": 2.6 },
+      { "crop": [852, 1716, 242, 208], "center": [2748, 1608], "roll": -1.6 }
+    ]
+  },
+  "shots": [
+    {
+      "name": "01-home", "capture": "home-guest.png", "statusBar": "keep",
+      "title": "Your daily sanctuary", "lines": ["Prayer, sacred days and reflection in one place."],
+      "background": { "cover": "assets/japa/scenes/temple-lamp.webp", "top": 0.82, "bottom": 0.72 },
+      "cards": [
+        { "crop": [410, 1414, 500, 180], "corner": 40, "scale": 1.3, "shift": [-24, -56], "roll": 1.6 },
+        { "crop": [73, 1869, 1138, 298], "corner": 80, "scale": 0.84, "shift": [0, 10], "roll": 1.6 }
+      ],
+      "props": [ { "art": "assets/relics/diya-bronze.png", "center": [1085, 2395], "size": 400, "flip": true, "glow": true } ]
+    },
+    {
+      "name": "02-dharm-veer", "capture": "dharm-veer-story.png", "statusBar": "keep",
+      "title": "Dharm Veer", "lines": ["Meet the heroes of dharma, chapter by chapter."],
+      "background": { "cover": "assets/startup-scenes/hindu-temple.webp", "top": 0.62, "bottom": 0.66 },
+      "cards": [ { "crop": [49, 506, 1222, 1011], "corner": 56, "scale": 0.82, "shift": [0, -30], "roll": 1.8 } ],
+      "props": [ { "art": "assets/icons/dharmveer.png", "center": [225, 2385], "size": 400 } ]
+    },
+    {
+      "name": "03-quiz", "capture": "quiz.png", "statusBar": "keep",
+      "title": "Daily Quiz", "lines": ["One question a day from your tradition."],
+      "background": { "cover": "assets/japa/scenes/cosmos.webp", "top": 0.45, "bottom": 0.6, "shade": [14, 8, 34] },
+      "cards": [ { "crop": [62, 428, 1196, 588], "corner": 84, "scale": 0.80, "shift": [0, -8], "motionDy": -8, "roll": 1.2 } ],
+      "props": [ { "art": "assets/icons/quiz.png", "center": [1085, 2385], "size": 420 } ]
+    },
+    {
+      "name": "04-panchang", "capture": "panchang.png", "statusBar": "light",
+      "title": "Panchang", "lines": ["See today’s tithi, sunrise and sunset."],
+      "background": { "cover": "assets/japa/scenes/midnight.webp", "top": 0.55, "bottom": 0.66, "shade": [9, 8, 20] },
+      "cards": [
+        { "crop": [228, 1716, 242, 208], "scale": 1.45, "pad": [60, 26], "center": [336, 1816], "roll": 2.6 },
+        { "crop": [852, 1716, 242, 208], "scale": 1.45, "pad": [60, 26], "center": [1046, 1790], "roll": -1.6 }
+      ],
+      "props": [ { "art": "assets/relics/diya-bronze.png", "center": [237, 2393], "size": 430, "glow": true } ]
+    },
+    {
+      "name": "05-japa", "capture": "japa.png", "statusBar": "keep",
+      "title": "Japa Mala", "lines": ["Choose a mantra and count each round."],
+      "background": { "cover": "assets/japa/scenes/himalayan-dawn.webp", "top": 0.84, "bottom": 0.74 },
+      "cards": [ { "crop": [60, 723, 1201, 787], "corner": 96, "scale": 0.78, "shift": [0, 34], "roll": 2.2 } ],
+      "props": [ { "art": "assets/relics/mala.png", "center": [215, 2385], "size": 430, "knockoutWhite": true } ]
+    },
+    {
+      "name": "06-pathshala", "capture": "pathshala.png", "statusBar": "keep",
+      "title": "Pathshala", "lines": ["Learn sacred wisdom at your own pace."],
+      "background": { "cover": "assets/japa/scenes/forest-ashram.webp", "top": 0.8, "bottom": 0.7 },
+      "cards": [
+        { "crop": [61, 652, 1199, 456], "corner": 76, "scale": 0.83, "shift": [-16, 24], "roll": 1.8 },
+        { "crop": [61, 1662, 1199, 457], "corner": 76, "scale": 0.83, "shift": [16, 0], "roll": 1.6 }
+      ],
+      "props": [ { "art": "assets/relics/diya-bronze.png", "center": [1085, 2395], "size": 400, "flip": true, "glow": true } ]
+    },
+    {
+      "name": "07-shloka", "capture": "shloka.png", "statusBar": "replace",
+      "title": "Daily Shloka", "lines": ["Read the verse, its pronunciation and meaning."],
+      "background": { "cover": "assets/japa/scenes/river-ghat.webp", "top": 0.84, "bottom": 0.72 },
+      "cards": [ { "crop": [56, 784, 1208, 690], "scale": 0.78, "shift": [0, 18], "roll": 2.0 } ],
+      "props": [ { "art": "assets/relics/diya-bronze.png", "center": [225, 2395], "size": 400, "glow": true } ]
+    },
+    {
+      "name": "08-bhakti", "capture": "bhakti.png", "statusBar": "keep",
+      "title": "Bhakti", "lines": ["Explore sacred stories, stotras and hymns."],
+      "background": { "layer": "assets/heroes/hindu/krishna-cosmic-flute.webp", "scale": 2.3, "focusX": 0.66, "fade": 560, "from": [10, 18, 44], "to": [6, 12, 32] },
+      "cards": [
+        { "crop": [59, 1381, 581, 543], "corner": 72, "scale": 0.87, "shift": [-72, 0], "roll": 2.6 },
+        { "crop": [680, 1381, 581, 543], "corner": 72, "scale": 0.87, "shift": [72, 0], "roll": -2.2 }
+      ],
+      "props": [ { "art": "assets/relics/diya-bronze.png", "center": [1085, 2395], "size": 400, "flip": true, "glow": true } ]
+    },
+    {
+      "name": "09-kutumb", "capture": "kul.png", "statusBar": "replace",
+      "title": "Kutumb", "lines": ["Create a private space for your family."],
+      "background": { "layer": "assets/heroes/hindu/vat-savitri-banyan.webp", "scale": 2.3, "focusX": 0.34, "fade": 620, "from": [16, 28, 40], "to": [8, 14, 20] },
+      "cards": [ { "crop": [48, 425, 1222, 848], "scale": 0.82, "roll": 1.8 } ],
+      "props": [ { "art": "assets/relics/diya-bronze.png", "center": [1085, 2395], "size": 400, "flip": true, "glow": true } ]
+    },
+    {
+      "name": "10-play", "capture": "play.png", "statusBar": "keep",
+      "title": "Play & Learn", "lines": ["Explore the Mahabharata through a game of judgment."],
+      "background": { "layer": "assets/heroes/hindu/vivah-panchami-mandap.webp", "scale": 2.1, "fade": 560, "from": [16, 20, 36], "to": [8, 10, 18] },
+      "cards": [
+        { "crop": [104, 1016, 1114, 872], "scale": 0.93, "shift": [10, -12], "roll": 1.6 },
+        { "crop": [56, 590, 1210, 236], "scale": 0.84, "shift": [-14, 0], "roll": 1.6 }
+      ]
+    },
+    {
+      "name": "11-progress", "capture": "my-progress.png", "statusBar": "keep",
+      "title": "My Progress", "lines": ["Follow your daily practice, one week at a time."],
+      "background": { "cover": "assets/startup-scenes/hindu-sunrise.webp", "top": 0.66, "bottom": 0.6 },
+      "cards": [ { "crop": [150, 402, 1020, 927], "corner": 40, "scale": 0.78, "shift": [-10, 37], "roll": 2.0 } ],
+      "props": [ { "art": "assets/relics/mala.png", "center": [1100, 2385], "size": 430, "knockoutWhite": true } ]
+    },
+    {
+      "name": "12-mandali", "capture": "mandali.png", "statusBar": "replace",
+      "title": "Never practice alone", "lines": ["Find your Mandali and connect with people", "who share your tradition around the world."],
+      "background": { "layer": "assets/heroes/hindu/dev-deepawali-varanasi.webp", "scale": 1.42, "fade": 420, "from": [17, 22, 48], "to": [9, 11, 22] },
+      "cards": [ { "crop": [40, 856, 1250, 282], "scale": 0.80, "shift": [0, -4], "roll": 2.2 } ]
+    },
+    {
+      "name": "13-live-darshan", "capture": "live-darshan.png", "statusBar": "replace",
+      "title": "Live Darshan", "lines": ["Be close to sacred places, wherever you are."],
+      "background": { "layer": "assets/heroes/hindu/chintpurni-devi-shrine.webp", "scale": 2.0, "focusX": 0.36, "fade": 520, "from": [14, 24, 46], "to": [8, 12, 24] },
+      "cards": [ { "crop": [56, 540, 1164, 134], "scale": 0.92, "pad": [16, 16], "shift": [0, 8], "roll": 2.0 } ],
+      "props": [ { "art": "assets/relics/diya-bronze.png", "center": [225, 2395], "size": 400, "glow": true } ]
+    }
+  ]
+}
