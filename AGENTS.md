@@ -1317,3 +1317,32 @@ Rules:
   person's own members injected into its `self` and `patni` slots, and `VanshBottomHud` prints `gotra || 'Kashyapa'`, a hard-coded Gotra, for
   anyone who has not recorded one. Both put lineage the person never entered on screen in a private family tree.
   Not verified on a device or simulator: the tip beside an orbiting orb, the arrow, Android, dark mode, large text, reduce-motion.
+
+### 64. A Term Is Explained From One Glossary, Through One Hint, and the Text Is Content
+- Short explanations of terms live in `lib/glossary.ts` and nowhere else; a screen shows one through `InfoHint` (`components/ui/InfoHint.tsx`,
+  an "i" with a 44-point touch target that opens an `AnchoredTip` beside it) or, as Panchang's rows do, inline with `glossaryTextForTerm`.
+  `InfoButton` is the same circle for a screen that opens its own sheet (Kutumb's header). Never keep a private copy of a term's meaning.
+- An entry states what a term means in a tradition, so it is spiritual content (section 3): a source actually read, the tradition it holds for,
+  and a native reviewer for Hindi or Punjabi (section 27). Entries are English only. A term with no entry gets no hint, never a generic line.
+  Waiting for reviewed text (named in the header of `lib/glossary.ts`): Lagna, Dasha, Ayanamsha and Timing Confidence (Kundali); Gotra, Pravara,
+  Kuldevi, Kuldevta (Kutumb); Seva score, karma and shields (My Progress); Sankalpa, Nitya Karma, Ashrama, Japa round.
+- A tip never aims at a place that was not checked: a button that was not measured, has no size, or is under a bar is not pointed at and the
+  tip sits in the middle (`lib/tipPlacement.ts`, section 63). A tip opens at once and is placed when the reading arrives, so a lost reading
+  cannot make a tap do nothing.
+- A small circle is not a small target: the visible dot is 20 points with `hitSlop` to 44 (section 8). `PressableSurface` forces `minHeight: 44` and
+  ignores a smaller height, so a 20-by-20 `PressableSurface` is a 20-wide, 44-tall pill: Kutumb's "About Kutumb" was exactly that until now.
+- Done 2026-12-31: the ten Panchang explanations moved here word for word (checked by comparing the old table with the new, 0 differences),
+  the Panchang rows, Solar Day cards and Kundali birth Panchang card read them, and the five Kundali limb names carry an `InfoHint` using the
+  Panchang screen's own text. Those hints are English even on a Hindi card, as Panchang's rows already were.
+- Guards: `__tests__/glossary.test.ts` (names the screens ask for), `__tests__/tip-placement.test.ts` and `__component_tests__/info-hint.test.tsx`
+  (13 tests; 12 breaks on scratch copies each turned one red). Not verified on a device, in dark mode, with large text, or on Android.
+
+### 65. An Icon-Only Button Has a Name
+- A `Pressable`, `PressableSurface` or `Touchable*` that draws only an icon or an image needs `accessibilityLabel` saying what it does:
+  VoiceOver and TalkBack otherwise say "button" and nothing else. `__tests__/icon-only-controls-labelled.test.ts` reads every file in `app/`
+  and `components/` as a syntax tree and fails on one without it (it gives the benefit of the doubt to a spread of props and to a bare
+  `{value}` child, which may carry a label or text). It does not check that a label is accurate, translated or well read.
+- Origin: 2026-12-31 tooltip audit. A scan that counted about 164 icon-only buttons (a heuristic, not this checker) found 12 with no label: AI chat send and scroll-to-latest, Accept and Decline on Mandali
+  connection requests (a person could not tell which was which), the month arrows in Bhakti insights, close buttons in Kundali, the festival quiz, the
+  Sanskara milestone sheet, the Vrat prompt and the Japa sound sheet, and Zen reset. All labelled; the checker, run over the code before the fix,
+  finds exactly those 12. Labels are English, like the other interface labels in those files. Not verified with a screen reader on a device.

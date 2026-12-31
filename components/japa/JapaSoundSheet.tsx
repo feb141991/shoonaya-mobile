@@ -34,7 +34,7 @@ export function JapaSoundSheet({ visible, selectedId, options, isDark, cardBg, b
               <Text style={{ ...TYPE.screenTitle, color: text }}>Sacred Ambient Sound</Text>
               <Text style={{ ...TYPE.caption, color: dim }}>Continuous harmonic drone to anchor your chanting</Text>
             </View>
-            <PressableSurface haptic="selection" onPress={onClose} hitSlop={10} style={{ width: 32, height: 32, minHeight: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: isDark ? OVERLAYS.white[0.05] : OVERLAYS.black[0.04] }}>
+            <PressableSurface haptic="selection" onPress={onClose} accessibilityLabel="Close sound settings" hitSlop={10} style={{ width: 32, height: 32, minHeight: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: isDark ? OVERLAYS.white[0.05] : OVERLAYS.black[0.04] }}>
               <Feather name="x" size={16} color={dim} />
             </PressableSurface>
           </View>

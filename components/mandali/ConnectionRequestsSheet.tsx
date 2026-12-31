@@ -129,6 +129,8 @@ export function ConnectionRequestsSheet({ visible, requests, onClose, onAccept, 
                       haptic="selection"
                       disabled={isBusy}
                       onPress={() => handleAccept(request)}
+                      accessibilityLabel={`Accept connection request from ${name}`}
+                      hitSlop={4}
                       style={{ width: 36, height: 36, minHeight: 0, borderRadius: 18, backgroundColor: theme.brand, alignItems: 'center', justifyContent: 'center', opacity: isBusy ? 0.6 : 1 }}
                     >
                       {isBusy ? <ActivityIndicator size="small" color={COLORS.ink} /> : <Feather name="check" size={16} color={COLORS.ink} />}
@@ -137,6 +139,8 @@ export function ConnectionRequestsSheet({ visible, requests, onClose, onAccept, 
                       haptic="selection"
                       disabled={isBusy}
                       onPress={() => handleReject(request)}
+                      accessibilityLabel={`Decline connection request from ${name}`}
+                      hitSlop={4}
                       style={{ width: 36, height: 36, minHeight: 0, borderRadius: 18, borderWidth: 1, borderColor: theme.premiumBorder, alignItems: 'center', justifyContent: 'center', opacity: isBusy ? 0.6 : 1 }}
                     >
                       <Feather name="x" size={16} color={theme.dim} />

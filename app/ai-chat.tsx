@@ -841,19 +841,11 @@ function AiChatScreen() {
             {showScrollBottom && (
               <Pressable
                 onPress={scrollToBottom}
+                accessibilityRole="button" accessibilityLabel="Scroll to latest message" hitSlop={4}
                 style={{
-                  position: 'absolute',
-                  bottom: 12,
-                  right: 12,
-                  width: 36,
-                  height: 36,
-                  borderRadius: 18,
-                  backgroundColor: theme.card,
-                  borderWidth: 1,
-                  borderColor: theme.premiumBorder,
-                  boxShadow: isDark ? SHADOWS.md.dark : SHADOWS.md.light,
-                  alignItems: 'center',
-                  justifyContent: 'center',
+                  position: 'absolute', bottom: 12, right: 12, width: 36, height: 36, borderRadius: 18,
+                  backgroundColor: theme.card, borderWidth: 1, borderColor: theme.premiumBorder,
+                  boxShadow: isDark ? SHADOWS.md.dark : SHADOWS.md.light, alignItems: 'center', justifyContent: 'center',
                 }}
               >
                 <Feather name="chevron-down" size={18} color={theme.text} />
@@ -899,15 +891,10 @@ function AiChatScreen() {
           <Pressable
             onPress={() => handleSend()}
             disabled={streaming || !input.trim()}
+            accessibilityRole="button" accessibilityLabel={streaming ? 'Sending message' : 'Send message'} hitSlop={3}
             style={({ pressed }) => ({
-              width: 38,
-              height: 38,
-              borderRadius: 19,
-              backgroundColor: input.trim() ? theme.userBubble : theme.cardSoft,
-              borderWidth: input.trim() ? 0 : 1,
-              borderColor: theme.borderSoft,
-              alignItems: 'center',
-              justifyContent: 'center',
+              width: 38, height: 38, borderRadius: 19, backgroundColor: input.trim() ? theme.userBubble : theme.cardSoft,
+              borderWidth: input.trim() ? 0 : 1, borderColor: theme.borderSoft, alignItems: 'center', justifyContent: 'center',
               opacity: pressed ? 0.85 : 1,
             })}
           >

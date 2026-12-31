@@ -194,6 +194,7 @@ export default function FestivalQuizScreen() {
           <PressableSurface
             haptic="selection"
             onPress={() => (router.canGoBack() ? router.back() : router.replace('/(tabs)'))}
+            accessibilityLabel="Close quiz"
             style={{ width: 40, height: 40, borderRadius: 20, borderWidth: 1, borderColor: theme.premiumBorder, backgroundColor: theme.glass, alignItems: 'center', justifyContent: 'center', boxShadow: isDark ? SHADOWS.sm.dark : SHADOWS.sm.light }}
           >
             <Feather name="x" size={19} color={theme.text} />

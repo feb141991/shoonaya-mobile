@@ -2,7 +2,9 @@ import { StyleSheet, Text, View } from 'react-native';
 import Feather from '@expo/vector-icons/Feather';
 
 import { Card } from '@/components/ui/Card';
+import { InfoHint } from '@/components/ui/InfoHint';
 import { COLORS, FONTS, RADII, TYPE, themeColor } from '@/lib/constants';
+import type { GlossaryId } from '@/lib/glossary';
 import { BirthPanchangSnapshot, isValidBirthPanchangSnapshot } from '@/lib/kundali-contract';
 import { AppLanguage, normalizeContentLanguage } from '@/lib/language-runtime';
 
@@ -126,6 +128,17 @@ function formatTransitionTime(isoUtc: string | null, timezone: string, language:
   }
 }
 
+// A limb's name with an "i" beside it that explains the term. The explanation is the Panchang screen's own text
+// (lib/glossary.ts), in English, so the same word reads the same way on both screens.
+function LimbLabel({ label, term, isDark, color }: { label: string; term: GlossaryId; isDark: boolean; color: string }) {
+  return (
+    <View style={styles.limbKeyRow}>
+      <Text style={[styles.limbKey, styles.limbKeyText, { color }]}>{label}</Text>
+      <InfoHint term={term} isDark={isDark} />
+    </View>
+  );
+}
+
 export function BirthPanchangCard({ snapshot, isDark, timeUnknown, language }: BirthPanchangCardProps) {
   const theme = themeColor(isDark);
   const langKey = normalizeContentLanguage(language);
@@ -200,7 +213,7 @@ export function BirthPanchangCard({ snapshot, isDark, timeUnknown, language }: B
       <View style={styles.limbsGrid}>
         {/* 1. Tithi */}
         <View style={[styles.limbItem, { backgroundColor: theme.cardSoft, borderColor: theme.borderSoft }]}>
-          <Text style={[styles.limbKey, { color: theme.dim }]}>{t.tithi}</Text>
+          <LimbLabel label={t.tithi} term="tithi" isDark={isDark} color={theme.dim} />
           <Text style={[styles.limbVal, { color: theme.text }]}>{snapshot.tithi.name}</Text>
           <View style={styles.pakshaRow}>
             <View style={[styles.pakshaBadge, { backgroundColor: theme.brandSoft }]}>
@@ -218,14 +231,14 @@ export function BirthPanchangCard({ snapshot, isDark, timeUnknown, language }: B
 
         {/* 2. Vara */}
         <View style={[styles.limbItem, { backgroundColor: theme.cardSoft, borderColor: theme.borderSoft }]}>
-          <Text style={[styles.limbKey, { color: theme.dim }]}>{t.vara}</Text>
+          <LimbLabel label={t.vara} term="vara" isDark={isDark} color={theme.dim} />
           <Text style={[styles.limbVal, { color: theme.text }]}>{snapshot.vara.name}</Text>
           <Text style={[styles.limbSub, { color: theme.dim }]}>{varaDisplay}</Text>
         </View>
 
         {/* 3. Nakshatra */}
         <View style={[styles.limbItem, { backgroundColor: theme.cardSoft, borderColor: theme.borderSoft }]}>
-          <Text style={[styles.limbKey, { color: theme.dim }]}>{t.nakshatra}</Text>
+          <LimbLabel label={t.nakshatra} term="nakshatra" isDark={isDark} color={theme.dim} />
           <Text style={[styles.limbVal, { color: theme.brandStrong }]}>{snapshot.nakshatra.name}</Text>
           <Text style={[styles.limbSub, { color: theme.dim }]}>
             {snapshot.nakshatra.pada ? `${t.pada} ${snapshot.nakshatra.pada}` : `${t.index} ${snapshot.nakshatra.index + 1}`}
@@ -239,7 +252,7 @@ export function BirthPanchangCard({ snapshot, isDark, timeUnknown, language }: B
 
         {/* 4. Yoga */}
         <View style={[styles.limbItem, { backgroundColor: theme.cardSoft, borderColor: theme.borderSoft }]}>
-          <Text style={[styles.limbKey, { color: theme.dim }]}>{t.yoga}</Text>
+          <LimbLabel label={t.yoga} term="yoga" isDark={isDark} color={theme.dim} />
           <Text style={[styles.limbVal, { color: theme.text }]}>{snapshot.yoga.name}</Text>
           <Text style={[styles.limbSub, { color: theme.dim }]}>#{snapshot.yoga.index + 1} / 27</Text>
           {yogaEnds ? (
@@ -251,7 +264,7 @@ export function BirthPanchangCard({ snapshot, isDark, timeUnknown, language }: B
 
         {/* 5. Karana */}
         <View style={[styles.limbItem, { width: '100%', backgroundColor: theme.cardSoft, borderColor: theme.borderSoft }]}>
-          <Text style={[styles.limbKey, { color: theme.dim }]}>{t.karana}</Text>
+          <LimbLabel label={t.karana} term="karana" isDark={isDark} color={theme.dim} />
           <Text style={[styles.limbVal, { color: theme.text }]}>{snapshot.karana.name}</Text>
           <Text style={[styles.limbSub, { color: theme.dim }]}>
             {t.halfTithi} #{snapshot.karana.index} / 60
@@ -330,6 +343,8 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     gap: 4,
   },
+  limbKeyRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  limbKeyText: { flex: 1, minWidth: 0 },
   limbKey: {
     ...TYPE.caption,
     fontSize: 11,

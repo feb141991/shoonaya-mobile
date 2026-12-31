@@ -314,13 +314,13 @@ export default function BhaktiInsightsScreen() {
             <Text style={{ ...TYPE.micro, letterSpacing: 1, textTransform: 'uppercase', color: `${ROSE}99`, paddingHorizontal: 2 }}>Calendar</Text>
             <View style={{ borderRadius: 16, borderWidth: 1, borderColor: theme.border, backgroundColor: theme.card, padding: 16, gap: 10 }}>
               <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-                <PressableSurface haptic="selection" onPress={() => setCal((c) => { const d = new Date(c.year, c.month - 1, 1); return { year: d.getFullYear(), month: d.getMonth() }; })} style={{ borderRadius: 16 }}>
+                <PressableSurface haptic="selection" accessibilityLabel="Previous month" onPress={() => setCal((c) => { const d = new Date(c.year, c.month - 1, 1); return { year: d.getFullYear(), month: d.getMonth() }; })} style={{ borderRadius: 16 }}>
                   <View style={{ width: 32, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: theme.bg }}>
                     <Feather name="chevron-left" size={16} color={ROSE} />
                   </View>
                 </PressableSurface>
                 <Text style={{ fontFamily: FONTS.serif, fontSize: 13, color: theme.text }}>{calLabel}</Text>
-                <PressableSurface haptic="selection" onPress={() => setCal((c) => { const d = new Date(c.year, c.month + 1, 1); return { year: d.getFullYear(), month: d.getMonth() }; })} style={{ borderRadius: 16 }}>
+                <PressableSurface haptic="selection" accessibilityLabel="Next month" onPress={() => setCal((c) => { const d = new Date(c.year, c.month + 1, 1); return { year: d.getFullYear(), month: d.getMonth() }; })} style={{ borderRadius: 16 }}>
                   <View style={{ width: 32, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: theme.bg }}>
                     <Feather name="chevron-right" size={16} color={ROSE} />
                   </View>

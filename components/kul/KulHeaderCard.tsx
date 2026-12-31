@@ -1,8 +1,10 @@
-// Moved verbatim from app/kul.tsx (file-size split, AGENTS.md section 32). The Kutumb header card: name, emoji, rename, members, invite; no behaviour change.
+// Moved verbatim from app/kul.tsx (file-size split, AGENTS.md section 32). The Kutumb header card: name, emoji, rename, members, invite.
+// Changed 2026-12-31: the "About Kutumb" (i) is the shared InfoButton, a 44-point touch target (see the note beside it).
 
 import { Card } from "@/components/ui/Card";
-import { View, Text, TextInput, ActivityIndicator } from "react-native";
+import { View, Text, TextInput, ActivityIndicator, useColorScheme } from "react-native";
 import { TYPE, FONTS, COLORS, MIN_TOUCH_TARGET, themeColor } from "@/lib/constants";
+import { InfoButton } from "@/components/ui/InfoHint";
 import { PressableSurface } from "@/components/ui/PressableSurface";
 import Feather from "@expo/vector-icons/Feather";
 import { type KulSnapshot } from "@/lib/kul";
@@ -35,6 +37,7 @@ export function KulHeaderCard({
   kul,
   handleSaveKulName,
 }: KulHeaderCardProps) {
+  const isDark = useColorScheme() === "dark";
   return (
     <Card
       elevated
@@ -69,22 +72,15 @@ export function KulHeaderCard({
             <Text style={{ ...TYPE.caption, color: theme.dim, lineHeight: 18 }}>
               · Family Sanctuary
             </Text>
-            <PressableSurface
-              accessibilityRole="button"
+            {/* A plain 20-point circle with a 44-point touch area (InfoButton). It was a PressableSurface, which forces a 44-point height
+                but left it 20 points wide, so it was a tall thin pill with a 20-point-wide target. */}
+            <InfoButton
+              isDark={isDark}
+              onPress={() => setShowKutumbInfo(true)}
               accessibilityLabel="About Kutumb"
               accessibilityHint="Learn about Kutumb and its meaning"
-              onPress={() => setShowKutumbInfo(true)}
-              style={{
-                width: 20,
-                height: 20,
-                borderRadius: 10,
-                backgroundColor: theme.brandSoft,
-                alignItems: "center",
-                justifyContent: "center",
-              }}
-            >
-              <Feather name="info" size={11} color={theme.brand} />
-            </PressableSurface>
+              testID="kutumb-info-button"
+            />
           </View>
           {isEditingKulName ? (
             <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>

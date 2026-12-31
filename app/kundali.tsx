@@ -423,7 +423,7 @@ function KundaliScreenForIdentity({ appIdentity }: { appIdentity: AppIdentity })
               <Text style={{ color: theme.brandStrong, ...TYPE.cardHeading }}>New Birth Chart</Text>
               <Text style={{ color: theme.dim, ...TYPE.caption }}>Enter precise birth details</Text>
             </View>
-            <PressableSurface haptic="selection" onPress={() => setShowForm(false)} hitSlop={10} style={{ width: 40, height: 40, borderRadius: 14, borderWidth: 1, borderColor: theme.premiumBorder, backgroundColor: theme.card, alignItems: 'center', justifyContent: 'center' }}>
+            <PressableSurface haptic="selection" onPress={() => setShowForm(false)} accessibilityLabel="Close new birth chart form" hitSlop={10} style={{ width: 40, height: 40, borderRadius: 14, borderWidth: 1, borderColor: theme.premiumBorder, backgroundColor: theme.card, alignItems: 'center', justifyContent: 'center' }}>
               <Feather name="x" size={24} color={theme.text} />
             </PressableSurface>
           </View>

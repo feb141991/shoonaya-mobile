@@ -1,7 +1,7 @@
 // The words the Solar Day screen shows for one minute of one day. Names and
-// explanations are Panchang's own (lib/panchangInfoText.ts); nothing here adds a
+// explanations are Panchang's own (lib/glossary.ts); nothing here adds a
 // ritual claim.
-import { PANCHANG_INFO_TEXT } from '@/lib/panchangInfoText';
+import { glossaryTextForTerm } from '@/lib/glossary';
 import {
   activeWindows,
   altitudeWholeDegrees,
@@ -23,7 +23,7 @@ export const SOLAR_EVENT_NAMES: Record<SolarEventId, string> = {
 };
 
 export function solarEventInfo(id: SolarEventId): string | null {
-  return PANCHANG_INFO_TEXT[SOLAR_EVENT_NAMES[id]] ?? null;
+  return glossaryTextForTerm(SOLAR_EVENT_NAMES[id]);
 }
 
 const PHASE_NAMES = { day: 'Daytime', twilight: 'Twilight', night: 'Night' } as const;

@@ -4,7 +4,7 @@ import type { PanchangData } from '@sangam/panchang-engine';
 
 import { GlassCard } from '@/components/panchang/PanchangRow';
 import { FEATURE_COLORS, FONTS, OVERLAYS, themeColor } from '@/lib/constants';
-import { PANCHANG_INFO_TEXT } from '@/lib/panchangInfoText';
+import { glossaryTextForTerm } from '@/lib/glossary';
 
 type Props = {
   panchang: PanchangData;
@@ -22,7 +22,7 @@ type LimbItem = {
 /**
  * Always-visible 5-Limb (Pancha-Anga) Bento grid replacing the previously
  * collapsed Panchang details accordion. Each limb expands inline to reveal its
- * classical meaning from shared PANCHANG_INFO_TEXT.
+ * classical meaning from the shared glossary (lib/glossary.ts).
  */
 export function PanchaAngaBento({ panchang, isDark }: Props) {
   const theme = themeColor(isDark);
@@ -76,7 +76,7 @@ export function PanchaAngaBento({ panchang, isDark }: Props) {
 
   const renderTile = (item: LimbItem, fullWidth: boolean) => {
     const expanded = openKey === item.key;
-    const info = PANCHANG_INFO_TEXT[item.key];
+    const info = glossaryTextForTerm(item.key) ?? undefined;
     return (
       <Pressable
         key={item.key}

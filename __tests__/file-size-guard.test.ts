@@ -76,7 +76,7 @@ const OVER_LIMIT_CEILINGS: Record<string, number> = {
   'app/nitya-plans.tsx': 936,
   'lib/mandali.ts': 932,
   'lib/panchatantraArtwork.ts': 876,
-  'app/ai-chat.tsx': 928,
+  'app/ai-chat.tsx': 915,
   'app/dharm-veer/[id].tsx': 904,
   'components/home/DharmaMitraChatSheet.tsx': 867,
   'lib/homeCoordinator.ts': 876,

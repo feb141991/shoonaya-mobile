@@ -1,6 +1,6 @@
 import { Pressable, Text, View } from 'react-native';
 import { COLORS, FEATURE_COLORS, FONTS, OVERLAYS, SHADOWS, themeColor } from '@/lib/constants';
-import { PANCHANG_INFO_TEXT as INFO_TEXT } from '@/lib/panchangInfoText';
+import { glossaryTextForTerm } from '@/lib/glossary';
 
 // The card and the labelled value row of the Panchang screen.
 
@@ -94,7 +94,7 @@ export function PanchangRow({
             borderColor: isDark ? OVERLAYS.white[0.12] : theme.border,
           }}
         >
-          <Text style={{ fontFamily: FONTS.sans, fontSize: 12, lineHeight: 17, color: isDark ? OVERLAYS.white[0.75] : theme.dim }}>{INFO_TEXT[infoKey]}</Text>
+          <Text style={{ fontFamily: FONTS.sans, fontSize: 12, lineHeight: 17, color: isDark ? OVERLAYS.white[0.75] : theme.dim }}>{glossaryTextForTerm(infoKey)}</Text>
         </View>
       ) : null}
     </View>

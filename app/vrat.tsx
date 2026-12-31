@@ -518,7 +518,7 @@ export default function VratScreen() {
                   {copy.calendarPromptDesc}
                 </Text>
               </View>
-              <Pressable onPress={handleDismissPrompt} hitSlop={8}>
+              <Pressable onPress={handleDismissPrompt} hitSlop={13} accessibilityRole="button" accessibilityLabel="Dismiss this reminder">
                 <Feather name="x" size={18} color={theme.dim} />
               </Pressable>
             </View>

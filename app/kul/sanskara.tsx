@@ -832,7 +832,7 @@ export default function SanskaraScreen() {
                       : 'Plant Sacred Milestone'}
                 </Text>
               </View>
-              <Pressable onPress={() => setShowAddMilestone(false)} hitSlop={12}>
+              <Pressable onPress={() => setShowAddMilestone(false)} hitSlop={13} accessibilityRole="button" accessibilityLabel="Close milestone sheet">
                 <Feather name="x" size={18} color={theme.text} />
               </Pressable>
             </View>

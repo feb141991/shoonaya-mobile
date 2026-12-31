@@ -16,7 +16,7 @@ import type { PanchangData } from '@sangam/panchang-engine';
 import { GlassCard } from '@/components/panchang/PanchangRow';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { COLORS, FEATURE_COLORS, FONTS, OVERLAYS, themeColor } from '@/lib/constants';
-import { PANCHANG_INFO_TEXT } from '@/lib/panchangInfoText';
+import { glossaryTextForTerm } from '@/lib/glossary';
 import {
   activeWindows,
   formatClock,
@@ -418,7 +418,7 @@ export function SolarHorizonArc({
         {solarEvents(day).map((ev) => {
           const win = day.windows.find((w) => w.id === ev.id);
           const name = SOLAR_EVENT_NAMES[ev.id];
-          const infoText = PANCHANG_INFO_TEXT[name];
+          const infoText = glossaryTextForTerm(name) ?? undefined;
           const when = win ? win.label : ev.id === 'sunrise' ? panchang.sunrise : panchang.sunset;
           const meta = EVENT_META[ev.id];
           const isActive = win ? isWithin(wrapMinutes(minutes), win.start, win.end) : Math.abs(wrapMinutes(minutes) - ev.at) <= 8;

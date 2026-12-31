@@ -388,7 +388,7 @@ export default function SattvicModeScreen() {
                 <Text style={{ ...TYPE.body, fontWeight: '700', color: running ? theme.text : COLORS.goldButtonInk }}>{running ? 'Pause' : 'Begin'}</Text>
               </View>
             </PressableSurface>
-            <PressableSurface haptic="selection" onPress={reset} style={{ borderRadius: 999 }}>
+            <PressableSurface haptic="selection" onPress={reset} accessibilityLabel="Reset timer" style={{ borderRadius: 999 }}>
               <View style={{ borderRadius: 999, width: 48, height: 48, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: theme.border }}>
                 <Feather name="rotate-ccw" size={16} color={theme.dim} />
               </View>

@@ -1,6 +1,6 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
-import { PANCHANG_INFO_TEXT } from '../lib/panchangInfoText';
+import { glossaryTextForTerm } from '../lib/glossary';
 import { resolveNativeRoute } from '../lib/routes';
 import { buildSolarDay, type SolarDay } from '../lib/solarDay';
 import { SOLAR_DAY_REFERENCE, resolveSolarDayLocation } from '../lib/solarDayLocation';
@@ -67,10 +67,10 @@ describe('what the screen says', () => {
   });
 
   it('reuses Panchang\'s explanations word for word', () => {
-    assert.equal(solarEventInfo('rahu'), PANCHANG_INFO_TEXT['Rahu Kaal']);
-    assert.equal(solarEventInfo('abhijit'), PANCHANG_INFO_TEXT['Abhijit Muhurat']);
-    assert.equal(solarEventInfo('brahma'), PANCHANG_INFO_TEXT['Brahma Muhurta']);
-    assert.equal(solarEventInfo('sunrise'), PANCHANG_INFO_TEXT.Sunrise);
+    assert.equal(solarEventInfo('rahu'), glossaryTextForTerm('Rahu Kaal'));
+    assert.equal(solarEventInfo('abhijit'), glossaryTextForTerm('Abhijit Muhurat'));
+    assert.equal(solarEventInfo('brahma'), glossaryTextForTerm('Brahma Muhurta'));
+    assert.equal(solarEventInfo('sunrise'), glossaryTextForTerm('Sunrise'));
   });
 
   it('turns bearings into compass words', () => {
