@@ -71,7 +71,7 @@ describe('AppTourModal', () => {
     expect(screen.getByLabelText('Skip tour')).toBeTruthy();
     expect(screen.getByLabelText('Next tour slide')).toBeTruthy();
     expect(screen.queryByLabelText('Previous tour slide')).toBeNull();
-    expect(screen.queryByLabelText('Enter Shoonaya Sanctuary')).toBeNull();
+    expect(screen.queryByLabelText('Enter Shoonaya')).toBeNull();
     for (const title of EN_TITLES) expect(screen.getByText(title)).toBeTruthy();
   });
 
@@ -92,11 +92,11 @@ describe('AppTourModal', () => {
       await next();
       expect(screen.getByText('TOUR 3 OF 4')).toBeTruthy();
       expect(screen.getByLabelText('Next tour slide')).toBeTruthy();
-      expect(screen.queryByLabelText('Enter Shoonaya Sanctuary')).toBeNull();
+      expect(screen.queryByLabelText('Enter Shoonaya')).toBeNull();
 
       await next();
       expect(screen.getByText('TOUR 4 OF 4')).toBeTruthy();
-      expect(screen.getByLabelText('Enter Shoonaya Sanctuary')).toBeTruthy();
+      expect(screen.getByLabelText('Enter Shoonaya')).toBeTruthy();
       expect(screen.queryByLabelText('Next tour slide')).toBeNull();
       expect(screen.getByLabelText('Previous tour slide')).toBeTruthy();
     });
@@ -184,7 +184,7 @@ describe('AppTourModal', () => {
       await next();
       await next();
       expect(onClose).not.toHaveBeenCalled();
-      await press('Enter Shoonaya Sanctuary');
+      await press('Enter Shoonaya');
       expect(onClose).toHaveBeenCalledTimes(1);
     });
 
@@ -310,7 +310,7 @@ describe('AppTourModal', () => {
       expect(screen.getByLabelText('Skip tour')).toBeTruthy();
       expect(screen.getByLabelText('Next tour slide')).toBeTruthy();
       expect(screen.queryByLabelText('Previous tour slide')).toBeNull();
-      expect(screen.queryByLabelText('Enter Shoonaya Sanctuary')).toBeNull();
+      expect(screen.queryByLabelText('Enter Shoonaya')).toBeNull();
       expect(progressColours()).toEqual([theme.brand, theme.borderSoft, theme.borderSoft, theme.borderSoft]);
     });
 

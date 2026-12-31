@@ -6,6 +6,7 @@ import { Card } from '@/components/ui/Card';
 import { PressableSurface } from '@/components/ui/PressableSurface';
 import { COLORS, FONTS, MIN_TOUCH_TARGET, RADII, TYPE, themeColor } from '@/lib/constants';
 import type { ReadyPracticeCta, TraditionKey } from '@/lib/onboarding-contract';
+import { BRAND_PROMISE } from '@/lib/brand';
 
 type WelcomeScreenProps = {
   displayName: string;
@@ -84,7 +85,7 @@ export function OnboardingWelcomeScreen({
   ].filter(Boolean);
   const summaryText = summaryTokens.length > 0
     ? summaryTokens.join(' · ')
-    : (isHindi ? 'आपकी आध्यात्मिक शरणस्थली' : 'Your daily spiritual sanctuary');
+    : BRAND_PROMISE;
 
   return (
     <View style={{ gap: 20, paddingTop: 4, paddingBottom: 8 }}>

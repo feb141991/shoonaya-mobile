@@ -23,7 +23,7 @@ export const APP_TOUR_STEPS: readonly TourStep[] = [
     id: 'practice',
     title: 'Practice: Japa & Daily Rituals',
     titleHi: 'साधना: जप एवं दैनिक अनुष्ठान',
-    subtitle: 'Distraction-free tactile Japamala, custom mantras and daily sadhana tracking.',
+    subtitle: 'A tactile japa mala, custom mantras and daily sadhana tracking.',
     subtitleHi: 'बिना किसी भटकाव के शांत जपमाला, पवित्र मंत्र और दैनिक साधना का सहज साधन।',
     icon: 'activity',
     interactiveFeature: 'offline_japa_bead_counter',

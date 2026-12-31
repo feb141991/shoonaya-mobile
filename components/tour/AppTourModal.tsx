@@ -209,9 +209,9 @@ function AppTourContent({ onClose, isHindi }: { onClose: () => void; isHindi: bo
           />
         ) : (
           <Button
-            label={isHindi ? "शरणस्थली में प्रवेश" : "Enter Sanctuary"}
+            label={isHindi ? "शरणस्थली में प्रवेश" : "Enter Shoonaya"}
             variant="primary"
-            accessibilityLabel={isHindi ? "शरणस्थली में प्रवेश करें" : "Enter Shoonaya Sanctuary"}
+            accessibilityLabel={isHindi ? "शरणस्थली में प्रवेश करें" : "Enter Shoonaya"}
             onPress={onClose}
             style={{ flex: 1.8, minHeight: MIN_TOUCH_TARGET }}
           />

@@ -16,6 +16,7 @@ import { FeedbackModal, type FeedbackCategory } from '@/components/settings/Feed
 import { APP_VERSION_LABEL } from '@/lib/appVersion';
 import { COLORS, FONTS, MIN_TOUCH_TARGET, OFFICIAL_EMAIL, SOCIAL_LINKS, TYPE, themeColor } from '@/lib/constants';
 import { openStoreReview } from '@/lib/storeReview';
+import { BRAND_INVITE, BRAND_PROMISE, BRAND_SIGNATURE, BRAND_TITLE } from '@/lib/brand';
 
 type AboutSettingsViewProps = {
   theme: ReturnType<typeof themeColor>;
@@ -51,8 +52,8 @@ export function AboutSettingsView({
     void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
     try {
       await Share.share({
-        message: 'Join me on Shoonaya — a sacred sanctuary for daily Vedic Panchang, Japa meditation, and authentic Sanatan rituals. https://www.shoonaya.com',
-        title: 'Shoonaya · Sacred Sanatan Sanctuary',
+        message: `${BRAND_INVITE} https://www.shoonaya.com`,
+        title: BRAND_TITLE,
         url: 'https://www.shoonaya.com',
       });
     } catch {
@@ -88,7 +89,7 @@ export function AboutSettingsView({
           Shoonaya
         </Text>
         <Text style={{ ...TYPE.caption, color: theme.brand, textAlign: 'center', fontSize: 13, letterSpacing: 0.5 }}>
-          Find your infinite · शून्य से अनंत
+          {BRAND_SIGNATURE}
         </Text>
 
         <View
@@ -112,15 +113,15 @@ export function AboutSettingsView({
         </View>
       </Card>
 
-      {/* ── About the Sanctuary ─────────────────────────────────── */}
+      {/* ── About Shoonaya ─────────────────────────────────── */}
       <View style={{ gap: 8 }}>
-        <Text style={{ ...TYPE.section, color: theme.brand, fontSize: 11 }}>About the Sanctuary</Text>
+        <Text style={{ ...TYPE.section, color: theme.brand, fontSize: 11 }}>About Shoonaya</Text>
         <Card tone="auto" style={{ backgroundColor: theme.card, borderColor: theme.border, padding: 18, gap: 10 }}>
           <Text style={{ ...TYPE.body, color: theme.text, fontSize: 14, lineHeight: 22 }}>
-            Shoonaya was created with deep reverence to unite timeless Vedic wisdom with modern precision.
+            {BRAND_PROMISE}
           </Text>
           <Text style={{ ...TYPE.body, color: theme.dim, fontSize: 13.5, lineHeight: 21 }}>
-            From high-precision Drik Ganita Panchang and authentic Nitya rituals, to 108-bead Japa Mala meditation, communal Mandali satsang, and Pathshala recitation — Shoonaya is crafted with zero ads, zero commercial compromises, and unwavering devotion to your daily Sadhana.
+            Shoonaya reminds you before a festival or vrat, shows the Panchang for the city you set, and gives you a japa mala, a daily verse, Live Darshan and stories. Hindu, Sikh, Buddhist and Jain practice each have their own experience.
           </Text>
         </Card>
       </View>
@@ -250,7 +251,7 @@ export function AboutSettingsView({
         <Text style={{ ...TYPE.section, color: theme.brand, fontSize: 11 }}>Invite Seekers</Text>
         <Card tone="auto" style={{ backgroundColor: theme.card, borderColor: theme.border, padding: 18, gap: 10 }}>
           <Text style={{ ...TYPE.caption, color: theme.dim, fontSize: 13, lineHeight: 18 }}>
-            Share the sacred sanctuary with family, elders, and spiritual companions.
+            Share Shoonaya with family, elders and friends.
           </Text>
           <PressableSurface
             haptic="selection"

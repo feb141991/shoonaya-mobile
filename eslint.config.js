@@ -79,6 +79,11 @@ module.exports = defineConfig([
           selector: 'Literal[value=/\\bAI guide\\b/i], JSXText[value=/\\bAI guide\\b/i], TemplateElement[value.raw=/\\bAI guide\\b/i]',
           message: 'Say "Dharma Mitra", never "AI Guide" (AGENTS.md section 67).',
         },
+        // Retired brand lines. The one source is the backend's docs/marketing/BRAND_MESSAGING.md.
+        {
+          selector: 'Literal[value=/(daily|shoonaya) spiritual sanctuary|sacred sanctuary for|modern doorway|spiritual companion|\\bad-free\\b|zero ads/i], JSXText[value=/(daily|shoonaya) spiritual sanctuary|sacred sanctuary for|modern doorway|spiritual companion|\\bad-free\\b|zero ads/i], TemplateElement[value.raw=/(daily|shoonaya) spiritual sanctuary|sacred sanctuary for|modern doorway|spiritual companion|\\bad-free\\b|zero ads/i]',
+          message: 'A retired brand line. Use lib/brand.ts (AGENTS.md section 69).',
+        },
       ],
     },
   },

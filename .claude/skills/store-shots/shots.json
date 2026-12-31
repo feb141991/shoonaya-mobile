@@ -18,7 +18,7 @@
   "shots": [
     {
       "name": "01-home", "capture": "home-guest.png", "statusBar": "keep",
-      "title": "Your daily sanctuary", "lines": ["Prayer, sacred days and reflection in one place."],
+      "title": "Sacred days", "lines": ["Know when tomorrow is sacred."],
       "background": { "cover": "assets/japa/scenes/temple-lamp.webp", "top": 0.82, "bottom": 0.72 },
       "cards": [
         { "crop": [410, 1414, 500, 180], "corner": 40, "scale": 1.3, "shift": [-24, -56], "roll": 1.6 },

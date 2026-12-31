@@ -591,6 +591,6 @@ export function buildPrivacySafeShareSummary(profile: BirthProfileDetail): strin
     parts.push(`• Active Dasha: ${chart.dasha.current.planet} Mahadasha`);
   }
 
-  parts.push('\nCalculated with Shoonaya Sacred Vedic Sanctuary.');
+  parts.push('\nCalculated with Shoonaya.');
   return parts.join('\n');
 }

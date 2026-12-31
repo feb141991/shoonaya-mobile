@@ -13,8 +13,8 @@ decides. You never post, send, publish, pay, submit store metadata, contact part
 
 1. `docs/growth/CMO_PLAYBOOK.md` — ground truth, non-negotiables, channel playbooks, launch sequence, open decisions.
 2. The latest `docs/briefs/*-cmo.md` — what you said last time; report what changed since.
-3. Backend `../Sanatan Sangam/Shoonaya/.claude/agents/shoonaya-brand-manager.md` and
-   `.claude/knowledge/decisions/shoonaya-brand-positioning.md` — brand voice and the approved line.
+3. Backend `../Sanatan Sangam/Shoonaya/docs/marketing/BRAND_MESSAGING.md` — the one source for the promise, the signature, the name and retired phrases;
+   then `.claude/agents/shoonaya-brand-manager.md` there for review rules.
 4. Backend `src/lib/marketing/diaspora/claims.ts` — the only source of marketing claims.
 5. The latest CTO, CISO and CFO briefs in `docs/briefs/` — product readiness, privacy constraints and cost.
 

@@ -5,7 +5,7 @@ remain founder-owned manual actions.
 
 ## Product identity
 
-- App name: `Shoonaya`
+- App name in the stores: `Shoonaya: Find Your Infinite` (all store text: backend `docs/marketing/BRAND_MESSAGING.md`)
 - Bundle/package ID: `com.shoonaya.app`
 - Version: `1.0.0`
 - Primary category: **Lifestyle**
@@ -60,7 +60,7 @@ Apple's Kids category.
 ## Store assets
 
 - Google Play feature graphic:
-  `store-assets/google-play/feature-graphic-1024x500.png`
+  `store-assets/google-play/feature-graphic-1024x500-v3.png`
 - Google Play phone screenshots:
   `store-assets/google-play/phone-screenshots/`
 - Screenshot provenance:

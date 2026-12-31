@@ -1468,3 +1468,15 @@ Rules:
   Native holds no copy of those strings (`lib/guestShlokas.ts` uses the single escape) and needs no change. A verse bundled here must carry `\n`, never `\\n`.
 - Origin: 2026-12-31, Gita 2.47 on Home and Pathshala for a signed-in person. 196 verse fields in the backend's `hindu.ts` since 2026-11-13. The fix reaches phones
   only when the backend is deployed; not verified on a device after the fix.
+
+### 69. One Brand Voice, From One File
+- Before writing anything a person outside the team reads (screen copy about Shoonaya, share text, store text, a post, a picture's headline), read the
+  backend's `docs/marketing/BRAND_MESSAGING.md`: it is the one source. In short: the promise **"Know when tomorrow is sacred."** comes first; the
+  signature **"Find your infinite."** comes last or beside the logo; the name is **Shoonaya** in a sentence and **Shoonaya: Find Your Infinite** where the
+  name is the main place people see the brand (stores, the Instagram name). Screens take the lines from `lib/brand.ts`.
+- Retired, never to be put back: "a daily spiritual sanctuary", "ancient foundation, modern doorway", "your daily path to sadhana", "spiritual companion" for
+  the app, "ad-free". "Sanctuary" stays only as the name of a real thing (Sanctuary backdrop, Family Sanctuary). Do not say the app is on iPhone until the
+  App Store page opens. The lines are English only until a native speaker writes the Hindi and Punjabi (section 27).
+- Origin: 2027-01-01, an audit found four different taglines across the app, website, Google Play and Product Hunt; the approved promise was in none of the
+  documents other AI sessions read. Guard: the ESLint rule in `eslint.config.js`, and `src/lib/marketing/brand-voice.test.ts` in the backend.
+  Not verified on a device: the About screen, the onboarding summary fallback and the tour's last button.

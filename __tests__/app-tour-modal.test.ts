@@ -56,7 +56,7 @@ describe("Interactive App Tour — Entry Points & Non-blocking Experience", () =
       "Must render secondary quick tour action in Hindi"
     );
 
-    // Primary action ("Enter Shoonaya Sanctuary") must be preserved
+    // Primary action ("Enter Shoonaya") must be preserved
     assert.ok(
       content.includes("onComplete(destination.route)"),
       "Must preserve existing personalized destination actions"
