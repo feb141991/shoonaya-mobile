@@ -7977,8 +7977,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         }
       },
       "mantra": {
-        "sanskrit": "ਦੇਹ ਸਿਵਾ ਬਰੁ ਮੋਹਿ ਇਹੈ ਸੁਭ ਕਰਮਨ ਤੇ ਕਬਹੂੰ ਨ ਟਰੋਂ। ਨ ਡਰੋਂ ਅਰਿ ਸੋ ਜਬ ਜਾਇ ਲਰੋਂ ਨਿਸਚੈ ਕਰਿ ਅਪੁਨੀ ਜੀਤ ਕਰੋਂ॥",
-        "transliteration": "deh sivā baru mohi ihai subha karaman te kabhūṃ na ṭaroṃ, na ḍaroṃ ari so jaba jāi laroṃ nisacai kari apunī jīta karoṃ",
+        "sanskrit": "ਦੇਹ ਸਿਵਾ ਬਰੁ ਮੋਹਿ ਇਹੈ ਸੁਭ ਕਰਮਨ ਤੇ ਕਬਹੂੰ ਨ ਟਰੋ। ਨ ਡਰੋ ਅਰਿ ਸੋ ਜਬ ਜਾਇ ਲਰੋ ਨਿਸਚੈ ਕਰਿ ਅਪੁਨੀ ਜੀਤ ਕਰੋ॥",
+        "transliteration": "deh sivā baru mohi ihai subha karaman te kabhūṃ na ṭaro, na ḍaro ari so jaba jāi laro nisacai kari apunī jīta karo",
         "translation": {
           "value": {
             "en": "Grant me this boon, O Lord, that I may never hesitate from performing righteous deeds. May I have no fear when I go into battle against unrighteousness, and with firm determination, ensure victory.",
@@ -8230,8 +8230,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         }
       },
       "mantra": {
-        "sanskrit": "ਸਤਿਗੁਰ ਬੰਦੀਛੋੜੁ ਹੈ ਜੀਵਣ ਮੁਕਤਿ ਕਰੈ ਓਡੀਣਾ॥",
-        "transliteration": "satigur bandīchoṛu hai jīvaṇa mukati karai oḍīṇā",
+        "sanskrit": "ਸਤਿਗੁਰੁ ਬੰਦੀਛੋੜੁ ਹੈ ਜੀਵਣ ਮੁਕਤਿ ਕਰੈ ਓਡੀਣਾ॥",
+        "transliteration": "satiguru bandīchoṛu hai jīvaṇa mukati karai oḍīṇā",
         "translation": {
           "value": {
             "en": "The True Guru is the Liberator from all bondage; He liberates the soul even while living in this world.",
@@ -10436,7 +10436,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         }
       },
       "mantra": {
-        "sanskrit": "बुद्धं शरणं गच्छामि। धम्मं शरणं गच्छामि। संघं शरणं गच्छामि॥",
+        "sanskrit": "बुद्धं सरणं गच्छामि। धम्मं सरणं गच्छामि। संघं सरणं गच्छामि॥",
         "transliteration": "buddhaṃ saraṇaṃ gacchāmi, dhammaṃ saraṇaṃ gacchāmi, saṅghaṃ saraṇaṃ gacchāmi",
         "translation": {
           "value": {
@@ -11071,8 +11071,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         }
       },
       "mantra": {
-        "sanskrit": "इमस्मिं विहारे इमं तेमासं वस्सं उपेमि। इदं वस्सं उपेमि॥",
-        "transliteration": "imasmiṃ vihāre imaṃ temāsaṃ vassaṃ upemi, idaṃ vassaṃ upemi",
+        "sanskrit": "इमस्मिं विहारे इमं तेमासं वस्सं उपेमि। इध वस्सं उपेमि॥",
+        "transliteration": "imasmiṃ vihāre imaṃ temāsaṃ vassaṃ upemi, idha vassaṃ upemi",
         "translation": {
           "value": {
             "en": "I enter the Rains Retreat in this monastery for these three months. I take up this Vassa.",
@@ -11262,7 +11262,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         }
       },
       "mantra": {
-        "sanskrit": "सङ्घं आवुसो पवारेमि दिट्ठेन वा सुतेन वा परिसङ्काय वा। वदन्तु मं आयस्सन्तो अनुकम्पं उपादाय, पस्सन्तो पटिक्करिस्सामि॥",
+        "sanskrit": "सङ्घं आवुसो पवारेमि दिट्ठेन वा सुतेन वा परिसङ्काय वा। वदन्तु मं आयस्मन्तो अनुकम्पं उपादाय, पस्सन्तो पटिक्करिस्सामि॥",
         "transliteration": "saṅghaṃ āvuso pavāremi diṭṭhena vā sutena vā parisaṅkāya vā, vadantu maṃ āyasmanto anukampaṃ upādāya, passanto paṭikkarissāmi",
         "translation": {
           "value": {
@@ -12391,7 +12391,7 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
       "tradition": "buddhist",
       "name": {
         "value": {
-          "en": "Sangha Day (Loy Krathong / Lantern Festival)",
+          "en": "Loy Krathong",
           "hi": "संघ दिवस (लोई क्राथोंग / दीप-प्रवाह पर्व)"
         },
         "status": "council_reviewed_editorial",
@@ -16656,8 +16656,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         }
       },
       "mantra": {
-        "sanskrit": "ਸ੍ਰੀ ਹਰਿਕ੍ਰਿਸਨ ਧਿਆਈਐ ਜਿਸੁ ਡਿਠੇ ਸਭਿ ਦੁਖ ਜਾਇ ॥",
-        "transliteration": "srī harikrishan dhiāīai jisu diṭhē sabhi dukh jāi",
+        "sanskrit": "ਸ੍ਰੀ ਹਰਿਕ੍ਰਿਸ਼ਨ ਧਿਆਈਐ ਜਿਸੁ ਡਿਠੇ ਸਭਿ ਦੁਖਿ ਜਾਇ ॥",
+        "transliteration": "srī harikrishan dhiāīai jisu diṭhē sabhi dukhi jāi",
         "translation": {
           "value": {
             "en": "Meditate on Sri Guru Har Krishan, by whose holy vision all sorrows and sufferings vanish.",
@@ -27358,8 +27358,8 @@ export const FESTIVAL_CONTENT_SNAPSHOT: FestivalContentSnapshot = {
         }
       },
       "mantra": {
-        "sanskrit": "ॐ महालक्ष्म्यै च विद्महे विष्णुपत्नी च धीमहि। तन्नो लक्ष्मीः प्रचोदयात्॥",
-        "transliteration": "oṃ mahālakṣmyai ca vidmahe viṣṇupatnī ca dhīmahi, tanno lakṣmīḥ pracodayāt",
+        "sanskrit": "ॐ महालक्ष्म्यै च विद्महे विष्णुपत्न्यै च धीमहि। तन्नो लक्ष्मीः प्रचोदयात्॥",
+        "transliteration": "oṃ mahālakṣmyai ca vidmahe viṣṇupatnyai ca dhīmahi, tanno lakṣmīḥ pracodayāt",
         "translation": {
           "value": {
             "en": "Om, let us meditate on Mahalakshmi, the divine consort of Vishnu. May Goddess Lakshmi illuminate our intellect and paths.",
