@@ -9,6 +9,7 @@ import { Screen } from "@/components/ui/Screen";
 import { PressableSurface } from "@/components/ui/PressableSurface";
 import { RADII, COLORS, FONTS, MIN_TOUCH_TARGET, TYPE, themeColor } from "@/lib/constants";
 import Feather from "@expo/vector-icons/Feather";
+import { useState } from "react";
 import { Text, View, ScrollView } from "react-native";
 import { Choice } from "@/components/kul/KulFormParts";
 import { VanshGraphCanvas } from "@/components/kul/VanshGraphCanvas";
@@ -16,6 +17,7 @@ import { EmptyState } from "@/components/ui/EmptyState";
 import { KulFloatingMemberCard } from "@/components/kul/KulFloatingMemberCard";
 import { NAV_BAR_CLEARANCE } from "@/lib/nav-bar";
 import { getKinshipTier } from "@/lib/kinship";
+import { type KinshipTipRequest } from "@/lib/vanshKinshipTip";
 import { KulInlineMemberCard } from "@/components/kul/KulInlineMemberCard";
 import {
   VanshAddPersonModal,
@@ -105,6 +107,9 @@ export function KulVanshView({
   removeFamilyRecord,
 }: KulVanshViewProps) {
   const selectedHeritageLabel = formatVanshHeritageLabel(kul?.lineage);
+  // The generation tip open on the canvas. Opened from the member card and the bottom inspector, closed by a tap
+  // elsewhere, by choosing another member, or by leaving the canvas (so it cannot come back with the canvas).
+  const [kinshipTip, setKinshipTip] = useState<KinshipTipRequest | null>(null);
   return (
     <Screen
       header={{
@@ -176,7 +181,10 @@ export function KulVanshView({
           <Choice
             label="List"
             selected={vanshViewMode === "list"}
-            onPress={() => setVanshViewMode("list")}
+            onPress={() => {
+              setKinshipTip(null);
+              setVanshViewMode("list");
+            }}
             theme={theme}
           />
           <PressableSurface
@@ -221,11 +229,14 @@ export function KulVanshView({
             <VanshGraphCanvas
               layout={familyTreeLayout}
               selectedMemberId={selectedFamilyMemberId}
-              onSelectMember={(member) =>
+              onSelectMember={(member) => {
+                setKinshipTip(null);
                 setSelectedFamilyMemberId((prev) =>
                   prev === member.id ? null : member.id
-                )
-              }
+                );
+              }}
+              kinshipTip={kinshipTip}
+              onKinshipTipChange={setKinshipTip}
               isGuardian={snapshot.role === "guardian"}
               style={{ flex: 1, borderRadius: 0, marginVertical: 0 }}
             />
@@ -250,6 +261,7 @@ export function KulVanshView({
               beginEditFamilyMember={beginEditFamilyMember}
               removeFamilyRecord={removeFamilyRecord}
               selectedHeritageLabel={selectedHeritageLabel}
+              onShowKinshipTip={setKinshipTip}
             />
           ) : null}
         </View>

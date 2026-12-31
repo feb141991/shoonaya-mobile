@@ -1,8 +1,9 @@
 // Moved verbatim from app/kul.tsx (file-size split, AGENTS.md section 32). The selected-member card floating over the Vansh canvas; no behaviour change.
 
-import { View, Text } from "react-native";
+import { Pressable, View, Text } from "react-native";
 import { RADII, FONTS, COLORS, TYPE, MIN_TOUCH_TARGET, themeColor } from "@/lib/constants";
 import { getKinshipTier } from "@/lib/kinship";
+import { type KinshipTipRequest } from "@/lib/vanshKinshipTip";
 import { PressableSurface } from "@/components/ui/PressableSurface";
 import Feather from "@expo/vector-icons/Feather";
 import { type KulSnapshot, type KulFamilyMember } from "@/lib/kul";
@@ -19,6 +20,8 @@ export interface KulFloatingMemberCardProps {
   beginEditFamilyMember: (member: KulSnapshot["familyMembers"][number]) => void;
   removeFamilyRecord: (member: KulSnapshot["familyMembers"][number]) => void;
   selectedHeritageLabel: string | null;
+  /** Opens the generation tip for the selected member on the canvas. */
+  onShowKinshipTip?: (tip: KinshipTipRequest) => void;
 }
 
 export function KulFloatingMemberCard({
@@ -31,6 +34,7 @@ export function KulFloatingMemberCard({
   beginEditFamilyMember,
   removeFamilyRecord,
   selectedHeritageLabel,
+  onShowKinshipTip,
 }: KulFloatingMemberCardProps) {
   return (
     <View
@@ -67,8 +71,16 @@ export function KulFloatingMemberCard({
                 Gen {selectedTreeNode?.generation ?? selectedFamilyMember.generation ?? 1}
               </Text>
             </View>
-            <View
+            <Pressable
+              onPress={() => onShowKinshipTip?.({ memberId: selectedFamilyMember.id, generation: selectedTreeNode?.generation ?? selectedFamilyMember.generation ?? 1 })}
+              disabled={!onShowKinshipTip}
+              accessibilityRole={onShowKinshipTip ? "button" : undefined}
+              accessibilityLabel={onShowKinshipTip ? `About ${getKinshipTier(selectedTreeNode?.generation ?? selectedFamilyMember.generation ?? 1).label}, generation ${selectedTreeNode?.generation ?? selectedFamilyMember.generation ?? 1}` : undefined}
+              hitSlop={{ top: 13, bottom: 13, left: 6, right: 6 }}
               style={{
+                flexDirection: "row",
+                alignItems: "center",
+                gap: 4,
                 backgroundColor: theme.brandSoft,
                 paddingHorizontal: 7,
                 paddingVertical: 2,
@@ -80,7 +92,8 @@ export function KulFloatingMemberCard({
               <Text style={{ fontFamily: FONTS.sansSemiBold, fontSize: 10, color: theme.brand, lineHeight: 14 }}>
                 {getKinshipTier(selectedTreeNode?.generation ?? selectedFamilyMember.generation ?? 1).label}
               </Text>
-            </View>
+              {onShowKinshipTip ? <Feather name="info" size={10} color={theme.brand} /> : null}
+            </Pressable>
             {!selectedFamilyMember.is_alive ? (
               <View
                 style={{

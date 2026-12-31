@@ -28,11 +28,13 @@ import {
   RADII,
   themeColor,
 } from '@/lib/constants';
-import { getKinshipTier, type KinshipTier } from '@/lib/kinship';
+import { getKinshipTier } from '@/lib/kinship';
 import {
   type VanshViewMode,
   type Vansh3DNode,
   type Vansh3DCrest,
+  BOTTOM_CONTROLS_HEIGHT,
+  TOP_HUD_HEIGHT,
   VIEW_PRESETS,
   computeVansh3DLayout,
   computePanAngles,
@@ -41,10 +43,11 @@ import {
   project3D,
   shouldAutoOrbitRun,
 } from '@/lib/vansh3d';
+import { VANSH_NODE_HALF_WIDTH, VANSH_NODE_TOP_OFFSET, type KinshipTipRequest } from '@/lib/vanshKinshipTip';
 import { BRANCH_THEMES } from '@/lib/vanshThemes';
 import { getEffectiveVanshLayout } from '@/lib/vanshSampleData';
 import { VanshTopHud } from './VanshTopHud';
-import { VanshKinshipModal } from './VanshKinshipModal';
+import { VanshKinshipTip } from './VanshKinshipTip';
 import { VanshControlsDock } from './VanshControlsDock';
 import { VanshFilaments } from './VanshFilaments';
 import { VanshCrestBadge } from './VanshCrestBadge';
@@ -57,7 +60,13 @@ interface VanshGraphCanvasProps {
   onSelectMember?: (member: KulFamilyMember) => void;
   isGuardian?: boolean;
   style?: StyleProp<ViewStyle>;
+  /** The generation tip that is open, or null. Owned by the screen, which also opens it from the member card. */
+  kinshipTip?: KinshipTipRequest | null;
+  onKinshipTipChange?: (tip: KinshipTipRequest | null) => void;
 }
+
+// What the generation tip keeps clear: the mode bar and legend above, the zoom dock below.
+const KINSHIP_TIP_SAFE = { top: TOP_HUD_HEIGHT + 28, bottom: BOTTOM_CONTROLS_HEIGHT + 12 };
 
 export function VanshGraphCanvas({
   layout,
@@ -65,6 +74,8 @@ export function VanshGraphCanvas({
   onSelectMember,
   isGuardian = false,
   style,
+  kinshipTip = null,
+  onKinshipTipChange,
 }: VanshGraphCanvasProps) {
   const isDark = useColorScheme() === 'dark';
   const theme = themeColor(isDark);
@@ -77,7 +88,6 @@ export function VanshGraphCanvas({
     height: Math.max(windowHeight - 200, 480),
   });
 
-  const [activeKinshipTier, setActiveKinshipTier] = useState<KinshipTier | null>(null);
   const [viewMode, setViewMode] = useState<VanshViewMode>('orbit');
   const [autoOrbit, setAutoOrbit] = useState<boolean>(true);
   const [isAppActive, setIsAppActive] = useState<boolean>(true);
@@ -185,8 +195,11 @@ export function VanshGraphCanvas({
 
   const composedGesture = Gesture.Simultaneous(panGesture, pinchGesture);
 
+  // A tip holds still while it is read: the node it points at would otherwise drift away from under it.
+  const kinshipTipOpen = kinshipTip !== null;
+
   const isAutoOrbitActive = shouldAutoOrbitRun({
-    isEnabled: autoOrbit,
+    isEnabled: autoOrbit && !kinshipTipOpen,
     isInteracting: isInteractingState,
     isFocused: isScreenFocused,
     isAppActive,
@@ -376,9 +389,9 @@ export function VanshGraphCanvas({
                 style={[
                   styles.nodeOrbTouchArea,
                   {
-                    left: proj.sx - 60 * scale,
-                    top: proj.sy - 30 * scale,
-                    width: 120 * scale,
+                    left: proj.sx - VANSH_NODE_HALF_WIDTH * scale,
+                    top: proj.sy - VANSH_NODE_TOP_OFFSET * scale,
+                    width: VANSH_NODE_HALF_WIDTH * 2 * scale,
                     height: 70 * scale,
                     zIndex: Math.round(proj.depth),
                   },
@@ -481,7 +494,12 @@ export function VanshGraphCanvas({
 
       {/* Selected Member Quick HUD (Bottom Inspector when unmanaged) */}
       {!selectedMemberId ? (
-        <VanshBottomHud selectedNode={selectedNode} gotra={layout.crest?.gotra} theme={theme} />
+        <VanshBottomHud
+          selectedNode={selectedNode}
+          gotra={layout.crest?.gotra}
+          theme={theme}
+          onShowKinship={selectedNode ? () => onKinshipTipChange?.({ memberId: selectedNode.data.id, generation: selectedNode.generation }) : undefined}
+        />
       ) : null}
 
       {/* Floating Canvas Zoom Controls */}
@@ -492,12 +510,18 @@ export function VanshGraphCanvas({
         isDark={isDark}
       />
 
-      {/* Kinship Explainer Tooltip Modal */}
-      <VanshKinshipModal
-        activeKinshipTier={activeKinshipTier}
-        onClose={() => setActiveKinshipTier(null)}
-        isDark={isDark}
-      />
+      {/* Generation tip, beside the node it explains (opened from the member card or the bottom inspector) */}
+      {kinshipTip ? (
+        <VanshKinshipTip
+          tier={getKinshipTier(kinshipTip.generation)}
+          proj={projectedNodeMap.get(kinshipTip.memberId)?.proj ?? null}
+          isSelected={selectedNode?.data.id === kinshipTip.memberId}
+          viewport={viewportSize}
+          safe={KINSHIP_TIP_SAFE}
+          isDark={isDark}
+          onClose={() => onKinshipTipChange?.(null)}
+        />
+      ) : null}
     </View>
   );
 }

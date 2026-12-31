@@ -38,7 +38,7 @@ describe('KUL family tree interaction contract', () => {
 
   it('wires canvas selection to the inspection card with a non-blocking themed ring', () => {
     assert.match(vanshView, /selectedMemberId=\{selectedFamilyMemberId\}/);
-    assert.match(vanshView, /onSelectMember=\{\(member\) =>\s*setSelectedFamilyMemberId/);
+    assert.match(vanshView, /onSelectMember=\{\(member\) => \{\s*setKinshipTip\(null\);\s*setSelectedFamilyMemberId/);
     assert.match(canvas, /accessibilityState=\{\{ selected: isSelected \}\}/);
     assert.match(canvas, /pointerEvents="none"\s*style=\{\[styles\.selectionRing, \{ borderColor: theme\.brand \}\]\}/);
   });

@@ -1302,3 +1302,18 @@ Rules:
   pointed correctly; a tap on the lit backdrop button opened the picker and the guide came back on the same step; a tap on a dimmed
   control did nothing. Not verified: Android, dark mode, a phone-sized screen, large text, Hindi or Punjabi (copy unchanged), or the
   glide itself (a screenshot cannot show motion).
+- Closed 2026-12-31 (the Vansh kinship tip): the generation chip on the floating member card and the title of the bottom inspector now open
+  `VanshKinshipTip` (`components/kul/VanshKinshipTip.tsx`, placement in `lib/vanshKinshipTip.ts`) beside the node, with an arrow; the old centred
+  `VanshKinshipModal` is deleted. The card, arrow and motion are the shared `AnchoredTip` (`components/ui/AnchoredTip.tsx`, rule in
+  `lib/tipPlacement.ts`), the same piece the "i" hints use (section 64). The request carries `{ memberId, generation }`, not just an id, because
+  the canvas draws a sample family in place of any real one with under 5 members or under 2 parent-child links (`getEffectiveVanshLayout`,
+  `lib/vanshSampleData.ts`, added in the same `7a62408`), and a real member's id then matches no orb: the tip is then centred with no arrow
+  and still says the right generation. A tip closes when another member is chosen, when the List view is chosen, and when the canvas asks;
+  the orbit pauses while one is open. Origin: `7a62408` removed the opener and left the modal compiling; every test passed because none
+  rendered a way to open it. Guards: `__tests__/vansh-kinship-tip.test.ts` (8), `__component_tests__/vansh-kinship-tip.test.tsx` (19, through the
+  real `KulVanshView`) and `__component_tests__/vansh-graph-canvas-kinship-tip.test.tsx` (6, the real canvas); about 25 breaks on scratch copies
+  each turned a test red, including the original defect (no trigger on the card).
+  Found and NOT changed (a founder decision, section 3): the sample family is invented names (Pt. Ramdas Sharma, Savitri Devi, ...) with the
+  person's own members injected into its `self` and `patni` slots, and `VanshBottomHud` prints `gotra || 'Kashyapa'`, a hard-coded Gotra, for
+  anyone who has not recorded one. Both put lineage the person never entered on screen in a private family tree.
+  Not verified on a device or simulator: the tip beside an orbiting orb, the arrow, Android, dark mode, large text, reduce-motion.

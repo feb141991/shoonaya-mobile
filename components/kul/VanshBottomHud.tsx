@@ -1,6 +1,7 @@
 import React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
-import { FONTS, RADII } from '@/lib/constants';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
+import Feather from '@expo/vector-icons/Feather';
+import { FONTS, MIN_TOUCH_TARGET, RADII } from '@/lib/constants';
 import { getKinshipTier } from '@/lib/kinship';
 import type { Vansh3DNode } from '@/lib/vansh3d';
 import { BRANCH_THEMES } from '@/lib/vanshThemes';
@@ -8,6 +9,8 @@ import { BRANCH_THEMES } from '@/lib/vanshThemes';
 interface VanshBottomHudProps {
   selectedNode: Vansh3DNode | null;
   gotra?: string | null;
+  /** Opens the generation tip for this node. When absent the line is plain text, as it was before the tip returned. */
+  onShowKinship?: () => void;
   theme: {
     card: string;
     border: string;
@@ -19,7 +22,7 @@ interface VanshBottomHudProps {
   };
 }
 
-export function VanshBottomHud({ selectedNode, gotra, theme }: VanshBottomHudProps) {
+export function VanshBottomHud({ selectedNode, gotra, theme, onShowKinship }: VanshBottomHudProps) {
   if (!selectedNode) return null;
 
   const kinship = getKinshipTier(selectedNode.generation);
@@ -44,15 +47,24 @@ export function VanshBottomHud({ selectedNode, gotra, theme }: VanshBottomHudPro
         ) : null}
       </View>
 
-      {/* Title & Relationship Subtitle */}
-      <View style={styles.titleSection}>
-        <Text style={[styles.hudName, { color: theme.text, fontFamily: FONTS.serifBold }]} numberOfLines={1}>
-          {selectedNode.data.name}
-        </Text>
-        <Text style={[styles.hudSanskrit, { color: branchTheme.text, fontFamily: FONTS.sans }]}>
-          {selectedNode.data.role || kinship.label} • Gen {selectedNode.generation}
-        </Text>
-      </View>
+      {/* Title & Relationship Subtitle; tapping it explains the generation */}
+      <Pressable
+        onPress={onShowKinship}
+        disabled={!onShowKinship}
+        accessibilityRole={onShowKinship ? 'button' : undefined}
+        accessibilityLabel={onShowKinship ? `About ${kinship.label}, generation ${selectedNode.generation}` : undefined}
+        style={styles.titleSection}
+      >
+        <View style={styles.titleText}>
+          <Text style={[styles.hudName, { color: theme.text, fontFamily: FONTS.serifBold }]} numberOfLines={1}>
+            {selectedNode.data.name}
+          </Text>
+          <Text style={[styles.hudSanskrit, { color: branchTheme.text, fontFamily: FONTS.sans }]}>
+            {selectedNode.data.role || kinship.label} • Gen {selectedNode.generation}
+          </Text>
+        </View>
+        {onShowKinship ? <Feather name="info" size={15} color={theme.brand} /> : null}
+      </Pressable>
 
       {/* Two-Column Gotra & Vamsha Sutra Box */}
       <View style={styles.gridRow}>
@@ -119,8 +131,15 @@ const styles = StyleSheet.create({
     fontFamily: FONTS.sansSemiBold,
   },
   titleSection: {
-    marginTop: 2,
-    marginBottom: 6,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: 8,
+    minHeight: MIN_TOUCH_TARGET,
+    marginBottom: 2,
+  },
+  titleText: {
+    flex: 1,
   },
   hudName: {
     fontSize: 14,
