@@ -1,5 +1,5 @@
 // The family birthdays and anniversaries reminder: off until a person turns it on. Its two profile columns come from
-// backend migration 20261224160000, so they are read and written on their own: an app running before the migration
+// backend migration 20261231100359, so they are read and written on their own: an app running without the migration
 // keeps loading every other setting and finishing onboarding.
 import type { SupabaseClient } from '@supabase/supabase-js';
 
